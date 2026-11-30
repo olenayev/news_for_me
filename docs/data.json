@@ -1,5 +1,5 @@
 {
-  "date": "Sunday, November 29 2026",
+  "date": "Monday, November 30 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,56 +8,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "AfD's Weidel Warns of Potential Party Ban in 2027; Incident on Southern Germany Train",
-          "headline_de": "AfD-Chefin Weidel warnt vor Parteiverbot 2027; Vorfall in Regionalbahn in Süddeutschland",
-          "headline_easy": "AfD-Chefin Weidel sagt, ihre Partei könnte 2027 verboten werden. Ein Vorfall passierte in einem Zug in Süddeutschland.",
-          "summary_en": "AfD leader Alice Weidel has warned that her party could face a ban in 2027, which she claims is being framed as a measure to 'save democracy'. Separately, Bavarian police reported that three Afghans were stabbed on a train in southern Germany.",
-          "summary_de": "AfD-Chefin Alice Weidel hat gewarnt, dass ihre Partei 2027 verboten werden könnte, was als Maßnahme zur 'Rettung der Demokratie' dargestellt werde. Getrennt davon meldete die bayerische Polizei, dass drei Afghanen in einem Zug in Süddeutschland erstochen wurden.",
-          "summary_easy": "Alice Weidel von der AfD sagt, ihre Partei könnte 2027 verboten werden. Sie sagt, das sei angeblich, um die Demokratie zu retten. Auch gab es einen Vorfall in einem Zug in Süddeutschland. Drei Männer wurden dort verletzt.",
+          "headline_en": "Ancient Grasshoppers Unearthed, PySynthcon Added to PyPI, Everton Secures Derby Draw",
+          "headline_de": "Uralte Heuschrecken entdeckt, PySynthcon zu PyPI hinzugefügt, Everton sichert Derby-Unentschieden",
+          "headline_easy": "Alte Heuschrecken gefunden. PySynthcon ist neu. Fußballspiel unentschieden.",
+          "summary_en": "Researchers have discovered ancient grasshoppers trapped in amber, offering insights into prehistoric insect behavior. In the tech world, pysynthcon has been added to PyPI. In sports, Jake O’Brien played a role in Everton securing a draw against Liverpool in the Merseyside derby.",
+          "summary_de": "Forscher haben alte Heuschrecken in Bernstein entdeckt, die Einblicke in das Verhalten prähistorischer Insekten geben. In der Technik wurde pysynthcon zu PyPI hinzugefügt. Im Sport trug Jake O’Brien dazu bei, dass Everton im Merseyside-Derby ein Unentschieden gegen Liverpool erreichte.",
+          "summary_easy": "Man hat alte Heuschrecken in Bernstein gefunden. Sie zeigen, wie Insekten früher lebten. Ein neues Programm namens PySynthcon ist da. Ein Fußballspiel endete unentschieden.",
           "links": [
             {
-              "title": "AfD's Weidel Warns Party Ban Is Coming In 2027 'To Save Democracy'",
-              "url": "https://biztoc.com/x/5b2381d35409bd85"
+              "title": "pysynthcon added to PyPI",
+              "url": "https://pypi.org/project/pysynthcon/"
             },
             {
-              "title": "Three Afghans Stabbed on Train in Southern Germany, Say Bavarian Police",
-              "url": "https://www.breitbart.com/europe/2026/11/28/three-afghans-stabbed-on-train-in-southern-germany-say-bavarian-police/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "German Business Sees Economic Shifts: Party Ban Warnings and Historical Manufacturing",
-          "headline_de": "Deutsche Wirtschaft im Wandel: Parteiverbotswarnungen und historische Fertigung",
-          "headline_easy": "Deutsche Firmen und Politik sind wichtig. Eine Partei könnte verboten werden. Alte Fabriken sind auch ein Thema.",
-          "summary_en": "The German business landscape is influenced by political developments, as indicated by warnings of a potential party ban. Additionally, historical manufacturing insights, such as Studebaker assembly for the Red Army in Iran, offer a different perspective on economic history impacting the region.",
-          "summary_de": "Die deutsche Wirtschaftslandschaft wird von politischen Entwicklungen beeinflusst, wie die Warnungen vor einem möglichen Parteiverbot zeigen. Darüber hinaus bieten historische Produktionsinformationen, wie die Montage von Studebakern für die Rote Armee im Iran, eine andere Perspektive auf die Wirtschaftsgeschichte, die die Region beeinflusst.",
-          "summary_easy": "Die Wirtschaft in Deutschland ist von Politik beeinflusst. Eine Partei könnte verboten werden. Es gab auch alte Fabriken, die Autos für die Rote Armee im Iran bauten.",
-          "links": [
-            {
-              "title": "Two Army Truck Plants In Iran Assembled Studebakers For Red Army Drivers To Take North",
-              "url": "https://www.jalopnik.com/2326448/army-truck-plants-iran-studebakers-red-army-drivers/"
+              "title": "Trapped in amber for about 100 million years, nine ancient grasshoppers reveal how an extinct group may have walked on water with paddle-like hind legs, challenging assumptions about prehistoric insect behaviour",
+              "url": "https://timesofindia.indiatimes.com/science/discovery/trapped-in-amber-for-about-100-million-years-nine-ancient-grasshoppers-reveal-how-an-extinct-group-may-have-walked-on-water-with-paddle-like-hind-legs-challenging-assumptions-about-prehistoric-insect-behaviour/articleshow/136254536.cms"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "German Market Focuses on Consumer Trends and High-End Audio",
-          "headline_de": "Deutscher Markt konzentriert sich auf Verbrauchertrends und High-End-Audio",
-          "headline_easy": "Deutsche Märkte achten auf Technik und Geschenke. Neue Produkte für Musik sind auch wichtig.",
-          "summary_en": "The German market appears to be observing consumer trends related to major shopping events and entertainment technology. Reviews of high-end audio equipment and discussions around gaming sales for GTA VI suggest a focus on niche and popular consumer markets.",
-          "summary_de": "Der deutsche Markt scheint Verbrauchertrends im Zusammenhang mit großen Einkaufsveranstaltungen und Unterhaltungstechnologie zu beobachten. Rezensionen von High-End-Audiogeräten und Diskussionen über den Spieleverkauf für GTA VI deuten auf einen Fokus auf Nischen- und beliebte Verbrauchermärkte hin.",
-          "summary_easy": "In Deutschland gibt es Nachrichten über Einkaufen und Technik. Es gibt auch Berichte über gute Musikgeräte. Und es gibt viele Verkäufe von Videospielen.",
+          "headline_en": "Dortmund Players, Irish Corporate Tax, K-Beauty Growth",
+          "headline_de": "Dortmunder Spieler, irische Körperschaftsteuer, K-Beauty-Wachstum",
+          "headline_easy": "Fußballspieler von Dortmund. Steuern in Irland. Kosmetik aus Korea wächst.",
+          "summary_en": "The article discusses Borussia Dortmund's players Joane Gadou and Joey Veerman. Ireland is facing a corporate tax threat as tech giants book significant EU bills there. The global boom in K-beauty is attracting investors, but questions remain about its sustainability.",
+          "summary_de": "Der Artikel thematisiert die Spieler Joane Gadou und Joey Veerman von Borussia Dortmund. Irland sieht sich einer Körperschaftsteuer-Bedrohung gegenüber, da Technologiegiganten dort erhebliche EU-Rechnungen verbuchen. Der globale Boom bei K-Beauty zieht Investoren an, doch Fragen zur Nachhaltigkeit bleiben offen.",
+          "summary_easy": "Es geht um Fußballer von Dortmund. Irland hat ein Steuerproblem mit großen Firmen. Kosmetik aus Korea wird immer beliebter. Investoren sind interessiert, aber es ist nicht sicher, ob das lange so weitergeht.",
           "links": [
             {
-              "title": "30 Things You Didn’t Know About Black Friday, The Busiest Holiday Shopping Day Of The Year",
-              "url": "https://allthatsinteresting.com/black-friday-facts"
+              "title": "FEATURE | We need to talk about Borussia Dortmund’s Joane Gadou and Joey Veerman",
+              "url": "https://getfootball.eu/feature-we-need-to-talk-about-borussia-dortmunds-joane-gadou-and-joey-veerman/"
             },
             {
-              "title": "December 2026 Review Magazine: High-End Audio Reviews, Audiophile Editorials, And Global Show Report Highlights",
-              "url": "https://www.enjoythemusic.com/magazine/equipment/1226/equipment/"
+              "title": "Ireland faces a new corporate tax threat: tech giants booking 90% of their EU bills here",
+              "url": "https://www.thejournal.ie/corporate-tax-risk-tech-giants-neighbours-not-happy-7240558-Nov2026/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Hitler Look-Alike Convicted, PySynthcon Added to PyPI, Ancient Grasshoppers",
+          "headline_de": "Hitler-Look-alike verurteilt, PySynthcon zu PyPI hinzugefügt, Uralte Heuschrecken",
+          "headline_easy": "Mann verurteilt, der wie Hitler aussieht. PySynthcon ist neu. Alte Heuschrecken gefunden.",
+          "summary_en": "A Dutch man resembling Hitler has been convicted in Germany. In the tech sector, pysynthcon has been added to PyPI. Separately, ancient grasshoppers trapped in amber are providing new information about prehistoric insect behavior.",
+          "summary_de": "Ein niederländischer Mann, der Hitler ähnelt, wurde in Deutschland verurteilt. Im Technologiebereich wurde pysynthcon zu PyPI hinzugefügt. Separat liefern alte, in Bernstein gefangene Heuschrecken neue Informationen über das Verhalten prähistorischer Insekten.",
+          "summary_easy": "Ein Mann in Deutschland, der wie Hitler aussah, wurde verurteilt. Ein neues Programm namens PySynthcon gibt es jetzt. Alte Heuschrecken in Bernstein zeigen neue Dinge über Tiere von früher.",
+          "links": [
+            {
+              "title": "Dutch Hitler look-alike convicted in Germany (VIDEO)",
+              "url": "https://rt-english.com/news/649477-hitler-look-alike-sentenced-nazi/"
             }
           ]
         }
@@ -70,88 +70,40 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "European Cultural Notes: Film, Football, and Sports Revival",
-          "headline_de": "Europäische Kultur-Notizen: Film, Fußball und Sportbelebung",
-          "headline_easy": "In Europa gibt es Filme und Sport. Fußballteams finden neuen Mut.",
-          "summary_en": "European cultural news includes a mention of the film 'Jacob The Liar 1974' and a positive outlook for Liverpool FC, who are finding belief again under their coach. This suggests a mix of artistic and sporting engagement across the continent.",
-          "summary_de": "Die europäischen Kulturnachrichten umfassen eine Erwähnung des Films 'Jacob The Liar 1974' und einen positiven Ausblick für den FC Liverpool, der unter seinem Trainer wieder Glauben findet. Dies deutet auf eine Mischung aus künstlerischem und sportlichem Engagement auf dem gesamten Kontinent hin.",
-          "summary_easy": "In Europa gibt es gute Nachrichten über Filme und Sport. Ein Film heißt 'Jacob The Liar 1974'. Ein Fußballteam, Liverpool, spielt wieder besser und hat mehr Hoffnung.",
+          "headline_en": "Art Exhibition in Houston, Migrant Influx in Greece, Drone Incident Over British Base",
+          "headline_de": "Kunstausstellung in Houston, Migrantenstrom in Griechenland, Drohnenvorfall über britischer Basis",
+          "headline_easy": "Kunstausstellung in USA. Viele Menschen kommen nach Griechenland. Drohnen über Militärbasis.",
+          "summary_en": "The Untitled Art exhibition is returning to Houston, showcasing 98 galleries. Greece is experiencing a significant migrant influx, with many rescued or arriving near Crete. U.S. forces repelled drones from a British air base amid a suspected Iranian operation.",
+          "summary_de": "Die Kunstausstellung Untitled Art kehrt nach Houston zurück und präsentiert 98 Galerien. Griechenland erlebt einen erheblichen Zustrom von Migranten, wobei viele nahe Kreta gerettet wurden oder dort ankamen. US-Streitkräfte wehrten Drohnen von einer britischen Luftwaffenbasis inmitten einer mutmaßlichen iranischen Operation ab.",
+          "summary_easy": "Eine Kunstmesse ist in Houston, USA. Viele Migranten kommen nach Griechenland. U.S. Soldaten haben Drohnen bei einer Militärbasis in Großbritannien abgewehrt. Man glaubt, Iran steckt dahinter.",
           "links": [
             {
-              "title": "Work in progress but Liverpool find belief again with Iraola",
-              "url": "https://www.bbc.com/sport/football/articles/cmn4k7vdqx4vo"
+              "title": "Untitled Art, Houston Returns for 2026, Welcoming 98 Galleries to the Lone Star State",
+              "url": "https://mymodernmet.com/untitled-art-houston-2026/"
             },
             {
-              "title": "Jacob The Liar 1974 BDRip H264-RBB",
-              "url": "https://post.rlsbb.cc/jacob-the-liar-1974-bdrip-h264-rbb/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "European Business Trends: Investment Advice and Corporate Successes",
-          "headline_de": "Europäische Geschäftstrends: Anlageberatung und Unternehmenserfolge",
-          "headline_easy": "In Europa gibt es Tipps für Geld. Firmen und Sport sind auch wichtig.",
-          "summary_en": "European business news features investment advice for individuals, suggesting that Indians should consider investing a portion of their capital abroad. The section also touches on corporate strategies and the resilience of sports teams, indicating a dynamic business environment.",
-          "summary_de": "Europäische Geschäftsnachrichten beinhalten Anlageberatung für Einzelpersonen, die darauf hindeutet, dass Inder erwägen sollten, einen Teil ihres Kapitals im Ausland zu investieren. Der Abschnitt berührt auch Unternehmensstrategien und die Widerstandsfähigkeit von Sportteams, was auf ein dynamisches Geschäftsumfeld hindeutet.",
-          "summary_easy": "In Europa gibt es Ratschläge für Geld. Leute in Indien sollen ihr Geld auch in anderen Ländern anlegen. Auch Sport und Geschäfte sind wichtig.",
-          "links": [
-            {
-              "title": "Mint Money Festival | Indians should invest up to 40% capital abroad, says Devina Mehra",
-              "url": "https://www.livemint.com/money/personal-finance/indians-should-invest-up-to-40-capital-abroad-says-devina-mehra-11795868982779.html"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "European Geopolitical and Military Developments",
-          "headline_de": "Europäische geopolitische und militärische Entwicklungen",
-          "headline_easy": "In Europa gibt es Krieg und Politik. Drohnen und Technik sind auch wichtig.",
-          "summary_en": "European news covers ongoing conflicts and their impact, such as the Iran war affecting aviation. Additionally, Ukraine's role in international drone alliances highlights technological contributions to modern warfare and defense.",
-          "summary_de": "Europäische Nachrichten behandeln laufende Konflikte und ihre Auswirkungen, wie den Iran-Krieg, der die Luftfahrt beeinträchtigt. Darüber hinaus unterstreicht die Rolle der Ukraine in internationalen Drohnenallianzen technologische Beiträge zum modernen Kriegswesen und zur Verteidigung.",
-          "summary_easy": "Nachrichten aus Europa sprechen über Kriege. Der Krieg im Iran macht Probleme für Flugzeuge. Die Ukraine hilft bei Drohnen für andere Länder. Das ist wichtig für die Technik im Krieg.",
-          "links": [
-            {
-              "title": "Ukraine's expertise comes in handy for international drone alliances",
-              "url": "https://www.dw.com/en/ukraines-expertise-comes-in-handy-for-international-drone-alliances/a-80075472"
-            },
-            {
-              "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-              "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation"
+              "title": "Greece Faces ‘Most Difficult’ Migrant Influx As 1,700 Rescued Or Arrive Near Crete",
+              "url": "https://gcaptain.com/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "European Market Insights: Investment Strategies and Global Economic Shifts",
-          "headline_de": "Europäische Markteinblicke: Anlagestrategien und globale Wirtschaftstrends",
-          "headline_easy": "Europa schaut auf Geld und Wirtschaft. Investieren im Ausland ist eine Idee.",
-          "summary_en": "European markets are being influenced by global economic shifts and investment strategies. Advice for Indian investors to allocate capital abroad and discussions on changing rules from boardrooms to battlefields indicate a complex and evolving financial landscape.",
-          "summary_de": "Europäische Märkte werden von globalen Wirtschaftstrends und Anlagestrategien beeinflusst. Ratschläge für indische Investoren, Kapital im Ausland anzulegen, und Diskussionen über sich ändernde Regeln von den Vorstandsetagen bis zu den Schlachtfeldern deuten auf eine komplexe und sich entwickelnde Finanzlandschaft hin.",
-          "summary_easy": "Geldmärkte in Europa sind wichtig. Man soll Geld auch im Ausland anlegen. Politik und Krieg beeinflussen die Wirtschaft.",
+          "headline_en": "Finance's Role, Trump's Foreign Policy, US Investment in European Soccer",
+          "headline_de": "Rolle der Finanzen, Trumps Außenpolitik, US-Investitionen in europäischen Fußball",
+          "headline_easy": "Geld ist wichtig. Trumps Politik. Geld aus USA für Fußball.",
+          "summary_en": "The head of NSE discusses finance as the 'lifeblood of society.' An analysis explores Donald Trump's foreign policy views, often characterized by isolationism. A CNN report questions the longevity of American investment in European soccer, noting its disruptive impact.",
+          "summary_de": "Der Leiter der NSE spricht über Finanzen als 'Lebensader der Gesellschaft'. Eine Analyse untersucht Donald Trumps außenpolitische Ansichten, die oft von Isolationismus geprägt sind. Ein CNN-Bericht hinterfragt die Langlebigkeit amerikanischer Investitionen im europäischen Fußball und hebt deren disruptive Wirkung hervor.",
+          "summary_easy": "Ein Chef sagt, Geld ist sehr wichtig für alle. Ein Artikel erklärt, was Donald Trump über andere Länder denkt. CNN fragt, ob das viele Geld aus Amerika im europäischen Fußball gut ist oder nicht.",
           "links": [
             {
-              "title": "From boardrooms to battlefields, the rules are changing",
-              "url": "https://www.livemint.com/opinion/columns/jensen-huang-donald-trump-volodymyr-zelensky-nvidia-tariffs-russia-ukraine-war-11795846120687.html"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "European Technology Focus: Drone Alliances and Digital Assets",
-          "headline_de": "Europäischer Technologie-Fokus: Drohnenallianzen und digitale Vermögenswerte",
-          "headline_easy": "In Europa ist Technik wichtig. Drohnen und digitale Dinge sind neu.",
-          "summary_en": "European technology news highlights Ukraine's contributions to international drone alliances, showcasing its expertise in advanced warfare technology. The segment also touches upon digital asset management, with news from Hong Kong about tokenized assets in bond depositories.",
-          "summary_de": "Europäische Technologienachrichten beleuchten die Beiträge der Ukraine zu internationalen Drohnenallianzen und zeigen ihre Expertise in fortschrittlicher Kriegstechnologie. Der Abschnitt befasst sich auch mit dem Management digitaler Vermögenswerte, mit Nachrichten aus Hongkong über tokenisierte Vermögenswerte in Anleiheverwahrstellen.",
-          "summary_easy": "In Europa gibt es Technik-Nachrichten. Die Ukraine hilft bei Drohnen für andere Länder. Das ist gut für Technik. Auch digitale Dinge werden verwaltet.",
-          "links": [
+              "title": "Why NSE's Chauhan sees finance as the lifeblood of society",
+              "url": "https://www.livemint.com/money/personal-finance/why-nses-chauhan-sees-finance-as-the-lifeblood-of-society-11795943155467.html"
+            },
             {
-              "title": "Tokenized Assets Get a Ledger at Hong Kong’s HK$6 Trillion Bond Depository",
-              "url": "https://www.dcforecasts.com/blockchain-news/tokenized-assets-hong-kong-cmu-digital-asset-platform/"
+              "title": "Donald Trump, Foreign-Policy Intellectual",
+              "url": "https://www.theatlantic.com/ideas/2026/11/maga-foreign-policy-isolationism/689432/?utm_source=feed"
             }
           ]
         }
@@ -164,64 +116,36 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "US Culture Mixes Technology, International Relations, and Sporting Achievements",
-          "headline_de": "US-Kultur vermischt Technologie, internationale Beziehungen und sportliche Erfolge",
-          "headline_easy": "In Amerika gibt es Technik und Sport. Auch andere Länder sind wichtig.",
-          "summary_en": "US culture is influenced by technological advancements and international dynamics, as seen in drone alliances and political situations abroad. Sporting achievements, like the USWNT's World Cup qualification, also feature prominently, reflecting a broad cultural landscape.",
-          "summary_de": "Die amerikanische Kultur wird von technologischen Fortschritten und internationalen Dynamiken beeinflusst, wie sie in Drohnenallianzen und politischen Situationen im Ausland zu sehen sind. Sportliche Erfolge, wie die Qualifikation der USWNT für die Weltmeisterschaft, sind ebenfalls prominent vertreten und spiegeln eine breite kulturelle Landschaft wider.",
-          "summary_easy": "In Amerika mischen sich Technik und Sport. Die USA helfen bei Drohnen für andere Länder. Die Frauenfußball-Nationalmannschaft hat sich für die WM qualifiziert.",
+          "headline_en": "Soccer Transfer News, Political Analysis, Art Exhibition",
+          "headline_de": "Fußball-Transfernachrichten, Politische Analyse, Kunstausstellung",
+          "headline_easy": "Fußball-Nachrichten. Politik-Bericht. Kunstmesse.",
+          "summary_en": "Manchester United's pursuit of Lewis Hall faces new competition from rivals. An in-depth look at how Abdul El-Sayed's political career unfolded. The Untitled Art exhibition is set to return to Houston, featuring 98 galleries.",
+          "summary_de": "Die Verfolgung von Lewis Hall durch Manchester United sieht sich neuer Konkurrenz von Rivalen gegenüber. Ein detaillierter Blick darauf, wie sich die politische Karriere von Abdul El-Sayed entwickelte. Die Kunstausstellung Untitled Art kehrt nach Houston zurück und präsentiert 98 Galerien.",
+          "summary_easy": "Ein Fußballverein will einen Spieler. Ein anderer Verein will ihn auch. Es gibt einen Bericht über einen Politiker namens Abdul El-Sayed. Eine Kunstmesse kommt nach Houston.",
           "links": [
             {
-              "title": "USWNT vs. El Salvador takeaways: Ashley Sanchez six-minute hat-trick helps clinch spot in 2027 World Cup",
-              "url": "https://www.cbssports.com/soccer/news/uswnt-vs-el-salvador-takeaways-ashley-sanchez-six-minute-hat-trick-helps-clinch-spot-in-2027-world-cup/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "US Business and Market Dynamics: Technology, Deals, and Global Reach",
-          "headline_de": "US-Geschäftswelt und Marktdynamik: Technologie, Deals und globale Reichweite",
-          "headline_easy": "In Amerika gibt es Technik, Geld und Geschäfte. Firmen verkaufen Produkte weltweit.",
-          "summary_en": "The US business and market sector is characterized by technological innovation, consumer deals, and international engagement. News about drone alliances, deals on solar equipment, and the potential expansion of retail giants into new markets highlight the sector's global reach and focus on technology.",
-          "summary_de": "Der US-amerikanische Geschäfts- und Sektor ist durch technologische Innovation, Verbraucherangebote und internationales Engagement gekennzeichnet. Nachrichten über Drohnenallianzen, Angebote für Solaranlagen und die potenzielle Expansion von Einzelhandelsgiganten in neue Märkte unterstreichen die globale Reichweite des Sektors und seinen Fokus auf Technologie.",
-          "summary_easy": "Die Wirtschaft in Amerika hat viel Technik. Es gibt gute Angebote für Technik. Firmen verkaufen Produkte in viele Länder. Das zeigt, wie wichtig Technik ist.",
-          "links": [
+              "title": "Man United’s pursuit of Lewis Hall faces fresh threat after bold move from bitter rivals",
+              "url": "https://thepeoplesperson.com/2026/11/29/liverpool-ask-newcastle-united-about-lewis-hall-man-united-keen-323826/"
+            },
             {
-              "title": "Eco-Worthy 5000W 48V Solar Inverter Charger w/ 100A MPPT Charge Controller for $406 + free shipping",
-              "url": "https://www.dealnews.com/products/Eco-Worthy/Eco-Worthy-5000-W-48-V-Solar-Inverter-Charger-w-100-A-MPPT-Charge-Controller/565407.html"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "US Involvement and Technological Contributions in Global Conflicts",
-          "headline_de": "US-Beteiligung und technologische Beiträge in globalen Konflikten",
-          "headline_easy": "Amerika hilft in Kriegen mit Technik. Drohnen sind wichtig für die Sicherheit.",
-          "summary_en": "US involvement in global affairs is highlighted through its technological contributions, such as expertise in drone alliances that aid international efforts. The news also touches upon political situations in other regions, implying a broad engagement with international security challenges.",
-          "summary_de": "Die Beteiligung der USA an globalen Angelegenheiten wird durch ihre technologischen Beiträge hervorgehoben, wie z. B. Expertise in Drohnenallianzen, die internationale Bemühungen unterstützen. Die Nachrichten berühren auch politische Situationen in anderen Regionen, was eine breite Auseinandersetzung mit internationalen Sicherheitsherausforderungen impliziert.",
-          "summary_easy": "Amerika hilft anderen Ländern mit Technik, besonders mit Drohnen. Das ist wichtig für die Sicherheit. Es gibt auch Nachrichten über Politik in anderen Ländern.",
-          "links": [
-            {
-              "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
-              "url": "https://www.dw.com/en/azerbaijans-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095"
+              "title": "Inside Story of How Abdul El-Sayed Pulled It Off...",
+              "url": "https://www.thebulwark.com/p/inside-story-the-making-of-a-brash-divisive-groundbreaking-senator-el-sayed-mcmorrow-stevens-michigan-2026"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "US Market Buzz: Gaming Sales and Sports Finance",
-          "headline_de": "US-Marktgeschehen: Spieleverkäufe und Sportfinanzierung",
-          "headline_easy": "In Amerika sind Videospiele und Sport sehr wichtig. Die Verkäufe sind hoch.",
-          "summary_en": "The US stock and market sector is seeing significant activity in the gaming industry, with GTA VI achieving substantial sales and facing market challenges. Additionally, sports finance is highlighted through the USWNT's successful qualification for the World Cup, indicating strong interest in athletic achievements.",
-          "summary_de": "Der US-Aktien- und Marktsektor verzeichnet erhebliche Aktivitäten in der Spieleindustrie, wobei GTA VI erhebliche Umsätze erzielt und Marktherausforderungen gegenübersteht. Darüber hinaus wird die Sportfinanzierung durch die erfolgreiche Qualifikation der USWNT für die Weltmeisterschaft hervorgehoben, was auf ein starkes Interesse an sportlichen Leistungen hindeutet.",
-          "summary_easy": "In Amerika werden viele Videospiele verkauft. GTA VI ist sehr beliebt. Auch Frauenfußball ist wichtig. Das Team spielt bald bei der WM.",
+          "headline_en": "Black Friday Spending, Trump's Foreign Policy, US Investment in European Soccer",
+          "headline_de": "Black Friday-Ausgaben, Trumps Außenpolitik, US-Investitionen in europäischen Fußball",
+          "headline_easy": "Leute kaufen ein. Trumps Politik. Geld aus USA für Fußball.",
+          "summary_en": "US shoppers spent billions on Black Friday, seeking deals. An analysis delves into Donald Trump's foreign policy, often seen as isolationist. The article also examines the impact and sustainability of American investment in European soccer.",
+          "summary_de": "US-Käufer gaben am Black Friday Milliarden aus und suchten nach Angeboten. Eine Analyse befasst sich mit Donald Trumps Außenpolitik, die oft als isolationistisch angesehen wird. Der Artikel untersucht auch die Auswirkungen und die Nachhaltigkeit amerikanischer Investitionen im europäischen Fußball.",
+          "summary_easy": "Am Black Friday haben die Leute in Amerika viel Geld ausgegeben. Ein Artikel erklärt die Politik von Donald Trump. Man spricht auch darüber, ob das Geld aus Amerika im Fußball gut für Europa ist.",
           "links": [
             {
-              "title": "GTA VI: Console Shortages, Performance Showdowns, $1B More Sales, and Some Tech Issues",
-              "url": "https://games.slashdot.org/story/26/11/28/0445221/gta-vi-console-shortages-performance-showdowns-1b-more-sales-and-some-tech-issues"
+              "title": "U.S. Shoppers Spent Billions On Black Friday While Seeking Wide-Ranging Deals",
+              "url": "https://www.huffpost.com/entry/us-black-friday-spending_n_6b0c36a7e4b0944088250765"
             }
           ]
         }
@@ -234,64 +158,36 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Asian Cultural Landscape: Political Struggles, Financial Innovation, and Nature's Arrival",
-          "headline_de": "Asiatische Kulturlandschaft: Politische Kämpfe, finanzielle Innovation und die Ankunft der Natur",
-          "headline_easy": "In Asien gibt es Politik, Geld und Natur. Vögel kommen und eine Stadt hat neue Ideen für Geld.",
-          "summary_en": "Asia's cultural sphere encompasses political developments, such as the detention of an opposition leader in Azerbaijan, alongside financial innovation in Hong Kong with tokenized assets. The arrival of migratory birds in Bhitarkanika also points to natural and cultural phenomena.",
-          "summary_de": "Der kulturelle Bereich Asiens umfasst politische Entwicklungen, wie die Inhaftierung eines Oppositionsführers in Aserbaidschan, sowie finanzielle Innovationen in Hongkong mit tokenisierten Vermögenswerten. Die Ankunft von Zugvögeln in Bhitarkanika verweist auch auf natürliche und kulturelle Phänomene.",
-          "summary_easy": "In Asien gibt es politische Nachrichten. Ein Anführer ist im Gefängnis. In Hongkong gibt es neue Ideen für Geld. Auch Vögel kommen in ein Gebiet in Indien.",
+          "headline_en": "India-Australia Vocational Training, Greece Migrant Crisis, X-Men Casting Rumor",
+          "headline_de": "Indien-Australien Berufsbildung, Griechische Migrationskrise, X-Men Besetzungsgerücht",
+          "headline_easy": "Schule in Indien und Australien. Viele Menschen in Griechenland. Gerücht über Film.",
+          "summary_en": "An Australian delegation is exploring vocational training partnerships in India. Greece is grappling with a significant migrant influx. A rumor suggests a new actor is a contender to play Beast in an upcoming MCU reboot of the X-Men.",
+          "summary_de": "Eine australische Delegation prüft Partnerschaften für Berufsbildung in Indien. Griechenland kämpft mit einem erheblichen Migrantenzustrom. Ein Gerücht besagt, dass ein neuer Schauspieler ein Kandidat für die Rolle des Beast in einem bevorstehenden MCU-Neustart der X-Men ist.",
+          "summary_easy": "Australier reden mit Indien über Ausbildung. In Griechenland kommen viele Menschen an. Es gibt ein Gerücht über eine neue Besetzung für einen Film über X-Men.",
           "links": [
             {
-              "title": "Migratory birds start arriving in Bhitarkanika",
-              "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/migratory-birds-start-arriving-in-bhitarkanika/articleshow/136246902.cms"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Asian Business Landscape: Financial Technology and Retail Market Shifts",
-          "headline_de": "Asiatische Geschäftslandschaft: Finanztechnologie und Veränderungen auf dem Einzelhandelsmarkt",
-          "headline_easy": "In Asien gibt es neue Geld-Ideen und Geschäfte. Eine Firma plant eine Reise nach Indien.",
-          "summary_en": "Asian business news highlights financial innovation, particularly in Hong Kong with the introduction of tokenized assets in bond depositories. Significant shifts in the retail sector are also evident, with Walmart's potential visit to India signaling strategic expansions and leadership changes.",
-          "summary_de": "Asiatische Geschäftsberichte beleuchten finanzielle Innovationen, insbesondere in Hongkong mit der Einführung von tokenisierten Vermögenswerten in Anleiheverwahrstellen. Bedeutende Veränderungen im Einzelhandelssektor sind ebenfalls offensichtlich, wobei der potenzielle Besuch von Walmart in Indien strategische Expansionen und Führungswechsel signalisiert.",
-          "summary_easy": "In Asien gibt es neue Ideen für Geld, wie digitale Dinge. Walmart, eine große Firma, plant eine Reise nach Indien. Das zeigt, dass sich Geschäfte ändern.",
-          "links": [
-            {
-              "title": "Walmart's Chris Nicholas likely to visit India on 30 November as Flipkart's Krishnamurthy steps down | What we know",
-              "url": "https://www.livemint.com/companies/news/walmarts-chris-nicholas-likely-to-visit-india-on-30-november-as-flipkarts-krishnamurthy-steps-down-what-we-know-11795853815607.html"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Asian Security and Technology: Political Repression and AI Development Challenges",
-          "headline_de": "Asiatische Sicherheit und Technologie: Politische Unterdrückung und Herausforderungen bei der KI-Entwicklung",
-          "headline_easy": "In Asien gibt es Sicherheitsprobleme und Technik. Drohnen und Computer sind wichtig.",
-          "summary_en": "Asian security concerns are highlighted by political repression, as seen with the situation in Azerbaijan. Simultaneously, technological developments, like chip export restrictions impacting Chinese AI developers, underscore the complex interplay of geopolitics and technological advancement in the region.",
-          "summary_de": "Asiatische Sicherheitsbedenken werden durch politische Unterdrückung hervorgehoben, wie die Situation in Aserbaidschan zeigt. Gleichzeitig unterstreichen technologische Entwicklungen, wie Exportbeschränkungen für Chips, die chinesische KI-Entwickler beeinträchtigen, das komplexe Zusammenspiel von Geopolitik und technologischem Fortschritt in der Region.",
-          "summary_easy": "In Asien gibt es Probleme mit Politik. Ein wichtiger Mann ist im Gefängnis. Auch Technik ist wichtig. China hat Probleme mit Chips für Computer.",
-          "links": [
-            {
-              "title": "U.S. Chip Export Restrictions and Distillation Crackdown Pose Challenges for Chinese AI Developers",
-              "url": "https://www.naturalnews.com/2026-11-28-chip-export-restrictions-pose-challenges-chinese-ai-developers.html"
+              "title": "Australian delegation explores vocational training partnerships in India",
+              "url": "https://timesofindia.indiatimes.com/city/bengaluru/australian-delegation-explores-vocational-training-partnerships-in-india/articleshow/136269575.cms"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Asian Markets: Investment Awards, Retail Strategies, and Tech Challenges",
-          "headline_de": "Asiatische Märkte: Auszeichnungen, Einzelhandelsstrategien und Technologieherausforderungen",
-          "headline_easy": "In Asien gibt es Geld-Nachrichten. Manager bekommen Preise. Firmen planen Geschäfte in Indien.",
-          "summary_en": "Asian markets are active with recognition for financial leaders, such as an award for a Nepal Bankers’ Association executive, and strategic moves in retail, like Walmart's potential visit to India. The sector also grapples with global technological challenges, including U.S. chip export restrictions affecting AI development in China.",
-          "summary_de": "Die asiatischen Märkte sind aktiv mit Anerkennungen für Finanzführer, wie einer Auszeichnung für einen Funktionär der Nepal Bankers’ Association, und strategischen Schritten im Einzelhandel, wie dem potenziellen Besuch von Walmart in Indien. Der Sektor kämpft auch mit globalen technologischen Herausforderungen, einschließlich der US-Chip-Exportbeschränkungen, die die KI-Entwicklung in China beeinträchtigen.",
-          "summary_easy": "In Asien gibt es Nachrichten über Geld. Wichtige Leute bekommen Preise. Walmart will nach Indien kommen. Aber China hat Probleme mit Technik aus Amerika.",
+          "headline_en": "Jensen Huang Faces Senate, Mapletree Trust Stock, India-US Trade Impasse",
+          "headline_de": "Jensen Huang vor Senat, Mapletree Trust Aktie, Indien-US-Handelsstillstand",
+          "headline_easy": "Chef von Nvidia vor Senat. Aktienkurs. Handelsprobleme zwischen Indien und USA.",
+          "summary_en": "Nvidia CEO Jensen Huang is set to face a Senate grilling on export controls, coinciding with Marvell earnings and key jobs data. Mapletree Pan Asia Commercial Trust stock has fallen significantly, raising questions about its valuation. India's strategic value to the US appears diminished, contributing to a trade deal impasse.",
+          "summary_de": "Nvidia-CEO Jensen Huang wird sich einer Senatsbefragung zu Exportkontrollen stellen müssen, parallel zu den Marvell-Ergebnissen und wichtigen Arbeitsmarktdaten. Die Aktie des Mapletree Pan Asia Commercial Trust ist erheblich gefallen, was Fragen zur Bewertung aufwirft. Indiens strategischer Wert für die USA scheint abgenommen zu haben, was zu einem Stillstand bei Handelsabkommen beiträgt.",
+          "summary_easy": "Der Chef von Nvidia muss Fragen beantworten. Die Aktie einer Firma ist stark gefallen. Indien und die USA haben Probleme mit einem Handelsabkommen.",
           "links": [
             {
-              "title": "Upendra Paudyal receives Lifetime Achievement Award from Nepal Bankers’ Association",
-              "url": "https://peoplesreview.com.np/2026/11/28/upendra-paudyal-receives-lifetime-achievement-award-from-nepal-bankers-association/"
+              "title": "Jensen Huang Faces Senate Grilling On Export Controls As Marvell Earnings, Jobs Data Set Up High-Stakes Week",
+              "url": "https://www.ibtimes.com.au/nvidia-jensen-huang-senate-ai-chip-export-controls-1879550"
+            },
+            {
+              "title": "Mapletree Pan Asia Commercial Trust (SGX:N2IU) Stock May Still Be Cheap After A 26% Slide",
+              "url": "https://biztoc.com/x/9d301587782f1d0c"
             }
           ]
         }
@@ -304,72 +200,40 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Global Culture: Aviation Impacts, Investment Advice, and Personal Narratives",
-          "headline_de": "Weltweite Kultur: Luftfahrtfolgen, Anlageberatung und persönliche Erzählungen",
-          "headline_easy": "Auf der Welt gibt es Filme, Geld und persönliche Geschichten. Kriege machen Probleme für Flugzeuge.",
-          "summary_en": "Global cultural narratives include the impact of conflicts on industries like aviation, with Norse Atlantic ending flights due to the Iran war. Investment advice for individuals to diversify capital abroad is also a prominent theme, alongside personal stories reflecting diverse life experiences.",
-          "summary_de": "Globale kulturelle Erzählungen umfassen die Auswirkungen von Konflikten auf Industrien wie die Luftfahrt, wobei Norse Atlantic wegen des Iran-Krieges Flüge einstellt. Anlageberatung für Einzelpersonen zur Diversifizierung von Kapital im Ausland ist ebenfalls ein wichtiges Thema, neben persönlichen Geschichten, die vielfältige Lebenserfahrungen widerspiegeln.",
-          "summary_easy": "Weltweit gibt es Nachrichten über Filme und Geld. Kriege machen Probleme für Flugzeuge. Man soll Geld auch im Ausland anlegen. Es gibt auch persönliche Geschichten.",
+          "headline_en": "Pope's Advent Message, German Court Sentence, Soccer Transfer News",
+          "headline_de": "Papstbotschaft zum Advent, Urteil deutsches Gericht, Fußball-Transfernachrichten",
+          "headline_easy": "Papst spricht über Advent. Gerichtsurteil in Deutschland. Fußball-Nachrichten.",
+          "summary_en": "Pope Leo XIV discusses Advent as a time to hear God's voice. A German court has sentenced a Dutch man for praising Hitler and defaming Holocaust victims. In sports news, Manchester United's pursuit of Lewis Hall faces competition.",
+          "summary_de": "Papst Leo XIV spricht über den Advent als eine Zeit, um Gottes Stimme zu hören. Ein deutsches Gericht hat einen Niederländer wegen Lobes von Hitler und Verunglimpfung von Holocaust-Opfern verurteilt. In Sportnachrichten steht die Verfolgung von Lewis Hall durch Manchester United im Wettbewerb.",
+          "summary_easy": "Der Papst sagt, der Advent ist eine gute Zeit zum Zuhören. Ein Gericht in Deutschland hat einen Mann verurteilt. Manchester United will einen Fußballspieler, aber andere Vereine auch.",
           "links": [
             {
-              "title": "I once claimed my father’s girlfriend as my mother – Omotola",
-              "url": "https://punchng.com/i-once-claimed-my-fathers-girlfriend-as-my-mother-omotola/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Global Conflict Impact: Aviation Disruption and Extreme Endurance",
-          "headline_de": "Globale Konfliktauswirkungen: Luftfahrtstörungen und extreme Ausdauer",
-          "headline_easy": "Auf der Welt gibt es Krieg und Sport. Kriege machen Flugzeuge kaputt. Manche Leute sind sehr stark.",
-          "summary_en": "Global conflict is impacting industries, as the Iran war leads to disruptions in aviation with Norse Atlantic ending flights. The news also features stories of extreme endurance, such as an ultramarathoner who faced near-death experiences daily, showcasing human resilience amidst challenging circumstances.",
-          "summary_de": "Globale Konflikte wirken sich auf Industrien aus, da der Iran-Krieg zu Störungen in der Luftfahrt führt und Norse Atlantic Flüge einstellt. Die Nachrichten enthalten auch Geschichten extremer Ausdauer, wie die eines Ultramarathonläufers, der täglich mit Nahtoderfahrungen konfrontiert war, was die menschliche Widerstandsfähigkeit unter schwierigen Umständen zeigt.",
-          "summary_easy": "Kriege auf der Welt sind schlimm. Der Krieg im Iran macht Probleme für Flugzeuge. Ein Mann ist sehr lange gelaufen und hatte fast jeden Tag Angst. Das zeigt, wie stark Menschen sein können.",
-          "links": [
+              "title": "Pope Leo XIV: Advent is a time to learn to hear God’s voice",
+              "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-advent-is-a-time-to-learn-to-hear-god-s-voice"
+            },
             {
-              "title": "Ultramarathoner Who Ran Over 3,000 Miles in 41 Days Says He ‘Encountered Almost Dying Every Day’ (Exclusive)",
-              "url": "https://people.com/cameron-balser-man-ran-3-000-miles-over-41-days-12280347"
+              "title": "German court sentences Dutch man for praising Hitler, defaming Holocaust victims",
+              "url": "https://www.haaretz.com/world-news/europe/2026-11-29/ty-article/.premium/dutch-man-sentenced-in-germany-for-glorifying-hitler-and-defaming-victims/000001a2-275c-df92-a1ff-77ff13930000"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Global Market Insights: Investment Advice, Personal Finance, and CEO Work Ethic",
-          "headline_de": "Globale Markteinblicke: Anlageberatung, persönliche Finanzen und Arbeitsethik von CEOs",
-          "headline_easy": "Auf der Welt gibt es Geld-Nachrichten. Man soll Geld im Ausland anlegen. Chefs arbeiten viel.",
-          "summary_en": "Global market news features investment advice for individuals to allocate capital abroad, and personal finance stories detailing financial betrayals. Additionally, the demanding work ethic of a CEO who works long hours and remains connected even on vacation highlights a prevalent business culture.",
-          "summary_de": "Globale Marktnachrichten enthalten Anlageberatung für Einzelpersonen, Kapital im Ausland anzulegen, und persönliche Finanzgeschichten, die finanzielle Verrat detailliert beschreiben. Darüber hinaus unterstreicht die anspruchsvolle Arbeitsmoral eines CEOs, der lange Stunden arbeitet und auch im Urlaub verbunden bleibt, eine vorherrschende Geschäftskultur.",
-          "summary_easy": "Es gibt Nachrichten über Geld. Man soll Geld auch in anderen Ländern anlegen. Ein Chef arbeitet sehr viel, auch im Urlaub. Das zeigt, wie wichtig Arbeit ist.",
+          "headline_en": "Pre-Cyber Monday Deals, Sunday Summary, Richest Men Ranking",
+          "headline_de": "Angebote vor Cyber Monday, Sonntagszusammenfassung, Rangliste der reichsten Männer",
+          "headline_easy": "Angebote vor Weihnachten. Kurze Nachricht. Reichste Männer.",
+          "summary_en": "A roundup of pre-Cyber Monday deals includes various items like a Skeletor staff and Christmas goat. A 'Sunday Summary' offers a quick look at recent events. New rankings show Elon Musk as the richest man, with Jeff Bezos and others trailing.",
+          "summary_de": "Eine Zusammenfassung von Angeboten vor dem Cyber Monday umfasst verschiedene Artikel wie einen Skeletor-Stab und eine Weihnachtsgreis. Eine 'Sonntagszusammenfassung' bietet einen schnellen Überblick über aktuelle Ereignisse. Neue Ranglisten zeigen Elon Musk als reichsten Mann, gefolgt von Jeff Bezos und anderen.",
+          "summary_easy": "Man kann Sachen kaufen, bevor der Cyber Monday kommt. Es gibt eine kurze Nachrichtensammlung für den Sonntag. Elon Musk ist der reichste Mann. Jeff Bezos ist auch sehr reich.",
           "links": [
             {
-              "title": "I forgave my husband for his affair with a work colleague. But the money he spent on his mistress has left me utterly humiliated: ASK AMANDA",
-              "url": "https://www.dailymail.com/lifestyle/article-16322943/husband-affair-mistress-credit-card-spending-financial-betrayal.html"
+              "title": "Pre-Cyber Monday Deals: A 5-Foot-8 Skeletor Staff That Blows Smoke, a Screaming Christmas Goat, Some Switch 2 Bundles, and 19 More Awesome Deals!",
+              "url": "https://www.geeksaresexy.net/2026/11/29/pre-cyber-monday-deals-a-5-foot-8-skeletor-staff-that-blows-smoke-a-screaming-christmas-goat-some-switch-2-bundles-and-19-more-awesome-deals/"
             },
             {
-              "title": "Lands’ End millionaire CEO gets up 4:30 a.m., works 12- to 14-hour days and doesn’t even switch off on vacation: ‘I’m not an unplugger’",
-              "url": "https://fortune.com/2026/11/28/lands-end-ceo-charlie-cole-career-climb-work-life-balance-effort-underrated-gen-z-advice/"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "Global Technology Trends: Entertainment Streaming and Relationship Advice",
-          "headline_de": "Globale Technologietrends: Unterhaltungsstreaming und Beziehungsberatung",
-          "headline_easy": "Weltweit gibt es Technik für Filme und Beziehungen. Filme für unterwegs sind beliebt.",
-          "summary_en": "Global technology trends include recommendations for movies to watch on planes in 2026, indicating a focus on entertainment streaming and content accessibility during travel. The section also touches on relationship advice, highlighting how technology and personal choices intersect in daily life.",
-          "summary_de": "Globale Technologietrends umfassen Empfehlungen für Filme, die man 2026 im Flugzeug sehen kann, was einen Fokus auf Unterhaltungsstreaming und Zugänglichkeit von Inhalten während der Reise anzeigt. Der Abschnitt befasst sich auch mit Beziehungsratschlägen und hebt hervor, wie Technologie und persönliche Entscheidungen im täglichen Leben ineinandergreifen.",
-          "summary_easy": "Es gibt neue Technik für Filme, die man auf Reisen sehen kann. Auch Ratschläge für Beziehungen sind wichtig. Technik hilft Menschen im Leben.",
-          "links": [
-            {
-              "title": "The best movies to watch on planes in 2026, from ‘Crazy Rich Asians’ to ‘Spider-Man: Brand New Day’",
-              "url": "https://decider.com/2026/11/28/movies-to-watch-on-planes-2026-best-plane-movies-for-flights-crazy-rich-asians/"
-            },
-            {
-              "title": "My Wife Thinks My Idea of What Makes a “Good Host” Will Alienate Our Friends",
-              "url": "https://slate.com/advice/2026/11/marriage-advice-wife-hosting-friends.html"
+              "title": "Sunday Summary: Before the Turkey Was Even Carved!",
+              "url": "https://commercialobserver.com/2026/11/sunday-summary-before-the-turkey-was-even-carved/"
             }
           ]
         }
@@ -378,29 +242,29 @@
   ],
   "bundestag": {
     "wahlperiode": 21,
-    "sitzung": 112,
-    "url": "https://dserver.bundestag.de/btp/21/21112.pdf",
-    "summary_en": "The 112th session of the 21st legislative period of the German Bundestag took place on Thursday, November 26, 2026. The session began with the removal of agenda item 3d. Subsequently, the election of Members Dr. Alexander Wolf and Dr. Michael Blos as personal deputies to the Parliamentary Assembly of the Council of Europe was conducted. The main focus of the day was the second reading of the federal budget for 2027 (Haushaltsgesetz 2027 – HG 2027). Discussions included the financial plan of the federal government for 2026 to 2030, with contributions from Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Thorsten Rudolph (SPD), Dr. Dietmar Bartsch (Die Linke), Alexander Dobrindt (BMI), Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN), Martin Hess (AfD), Sebastian Fiedler (SPD), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Clara Bünger (Die Linke), Dr. Günter Krings (CDU/CSU), Steffen Janich (AfD), Rasha Nasr (SPD), Schahina Gambir (BÜNDNIS 90/DIE GRÜNEN), and Sebastian Schmidt (CDU/CSU). Specific budget discussions covered individual plans for the Federal Ministry of the Interior (Einzelplan 06) and the Federal Commissioner for Data Protection and Freedom of Information (Einzelplan 21), with interventions by Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Arne Raue (AfD), Stefan Seidler (fraktionslos), Hakan Demir (SPD), and Sascha Lensing (AfD). Further discussions involved individual plans for the Federal Ministry of Justice and Consumer Protection (Einzelplan 07) and the Federal Constitutional Court (Einzelplan 19), featuring contributions from Marcus Bühl (AfD), Mirco Hanker (AfD), Esther Dilcher (SPD), and Julia Schneider (BÜNDNIS 90/DIE GRÜNEN). Agenda item 3a concerned an AfD motion to strengthen nature and complementary medicine. The AfD also introduced motions on ending membership in the World Tourism Organization, reforming quality checks in nursing care, strengthening outpatient care, and ensuring transparency in contacts between the judiciary and executive. Additionally, the AfD proposed laws on the qualification of Federal Ministers and the repeal of the law on parliamentary state secretaries.",
-    "summary_de": "Die 112. Sitzung der 21. Wahlperiode des Deutschen Bundestages fand am Donnerstag, den 26. November 2026 statt. Die Sitzung begann mit der Absetzung des Zusatzpunktes 3d. Anschließend erfolgte die Wahl der Abgeordneten Dr. Alexander Wolf und Dr. Michael Blos zu persönlichen Stellvertretern in die Parlamentarische Versammlung des Europarates. Der Hauptfokus des Tages lag auf der zweiten Beratung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 – HG 2027). Die Beratungen umfassten den Finanzplan des Bundes 2026 bis 2030, mit Beiträgen von Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Thorsten Rudolph (SPD), Dr. Dietmar Bartsch (Die Linke), Alexander Dobrindt (BMI), Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN), Martin Hess (AfD), Sebastian Fiedler (SPD), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Clara Bünger (Die Linke), Dr. Günter Krings (CDU/CSU), Steffen Janich (AfD), Rasha Nasr (SPD), Schahina Gambir (BÜNDNIS 90/DIE GRÜNEN) und Sebastian Schmidt (CDU/CSU). Spezifische Haushaltsberatungen betrafen die Einzelpläne 06 (Bundesministerium des Innern) und 21 (Der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit) mit Beiträgen von Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Arne Raue (AfD), Stefan Seidler (fraktionslos), Hakan Demir (SPD) und Sascha Lensing (AfD). Weitere Beratungen beinhalteten die Einzelpläne 07 (Bundesministerium der Justiz und für Verbraucherschutz) und 19 (Bundesverfassungsgericht) mit Beiträgen von Marcus Bühl (AfD), Mirco Hanker (AfD), Esther Dilcher (SPD) und Julia Schneider (BÜNDNIS 90/DIE GRÜNEN). Tagesordnungspunkt 3a umfasste einen Antrag der AfD zur Stärkung von Natur- und komplementärer Medizin. Die AfD brachte zudem Anträge zur Beendigung der Mitgliedschaft in der Welttourismusorganisation, zur praxisgerechten Reform von Qualitätsprüfungen in der Pflege, zur Stärkung der ambulanten Versorgung und zur Schaffung von Transparenz bei Kontakten zwischen Judikative und Exekutive ein. Ferner schlug die AfD Gesetzesentwürfe zur Sicherstellung der Qualifikation von Bundesministern und zur Aufhebung des Gesetzes über die Rechtsverhältnisse der Parlamentarischen Staatssekretäre vor.",
-    "summary_easy": "Am Donnerstag, dem 26. November 2026, fand eine Sitzung des Bundestages statt. Zuerst wurde ein Punkt von der Tagesordnung gestrichen. Dann wählten die Abgeordneten neue Vertreter für das Europarlament. Der wichtigste Punkt war das Budget für das Jahr 2027. Es ging um Geld für das ganze Land. Viele Abgeordnete sprachen darüber. Sie diskutierten über einzelne Ministerien. Zum Beispiel über das Innenministerium und das Innenministerium. Auch die Datenschutzbehörde wurde besprochen. Es gab auch Anträge von der AfD-Partei. Ein Antrag ging um alternative Medizin. Ein anderer Antrag war für die Tourismusbranche. Es ging auch um die Pflege und um Ärzte. Die AfD wollte mehr Transparenz bei Kontakten. Sie brachten auch Vorschläge für Minister und Staatssekretäre ein.",
+    "sitzung": 113,
+    "url": "https://dserver.bundestag.de/btp/21/21113.pdf",
+    "summary_en": "The 113th session of the 21st German Bundestag took place on Friday, November 27, 2026. The main agenda item was the second reading of the federal budget for 2027. This included discussions on various individual budgets, such as budget item 11 (Federal Ministry of Labour and Social Affairs) and budget item 12 (Federal Ministry of Transport). Several members of parliament (MPs) from CDU/CSU, AfD, SPD, BÜNDNIS 90/DIE GRÜNEN, and Die Linke spoke on these matters. Marc Biadacz (CDU/CSU) and Gerrit Huy (AfD) initiated discussions on budget item 11. Ministers Alexander Schweitzer and Steffen Bilger, along with MPs like Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), and Dr. Yannick Bury (CDU/CSU), contributed to the debate on the budget. Discussions also covered the federal financial plan for 2026-2030 and other budget items, including budget item 32 (Federal Debt) and budget item 60 (General Financial Administration). A key part of the session involved the second and third readings of the \"Haushaltsbegleitgesetz 2027\" (Budget Accompanying Law 2027) and the final reading of the \"Haushaltsgesetz 2027\" (Budget Law 2027). The transcript indicates a roll-call vote took place, with results and the next session's agenda also noted.",
+    "summary_de": "Die 113. Sitzung des Deutschen Bundestages der 21. Wahlperiode fand am Freitag, den 27. November 2026, statt. Hauptberatungsgegenstand war die zweite Lesung des Bundeshaushaltsplans für das Haushaltsjahr 2027. Dies schloss die Erörterung verschiedener Einzelpläne ein, wie Einzelplan 11 (Bundesministerium für Arbeit und Soziales) und Einzelplan 12 (Bundesministerium für Verkehr). Zahlreiche Abgeordnete der CDU/CSU, AfD, SPD, BÜNDNIS 90/DIE GRÜNEN und Die Linke traten zu diesen Themen hervor. Marc Biadacz (CDU/CSU) und Gerrit Huy (AfD) eröffneten die Debatten zu Einzelplan 11. Bundesminister Alexander Schweitzer und Steffen Bilger sowie Abgeordnete wie Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN) und Dr. Yannick Bury (CDU/CSU) beteiligten sich an den Haushaltsberatungen. Des Weiteren wurden der Finanzplan des Bundes 2026-2030 und weitere Einzelpläne, darunter Einzelplan 32 (Bundesschuld) und Einzelplan 60 (Allgemeine Finanzverwaltung), behandelt. Ein wesentlicher Teil der Sitzung umfasste die zweite und dritte Beratung des Entwurfs eines Haushaltsbegleitgesetzes 2027 sowie die dritte Lesung des Entwurfs eines Gesetzes über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027. Die Niederschrift weist auf eine namentliche Abstimmung hin, deren Ergebnis und die Tagesordnung der nächsten Sitzung ebenfalls vermerkt sind.",
+    "summary_easy": "Der Bundestag hatte am Freitag, 27. November 2026, seine 113. Sitzung. Das wichtigste Thema war das Geld für das Jahr 2027. Politiker sprachen über das Geld für verschiedene Ministerien. Zum Beispiel für das Arbeitsministerium und das Verkehrsministerium. Viele Abgeordnete sprachen darüber. Die Politiker diskutierten auch den Finanzplan für die nächsten Jahre. Es gab auch eine Abstimmung. Die Ergebnisse der Abstimmung sind in der Niederschrift.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the Victorian era in Britain, it was common for women to wear mourning jewelry made from the hair of deceased loved ones. This macabre yet sentimental practice allowed them to keep a tangible piece of the departed close, often incorporated into brooches, lockets, and bracelets.",
-      "fact_de": "Während der viktorianischen Ära in Großbritannien war es üblich, dass Frauen Trauerschmuck aus dem Haar verstorbener Angehöriger trugen. Diese makabre, aber sentimentale Praxis ermöglichte es ihnen, ein greifbares Stück des Verstorbenen bei sich zu tragen, oft eingearbeitet in Broschen, Medaillons und Armbänder.",
-      "fact_easy": "Frauen im viktorianischen England trugen Schmuck aus Haaren von toten Menschen. Sie wollten ein Stück der verstorbenen Person behalten. Das war Makaber, aber sentimental.",
+      "fact_en": "The iconic high-heeled shoe, often associated with femininity and glamour, was originally designed for men in 10th century Persia to aid them in horseback riding. The elevated heel helped keep their feet secure in stirrups, making equestrian activities more effective. This practical footwear later became a symbol of status and power among European aristocrats, before eventually transitioning to women's fashion.",
+      "fact_de": "Der ikonische High-Heel-Schuh, oft mit Weiblichkeit und Glamour verbunden, wurde ursprünglich für Männer im persischen 10. Jahrhundert entworfen, um ihnen beim Reiten zu helfen. Der erhöhte Absatz half, ihre Füße in den Steigbügeln sicher zu halten, was Reitaktivitäten effektiver machte. Dieses praktische Schuhwerk wurde später zu einem Symbol für Status und Macht unter europäischen Aristokraten, bevor es schließlich in die Damenmode überging.",
+      "fact_easy": "Hohe Schuhe für Männer kamen zuerst. Sie waren für das Reiten gemacht. Später trugen reiche Leute hohe Schuhe. Dann wurden sie Mode für Frauen.",
       "category": "Fashion",
-      "source_title": "Victorian Mourning Jewelry: Hair Art and Remembrance",
-      "source_url": "https://www.vam.ac.uk/articles/victorian-mourning-jewellery-hair-art-and-remembrance"
+      "source_title": "Smithsonian Magazine",
+      "source_url": "https://www.smithsonianmag.com/fashion/why-do-women-wear-high-heels-180968280/"
     },
     {
-      "fact_en": "In ancient Rome, purple dye, known as Tyrian purple, was incredibly expensive and difficult to produce, requiring thousands of sea snails for just a small amount of dye. Consequently, only the wealthiest citizens and emperors could afford to wear it, making it a powerful symbol of status and political power.",
-      "fact_de": "Im alten Rom war die Purpurfarbe, bekannt als Tyrischer Purpur, unglaublich teuer und schwer herzustellen. Tausende von Meeresschnecken waren für eine kleine Menge Farbstoff nötig. Nur die reichsten Bürger und Kaiser konnten es sich leisten, es zu tragen, was es zu einem starken Symbol für Status und politische Macht machte.",
-      "fact_easy": "Im alten Rom war Purpurfarbe sehr teuer. Man brauchte viele Schnecken für wenig Farbe. Nur reiche Leute und Kaiser durften Purpur tragen. Es war ein Zeichen für Macht.",
-      "category": "Fashion",
-      "source_title": "Tyrian Purple",
-      "source_url": "https://www.britannica.com/topic/Tyrian-purple"
+      "fact_en": "The tradition of wearing white for weddings is surprisingly recent and owes much of its popularity to Queen Victoria. Before her marriage to Prince Albert in 1840, brides often wore practical, colored dresses that could be worn again. Victoria's choice of a white satin gown, depicted in popular engravings, set a trend that gradually became the standard for Western brides.",
+      "fact_de": "Die Tradition, Weiß zur Hochzeit zu tragen, ist überraschend neu und verdankt ihre Popularität zu einem großen Teil Königin Victoria. Vor ihrer Heirat mit Prinz Albert im Jahr 1840 trugen Bräute oft praktische, farbige Kleider, die wiederverwendet werden konnten. Victorias Wahl eines weißen Satin-Kleides, das in populären Stichen dargestellt wurde, setzte einen Trend, der nach und nach zum Standard für westliche Bräute wurde.",
+      "fact_easy": "Früher trugen Frauen bunte Kleider zur Hochzeit. Königin Victoria heiratete in Weiß. Das gefiel vielen Menschen. Dann wurde Weiß die Mode für Hochzeiten.",
+      "category": "Traditions",
+      "source_title": "Brides",
+      "source_url": "https://www.brides.com/story/history-of-wearing-white-wedding-dresses"
     }
   ],
   "frankfurt": {
@@ -408,80 +272,76 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "National Coach Expresses Empathy Over Freigang's Extended Ban",
-        "headline_de": "Bundestrainer zeigt Mitgefühl wegen Freigangs langer Sperre",
-        "headline_easy": "Der Trainer der deutschen Frauen-Fußballmannschaft ist traurig, weil eine Spielerin lange nicht spielen darf.",
-        "summary_en": "National coach Christian Wück is deeply affected by Laura Freigang's ban until October 2027, as she was originally planned for the South America tour. The article discusses the DFB head coach's reaction to the Frankfurterin's lengthy suspension.",
-        "summary_de": "Bundestrainer Christian Wück ist tief betroffen von Lauras Freigangs Sperre bis Oktober 2027, da sie ursprünglich für die Südamerika-Reise eingeplant war. Der Artikel thematisiert die Reaktion des DFB-Cheftrainers auf die lange Sperre der Frankfurterin.",
-        "summary_easy": "Laura Freigang darf bis 2027 nicht spielen. Der Trainer findet das schlimm. Sie sollte eigentlich nach Südamerika fahren.",
+        "headline_en": "Operngala Frankfurt: Culture Minister Proposes Frankfurt as Cultural Capital",
+        "headline_de": "Operngala Frankfurt: Kulturstaatsminister schlägt Frankfurt als Kulturhauptstadt vor",
+        "headline_easy": "Operngala in Frankfurt: Minister will Frankfurt zur Kulturstadt machen",
+        "summary_en": "The 26th Operngala Frankfurt highlighted young soloists and the need for a new opera house. Culture Minister Wolfram Weimer surprisingly proposed making Frankfurt a cultural capital.",
+        "summary_de": "Die 26. Frankfurter Operngala stellte junge Solisten in den Mittelpunkt und thematisierte den Neubau der Oper. Kulturstaatsminister Wolfram Weimer machte einen überraschenden Vorschlag zur Kulturhauptstadt.",
+        "summary_easy": "Bei der Operngala ging es um junge Sänger. Kulturminister Weimer hat eine Idee. Er sagt, Frankfurt soll eine Kulturhauptstadt werden.",
         "links": [
           {
-            "title": "DFB-Frauen: Freigang-Sperre tut Bundestrainer „menschlich sehr weh“",
-            "url": "https://www.tagesspiegel.de/sport/dpa-dfb-frauen-freigang-sperre-tut-bundestrainer-menschlich-sehr-weh-16338733.html"
+            "title": "Operngala Frankfurt: Weimer: Frankfurt soll Kulturhauptstadt werden",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/operngala-frankfurt-soll-kulturhauptstadt-werden-accg-201727011.html"
           },
           {
-            "title": "Engelbert Strauss: Streetwear mit dem Engelbird",
-            "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/engelbert-strauss-in-biebergemuend-was-der-workwearstore-auf-3000-quadratmetern-bietet-accg-201708903.html"
+            "title": "Pulse of Europe: Im Einsatz für Europa",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/pulse-of-europe-wird-zehn-friedman-und-barley-ueber-europas-zukunft-accg-201727266.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Youth Movement \"Gen Z Regelt\" Discusses Future Anxieties and Palestine Conflict",
-        "headline_de": "Jugendbewegung „Gen Z regelt“ spricht über Zukunftsängste und Palästina-Konflikt",
-        "headline_easy": "Junge Leute haben Angst vor der Zukunft. Sie sprechen über ihre Ideen und den Konflikt in Palästina.",
-        "summary_en": "The article features an interview with Mubarik Sabir, a prominent figure in the Frankfurt-based youth movement \"Gen Z regelt\". They discuss the anxieties of the younger generation regarding the future and the significant role the Palestine conflict plays in their protests.",
-        "summary_de": "Der Artikel beinhaltet ein Interview mit Mubarik Sabir, einem prominenten Gesicht der Frankfurter Jugendbewegung „Gen Z regelt“. Sie sprechen über die Zukunftsängste der jüngeren Generation und die zentrale Rolle, die der Palästina-Konflikt bei ihren Protesten spielt.",
-        "summary_easy": "Mubarik Sabir ist bei „Gen Z regelt“ in Frankfurt. Junge Leute haben Angst vor der Zukunft. Der Konflikt in Palästina ist ihnen wichtig. Sie protestieren dafür.",
+        "headline_en": "Terrorist Leader Siegfried Haag Captured on Autobahn",
+        "headline_de": "Terroristen-Chef Siegfried Haag auf der Autobahn gefasst",
+        "headline_easy": "Terror-Chef Siegfried Haag wurde auf der Autobahn gefangen",
+        "summary_en": "Former terrorist lawyer Siegfried Haag was arrested on November 30, 1976, on the A5 autobahn in Hessen. He was apprehended while driving a luxury sedan dressed in a blue work outfit.",
+        "summary_de": "Der ehemalige Terroranwalt Siegfried Haag wurde am 30. November 1976 auf der A5 in Hessen gefasst. Er fuhr eine Oberklasselimousine und trug Arbeitskleidung.",
+        "summary_easy": "Siegfried Haag war ein Terroristen-Chef. Er wurde 1976 auf der Autobahn A5 gefangen. Er trug eine blaue Latzhose und Arbeitsjacke.",
         "links": [
           {
-            "title": "„Gen Z regelt“: „Natürlich vertreten wir linke Positionen“",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/natuerlich-vertreten-wir-linke-positionen-mubarik-sabir-von-gen-z-regelt-im-interview-accg-201719890.html"
-          },
-          {
-            "title": "Wandel in der City: Wie Fulda seine Innenstadt lebendig hält",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/fuldas-innenstadt-wie-die-stadt-den-strukturwandel-meistert-accg-201712025.html"
+            "title": "So ging Terroristen-Chef Siegfried Haag ins Netz der Polizei",
+            "url": "https://www.welt.de/geschichte/article6b040b465842ff528b9e5193/auf-der-autobahn-so-ging-terroristen-chef-siegfried-haag-ins-netz-der-polizei.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Economic Outlook and Key Events Until December 2026",
-        "headline_de": "Wirtschaftsausblick und wichtige Termine bis Dezember 2026",
-        "headline_easy": "Hier sind wichtige Termine und Nachrichten für Wirtschaft und Börse bis Ende 2026.",
-        "summary_en": "This section provides a preview of upcoming economic, stock market, and business cycle events scheduled to take place until December 6, 2026. It highlights key dates and developments to watch in the financial world.",
-        "summary_de": "Dieser Abschnitt bietet einen Ausblick auf bevorstehende Wirtschafts-, Börsen- und Konjunkturereignisse bis zum 6. Dezember 2026. Er hebt wichtige Termine und Entwicklungen in der Finanzwelt hervor.",
-        "summary_easy": "Der Artikel zeigt wichtige Termine in der Wirtschaft. Das sind Termine für Börse und Wirtschaft bis Ende 2026. Man kann sehen, was wichtig ist.",
+        "headline_en": "Eintracht Frankfurt Faces Potential €30 Million Financial Uncertainty",
+        "headline_de": "Eintracht Frankfurt: Plötzlich zittert der Verein um 30 Millionen Euro",
+        "headline_easy": "Eintracht Frankfurt: Der Verein hat Angst um 30 Millionen Euro",
+        "summary_en": "Eintracht Frankfurt is suddenly facing uncertainty regarding a previously assumed income of €30 million at the start of the Bundesliga season. This financial concern arises amidst the team's ongoing development and organizational changes.",
+        "summary_de": "Zum Bundesliga-Start muss Eintracht Frankfurt plötzlich um einen sicher geglaubten Geldsegen von 30 Millionen Euro zittern. Dies geschieht im Zuge der Weiterentwicklung und neuen Ordnung des Vereins.",
+        "summary_easy": "Eintracht Frankfurt hat ein Problem. Der Verein bekommt vielleicht nicht 30 Millionen Euro. Das ist wichtig für den Start der Bundesliga.",
         "links": [
           {
-            "title": "Wochenvorschau: Termine bis 6. Dezember 2026",
-            "url": "https://www.n-tv.de/wirtschaft/termine/Termine-bis-6-Dezember-2026-id31559511.html"
+            "title": "Geht sicher geglaubte Kohle flöten? - Plötzlich zittert Eintracht um 30 Millionen!",
+            "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-ploetzlich-zittert-chatzialexiou-um-30-millionen-6b0c1ad6741a4ef94784c7e3"
           },
           {
-            "title": "Wandel in der City: Wie Fulda seine Innenstadt lebendig hält",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/fuldas-innenstadt-wie-die-stadt-den-strukturwandel-meistert-accg-201712025.html"
+            "title": "1. Advent: Weihnachtlicher Deko-Wahn",
+            "url": "https://www.faz.net/aktuell/rhein-main/kultur/weihnachtssocken-in-xxxl-nimmt-der-deko-wahn-ueberhand-201722222.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Fulda's Inner City Thrives Amidst Structural Change",
-        "headline_de": "Fuldas Innenstadt gedeiht inmitten des Strukturwandels",
-        "headline_easy": "Die Stadt Fulda hat eine lebendige Innenstadt. Geschäfte laufen gut und viele Leute kaufen dort ein.",
-        "summary_en": "Fulda's city center is maintaining a healthy business environment with good customer traffic and minimal vacant retail spaces. The article explores how the city is successfully navigating structural changes to keep its downtown area vibrant.",
-        "summary_de": "Fuldas Innenstadt verzeichnet ein gesundes Geschäftsumfeld mit gutem Kundenverkehr und minimalen Leerständen. Der Artikel untersucht, wie die Stadt den Strukturwandel erfolgreich meistert, um ihre Innenstadt lebendig zu halten.",
-        "summary_easy": "Die Stadt Fulda hat eine lebendige Innenstadt. Es gibt viele Geschäfte und Kunden. Die Stadt macht etwas gegen den Wandel.",
+        "headline_en": "Eintracht Frankfurt Undergoing Restructuring with New Order Amidst Development",
+        "headline_de": "Eintracht Frankfurt: Der Umbruch bekommt eine neue Ordnung",
+        "headline_easy": "Eintracht Frankfurt: Der Verein verändert sich und bekommt eine neue Ordnung",
+        "summary_en": "Eintracht Frankfurt's transformation is gaining new structure, as evidenced by their 2-2 draw, highlighting increased resilience. With Joti Chatzialexiou's arrival, focus shifts to contract matters, squad planning, and future responsibilities.",
+        "summary_de": "Der Umbruch bei Eintracht Frankfurt erhält eine neue Ordnung, was sich im 2:2 beim VfB und gewachsener Widerstandsfähigkeit zeigt. Mit Joti Chatzialexiou rücken Vertragsfragen und Kaderplanung in den Fokus.",
+        "summary_easy": "Eintracht Frankfurt verändert sich. Das Team ist jetzt stärker. Joti Chatzialexiou hilft bei neuen Verträgen und der Planung des Teams.",
         "links": [
           {
-            "title": "Wandel in der City: Wie Fulda seine Innenstadt lebendig hält",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/fuldas-innenstadt-wie-die-stadt-den-strukturwandel-meistert-accg-201712025.html"
+            "title": "SGE entwickelt sich: Der Umbruch der Eintracht bekommt eine neue Ordnung",
+            "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-umbruch-bekommt-eine-neue-ordnung-accg-201727495.html"
           },
           {
-            "title": "„Gen Z regelt“: „Natürlich vertreten wir linke Positionen“",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/natuerlich-vertreten-wir-linke-positionen-mubarik-sabir-von-gen-z-regelt-im-interview-accg-201719890.html"
+            "title": "1. Advent: Weihnachtlicher Deko-Wahn",
+            "url": "https://www.faz.net/aktuell/rhein-main/kultur/weihnachtssocken-in-xxxl-nimmt-der-deko-wahn-ueberhand-201722222.html"
           }
         ]
       }
