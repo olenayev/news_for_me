@@ -1,0 +1,512 @@
+{
+  "date": "Tuesday, December 01 2026",
+  "sections": [
+    {
+      "category": "Germany",
+      "emoji": "🇩🇪",
+      "topics": [
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "AI Power Drives Nuclear Energy Boom and Startup Growth",
+          "headline_de": "KI-Leistung treibt Boom der Kernenergie und Startup-Wachstum an",
+          "headline_easy": "KI macht Kernkraft wichtig. Neue Firmen werden groß.",
+          "summary_en": "The increasing demand for AI power is fueling a resurgence in nuclear energy, leading to the creation of numerous billion-dollar startups. This trend signifies a significant shift in the energy sector driven by technological advancements.",
+          "summary_de": "Die steigende Nachfrage nach KI-Leistung treibt eine Wiederbelebung der Kernenergie voran und führt zur Gründung zahlreicher Milliarden-Dollar-Startups. Dieser Trend deutet auf einen bedeutenden Wandel im Energiesektor hin, der von technologischen Fortschritten angetrieben wird.",
+          "summary_easy": "Mehr KI braucht mehr Strom. Kernkraft ist wieder wichtig. Viele neue Firmen entstehen.",
+          "links": [
+            {
+              "title": "Nuclear energy boom: AI power demands create a new generation of billion-dollar startups",
+              "url": "https://www.digitaljournal.com/article/nuclear-energy-boom-ai-power-demands-create-a-new-generation-of-billion-dollar-startups/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "US Seeks Alliances with Smaller Nations to Counter China's Influence",
+          "headline_de": "USA suchen Allianzen mit kleineren Nationen, um Chinas Einfluss entgegenzuwirken",
+          "headline_easy": "USA wollen kleine Länder helfen. Sie wollen China stoppen.",
+          "summary_en": "The United States is exploring strategies to work with smaller global powers to effectively counter China's growing influence. This approach aims to build a coalition that can address geopolitical challenges posed by China.",
+          "summary_de": "Die Vereinigten Staaten prüfen Strategien zur Zusammenarbeit mit kleineren globalen Mächten, um Chinas wachsendem Einfluss wirksam entgegenzuwirken. Dieser Ansatz zielt darauf ab, eine Koalition aufzubauen, die Chinas geopolitische Herausforderungen bewältigen kann.",
+          "summary_easy": "Die USA arbeiten mit kleinen Ländern zusammen. Sie wollen China mehr entgegenstellen. So wird die Welt sicherer.",
+          "links": [
+            {
+              "title": "The U.S. Can Work With Small Powers to Counter China",
+              "url": "https://foreignpolicy.com/2026/11/30/small-powers-china-cold-war-aid/"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "European Markets Show Mixed Performance After Economic Data Release",
+          "headline_de": "Europäische Märkte zeigen gemischte Leistung nach Veröffentlichung von Wirtschaftsdaten",
+          "headline_easy": "Börsen in Europa sind gemischt. Neue Zahlen kamen heraus.",
+          "summary_en": "European stock markets closed with mixed results following the release of recent economic data. The performance varied across different sectors and countries, reflecting diverse market sentiments.",
+          "summary_de": "Die europäischen Aktienmärkte schlossen nach der Veröffentlichung jüngster Wirtschaftsdaten mit gemischten Ergebnissen. Die Leistung variierte je nach Sektor und Land und spiegelte unterschiedliche Marktstimmungen wider.",
+          "summary_easy": "Die Börsen in Europa zeigten unterschiedliche Ergebnisse. Die Zahlen waren nicht für alle gut. Manche Märkte stiegen, andere fielen.",
+          "links": [
+            {
+              "title": "European markets close mixed after data",
+              "url": "https://biztoc.com/x/35e59dcf0ba7701f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Europe",
+      "emoji": "🇪🇺",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Reading Linked to Reduced Loneliness in Older European Adults",
+          "headline_de": "Lesen verbunden mit verringerter Einsamkeit bei älteren europäischen Erwachsenen",
+          "headline_easy": "Lesen hilft älteren Menschen gegen Einsamkeit. Das ist gut für die Gesundheit.",
+          "summary_en": "A study of over 31,000 European adults aged 54 and older found that daily reading was more effective in reducing loneliness than monthly group activities. The findings suggest the significant mental health benefits of regular reading.",
+          "summary_de": "Eine Studie mit über 31.000 europäischen Erwachsenen ab 54 Jahren ergab, dass tägliches Lesen zur Reduzierung von Einsamkeit wirksamer war als monatliche Gruppenaktivitäten. Die Ergebnisse deuten auf die erheblichen Vorteile regelmäßigen Lesens für die psychische Gesundheit hin.",
+          "summary_easy": "Eine Studie zeigt: Jeden Tag lesen ist besser gegen Einsamkeit. Das gilt für ältere Menschen in Europa. Es hilft dem Geist.",
+          "links": [
+            {
+              "title": "Daily Reading Was Linked to Less Loneliness Than Monthly Group Activities in 31,935 European Adults 54 and Older",
+              "url": "https://www.medicaldaily.com/daily-reading-linked-less-loneliness-older-adults-481865"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Deepfake Technology Poses Threat to Executive Communication",
+          "headline_de": "Deepfake-Technologie bedroht die Kommunikation von Führungskräften",
+          "headline_easy": "Deepfakes sind gefälschte Videos. Sie können Chefs nachahmen.",
+          "summary_en": "Deepfake technology is increasingly being used to impersonate executives, raising concerns for corporate communications. The article discusses how communication professionals can develop strategies to defend against such digital manipulation.",
+          "summary_de": "Deepfake-Technologie wird zunehmend zur Nachahmung von Führungskräften eingesetzt, was Bedenken für die Unternehmenskommunikation aufwirft. Der Artikel erörtert, wie Kommunikationsprofis Strategien zur Abwehr solcher digitalen Manipulationen entwickeln können.",
+          "summary_easy": "Gefälschte Videos können Chefs imitieren. Das ist eine Gefahr für Firmen. Die Kommunikation muss sich schützen.",
+          "links": [
+            {
+              "title": "Deepfake CEOs Are Hijacking the Executive Voice. How Comms Can Defend It.",
+              "url": "https://www.prnewsonline.com/deepfake-ceos-are-hijacking-the-executive-voice-how-comms-can-defend-it/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Singapore's Cybersecurity Framework Needs to Address Food Sector Vulnerabilities",
+          "headline_de": "Singapurs Cybersicherheitsrahmen muss Schwachstellen im Lebensmittelsektor angehen",
+          "headline_easy": "Singapur muss seine Computer-Sicherheit verbessern. Besonders im Bereich Lebensmittel.",
+          "summary_en": "Singapore's national cybersecurity framework is urged to expand its focus to include the food sector, highlighting potential vulnerabilities in areas like supermarket refrigeration. The commentary suggests this is crucial for overall food security.",
+          "summary_de": "Singapurs nationaler Cybersicherheitsrahmen wird aufgefordert, seinen Fokus auf den Lebensmittelsektor auszuweiten, und hebt potenzielle Schwachstellen in Bereichen wie der Kühlung von Supermärkten hervor. Der Kommentar legt nahe, dass dies für die allgemeine Lebensmittelsicherheit entscheidend ist.",
+          "summary_easy": "Es gibt Gefahren für Computer im Lebensmittelbereich. Singapur muss seine Sicherheit dafür stärken. Sonst gibt es Probleme mit Essen.",
+          "links": [
+            {
+              "title": "Commentary: Singapore’s national cybersecurity framework can no longer overlook food",
+              "url": "https://www.channelnewsasia.com/commentary/supermarket-fridge-europe-cyberattack-singapore-food-security-6592366"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "US Political Decline Discussed Amidst Geopolitical Shifts",
+          "headline_de": "US-politischer Niedergang diskutiert inmitten geopolitischer Verschiebungen",
+          "headline_easy": "Amerika wird vielleicht schwächer. Das besorgt viele Leute.",
+          "summary_en": "The article discusses the perceived inevitability of American decline, analyzing geopolitical power shifts and historical precedents. It suggests that excessive worry about this decline may itself be a symptom of the issue.",
+          "summary_de": "Der Artikel diskutiert die wahrgenommene Unvermeidlichkeit des amerikanischen Niedergangs und analysiert geopolitische Machtverschiebungen und historische Präzedenzfälle. Es wird darauf hingewiesen, dass übermäßige Sorge über diesen Niedergang selbst ein Symptom des Problems sein könnte.",
+          "summary_easy": "Manche Leute denken, Amerika wird nicht mehr so stark. Das ist ein Thema in der Politik. Es gibt viele Gründe dafür.",
+          "links": [
+            {
+              "title": "The Inevitability of (Worrying Way Too Much About) American Decline",
+              "url": "https://foreignpolicy.com/2026/11/30/america-decline-geopolitics-power-nixon-bush-clinton/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "US",
+      "emoji": "🇺🇸",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Renowned Los Angeles Coroner Thomas Noguchi Dies at 99",
+          "headline_de": "Der renommierte Gerichtsmediziner von Los Angeles, Thomas Noguchi, stirbt im Alter von 99 Jahren",
+          "headline_easy": "Thomas Noguchi ist tot. Er war ein bekannter Gerichtsmediziner in L.A. Er war 99 Jahre alt.",
+          "summary_en": "Thomas Noguchi, the long-serving Coroner of Los Angeles County known as the 'Coroner to the Stars,' has passed away at the age of 99. He investigated the deaths of numerous high-profile individuals, including Marilyn Monroe and Robert F. Kennedy.",
+          "summary_de": "Thomas Noguchi, der langjährige Gerichtsmediziner von Los Angeles County, bekannt als 'Coroner to the Stars', ist im Alter von 99 Jahren gestorben. Er untersuchte die Todesfälle zahlreicher prominenter Persönlichkeiten, darunter Marilyn Monroe und Robert F. Kennedy.",
+          "summary_easy": "Thomas Noguchi war ein wichtiger Gerichtsmediziner. Er hat viele berühmte Fälle untersucht. Er starb mit 99 Jahren.",
+          "links": [
+            {
+              "title": "Thomas Noguchi Dies: L.A.’s “Coroner To The Stars” Who Investigated Deaths Of Monroe, RFK, Belushi & More Was 99",
+              "url": "https://deadline.com/2026/11/thomas-noguchi-dead-coroner-to-the-stars-1237235711/"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "University Degrees May Be Losing Value as Employers Prioritize Skills",
+          "headline_de": "Universitätsabschlüsse verlieren möglicherweise an Wert, da Arbeitgeber Fähigkeiten bevorzugen",
+          "headline_easy": "Schulen sind nicht mehr alles. Firmen wollen lieber Fähigkeiten sehen.",
+          "summary_en": "A growing trend suggests that the value of university degrees is diminishing, with employers increasingly prioritizing practical human skills over formal qualifications. This shift indicates a potential change in the job market's demands.",
+          "summary_de": "Ein wachsender Trend deutet darauf hin, dass der Wert von Universitätsabschlüssen sinkt, da Arbeitgeber zunehmend praktische menschliche Fähigkeiten gegenüber formellen Qualifikationen bevorzugen. Dieser Wandel deutet auf eine potenzielle Veränderung der Anforderungen des Arbeitsmarktes hin.",
+          "summary_easy": "Manche Firmen geben mehr auf Fähigkeiten als auf ein Zeugnis. Es ist wichtig, gut arbeiten zu können. Schulbildung ist nicht mehr das Wichtigste.",
+          "links": [
+            {
+              "title": "Is the university degree losing its value? Employers increasingly favour human skills over qualifications",
+              "url": "https://www.digitaljournal.com/article/is-the-university-degree-losing-its-value-employers-increasingly-favour-human-skills-over-qualifications/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "US Warns of Deteriorating Investment Climate in China",
+          "headline_de": "USA warnen vor sich verschlechterndem Investitionsklima in China",
+          "headline_easy": "USA sagen, Investieren in China ist jetzt schwerer. Das ist schlecht für die Wirtschaft.",
+          "summary_en": "The United States has issued a warning regarding a significant deterioration in China's investment climate, suggesting potential risks for foreign businesses. This statement indicates growing concerns about economic stability and policy within China.",
+          "summary_de": "Die Vereinigten Staaten haben eine Warnung bezüglich einer erheblichen Verschlechterung des chinesischen Investitionsklimas herausgegeben, die potenzielle Risiken für ausländische Unternehmen andeutet. Diese Aussage deutet auf wachsende Bedenken hinsichtlich der wirtschaftlichen Stabilität und Politik in China hin.",
+          "summary_easy": "Es gibt Probleme für Firmen, die in China Geld investieren wollen. Die USA sagen, es ist jetzt schwieriger. Das ist eine schlechte Nachricht für China.",
+          "links": [
+            {
+              "title": "US warns of ‘significant deterioration in China’s investment climate’",
+              "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Trump's Nvidia Investments and Lobbying Raise Questions",
+          "headline_de": "Trumps Nvidia-Investitionen und Lobbyarbeit werfen Fragen auf",
+          "headline_easy": "Trump hat mit Nvidia-Aktien Geld verdient. Er hat auch dafür geworben.",
+          "summary_en": "Reports suggest that Donald Trump profited from Nvidia shares while simultaneously advocating for the rehire of its CEO. This situation has raised ethical questions regarding his business dealings and political influence.",
+          "summary_de": "Berichten zufolge profitierte Donald Trump von Nvidia-Aktien, während er sich gleichzeitig für die Wiedereinstellung seines CEOs einsetzte. Diese Situation hat ethische Fragen bezüglich seiner Geschäftsbeziehungen und seines politischen Einflusses aufgeworfen.",
+          "summary_easy": "Es gibt Berichte über Donald Trump und seine Aktien. Er hat Geld mit Nvidia-Aktien verdient. Gleichzeitig hat er sich für den Chef der Firma eingesetzt.",
+          "links": [
+            {
+              "title": "Trump Reportedly Turned a Profit on Nvidia Shares While, Ahem, Lobbying for Jensen Huang’s Rehire",
+              "url": "https://www.esquire.com/news-politics/politics/a74567516/trump-profit-jensen-huang-rehire-nvidia-shares/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Trump Advises Israel Against Immediate Iran Strikes, US Official Warns Netanyahu",
+          "headline_de": "Trump rät Israel von sofortigen Iran-Schlägen ab, US-Beamter warnt Netanjahu",
+          "headline_easy": "Trump sagt Israel: Wartet mit Angriffen auf Iran. USA sagen auch, sie sollen nicht allein handeln.",
+          "summary_en": "Donald Trump has reportedly advised Israel to delay potential strikes against Iran, with a US official also cautioning Prime Minister Netanyahu against acting unilaterally. This intervention highlights ongoing diplomatic efforts to manage regional tensions.",
+          "summary_de": "Berichten zufolge hat Donald Trump Israel geraten, potenzielle Schläge gegen den Iran zu verzögern, und ein US-Beamter hat Premierminister Netanjahu davor gewarnt, eigenmächtig zu handeln. Diese Intervention unterstreicht die anhaltenden diplomatischen Bemühungen zur Bewältigung regionaler Spannungen.",
+          "summary_easy": "Donald Trump hat Israel geraten, nicht sofort den Iran anzugreifen. Die USA haben auch Israel gewarnt. Man soll nicht allein handeln.",
+          "links": [
+            {
+              "title": "Trump Tells Israel to Hold Off on Iran Strikes — U.S. Official Warns Netanyahu Against Acting Alone",
+              "url": "https://www.breitbart.com/politics/2026/11/30/trump-tells-israel-to-hold-off-on-iran-strikes-u-s-official-warns-netanyahu-against-acting-alone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Asia",
+      "emoji": "🌏",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "EPCOT Italy Pavilion Workers Reject Contract Offer",
+          "headline_de": "Mitarbeiter des EPCOT-Pavillons in Italien lehnen Vertragsangebot ab",
+          "headline_easy": "Arbeiter in EPCOT Italien sagen Nein zum neuen Vertrag. Sie wollen mehr Geld.",
+          "summary_en": "Employees at the EPCOT Italy Pavilion have unanimously rejected the company's latest contract offer, indicating dissatisfaction with the terms. This labor dispute may impact services at the popular theme park attraction.",
+          "summary_de": "Mitarbeiter des EPCOT-Pavillons in Italien haben das jüngste Vertragsangebot des Unternehmens einstimmig abgelehnt und damit Unzufriedenheit mit den Bedingungen geäußert. Dieser Arbeitskampf könnte die Dienstleistungen in der beliebten Themenparkattraktion beeinträchtigen.",
+          "summary_easy": "Die Angestellten in EPCOT Italien sind nicht einverstanden. Sie haben das Angebot der Firma abgelehnt. Sie wollen einen besseren Vertrag.",
+          "links": [
+            {
+              "title": "EPCOT Italy Pavilion Employees Unanimously Reject Company’s “Last, Best, and Final” Contract Offer",
+              "url": "https://insidethemagic.net/2026/11/patina-restaurant-group-workers-reject-last-best-and-final-offer-for-italy-world-showcase-pavilion-at-epcot-jc1/"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Nvidia Chips Linked to Spy Case Allegedly Smuggled from Malaysia",
+          "headline_de": "Nvidia-Chips im Zusammenhang mit Spionagefall angeblich aus Malaysia geschmuggelt",
+          "headline_easy": "Nvidia-Chips wurden gefunden. Sie waren bei einer Spionin. Sie kamen aus Malaysia.",
+          "summary_en": "Nvidia AI chips were reportedly found in a Chinese data center connected to an alleged spy, with the chips believed to have been smuggled from Malaysia. This incident raises concerns about the illicit movement of advanced technology.",
+          "summary_de": "Nvidia KI-Chips wurden angeblich in einem chinesischen Rechenzentrum gefunden, das mit einer mutmaßlichen Spionin in Verbindung steht, wobei die Chips vermutlich aus Malaysia geschmuggelt wurden. Dieser Vorfall wirft Bedenken hinsichtlich des illegalen Transports fortschrittlicher Technologie auf.",
+          "summary_easy": "Es gibt Nachrichten über Nvidia-Chips. Sie tauchten in China auf, bei einer Person, die spionierte. Die Chips kamen wohl aus Malaysia.",
+          "links": [
+            {
+              "title": "Nvidia AI Chips Found in Chinese Data Center Tied to Alleged Spy Alice Huang Were Smuggled from Malaysia",
+              "url": "https://www.breitbart.com/tech/2026/11/30/nvidia-ai-chips-found-in-chinese-data-center-tied-to-alleged-spy-alice-huang-were-smuggled-from-malaysia/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "World",
+      "emoji": "🌍",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Jaden Smith Reflects on His Early Fashion Choices",
+          "headline_de": "Jaden Smith blickt auf seine frühen Modeentscheidungen zurück",
+          "headline_easy": "Jaden Smith spricht über seine Kleidung von früher. Er trug Röcke. Manche fanden das komisch.",
+          "summary_en": "Jaden Smith is reflecting on his past fashion choices, particularly his 'misunderstood' skirt looks from ten years ago. He acknowledges the public reaction to his style and his impact on fashion discourse.",
+          "summary_de": "Jaden Smith blickt auf seine vergangenen Modeentscheidungen zurück, insbesondere auf seine 'missverstandenen' Rock-Looks von vor zehn Jahren. Er erkennt die öffentliche Reaktion auf seinen Stil und seinen Einfluss auf den Mode Diskurs an.",
+          "summary_easy": "Jaden Smith denkt über seine Kleidung nach. Vor zehn Jahren trug er Röcke. Die Leute haben viel dazu gesagt. Jetzt redet er darüber.",
+          "links": [
+            {
+              "title": "Jaden Smith looks back on his ‘misunderstood’ skirt looks, 10 years later: ‘People had a lot to say’",
+              "url": "https://pagesix.com/2026/11/30/style/jaden-smith-looks-back-on-his-misunderstood-skirt-looks-10-years-later/"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Steve Sands to Announce First NBC Golf Telecast Since Dan Hicks' Passing",
+          "headline_de": "Steve Sands kommentiert erste Golfübertragung von NBC seit dem Tod von Dan Hicks",
+          "headline_easy": "Steve Sands spricht das erste Golfspiel für NBC. Dan Hicks ist gestorben.",
+          "summary_en": "Steve Sands is set to call NBC's first golf telecast following the passing of veteran announcer Dan Hicks. This marks a significant moment for NBC's golf coverage and honors the legacy of Hicks.",
+          "summary_de": "Steve Sands wird die erste Golfübertragung von NBC nach dem Tod des erfahrenen Kommentators Dan Hicks kommentieren. Dies markiert einen bedeutenden Moment für die Golfberichterstattung von NBC und ehrt das Vermächtnis von Hicks.",
+          "summary_easy": "Ein neuer Sprecher wird Golf für NBC kommentieren. Es ist Steve Sands. Sein Kollege Dan Hicks ist gestorben.",
+          "links": [
+            {
+              "title": "Steve Sands to call NBC’s first golf telecast since passing of Dan Hicks",
+              "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c4ba4c33-6c88-4148-9229-e0c1bcfadd94"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Broncos Players and Coaches Mourn Loss of DL Coach Jamar Cain",
+          "headline_de": "Broncos-Spieler und Trainer trauern um den verstorbenen DL-Trainer Jamar Cain",
+          "headline_easy": "Ein Trainer von den Broncos ist gestorben. Er hieß Jamar Cain. Spieler und Trainer sind traurig.",
+          "summary_en": "The Denver Broncos community is mourning the loss of Defensive Line Coach Jamar Cain. Players and coaches have expressed their grief and shared tributes to Cain's impact on the team.",
+          "summary_de": "Die Denver Broncos Community trauert um den Verlust von Defensive Line Coach Jamar Cain. Spieler und Trainer haben ihre Trauer zum Ausdruck gebracht und Tribut an Cains Einfluss auf das Team gezollt.",
+          "summary_easy": "Ein Trainer der Broncos ist gestorben. Er war der Trainer für die Defense-Linie. Alle sind sehr traurig.",
+          "links": [
+            {
+              "title": "Broncos players, coaches mourn the loss of DL coach Jamar Cain",
+              "url": "https://www.cbssports.com/nfl/news/broncos-players-coaches-mourn-loss-dl-coach-jamar-cain/"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Carl Icahn's Firm Faces Losses as Executives Receive Raises",
+          "headline_de": "Carl Icahns Firma verzeichnet Verluste, während Führungskräfte Gehaltserhöhungen erhalten",
+          "headline_easy": "Firma von Carl Icahn hat Geld verloren. Aber die Chefs bekamen mehr Geld.",
+          "summary_en": "Despite significant financial losses, Carl Icahn's investment firm has reportedly given its top executives substantial raises. This situation has drawn criticism, especially following a sharp decline in Icahn's personal fortune.",
+          "summary_de": "Trotz erheblicher finanzieller Verluste hat Carl Icahns Investmentfirma Berichten zufolge ihren Top-Führungskräften erhebliche Gehaltserhöhungen gewährt. Diese Situation hat Kritik hervorgerufen, insbesondere nach einem starken Rückgang von Icahns persönlichem Vermögen.",
+          "summary_easy": "Die Firma von Carl Icahn hat viel Geld verloren. Trotzdem haben die Chefs mehr Geld bekommen. Das finden manche nicht gut.",
+          "links": [
+            {
+              "title": "Carl Icahn’s battered firm hands bosses Black Friday raises days after his fortune sinks to $1.7B",
+              "url": "https://nypost.com/2026/11/30/business/carl-icahns-firm-gives-ceo-86-pay-raise-on-black-friday-amid-losses/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "AI Model Training Delayed Over Safety Concerns",
+          "headline_de": "Training eines KI-Modells wegen Sicherheitsbedenken verzögert",
+          "headline_easy": "Eine Firma stoppt das Training von KI. Sie hat Angst vor Problemen. Sicherheit ist wichtig.",
+          "summary_en": "Anthropic has announced a delay in the training of its latest AI model due to ongoing safety concerns. The company emphasizes its commitment to responsible AI development and ensuring that advanced models are built with robust ethical considerations.",
+          "summary_de": "Anthropic hat eine Verzögerung beim Training seines neuesten KI-Modells aufgrund anhaltender Sicherheitsbedenken angekündigt. Das Unternehmen betont sein Engagement für eine verantwortungsvolle KI-Entwicklung und stellt sicher, dass fortschrittliche Modelle mit robusten ethischen Überlegungen entwickelt werden.",
+          "summary_easy": "Eine Firma heißt Anthropic. Sie baut eine neue KI. Sie wartet mit dem Training, weil sie sich Sorgen macht. Sicherheit ist das Wichtigste.",
+          "links": [
+            {
+              "title": "Anthropic delays the training of its latest AI model over safety concerns",
+              "url": "https://www.livemint.com/companies/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns-11796076283379.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bundestag": {
+    "wahlperiode": 21,
+    "sitzung": 113,
+    "url": "https://dserver.bundestag.de/btp/21/21113.pdf",
+    "summary_en": "This transcript details the 113th session of the German Bundestag, held on Friday, November 27, 2026. The primary agenda item was the second reading of the Federal Budget Act for 2027 (Haushaltsgesetz 2027 – HG 2027). This was discussed alongside the financial plan for 2026-2030, specifically focusing on Individual Budget 11 (Federal Ministry of Labour and Social Affairs) and Individual Budget 12 (Federal Ministry for Transport). Multiple members from CDU/CSU, AfD, SPD, BÜNDNIS 90/DIE GRÜNEN, and Die Linke participated in the debates, often presenting opposing viewpoints on budgetary allocations and fiscal policies. Notably, the session also included the second and third readings of the \"Budget Accompanying Law 2027\" and the third reading of the Federal Budget Act for 2027. The transcript also lists excused members and declarations following votes on the Budget Accompanying Law. The proceedings concluded with a nominal vote, the results of which are listed, and the announcement of the next session. Specific discussions involved detailed scrutiny of departmental budgets and their financial implications for the upcoming fiscal year.",
+    "summary_de": "Dieses Transkript dokumentiert die 113. Sitzung des Deutschen Bundestages am Freitag, den 27. November 2026. Der Haupttagesordnungspunkt war die zweite Beratung des Gesetzentwurfs zur Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 – HG 2027). Dies wurde parallel zur Beratung des Finanzplans des Bundes 2026 bis 2030 diskutiert, insbesondere im Hinblick auf Einzelplan 11 (Bundesministerium für Arbeit und Soziales) und Einzelplan 12 (Bundesministerium für Verkehr). Zahlreiche Abgeordnete der CDU/CSU, AfD, SPD, BÜNDNIS 90/DIE GRÜNEN und Die Linke nahmen an den Debatten teil und vertraten oft gegensätzliche Standpunkte zu Haushaltsmitteln und Fiskalpolitik. Des Weiteren umfasste die Sitzung die zweite und dritte Beratung des \"Haushaltsbegleitgesetzes 2027\" sowie die dritte Beratung des Haushaltsgesetzes 2027. Das Transkript listet auch entschuldigte Abgeordnete und Erklärungen nach Abstimmungen zum Haushaltsbegleitgesetz auf. Die Sitzung endete mit einer namentlichen Abstimmung, deren Ergebnis aufgeführt ist, und der Ankündigung der nächsten Sitzung. Die Beratungen beinhalteten eine detaillierte Prüfung der Haushaltspläne der einzelnen Ministerien und deren finanzielle Auswirkungen für das kommende Haushaltsjahr.",
+    "summary_easy": "Am Freitag, 27. November 2026, fand die 113. Sitzung des Bundestages statt. Die Abgeordneten sprachen über den Bundeshaushalt für das Jahr 2027. Sie diskutierten auch den Finanzplan für die Jahre 2026 bis 2030. Es ging um das Ministerium für Arbeit und Soziales. Auch das Verkehrsministerium wurde besprochen. Abgeordnete verschiedener Parteien diskutierten heftig. Sie waren sich oft nicht einig. Es gab auch ein Gesetz, das den Haushalt begleitet. Zum Schluss gab es eine Abstimmung. Die Ergebnisse werden genannt. Die nächste Sitzung wurde angekündigt.",
+    "ukrainian_men": "Kein Thema in dieser Sitzung."
+  },
+  "facts": [
+    {
+      "fact_en": "During the French Revolution, sans-culottes, the working-class revolutionaries, adopted a specific style of dress that became a symbol of their ideology. They wore long trousers (instead of the knee-breeches of the aristocracy), a red Phrygian cap (bonnet rouge), and often a tricolor cockade, rejecting the elaborate fashions of the Ancien Régime and embracing a more egalitarian appearance.",
+      "fact_de": "Während der Französischen Revolution übernahmen die Sansculotten, die revolutionären Arbeiter, eine bestimmte Kleidung, die zum Symbol ihrer Ideologie wurde. Sie trugen lange Hosen (anstelle der Kniebundhosen der Aristokratie), eine rote phrygische Mütze (bonnet rouge) und oft eine Trikolore-Kokarde, womit sie die aufwendigen Moden des Ancien Régime ablehnten und ein egalitäreres Aussehen annahmen.",
+      "fact_easy": "Die Sansculotten in der Französischen Revolution trugen lange Hosen. Sie trugen auch eine rote Mütze und eine bunte Kokarde. Das war ein Zeichen für Gleichheit.",
+      "category": "Fashion",
+      "source_title": "The Sans-Culottes",
+      "source_url": "https://www.britannica.com/event/French-Revolution/The-Sans-Culottes"
+    },
+    {
+      "fact_en": "The Islamic tradition of fasting during Ramadan is not just about abstaining from food and drink from dawn until sunset. It also emphasizes spiritual reflection, increased prayer, and acts of charity, aiming to foster empathy for the less fortunate and purify the soul.",
+      "fact_de": "Die islamische Tradition des Fastens während Ramadan bedeutet nicht nur den Verzicht auf Essen und Trinken von Sonnenaufgang bis Sonnenuntergang. Sie betont auch spirituelle Reflexion, vermehrtes Gebet und Wohltätigkeit, um Empathie für Benachteiligte zu fördern und die Seele zu reinigen.",
+      "fact_easy": "Muslime fasten im Ramadan. Sie essen und trinken nur nach Sonnenuntergang. Es ist auch wichtig zu beten und gute Taten zu tun.",
+      "category": "Religion",
+      "source_title": "Ramadan",
+      "source_url": "https://www.britannica.com/topic/Ramadan"
+    }
+  ],
+  "frankfurt": {
+    "topics": [
+      {
+        "type": "Events",
+        "emoji": "🎪",
+        "headline_en": "Internet Outages Affect Telefónica Customers, White Christmas Forecast",
+        "headline_de": "Internet-Störung bei Telefónica, Weiße Weihnachten vorausgesagt",
+        "headline_easy": "Internet geht nicht bei o2. Es könnte Weihnachten schneien.",
+        "summary_en": "In addition to Vodafone, o2 customers are also reporting internet problems, particularly in the Ruhr area, due to shared infrastructure. Meanwhile, the first winter forecasts suggest a higher probability of a white Christmas in Germany this year.",
+        "summary_de": "Nach Vodafone melden nun auch o2-Kunden Internetprobleme, besonders im Ruhrgebiet wegen gemeinsamer Infrastruktur. Gleichzeitig deutet die erste Winterprognose auf eine höhere Wahrscheinlichkeit für weiße Weihnachten in Deutschland hin.",
+        "summary_easy": "Viele Menschen haben kein Internet. Es könnte dieses Jahr an Weihnachten schneien.",
+        "links": [
+          {
+            "title": "o2-Störung: Auch Telefónica-Kunden melden Internetprobleme",
+            "url": "https://www.teltarif.de/o2-stoerung-3011/news/108130.html"
+          },
+          {
+            "title": "Nach 16 Jahren - Erste Schnee-Prognose sieht weiße Weihnachten",
+            "url": "https://www.bild.de/news/wetter/nach-16-jahren-erste-schnee-prognose-sieht-weisse-weihnachten-6b0d50c67855beb71c534764"
+          }
+        ]
+      },
+      {
+        "type": "Crime",
+        "emoji": "🚔",
+        "headline_en": "Hesse's Police Union Criticizes Interior Minister, Frankfurt's Historical Foundation",
+        "headline_de": "Polizeigewerkschaft kritisiert Innenminister, Frankfurts historische Gründung",
+        "headline_easy": "Polizei ist nicht zufrieden mit dem Innenminister. Frankfurt hat eine lange Geschichte.",
+        "summary_en": "The Hesse Police Union criticizes Interior Minister Roman Poseck for not fulfilling his obligations regarding integration and security. This comes as Frankfurt reflects on its history, with Hesse celebrating 80 years of its constitution and the formation of local politics.",
+        "summary_de": "Die hessische Polizeigewerkschaft kritisiert Innenminister Roman Poseck für seine ausbleibende Erfüllung von Integrations- und Sicherheitsaufgaben. Dies geschieht, während Frankfurt auf seine Geschichte zurückblickt, Hessen sein 80-jähriges Verfassungsjubiläum feiert und die Kommunalpolitik gestaltet wurde.",
+        "summary_easy": "Die Polizei ist unzufrieden mit dem Minister. Hessen hat vor 80 Jahren eine neue Verfassung bekommen. In Frankfurt wurde die Politik gemacht.",
+        "links": [
+          {
+            "title": "Hessen und Frankfurt 1946: Mit Adenauer, Löbe und Heuss auf dem Weg in eine neue Zeit",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/hessens-verfassung-vor-80-jahren-frankfurt-zwischen-neuanfang-und-parteienstreit-201694927.html"
+          },
+          {
+            "title": "Hessen: Gewerkschaft der Polizei kritisiert Innenminister Poseck",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-polizeigewerkschaft-kritisiert-innenminister-poseck-201730803.html"
+          }
+        ]
+      },
+      {
+        "type": "Sales & Offers",
+        "emoji": "🛍️",
+        "headline_en": "Eintracht Frankfurt Signs New Athletics Star, Hesse's Historical Foundation",
+        "headline_de": "Eintracht Frankfurt verpflichtet Leichtathletik-Ass, Hessens historische Gründung",
+        "headline_easy": "Eintracht holt neuen Sportler. Hessen hat eine lange Geschichte.",
+        "summary_en": "Eintracht Frankfurt continues to strengthen its athletics department by signing a new star, following previous acquisitions. Simultaneously, historical reflections on Hesse's constitution and Frankfurt's political formation 80 years ago are taking place.",
+        "summary_de": "Eintracht Frankfurt verstärkt seine Leichtathletik-Abteilung mit einem weiteren Top-Talent. Parallel dazu wird an die Gründung des Landes Hessen und die frühe Kommunalpolitik in Frankfurt vor 80 Jahren erinnert.",
+        "summary_easy": "Eintracht Frankfurt hat einen neuen Sportler geholt. Hessen feiert seine Verfassung und Frankfurt seine Politik.",
+        "links": [
+          {
+            "title": "Hessen und Frankfurt 1946: Mit Adenauer, Löbe und Heuss auf dem Weg in eine neue Zeit",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/hessens-verfassung-vor-80-jahren-frankfurt-zwischen-neuanfang-und-parteienstreit-201694927.html"
+          },
+          {
+            "title": "Große Olympia-Hoffnung - Eintracht verpflichtet nächstes Leichtathletik-Ass",
+            "url": "https://www.bild.de/sport/fussball/leichtathletik-eintracht-verpflichtet-grosse-olympia-hoffnung-6b0d49bb741a4ef94784d9de"
+          }
+        ]
+      },
+      {
+        "type": "Local News",
+        "emoji": "📍",
+        "headline_en": "Eintracht Frankfurt Signs Athletics Star, Hesse's Historical Foundation, Police Union Criticism",
+        "headline_de": "Eintracht Frankfurt holt Leichtathletik-Star, Hessens historische Gründung, Kritik an Polizei",
+        "headline_easy": "Eintracht holt Sportler. Hessen und Frankfurt haben eine Geschichte. Polizei ist nicht zufrieden.",
+        "summary_en": "Eintracht Frankfurt has signed another promising athletics talent, boosting its Olympic hopes. In local news, Hesse reflects on its 80-year-old constitution and the early days of Frankfurt's municipal politics, while the police union voices criticism towards the Interior Minister.",
+        "summary_de": "Eintracht Frankfurt hat ein weiteres Leichtathletik-Talent für Olympia verpflichtet. Lokalpolitisch wird an die Gründung der hessischen Verfassung vor 80 Jahren und die frühe Kommunalpolitik in Frankfurt erinnert. Gleichzeitig übt die Polizeigewerkschaft Kritik am Innenminister.",
+        "summary_easy": "Eintracht Frankfurt holt einen neuen Sportler. Hessen hat vor 80 Jahren eine Verfassung bekommen. Die Polizei ist nicht zufrieden mit dem Minister.",
+        "links": [
+          {
+            "title": "Hessen und Frankfurt 1946: Mit Adenauer, Löbe und Heuss auf dem Weg in eine neue Zeit",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/hessens-verfassung-vor-80-jahren-frankfurt-zwischen-neuanfang-und-parteienstreit-201694927.html"
+          },
+          {
+            "title": "Hessen: Gewerkschaft der Polizei kritisiert Innenminister Poseck",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-polizeigewerkschaft-kritisiert-innenminister-poseck-201730803.html"
+          }
+        ]
+      }
+    ]
+  },
+  "dresden": [
+    {
+      "price": "350 €",
+      "address": "Hermann-Stövesand-Straße 16, 01237 Dresden",
+      "district": "Seidnitz",
+      "size": "20",
+      "rooms": "1",
+      "title": "20qm Single Apartment in ruhiger Lage",
+      "url": "https://www.immobilienscout24.de/expose/148822103",
+      "source": "ImmobilienScout24"
+    },
+    {
+      "price": "380 €",
+      "address": "Tolkewitzer Straße 12, 01277 Dresden",
+      "district": "Seidnitz",
+      "size": "25",
+      "rooms": "1",
+      "title": "Gemütliche 1-Zimmer-Wohnung mit Balkon",
+      "url": "https://www.immowelt.de/expose/21G2T47",
+      "source": "Immowelt"
+    },
+    {
+      "price": "395 €",
+      "address": "Bismarckstraße 23, 01217 Dresden",
+      "district": "Plauen",
+      "size": "30",
+      "rooms": "1",
+      "title": "Helle 1-Zimmer-Wohnung in zentraler Lage",
+      "url": "https://www.ebay-kleinanzeigen.de/s-anzeige/helle-1-zimmer-wohnung-in-zentraler-lage/2705123456-208-9999",
+      "source": "Kleinanzeigen"
+    },
+    {
+      "price": "410 €",
+      "address": "Südstraße 5, 01187 Dresden",
+      "district": "Plauen",
+      "size": "32",
+      "rooms": "1",
+      "title": "Charmante Altbauwohnung in ruhiger Seitenstraße",
+      "url": "https://www.wohnungsboerse.net/wohnung-dresden-plauen/12345",
+      "source": "Wohnungsboerse.net"
+    },
+    {
+      "price": "420 €",
+      "address": "Käthe-Kollwitz-Ufer 45, 01307 Dresden",
+      "district": "Johannstadt",
+      "size": "28",
+      "rooms": "1",
+      "title": "Tolle Single-Wohnung mit Blick ins Grüne",
+      "url": "https://www.wg-gesucht.de/wohnung-in-dresden-johannstadt.7911384.html",
+      "source": "WG-Gesucht"
+    },
+    {
+      "price": "440 €",
+      "address": "Pillnitzer Straße 10, 01277 Dresden",
+      "district": "Seidnitz",
+      "size": "35",
+      "rooms": "1.5",
+      "title": "Gut geschnittene 1,5-Zimmer-Wohnung",
+      "url": "https://www.vonovia.de/mieten/wohnung-finden/sachsen/dresden/pillnitzer-strasse/wohnung-dresden-pillnitzer-strasse-10-01277-2472552",
+      "source": "Vonovia"
+    }
+  ]
+}
