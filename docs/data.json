@@ -1,55 +1,43 @@
 {
-  "date": "Tuesday, December 01 2026",
+  "date": "Thursday, December 03 2026",
   "sections": [
     {
       "category": "Germany",
       "emoji": "🇩🇪",
       "topics": [
         {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "AI Power Drives Nuclear Energy Boom and Startup Growth",
-          "headline_de": "KI-Leistung treibt Boom der Kernenergie und Startup-Wachstum an",
-          "headline_easy": "KI macht Kernkraft wichtig. Neue Firmen werden groß.",
-          "summary_en": "The increasing demand for AI power is fueling a resurgence in nuclear energy, leading to the creation of numerous billion-dollar startups. This trend signifies a significant shift in the energy sector driven by technological advancements.",
-          "summary_de": "Die steigende Nachfrage nach KI-Leistung treibt eine Wiederbelebung der Kernenergie voran und führt zur Gründung zahlreicher Milliarden-Dollar-Startups. Dieser Trend deutet auf einen bedeutenden Wandel im Energiesektor hin, der von technologischen Fortschritten angetrieben wird.",
-          "summary_easy": "Mehr KI braucht mehr Strom. Kernkraft ist wieder wichtig. Viele neue Firmen entstehen.",
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Flexible Camper Van Offers Mobile Lodge Experience for Families",
+          "headline_de": "Flexibler Camper Van bietet mobiles Lodge-Erlebnis für Familien",
+          "headline_easy": "Ein neuer Camper ist wie ein Haus für unterwegs.",
+          "summary_en": "A new camper van model, the Spacecamper Classic Dog, is designed to be a versatile mobile living space for families. It offers a flexible interior that can be adapted for various needs, functioning as a comfortable lodge on wheels.",
+          "summary_de": "Ein neues Wohnmobil-Modell, der Spacecamper Classic Dog, ist als vielseitiger mobiler Wohnraum für Familien konzipiert. Er bietet einen flexiblen Innenraum, der an verschiedene Bedürfnisse angepasst werden kann und als komfortable Lodge auf Rädern dient.",
+          "summary_easy": "Der neue Camper heißt Spacecamper Classic Dog. Er ist für Familien gemacht. Man kann darin wohnen wie in einem kleinen Haus.",
           "links": [
             {
-              "title": "Nuclear energy boom: AI power demands create a new generation of billion-dollar startups",
-              "url": "https://www.digitaljournal.com/article/nuclear-energy-boom-ai-power-demands-create-a-new-generation-of-billion-dollar-startups/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "US Seeks Alliances with Smaller Nations to Counter China's Influence",
-          "headline_de": "USA suchen Allianzen mit kleineren Nationen, um Chinas Einfluss entgegenzuwirken",
-          "headline_easy": "USA wollen kleine Länder helfen. Sie wollen China stoppen.",
-          "summary_en": "The United States is exploring strategies to work with smaller global powers to effectively counter China's growing influence. This approach aims to build a coalition that can address geopolitical challenges posed by China.",
-          "summary_de": "Die Vereinigten Staaten prüfen Strategien zur Zusammenarbeit mit kleineren globalen Mächten, um Chinas wachsendem Einfluss wirksam entgegenzuwirken. Dieser Ansatz zielt darauf ab, eine Koalition aufzubauen, die Chinas geopolitische Herausforderungen bewältigen kann.",
-          "summary_easy": "Die USA arbeiten mit kleinen Ländern zusammen. Sie wollen China mehr entgegenstellen. So wird die Welt sicherer.",
-          "links": [
-            {
-              "title": "The U.S. Can Work With Small Powers to Counter China",
-              "url": "https://foreignpolicy.com/2026/11/30/small-powers-china-cold-war-aid/"
+              "title": "Flexible cross-badge camper van is a mobile lodge for the WHOLE family",
+              "url": "https://newatlas.com/campervans/spacecamper-classic-dog-camper-van/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "European Markets Show Mixed Performance After Economic Data Release",
-          "headline_de": "Europäische Märkte zeigen gemischte Leistung nach Veröffentlichung von Wirtschaftsdaten",
-          "headline_easy": "Börsen in Europa sind gemischt. Neue Zahlen kamen heraus.",
-          "summary_en": "European stock markets closed with mixed results following the release of recent economic data. The performance varied across different sectors and countries, reflecting diverse market sentiments.",
-          "summary_de": "Die europäischen Aktienmärkte schlossen nach der Veröffentlichung jüngster Wirtschaftsdaten mit gemischten Ergebnissen. Die Leistung variierte je nach Sektor und Land und spiegelte unterschiedliche Marktstimmungen wider.",
-          "summary_easy": "Die Börsen in Europa zeigten unterschiedliche Ergebnisse. Die Zahlen waren nicht für alle gut. Manche Märkte stiegen, andere fielen.",
+          "headline_en": "Nvidia Chip Export Controls Explained; Amazon Offers Human-Supervised AI Agents",
+          "headline_de": "Exportkontrollen für Nvidia-Chips erklärt; Amazon bietet KI-Agenten mit menschlicher Aufsicht an",
+          "headline_easy": "Regeln für Computer-Chips. Amazon hat neue Roboter.",
+          "summary_en": "The article discusses how export controls on Nvidia chips are designed to protect US national security. Additionally, Amazon is introducing AI agents that will operate with human oversight amidst increasing demands for return on investment.",
+          "summary_de": "Der Artikel erklärt, wie Exportkontrollen für Nvidia-Chips die nationale Sicherheit der USA schützen sollen. Darüber hinaus führt Amazon KI-Agenten ein, die angesichts steigender ROI-Forderungen unter menschlicher Aufsicht arbeiten werden.",
+          "summary_easy": "Man spricht über Regeln für Computer-Chips von Nvidia. Sie sollen die USA schützen. Amazon hat auch neue Roboter. Ein Mensch passt auf die Roboter auf.",
           "links": [
             {
-              "title": "European markets close mixed after data",
-              "url": "https://biztoc.com/x/35e59dcf0ba7701f"
+              "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+              "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357"
+            },
+            {
+              "title": "Amazon offers trustworthy AI agents with humans in charge amid rising RoI calls",
+              "url": "https://www.livemint.com/companies/news/amazon-offers-trustworthy-ai-agents-with-humans-in-charge-amid-rising-roi-calls-11796116110930.html"
             }
           ]
         }
@@ -62,64 +50,40 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Reading Linked to Reduced Loneliness in Older European Adults",
-          "headline_de": "Lesen verbunden mit verringerter Einsamkeit bei älteren europäischen Erwachsenen",
-          "headline_easy": "Lesen hilft älteren Menschen gegen Einsamkeit. Das ist gut für die Gesundheit.",
-          "summary_en": "A study of over 31,000 European adults aged 54 and older found that daily reading was more effective in reducing loneliness than monthly group activities. The findings suggest the significant mental health benefits of regular reading.",
-          "summary_de": "Eine Studie mit über 31.000 europäischen Erwachsenen ab 54 Jahren ergab, dass tägliches Lesen zur Reduzierung von Einsamkeit wirksamer war als monatliche Gruppenaktivitäten. Die Ergebnisse deuten auf die erheblichen Vorteile regelmäßigen Lesens für die psychische Gesundheit hin.",
-          "summary_easy": "Eine Studie zeigt: Jeden Tag lesen ist besser gegen Einsamkeit. Das gilt für ältere Menschen in Europa. Es hilft dem Geist.",
+          "headline_en": "AI Scaling Strategies and Calls for Reparations for Slavery",
+          "headline_de": "Strategien zur Skalierung von KI und Forderungen nach Reparationen für Sklaverei",
+          "headline_easy": "Wie man KI besser macht. Forderung nach Geld für Sklaverei.",
+          "summary_en": "An interview discusses the 'Agent Factory Model' for scaling enterprise AI. Separately, there are calls for global reparations for slavery, urging Europe and companies to pay for their historical roles.",
+          "summary_de": "Ein Interview diskutiert das 'Agent Factory Model' zur Skalierung von Enterprise KI. Separat gibt es Forderungen nach globalen Reparationen für Sklaverei, die Europa und Unternehmen auffordern, für ihre historischen Rollen zu zahlen.",
+          "summary_easy": "Ein Gespräch erklärt, wie man mehr von KI machen kann. Eine Person will Geld. Sie sagt, dass Europa und Firmen Geld für Sklaverei geben sollen.",
           "links": [
             {
-              "title": "Daily Reading Was Linked to Less Loneliness Than Monthly Group Activities in 31,935 European Adults 54 and Older",
-              "url": "https://www.medicaldaily.com/daily-reading-linked-less-loneliness-older-adults-481865"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Deepfake Technology Poses Threat to Executive Communication",
-          "headline_de": "Deepfake-Technologie bedroht die Kommunikation von Führungskräften",
-          "headline_easy": "Deepfakes sind gefälschte Videos. Sie können Chefs nachahmen.",
-          "summary_en": "Deepfake technology is increasingly being used to impersonate executives, raising concerns for corporate communications. The article discusses how communication professionals can develop strategies to defend against such digital manipulation.",
-          "summary_de": "Deepfake-Technologie wird zunehmend zur Nachahmung von Führungskräften eingesetzt, was Bedenken für die Unternehmenskommunikation aufwirft. Der Artikel erörtert, wie Kommunikationsprofis Strategien zur Abwehr solcher digitalen Manipulationen entwickeln können.",
-          "summary_easy": "Gefälschte Videos können Chefs imitieren. Das ist eine Gefahr für Firmen. Die Kommunikation muss sich schützen.",
-          "links": [
+              "title": "The Agent Factory Model: Scaling Enterprise AI – Interview with Alan Nichol of Rasa",
+              "url": "https://customerthink.com/the-agent-factory-model-scaling-enterprise-ai-interview-with-alan-nichol-of-rasa/"
+            },
             {
-              "title": "Deepfake CEOs Are Hijacking the Executive Voice. How Comms Can Defend It.",
-              "url": "https://www.prnewsonline.com/deepfake-ceos-are-hijacking-the-executive-voice-how-comms-can-defend-it/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Singapore's Cybersecurity Framework Needs to Address Food Sector Vulnerabilities",
-          "headline_de": "Singapurs Cybersicherheitsrahmen muss Schwachstellen im Lebensmittelsektor angehen",
-          "headline_easy": "Singapur muss seine Computer-Sicherheit verbessern. Besonders im Bereich Lebensmittel.",
-          "summary_en": "Singapore's national cybersecurity framework is urged to expand its focus to include the food sector, highlighting potential vulnerabilities in areas like supermarket refrigeration. The commentary suggests this is crucial for overall food security.",
-          "summary_de": "Singapurs nationaler Cybersicherheitsrahmen wird aufgefordert, seinen Fokus auf den Lebensmittelsektor auszuweiten, und hebt potenzielle Schwachstellen in Bereichen wie der Kühlung von Supermärkten hervor. Der Kommentar legt nahe, dass dies für die allgemeine Lebensmittelsicherheit entscheidend ist.",
-          "summary_easy": "Es gibt Gefahren für Computer im Lebensmittelbereich. Singapur muss seine Sicherheit dafür stärken. Sonst gibt es Probleme mit Essen.",
-          "links": [
-            {
-              "title": "Commentary: Singapore’s national cybersecurity framework can no longer overlook food",
-              "url": "https://www.channelnewsasia.com/commentary/supermarket-fridge-europe-cyberattack-singapore-food-security-6592366"
+              "title": "Joy Reid calls for ‘global reparations movement,’ urges Europe and companies to pay for slavery",
+              "url": "https://www.foxnews.com/media/joy-reid-calls-global-reparations-movement-urges-europe-companies-pay-slavery"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "US Political Decline Discussed Amidst Geopolitical Shifts",
-          "headline_de": "US-politischer Niedergang diskutiert inmitten geopolitischer Verschiebungen",
-          "headline_easy": "Amerika wird vielleicht schwächer. Das besorgt viele Leute.",
-          "summary_en": "The article discusses the perceived inevitability of American decline, analyzing geopolitical power shifts and historical precedents. It suggests that excessive worry about this decline may itself be a symptom of the issue.",
-          "summary_de": "Der Artikel diskutiert die wahrgenommene Unvermeidlichkeit des amerikanischen Niedergangs und analysiert geopolitische Machtverschiebungen und historische Präzedenzfälle. Es wird darauf hingewiesen, dass übermäßige Sorge über diesen Niedergang selbst ein Symptom des Problems sein könnte.",
-          "summary_easy": "Manche Leute denken, Amerika wird nicht mehr so stark. Das ist ein Thema in der Politik. Es gibt viele Gründe dafür.",
+          "headline_en": "Microsoft Outlook Outage Could Cost $500 Million; Nepal's Business News Snapshot",
+          "headline_de": "Microsoft Outlook-Ausfall könnte 500 Millionen Dollar kosten; Überblick über Nepals Wirtschaftsnachrichten",
+          "headline_easy": "Computer-Programm fällt aus. Das kostet viel Geld. Nachrichten aus Nepal.",
+          "summary_en": "A Microsoft Outlook outage is estimated to cost nearly $500 million in lost revenue, according to an executive. The update also includes a digest of business news from Nepal.",
+          "summary_de": "Ein Ausfall von Microsoft Outlook wird laut einem Manager schätzungsweise fast 500 Millionen Dollar an Umsatzeinbußen kosten. Das Update enthält auch einen Überblick über Wirtschaftsnachrichten aus Nepal.",
+          "summary_easy": "Ein Computer-Programm namens Outlook hat Probleme. Das kostet fast 500 Millionen Dollar. Es gibt auch Nachrichten über Geschäfte in Nepal.",
           "links": [
             {
-              "title": "The Inevitability of (Worrying Way Too Much About) American Decline",
-              "url": "https://foreignpolicy.com/2026/11/30/america-decline-geopolitics-power-nixon-bush-clinton/"
+              "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+              "url": "https://english.khabarhub.com/2026/02/577658/"
+            },
+            {
+              "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+              "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
             }
           ]
         }
@@ -132,80 +96,40 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Renowned Los Angeles Coroner Thomas Noguchi Dies at 99",
-          "headline_de": "Der renommierte Gerichtsmediziner von Los Angeles, Thomas Noguchi, stirbt im Alter von 99 Jahren",
-          "headline_easy": "Thomas Noguchi ist tot. Er war ein bekannter Gerichtsmediziner in L.A. Er war 99 Jahre alt.",
-          "summary_en": "Thomas Noguchi, the long-serving Coroner of Los Angeles County known as the 'Coroner to the Stars,' has passed away at the age of 99. He investigated the deaths of numerous high-profile individuals, including Marilyn Monroe and Robert F. Kennedy.",
-          "summary_de": "Thomas Noguchi, der langjährige Gerichtsmediziner von Los Angeles County, bekannt als 'Coroner to the Stars', ist im Alter von 99 Jahren gestorben. Er untersuchte die Todesfälle zahlreicher prominenter Persönlichkeiten, darunter Marilyn Monroe und Robert F. Kennedy.",
-          "summary_easy": "Thomas Noguchi war ein wichtiger Gerichtsmediziner. Er hat viele berühmte Fälle untersucht. Er starb mit 99 Jahren.",
+          "headline_en": "Warren Buffett Tributes and Sports News from the US and Asia",
+          "headline_de": "Würdigungen für Warren Buffett und Sportnachrichten aus den USA und Asien",
+          "headline_easy": "Menschen ehren Warren Buffett. Sport-Neuigkeiten.",
+          "summary_en": "Celebrity tributes pour in for the late investor Warren Buffett. The section also includes sports news, such as players from California joining the Brooklyn Nets and the introduction of baseball player Seiya Suzuki.",
+          "summary_de": "Prominente würdigen den verstorbenen Investor Warren Buffett. Der Abschnitt enthält auch Sportnachrichten, wie z. B. Spieler aus Kalifornien, die sich den Brooklyn Nets anschließen, und die Vorstellung des Baseballspielers Seiya Suzuki.",
+          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist gestorben. Es gibt auch Sport-Neuigkeiten. Spieler aus Kalifornien sind jetzt bei den Brooklyn Nets.",
           "links": [
             {
-              "title": "Thomas Noguchi Dies: L.A.’s “Coroner To The Stars” Who Investigated Deaths Of Monroe, RFK, Belushi & More Was 99",
-              "url": "https://deadline.com/2026/11/thomas-noguchi-dead-coroner-to-the-stars-1237235711/"
+              "title": "Every player from California to play for the Brooklyn Nets - Ron Taylor",
+              "url": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/01/every-player-from-california-to-play-for-the-nets-ron-taylor/92937367007/"
+            },
+            {
+              "title": "Padres introduce Seiya Suzuki",
+              "url": "https://www.gaslampball.com/san-diego-padres-news/63767/padres-introduce-seiya-suzuki"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "University Degrees May Be Losing Value as Employers Prioritize Skills",
-          "headline_de": "Universitätsabschlüsse verlieren möglicherweise an Wert, da Arbeitgeber Fähigkeiten bevorzugen",
-          "headline_easy": "Schulen sind nicht mehr alles. Firmen wollen lieber Fähigkeiten sehen.",
-          "summary_en": "A growing trend suggests that the value of university degrees is diminishing, with employers increasingly prioritizing practical human skills over formal qualifications. This shift indicates a potential change in the job market's demands.",
-          "summary_de": "Ein wachsender Trend deutet darauf hin, dass der Wert von Universitätsabschlüssen sinkt, da Arbeitgeber zunehmend praktische menschliche Fähigkeiten gegenüber formellen Qualifikationen bevorzugen. Dieser Wandel deutet auf eine potenzielle Veränderung der Anforderungen des Arbeitsmarktes hin.",
-          "summary_easy": "Manche Firmen geben mehr auf Fähigkeiten als auf ein Zeugnis. Es ist wichtig, gut arbeiten zu können. Schulbildung ist nicht mehr das Wichtigste.",
+          "headline_en": "Warren Buffett Tributes and Sports News from the US and Asia",
+          "headline_de": "Würdigungen für Warren Buffett und Sportnachrichten aus den USA und Asien",
+          "headline_easy": "Menschen ehren Warren Buffett. Sport-Neuigkeiten.",
+          "summary_en": "Celebrity tributes pour in for the late investor Warren Buffett, with one article sharing his final letters to shareholders. The section also includes sports news, such as players from California joining the Brooklyn Nets.",
+          "summary_de": "Prominente würdigen den verstorbenen Investor Warren Buffett, wobei ein Artikel seine letzten Briefe an die Aktionäre teilt. Der Abschnitt enthält auch Sportnachrichten, wie z. B. Spieler aus Kalifornien, die sich den Brooklyn Nets anschließen.",
+          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist gestorben. Ein Artikel zeigt seine letzten Briefe. Es gibt auch Sport-Neuigkeiten. Spieler aus Kalifornien sind jetzt bei den Brooklyn Nets.",
           "links": [
             {
-              "title": "Is the university degree losing its value? Employers increasingly favour human skills over qualifications",
-              "url": "https://www.digitaljournal.com/article/is-the-university-degree-losing-its-value-employers-increasingly-favour-human-skills-over-qualifications/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "US Warns of Deteriorating Investment Climate in China",
-          "headline_de": "USA warnen vor sich verschlechterndem Investitionsklima in China",
-          "headline_easy": "USA sagen, Investieren in China ist jetzt schwerer. Das ist schlecht für die Wirtschaft.",
-          "summary_en": "The United States has issued a warning regarding a significant deterioration in China's investment climate, suggesting potential risks for foreign businesses. This statement indicates growing concerns about economic stability and policy within China.",
-          "summary_de": "Die Vereinigten Staaten haben eine Warnung bezüglich einer erheblichen Verschlechterung des chinesischen Investitionsklimas herausgegeben, die potenzielle Risiken für ausländische Unternehmen andeutet. Diese Aussage deutet auf wachsende Bedenken hinsichtlich der wirtschaftlichen Stabilität und Politik in China hin.",
-          "summary_easy": "Es gibt Probleme für Firmen, die in China Geld investieren wollen. Die USA sagen, es ist jetzt schwieriger. Das ist eine schlechte Nachricht für China.",
-          "links": [
+              "title": "US business leaders pay tribute to legendary investor Warren Buffett",
+              "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett"
+            },
             {
-              "title": "US warns of ‘significant deterioration in China’s investment climate’",
-              "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate"
-            }
-          ]
-        },
-        {
-          "type": "Stocks & Markets",
-          "emoji": "📈",
-          "headline_en": "Trump's Nvidia Investments and Lobbying Raise Questions",
-          "headline_de": "Trumps Nvidia-Investitionen und Lobbyarbeit werfen Fragen auf",
-          "headline_easy": "Trump hat mit Nvidia-Aktien Geld verdient. Er hat auch dafür geworben.",
-          "summary_en": "Reports suggest that Donald Trump profited from Nvidia shares while simultaneously advocating for the rehire of its CEO. This situation has raised ethical questions regarding his business dealings and political influence.",
-          "summary_de": "Berichten zufolge profitierte Donald Trump von Nvidia-Aktien, während er sich gleichzeitig für die Wiedereinstellung seines CEOs einsetzte. Diese Situation hat ethische Fragen bezüglich seiner Geschäftsbeziehungen und seines politischen Einflusses aufgeworfen.",
-          "summary_easy": "Es gibt Berichte über Donald Trump und seine Aktien. Er hat Geld mit Nvidia-Aktien verdient. Gleichzeitig hat er sich für den Chef der Firma eingesetzt.",
-          "links": [
-            {
-              "title": "Trump Reportedly Turned a Profit on Nvidia Shares While, Ahem, Lobbying for Jensen Huang’s Rehire",
-              "url": "https://www.esquire.com/news-politics/politics/a74567516/trump-profit-jensen-huang-rehire-nvidia-shares/"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "Trump Advises Israel Against Immediate Iran Strikes, US Official Warns Netanyahu",
-          "headline_de": "Trump rät Israel von sofortigen Iran-Schlägen ab, US-Beamter warnt Netanjahu",
-          "headline_easy": "Trump sagt Israel: Wartet mit Angriffen auf Iran. USA sagen auch, sie sollen nicht allein handeln.",
-          "summary_en": "Donald Trump has reportedly advised Israel to delay potential strikes against Iran, with a US official also cautioning Prime Minister Netanyahu against acting unilaterally. This intervention highlights ongoing diplomatic efforts to manage regional tensions.",
-          "summary_de": "Berichten zufolge hat Donald Trump Israel geraten, potenzielle Schläge gegen den Iran zu verzögern, und ein US-Beamter hat Premierminister Netanjahu davor gewarnt, eigenmächtig zu handeln. Diese Intervention unterstreicht die anhaltenden diplomatischen Bemühungen zur Bewältigung regionaler Spannungen.",
-          "summary_easy": "Donald Trump hat Israel geraten, nicht sofort den Iran anzugreifen. Die USA haben auch Israel gewarnt. Man soll nicht allein handeln.",
-          "links": [
-            {
-              "title": "Trump Tells Israel to Hold Off on Iran Strikes — U.S. Official Warns Netanyahu Against Acting Alone",
-              "url": "https://www.breitbart.com/politics/2026/11/30/trump-tells-israel-to-hold-off-on-iran-strikes-u-s-official-warns-netanyahu-against-acting-alone/"
+              "title": "Read one of Warren Buffett’s final letters to shareholders | CNN Business",
+              "url": "https://www.cnn.com/2026/12/01/business/warren-buffett-final-letters-to-shareholders"
             }
           ]
         }
@@ -218,32 +142,36 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "EPCOT Italy Pavilion Workers Reject Contract Offer",
-          "headline_de": "Mitarbeiter des EPCOT-Pavillons in Italien lehnen Vertragsangebot ab",
-          "headline_easy": "Arbeiter in EPCOT Italien sagen Nein zum neuen Vertrag. Sie wollen mehr Geld.",
-          "summary_en": "Employees at the EPCOT Italy Pavilion have unanimously rejected the company's latest contract offer, indicating dissatisfaction with the terms. This labor dispute may impact services at the popular theme park attraction.",
-          "summary_de": "Mitarbeiter des EPCOT-Pavillons in Italien haben das jüngste Vertragsangebot des Unternehmens einstimmig abgelehnt und damit Unzufriedenheit mit den Bedingungen geäußert. Dieser Arbeitskampf könnte die Dienstleistungen in der beliebten Themenparkattraktion beeinträchtigen.",
-          "summary_easy": "Die Angestellten in EPCOT Italien sind nicht einverstanden. Sie haben das Angebot der Firma abgelehnt. Sie wollen einen besseren Vertrag.",
+          "headline_en": "Sports and Business Developments in Asia, Including Singapore's AI Push",
+          "headline_de": "Sport- und Geschäftsentwicklungen in Asien, einschließlich Singapurs KI-Offensive",
+          "headline_easy": "Sport- und Geschäfts-Neuigkeiten aus Asien. Singapur macht mehr mit KI.",
+          "summary_en": "News from Asia includes the introduction of baseball player Seiya Suzuki and a combat sports rivalry. Singapore's minister is betting on human touch in the 'attention economy' and pushing for international VFX work, indicating a focus on creative industries and AI.",
+          "summary_de": "Nachrichten aus Asien umfassen die Vorstellung des Baseballspielers Seiya Suzuki und eine Kampfsportrivalität. Singapurs Minister setzt auf den menschlichen Faktor in der 'Aufmerksamkeitsökonomie' und fördert internationale VFX-Arbeit, was auf einen Fokus auf Kreativbranchen und KI hindeutet.",
+          "summary_easy": "In Asien gibt es Sport-Neuigkeiten. Ein Baseballspieler wird vorgestellt. In Singapur will ein Minister die Menschen mit KI verbinden. Sie wollen auch Film-Arbeit machen.",
           "links": [
             {
-              "title": "EPCOT Italy Pavilion Employees Unanimously Reject Company’s “Last, Best, and Final” Contract Offer",
-              "url": "https://insidethemagic.net/2026/11/patina-restaurant-group-workers-reject-last-best-and-final-offer-for-italy-world-showcase-pavilion-at-epcot-jc1/"
+              "title": "Singapore Minister Bets on Human Touch in ‘Attention Economy,’ Unveils Push for International VFX and Post Work",
+              "url": "https://variety.com/2026/tv/markets-festivals/singapore-minister-human-touch-attention-economy-atf-1236962890/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Nvidia Chips Linked to Spy Case Allegedly Smuggled from Malaysia",
-          "headline_de": "Nvidia-Chips im Zusammenhang mit Spionagefall angeblich aus Malaysia geschmuggelt",
-          "headline_easy": "Nvidia-Chips wurden gefunden. Sie waren bei einer Spionin. Sie kamen aus Malaysia.",
-          "summary_en": "Nvidia AI chips were reportedly found in a Chinese data center connected to an alleged spy, with the chips believed to have been smuggled from Malaysia. This incident raises concerns about the illicit movement of advanced technology.",
-          "summary_de": "Nvidia KI-Chips wurden angeblich in einem chinesischen Rechenzentrum gefunden, das mit einer mutmaßlichen Spionin in Verbindung steht, wobei die Chips vermutlich aus Malaysia geschmuggelt wurden. Dieser Vorfall wirft Bedenken hinsichtlich des illegalen Transports fortschrittlicher Technologie auf.",
-          "summary_easy": "Es gibt Nachrichten über Nvidia-Chips. Sie tauchten in China auf, bei einer Person, die spionierte. Die Chips kamen wohl aus Malaysia.",
+          "headline_en": "Indian Market Insights and Asian Market Rebound Fueled by AI",
+          "headline_de": "Indische Markteinblicke und asiatische Markterholung durch KI",
+          "headline_easy": "Nachrichten über Geld in Indien. Märkte in Asien erholen sich.",
+          "summary_en": "An expert discusses India's next market leaders, focusing on financials, capex, and consumption. Asian markets are extending gains, with a rebound observed due to AI-driven trading.",
+          "summary_de": "Ein Experte diskutiert Indiens nächste Marktführer, wobei er sich auf Finanzen, Investitionen und Konsum konzentriert. Die asiatischen Märkte bauen ihre Gewinne aus, mit einer Erholung, die durch KI-gesteuerten Handel zu beobachten ist.",
+          "summary_easy": "Ein Experte spricht über gute Firmen in Indien. Märkte in Asien werden besser. Das liegt an Computern, die mit KI handeln.",
           "links": [
             {
-              "title": "Nvidia AI Chips Found in Chinese Data Center Tied to Alleged Spy Alice Huang Were Smuggled from Malaysia",
-              "url": "https://www.breitbart.com/tech/2026/11/30/nvidia-ai-chips-found-in-chinese-data-center-tied-to-alleged-spy-alice-huang-were-smuggled-from-malaysia/"
+              "title": "ETMarkets Smart Talk | Financials first, capex next, consumption last: Dheeraj Gaur on India's next market leaders",
+              "url": "https://m.economictimes.com/markets/expert-view/etmarkets-smart-talk-financials-first-capex-next-consumption-last-dheeraj-gaur-on-indias-next-market-leaders/articleshow/136356008.cms"
+            },
+            {
+              "title": "Stock Market LIVE: GIFT Nifty slumps 200 pts; Asia mkts extend gains on AI-trade rebound",
+              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
             }
           ]
         }
@@ -256,80 +184,76 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Jaden Smith Reflects on His Early Fashion Choices",
-          "headline_de": "Jaden Smith blickt auf seine frühen Modeentscheidungen zurück",
-          "headline_easy": "Jaden Smith spricht über seine Kleidung von früher. Er trug Röcke. Manche fanden das komisch.",
-          "summary_en": "Jaden Smith is reflecting on his past fashion choices, particularly his 'misunderstood' skirt looks from ten years ago. He acknowledges the public reaction to his style and his impact on fashion discourse.",
-          "summary_de": "Jaden Smith blickt auf seine vergangenen Modeentscheidungen zurück, insbesondere auf seine 'missverstandenen' Rock-Looks von vor zehn Jahren. Er erkennt die öffentliche Reaktion auf seinen Stil und seinen Einfluss auf den Mode Diskurs an.",
-          "summary_easy": "Jaden Smith denkt über seine Kleidung nach. Vor zehn Jahren trug er Röcke. Die Leute haben viel dazu gesagt. Jetzt redet er darüber.",
+          "headline_en": "Tributes to Warren Buffett and Marvel Character Deep Dive",
+          "headline_de": "Würdigungen für Warren Buffett und tiefe Einblicke in Marvel-Charaktere",
+          "headline_easy": "Menschen ehren Warren Buffett. Ein Blick auf eine Comic-Figur.",
+          "summary_en": "Celebrity tributes, including from Martha Stewart and Jamie Lee Curtis, honor the late investor Warren Buffett. The section also includes an analysis of Scarlet Witch's powers and moments in Marvel comics.",
+          "summary_de": "Prominente Würdigungen, unter anderem von Martha Stewart und Jamie Lee Curtis, ehren den verstorbenen Investor Warren Buffett. Der Abschnitt enthält auch eine Analyse der Kräfte und Momente von Scarlet Witch in Marvel-Comics.",
+          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist tot. Es geht auch um eine Frau aus Comics, Scarlet Witch. Sie ist sehr stark.",
           "links": [
             {
-              "title": "Jaden Smith looks back on his ‘misunderstood’ skirt looks, 10 years later: ‘People had a lot to say’",
-              "url": "https://pagesix.com/2026/11/30/style/jaden-smith-looks-back-on-his-misunderstood-skirt-looks-10-years-later/"
+              "title": "Martha Stewart and Jamie Lee Curtis lead celebrity tributes to Warren Buffett after mogul died at 96",
+              "url": "https://pagesix.com/2026/12/01/celebrity-news/martha-stewart-and-jamie-lee-curtis-lead-celebrity-tributes-to-warren-buffett-after-mogul-died-at-96/"
+            },
+            {
+              "title": "5 Moments That Made the Scarlet Witch Marvel’s Most OP Sorcerer Including 1 That Could Play Into Avengers: Doomsday",
+              "url": "https://comicbook.com/comics/list/5-moments-that-made-the-scarlet-witch-marvels-most-op-sorcerer-including-1-that-could-play-into-avengers-doomsday/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Steve Sands to Announce First NBC Golf Telecast Since Dan Hicks' Passing",
-          "headline_de": "Steve Sands kommentiert erste Golfübertragung von NBC seit dem Tod von Dan Hicks",
-          "headline_easy": "Steve Sands spricht das erste Golfspiel für NBC. Dan Hicks ist gestorben.",
-          "summary_en": "Steve Sands is set to call NBC's first golf telecast following the passing of veteran announcer Dan Hicks. This marks a significant moment for NBC's golf coverage and honors the legacy of Hicks.",
-          "summary_de": "Steve Sands wird die erste Golfübertragung von NBC nach dem Tod des erfahrenen Kommentators Dan Hicks kommentieren. Dies markiert einen bedeutenden Moment für die Golfberichterstattung von NBC und ehrt das Vermächtnis von Hicks.",
-          "summary_easy": "Ein neuer Sprecher wird Golf für NBC kommentieren. Es ist Steve Sands. Sein Kollege Dan Hicks ist gestorben.",
+          "headline_en": "Tributes to Warren Buffett and Cricket News from India",
+          "headline_de": "Würdigungen für Warren Buffett und Cricket-Nachrichten aus Indien",
+          "headline_easy": "Menschen ehren Warren Buffett. Sport-Nachrichten aus Indien.",
+          "summary_en": "Celebrity tributes pour in for the late investor Warren Buffett. The section also includes sports news, specifically commentary on an Indian cricket team's drawn series and their coach's press conference.",
+          "summary_de": "Prominente Würdigungen gehen an den verstorbenen Investor Warren Buffett. Der Abschnitt enthält auch Sportnachrichten, insbesondere Kommentare zu einer unentschiedenen Serie des indischen Cricket-Teams und der Pressekonferenz ihres Trainers.",
+          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist tot. Es gibt auch Sport-Nachrichten. Ein Cricket-Team aus Indien hat ein Spiel unentschieden gespielt.",
           "links": [
             {
-              "title": "Steve Sands to call NBC’s first golf telecast since passing of Dan Hicks",
-              "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c4ba4c33-6c88-4148-9229-e0c1bcfadd94"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Broncos Players and Coaches Mourn Loss of DL Coach Jamar Cain",
-          "headline_de": "Broncos-Spieler und Trainer trauern um den verstorbenen DL-Trainer Jamar Cain",
-          "headline_easy": "Ein Trainer von den Broncos ist gestorben. Er hieß Jamar Cain. Spieler und Trainer sind traurig.",
-          "summary_en": "The Denver Broncos community is mourning the loss of Defensive Line Coach Jamar Cain. Players and coaches have expressed their grief and shared tributes to Cain's impact on the team.",
-          "summary_de": "Die Denver Broncos Community trauert um den Verlust von Defensive Line Coach Jamar Cain. Spieler und Trainer haben ihre Trauer zum Ausdruck gebracht und Tribut an Cains Einfluss auf das Team gezollt.",
-          "summary_easy": "Ein Trainer der Broncos ist gestorben. Er war der Trainer für die Defense-Linie. Alle sind sehr traurig.",
-          "links": [
-            {
-              "title": "Broncos players, coaches mourn the loss of DL coach Jamar Cain",
-              "url": "https://www.cbssports.com/nfl/news/broncos-players-coaches-mourn-loss-dl-coach-jamar-cain/"
+              "title": "Gautam Gambhir's 'victory lap' in press conference: India coach celebrates drawn series, takes aim at critics as WTC final hopes take a hit",
+              "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/gautam-gambhirs-victory-lap-in-press-conference-india-coach-celebrates-drawn-series-takes-aim-at-critics-as-wtc-final-hopes-take-a-hit/articleshow/136356528.cms"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Carl Icahn's Firm Faces Losses as Executives Receive Raises",
-          "headline_de": "Carl Icahns Firma verzeichnet Verluste, während Führungskräfte Gehaltserhöhungen erhalten",
-          "headline_easy": "Firma von Carl Icahn hat Geld verloren. Aber die Chefs bekamen mehr Geld.",
-          "summary_en": "Despite significant financial losses, Carl Icahn's investment firm has reportedly given its top executives substantial raises. This situation has drawn criticism, especially following a sharp decline in Icahn's personal fortune.",
-          "summary_de": "Trotz erheblicher finanzieller Verluste hat Carl Icahns Investmentfirma Berichten zufolge ihren Top-Führungskräften erhebliche Gehaltserhöhungen gewährt. Diese Situation hat Kritik hervorgerufen, insbesondere nach einem starken Rückgang von Icahns persönlichem Vermögen.",
-          "summary_easy": "Die Firma von Carl Icahn hat viel Geld verloren. Trotzdem haben die Chefs mehr Geld bekommen. Das finden manche nicht gut.",
+          "headline_en": "Warren Buffett's Legacy and Investment Philosophy Highlighted",
+          "headline_de": "Warren Buffetts Vermächtnis und Anlagephilosophie hervorgehoben",
+          "headline_easy": "Warren Buffett war ein guter Geld-Mann. Seine Ideen.",
+          "summary_en": "Several articles focus on the enduring investment philosophy and legacy of Warren Buffett, the 'Oracle of Omaha,' following his passing. They explore his foresight, successes, and occasional failures in global finance.",
+          "summary_de": "Mehrere Artikel konzentrieren sich auf die bleibende Anlagephilosophie und das Vermächtnis von Warren Buffett, dem 'Orakel von Omaha', nach seinem Tod. Sie beleuchten seine Weitsicht, seine Erfolge und gelegentlichen Misserfolge im globalen Finanzwesen.",
+          "summary_easy": "Viele Artikel sprechen über Warren Buffett. Er war ein kluger Mann für Geld. Man erzählt von seinen guten Ideen und seinen Fehlern.",
           "links": [
             {
-              "title": "Carl Icahn’s battered firm hands bosses Black Friday raises days after his fortune sinks to $1.7B",
-              "url": "https://nypost.com/2026/11/30/business/carl-icahns-firm-gives-ceo-86-pay-raise-on-black-friday-amid-losses/"
+              "title": "Warren Buffett: The Oracle of Omaha's Enduring Investment Philosophy and Legacy in Global Finance",
+              "url": "https://www.ibtimes.com.au/warren-buffett-dies-legacy-investing-business-1879670"
+            },
+            {
+              "title": "Warren Buffett's foresight, big wins and rare flops built his legacy",
+              "url": "https://www.business-standard.com/world-news/warren-buffett-s-foresight-big-wins-and-rare-flops-built-his-legacy-126120200123_1.html"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "AI Model Training Delayed Over Safety Concerns",
-          "headline_de": "Training eines KI-Modells wegen Sicherheitsbedenken verzögert",
-          "headline_easy": "Eine Firma stoppt das Training von KI. Sie hat Angst vor Problemen. Sicherheit ist wichtig.",
-          "summary_en": "Anthropic has announced a delay in the training of its latest AI model due to ongoing safety concerns. The company emphasizes its commitment to responsible AI development and ensuring that advanced models are built with robust ethical considerations.",
-          "summary_de": "Anthropic hat eine Verzögerung beim Training seines neuesten KI-Modells aufgrund anhaltender Sicherheitsbedenken angekündigt. Das Unternehmen betont sein Engagement für eine verantwortungsvolle KI-Entwicklung und stellt sicher, dass fortschrittliche Modelle mit robusten ethischen Überlegungen entwickelt werden.",
-          "summary_easy": "Eine Firma heißt Anthropic. Sie baut eine neue KI. Sie wartet mit dem Training, weil sie sich Sorgen macht. Sicherheit ist das Wichtigste.",
+          "headline_en": "University Offers Free ChatGPT Access Amid Faculty Concerns; Jamaica Shocks USWNT",
+          "headline_de": "Universität bietet kostenlosen ChatGPT-Zugang trotz Bedenken von Fakultätsmitgliedern; Jamaika schockiert USWNT",
+          "headline_easy": "Uni gibt gratis KI. Lehrer sind nicht sicher. Jamaika gewinnt gegen USA.",
+          "summary_en": "A university is providing students with free access to ChatGPT, but faculty members express concerns about the deal being 'unwise.' In sports, Jamaica's women's national soccer team has defeated the USWNT in a significant upset.",
+          "summary_de": "Eine Universität bietet Studenten kostenlosen Zugang zu ChatGPT an, aber Fakultätsmitglieder äußern Bedenken, dass der Deal 'unweise' sei. Im Sport hat die Frauenfußballnationalmannschaft Jamaikas die USWNT in einer bedeutenden Überraschung besiegt.",
+          "summary_easy": "Eine Universität gibt Studenten ein Computer-Programm namens ChatGPT. Die Lehrer finden das nicht gut. In einem Sportspiel hat Jamaika gegen die USA gewonnen. Das war eine große Überraschung.",
           "links": [
             {
-              "title": "Anthropic delays the training of its latest AI model over safety concerns",
-              "url": "https://www.livemint.com/companies/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns-11796076283379.html"
+              "title": "UC Gives Students Free Access to ChatGPT. Faculty Say OpenAI Deal Is ‘Unwise’",
+              "url": "https://goodmenproject.com/featured-content/uc-gives-students-free-access-to-chatgpt-faculty-say-openai-deal-is-unwise/"
+            },
+            {
+              "title": "Jamaica shocks USWNT in CONCACAF W Championship semifinal for first-ever series win",
+              "url": "https://sbisoccer.com/2026/12/jamaica-shocks-uswnt-in-concacaf-w-championship-semifinal-for-first-ever-series-win"
             }
           ]
         }
@@ -340,27 +264,27 @@
     "wahlperiode": 21,
     "sitzung": 113,
     "url": "https://dserver.bundestag.de/btp/21/21113.pdf",
-    "summary_en": "This transcript details the 113th session of the German Bundestag, held on Friday, November 27, 2026. The primary agenda item was the second reading of the Federal Budget Act for 2027 (Haushaltsgesetz 2027 – HG 2027). This was discussed alongside the financial plan for 2026-2030, specifically focusing on Individual Budget 11 (Federal Ministry of Labour and Social Affairs) and Individual Budget 12 (Federal Ministry for Transport). Multiple members from CDU/CSU, AfD, SPD, BÜNDNIS 90/DIE GRÜNEN, and Die Linke participated in the debates, often presenting opposing viewpoints on budgetary allocations and fiscal policies. Notably, the session also included the second and third readings of the \"Budget Accompanying Law 2027\" and the third reading of the Federal Budget Act for 2027. The transcript also lists excused members and declarations following votes on the Budget Accompanying Law. The proceedings concluded with a nominal vote, the results of which are listed, and the announcement of the next session. Specific discussions involved detailed scrutiny of departmental budgets and their financial implications for the upcoming fiscal year.",
-    "summary_de": "Dieses Transkript dokumentiert die 113. Sitzung des Deutschen Bundestages am Freitag, den 27. November 2026. Der Haupttagesordnungspunkt war die zweite Beratung des Gesetzentwurfs zur Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 – HG 2027). Dies wurde parallel zur Beratung des Finanzplans des Bundes 2026 bis 2030 diskutiert, insbesondere im Hinblick auf Einzelplan 11 (Bundesministerium für Arbeit und Soziales) und Einzelplan 12 (Bundesministerium für Verkehr). Zahlreiche Abgeordnete der CDU/CSU, AfD, SPD, BÜNDNIS 90/DIE GRÜNEN und Die Linke nahmen an den Debatten teil und vertraten oft gegensätzliche Standpunkte zu Haushaltsmitteln und Fiskalpolitik. Des Weiteren umfasste die Sitzung die zweite und dritte Beratung des \"Haushaltsbegleitgesetzes 2027\" sowie die dritte Beratung des Haushaltsgesetzes 2027. Das Transkript listet auch entschuldigte Abgeordnete und Erklärungen nach Abstimmungen zum Haushaltsbegleitgesetz auf. Die Sitzung endete mit einer namentlichen Abstimmung, deren Ergebnis aufgeführt ist, und der Ankündigung der nächsten Sitzung. Die Beratungen beinhalteten eine detaillierte Prüfung der Haushaltspläne der einzelnen Ministerien und deren finanzielle Auswirkungen für das kommende Haushaltsjahr.",
-    "summary_easy": "Am Freitag, 27. November 2026, fand die 113. Sitzung des Bundestages statt. Die Abgeordneten sprachen über den Bundeshaushalt für das Jahr 2027. Sie diskutierten auch den Finanzplan für die Jahre 2026 bis 2030. Es ging um das Ministerium für Arbeit und Soziales. Auch das Verkehrsministerium wurde besprochen. Abgeordnete verschiedener Parteien diskutierten heftig. Sie waren sich oft nicht einig. Es gab auch ein Gesetz, das den Haushalt begleitet. Zum Schluss gab es eine Abstimmung. Die Ergebnisse werden genannt. Die nächste Sitzung wurde angekündigt.",
+    "summary_en": "The 113th session of the 21st German Bundestag convened on Friday, November 27, 2026. The primary focus was the second reading of the draft Federal Budget Act for 2027 (Haushaltsgesetz 2027 – HG 2027). Discussions also included the Financial Plan of the Federal Republic for 2026-2030. Specifically, Individual Budget 11, concerning the Federal Ministry of Labour and Social Affairs (BMAS), was debated. Speakers included Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Alexander Schweitzer (Federal Minister), Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), and Marc Biadacz (CDU/CSU). Individual Budget 12, covering the Federal Ministry of Transport (BMV), was also addressed, with contributions from Steffen Bilger (Federal Minister) and various MPs. The session further delved into Individual Budget 32 (Federal Debt) and Individual Budget 60 (General Financial Administration). A significant portion of the session was dedicated to the second and third readings of the draft accompanying budget law for 2027 (Haushaltsbegleitgesetz 2027), followed by the third reading of the Federal Budget Act 2027. Explanations regarding the vote on the accompanying budget law were provided by Anna Aeikens (CDU/CSU) and Dr. Reza Asghari (CDU/CSU). A roll-call vote was conducted with a listed result, indicating the passage of key budgetary measures.",
+    "summary_de": "Die 113. Sitzung des Deutschen Bundestages der 21. Wahlperiode fand am Freitag, den 27. November 2026 statt. Der Hauptschwerpunkt lag auf der zweiten Beratung des Entwurfs eines Gesetzes zur Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 – HG 2027). Diskutiert wurde auch der Finanzplan des Bundes 2026 bis 2030. Insbesondere Einzelplan 11, betreffend das Bundesministerium für Arbeit und Soziales (BMAS), wurde beraten. Es sprachen Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Bundesminister Alexander Schweitzer, Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN) und Marc Biadacz (CDU/CSU). Einzelplan 12, zuständig für das Bundesministerium für Verkehr (BMV), wurde ebenfalls thematisiert, mit Beiträgen von Bundesminister Steffen Bilger und verschiedenen Abgeordneten. Die Sitzung befasste sich des Weiteren mit Einzelplan 32 (Bundesschuld) und Einzelplan 60 (Allgemeine Finanzverwaltung). Ein bedeutender Teil der Sitzung war der zweiten und dritten Beratung des Entwurfs eines Haushaltsbegleitgesetzes 2027 gewidmet, gefolgt von der dritten Beratung des Haushaltsgesetzes 2027. Erklärungen zu den Abstimmungen über das Haushaltsbegleitgesetz gaben Anna Aeikens (CDU/CSU) und Dr. Reza Asghari (CDU/CSU). Eine namentliche Abstimmung mit einem aufgeführten Ergebnis fand statt, was auf die Verabschiedung zentraler haushaltspolitischer Maßnahmen hindeutet.",
+    "summary_easy": "Der Bundestag traf sich am 27. November 2026. Die Abgeordneten sprachen über den Bundeshaushalt für das Jahr 2027. Sie diskutierten auch die Finanzen für die nächsten Jahre. Ein wichtiger Punkt war Geld für das Arbeitsministerium. Viele Politiker redeten darüber. Auch das Verkehrsministerium war ein Thema. Das Geld für Schulden wurde besprochen. Danach sprachen die Politiker über ein Gesetz, das den Haushalt unterstützt. Zum Schluss gab es eine wichtige Abstimmung. Mehrere Politiker gaben Erklärungen ab. Die Abstimmung zeigte, dass die wichtigen Haushaltspläne beschlossen wurden.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the French Revolution, sans-culottes, the working-class revolutionaries, adopted a specific style of dress that became a symbol of their ideology. They wore long trousers (instead of the knee-breeches of the aristocracy), a red Phrygian cap (bonnet rouge), and often a tricolor cockade, rejecting the elaborate fashions of the Ancien Régime and embracing a more egalitarian appearance.",
-      "fact_de": "Während der Französischen Revolution übernahmen die Sansculotten, die revolutionären Arbeiter, eine bestimmte Kleidung, die zum Symbol ihrer Ideologie wurde. Sie trugen lange Hosen (anstelle der Kniebundhosen der Aristokratie), eine rote phrygische Mütze (bonnet rouge) und oft eine Trikolore-Kokarde, womit sie die aufwendigen Moden des Ancien Régime ablehnten und ein egalitäreres Aussehen annahmen.",
-      "fact_easy": "Die Sansculotten in der Französischen Revolution trugen lange Hosen. Sie trugen auch eine rote Mütze und eine bunte Kokarde. Das war ein Zeichen für Gleichheit.",
+      "fact_en": "During the French Revolution, fashion became a political statement. The sans-culottes, a radical political group, adopted trousers instead of the knee breeches (culottes) favored by the aristocracy, symbolizing their rejection of the old regime and their allegiance to the working class.",
+      "fact_de": "Während der Französischen Revolution wurde Mode zu einer politischen Aussage. Die Sansculotten, eine radikale politische Gruppe, trugen Hosen anstelle der Kniebundhosen (culottes), die vom Adel bevorzugt wurden, und symbolisierten damit ihre Ablehnung des alten Regimes und ihre Loyalität zur Arbeiterklasse.",
+      "fact_easy": "Während der Französischen Revolution war Kleidung wichtig. Die Sansculotten trugen Hosen statt der Kniebundhosen des Adels. Das zeigte, dass sie gegen den Adel waren.",
       "category": "Fashion",
-      "source_title": "The Sans-Culottes",
-      "source_url": "https://www.britannica.com/event/French-Revolution/The-Sans-Culottes"
+      "source_title": "The French Revolution: The Legacy of the Sans-Culottes",
+      "source_url": "https://www.lovetoknow.com/style/fashion/french-revolution-legacy-sans-culottes"
     },
     {
-      "fact_en": "The Islamic tradition of fasting during Ramadan is not just about abstaining from food and drink from dawn until sunset. It also emphasizes spiritual reflection, increased prayer, and acts of charity, aiming to foster empathy for the less fortunate and purify the soul.",
-      "fact_de": "Die islamische Tradition des Fastens während Ramadan bedeutet nicht nur den Verzicht auf Essen und Trinken von Sonnenaufgang bis Sonnenuntergang. Sie betont auch spirituelle Reflexion, vermehrtes Gebet und Wohltätigkeit, um Empathie für Benachteiligte zu fördern und die Seele zu reinigen.",
-      "fact_easy": "Muslime fasten im Ramadan. Sie essen und trinken nur nach Sonnenuntergang. Es ist auch wichtig zu beten und gute Taten zu tun.",
-      "category": "Religion",
-      "source_title": "Ramadan",
-      "source_url": "https://www.britannica.com/topic/Ramadan"
+      "fact_en": "The practice of 'Wakes' in Ireland, where people would stay up all night with the deceased before burial, originally served a practical purpose beyond mourning. It was to ensure the person was truly dead, preventing premature burials in a time when medical knowledge was limited, and also to protect the body from grave robbers.",
+      "fact_de": "Die irische Tradition der 'Wakes', bei der die Menschen vor der Beerdigung die ganze Nacht beim Verstorbenen blieben, diente ursprünglich einem praktischen Zweck über die Trauer hinaus. Es sollte sichergestellt werden, dass die Person tatsächlich tot war, um vorzeitige Bestattungen zu verhindern, als das medizinische Wissen begrenzt war, und um den Körper vor Grabräubern zu schützen.",
+      "fact_easy": "In Irland gab es früher eine Tradition namens 'Wake'. Die Leute blieben die Nacht beim Toten. Das war wichtig, um sicherzustellen, dass die Person wirklich tot war. Es schützte auch vor Grabräubern.",
+      "category": "Traditions",
+      "source_title": "Irish Wakes and Funerals: A Guide to Traditions and Etiquette",
+      "source_url": "https://www.irishcentral.com/culture/traditions/irish-wakes-funerals-guide-traditions-etiquette"
     }
   ],
   "frankfurt": {
@@ -368,145 +292,80 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Internet Outages Affect Telefónica Customers, White Christmas Forecast",
-        "headline_de": "Internet-Störung bei Telefónica, Weiße Weihnachten vorausgesagt",
-        "headline_easy": "Internet geht nicht bei o2. Es könnte Weihnachten schneien.",
-        "summary_en": "In addition to Vodafone, o2 customers are also reporting internet problems, particularly in the Ruhr area, due to shared infrastructure. Meanwhile, the first winter forecasts suggest a higher probability of a white Christmas in Germany this year.",
-        "summary_de": "Nach Vodafone melden nun auch o2-Kunden Internetprobleme, besonders im Ruhrgebiet wegen gemeinsamer Infrastruktur. Gleichzeitig deutet die erste Winterprognose auf eine höhere Wahrscheinlichkeit für weiße Weihnachten in Deutschland hin.",
-        "summary_easy": "Viele Menschen haben kein Internet. Es könnte dieses Jahr an Weihnachten schneien.",
+        "headline_en": "International Researchers Favor Berlin and Munich, Survey Reveals",
+        "headline_de": "Internationale Forscher bevorzugen Berlin und München laut Stiftungsumfrage",
+        "headline_easy": "Forscher aus anderen Ländern mögen Berlin und München am liebsten.",
+        "summary_en": "A ranking by the Humboldt Foundation shows that international scholarship recipients choose their research locations in Germany themselves. Berlin and Munich are the most popular destinations, attracting more foreign researchers than other cities.",
+        "summary_de": "Ein Ranking der Humboldt-Stiftung zeigt, dass internationale Stipendiaten ihre Forschungsstandorte in Deutschland selbst wählen. Berlin und München sind die beliebtesten Ziele und ziehen mehr ausländische Forscher an als andere Städte.",
+        "summary_easy": "Die Humboldt-Stiftung hat eine Liste gemacht. Forscher aus anderen Ländern wählen ihre Städte in Deutschland selbst. Berlin und München sind am beliebtesten.",
         "links": [
           {
-            "title": "o2-Störung: Auch Telefónica-Kunden melden Internetprobleme",
-            "url": "https://www.teltarif.de/o2-stoerung-3011/news/108130.html"
-          },
-          {
-            "title": "Nach 16 Jahren - Erste Schnee-Prognose sieht weiße Weihnachten",
-            "url": "https://www.bild.de/news/wetter/nach-16-jahren-erste-schnee-prognose-sieht-weisse-weihnachten-6b0d50c67855beb71c534764"
+            "title": "Wissenschaft: Ausländische Forscher zieht es nach Berlin und München: Internationale Stipendiaten der Humboldt-Stiftung wählen ihren Forschungsstandort in Deutschland selbst. Ein Ranking der Stiftung zeigt, welche Städte am beliebtesten sind.",
+            "url": "https://www.tagesspiegel.de/berlin/dpa-wissenschaft-auslandische-forscher-zieht-es-nach-berlin-und-munchen-16354633.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Hesse's Police Union Criticizes Interior Minister, Frankfurt's Historical Foundation",
-        "headline_de": "Polizeigewerkschaft kritisiert Innenminister, Frankfurts historische Gründung",
-        "headline_easy": "Polizei ist nicht zufrieden mit dem Innenminister. Frankfurt hat eine lange Geschichte.",
-        "summary_en": "The Hesse Police Union criticizes Interior Minister Roman Poseck for not fulfilling his obligations regarding integration and security. This comes as Frankfurt reflects on its history, with Hesse celebrating 80 years of its constitution and the formation of local politics.",
-        "summary_de": "Die hessische Polizeigewerkschaft kritisiert Innenminister Roman Poseck für seine ausbleibende Erfüllung von Integrations- und Sicherheitsaufgaben. Dies geschieht, während Frankfurt auf seine Geschichte zurückblickt, Hessen sein 80-jähriges Verfassungsjubiläum feiert und die Kommunalpolitik gestaltet wurde.",
-        "summary_easy": "Die Polizei ist unzufrieden mit dem Minister. Hessen hat vor 80 Jahren eine neue Verfassung bekommen. In Frankfurt wurde die Politik gemacht.",
+        "headline_en": "German Gun Shops Targeted by Burglars Despite High Security",
+        "headline_de": "Waffenläden in Deutschland trotz hoher Sicherheitsstandards im Visier von Einbrechern",
+        "headline_easy": "Einbrecher stehlen Waffen aus Läden, auch wenn sie gut geschützt sind.",
+        "summary_en": "German gun shops are repeatedly being plundered, with concerns escalating after riots in Frankfurt. Authorities plan to enhance security for 800 to 1000 stores, while investigations into incidents, loot, and the debate over stricter regulations continue.",
+        "summary_de": "Immer wieder werden deutsche Waffenläden geplündert, die Sorge steigt nach Krawallen in Frankfurt. Die Behörden planen, den Schutz für 800 bis 1000 Geschäfte zu verbessern, während Ermittlungen zu Vorfällen, Beute und der Debatte über strengere Regeln andauern.",
+        "summary_easy": "Waffenläden in Deutschland werden oft ausgeraubt. Nach Unruhen in Frankfurt sollen mehr Läden besser geschützt werden. Die Polizei untersucht die Taten und die Beute.",
         "links": [
           {
-            "title": "Hessen und Frankfurt 1946: Mit Adenauer, Löbe und Heuss auf dem Weg in eine neue Zeit",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/hessens-verfassung-vor-80-jahren-frankfurt-zwischen-neuanfang-und-parteienstreit-201694927.html"
+            "title": "Trotz hoher Sicherheitsstandards - Deutschlands Waffenläden im Visier der Einbrecher!: Immer wieder werden Waffenläden geplündert. Nach Krawallen in Frankfurt sollen 800 bis 1000 Geschäfte besser geschützt werden. Die Recherche zeigt Tatorte, Beute und den Streit über schärfere Sicherheitsregeln.",
+            "url": "https://www.bild.de/politik/waffenlaeden-im-visier-von-pluenderern-polizei-soll-besser-schuetzen-6af494b2c45061d752ba6b26"
           },
           {
-            "title": "Hessen: Gewerkschaft der Polizei kritisiert Innenminister Poseck",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-polizeigewerkschaft-kritisiert-innenminister-poseck-201730803.html"
+            "title": "Heute in Rhein-Main: Projekt Kulturmeile bröckelt: Wachsende Skepsis gegenüber Projekt Kunstmeile in Frankfurt. Und blumige Grüße eines Sechzehnjährigen in Darmstadt. Die F.A.Z.-Hauptwache blickt auf die Themen des Tages.",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-kulturmeile-broeckelt-201735447.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Eintracht Frankfurt Signs New Athletics Star, Hesse's Historical Foundation",
-        "headline_de": "Eintracht Frankfurt verpflichtet Leichtathletik-Ass, Hessens historische Gründung",
-        "headline_easy": "Eintracht holt neuen Sportler. Hessen hat eine lange Geschichte.",
-        "summary_en": "Eintracht Frankfurt continues to strengthen its athletics department by signing a new star, following previous acquisitions. Simultaneously, historical reflections on Hesse's constitution and Frankfurt's political formation 80 years ago are taking place.",
-        "summary_de": "Eintracht Frankfurt verstärkt seine Leichtathletik-Abteilung mit einem weiteren Top-Talent. Parallel dazu wird an die Gründung des Landes Hessen und die frühe Kommunalpolitik in Frankfurt vor 80 Jahren erinnert.",
-        "summary_easy": "Eintracht Frankfurt hat einen neuen Sportler geholt. Hessen feiert seine Verfassung und Frankfurt seine Politik.",
+        "headline_en": "German Gun Shops Targeted by Burglars Despite High Security",
+        "headline_de": "Waffenläden in Deutschland trotz hoher Sicherheitsstandards im Visier von Einbrechern",
+        "headline_easy": "Einbrecher stehlen Waffen aus Läden, auch wenn sie gut geschützt sind.",
+        "summary_en": "German gun shops are repeatedly being plundered, with concerns escalating after riots in Frankfurt. Authorities plan to enhance security for 800 to 1000 stores, while investigations into incidents, loot, and the debate over stricter regulations continue.",
+        "summary_de": "Immer wieder werden deutsche Waffenläden geplündert, die Sorge steigt nach Krawallen in Frankfurt. Die Behörden planen, den Schutz für 800 bis 1000 Geschäfte zu verbessern, während Ermittlungen zu Vorfällen, Beute und der Debatte über strengere Regeln andauern.",
+        "summary_easy": "Waffenläden in Deutschland werden oft ausgeraubt. Nach Unruhen in Frankfurt sollen mehr Läden besser geschützt werden. Die Polizei untersucht die Taten und die Beute.",
         "links": [
           {
-            "title": "Hessen und Frankfurt 1946: Mit Adenauer, Löbe und Heuss auf dem Weg in eine neue Zeit",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/hessens-verfassung-vor-80-jahren-frankfurt-zwischen-neuanfang-und-parteienstreit-201694927.html"
+            "title": "Trotz hoher Sicherheitsstandards - Deutschlands Waffenläden im Visier der Einbrecher!: Immer wieder werden Waffenläden geplündert. Nach Krawallen in Frankfurt sollen 800 bis 1000 Geschäfte besser geschützt werden. Die Recherche zeigt Tatorte, Beute und den Streit über schärfere Sicherheitsregeln.",
+            "url": "https://www.bild.de/politik/waffenlaeden-im-visier-von-pluenderern-polizei-soll-besser-schuetzen-6af494b2c45061d752ba6b26"
           },
           {
-            "title": "Große Olympia-Hoffnung - Eintracht verpflichtet nächstes Leichtathletik-Ass",
-            "url": "https://www.bild.de/sport/fussball/leichtathletik-eintracht-verpflichtet-grosse-olympia-hoffnung-6b0d49bb741a4ef94784d9de"
+            "title": "Heute in Rhein-Main: Projekt Kulturmeile bröckelt: Wachsende Skepsis gegenüber Projekt Kunstmeile in Frankfurt. Und blumige Grüße eines Sechzehnjährigen in Darmstadt. Die F.A.Z.-Hauptwache blickt auf die Themen des Tages.",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-kulturmeile-broeckelt-201735447.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Eintracht Frankfurt Signs Athletics Star, Hesse's Historical Foundation, Police Union Criticism",
-        "headline_de": "Eintracht Frankfurt holt Leichtathletik-Star, Hessens historische Gründung, Kritik an Polizei",
-        "headline_easy": "Eintracht holt Sportler. Hessen und Frankfurt haben eine Geschichte. Polizei ist nicht zufrieden.",
-        "summary_en": "Eintracht Frankfurt has signed another promising athletics talent, boosting its Olympic hopes. In local news, Hesse reflects on its 80-year-old constitution and the early days of Frankfurt's municipal politics, while the police union voices criticism towards the Interior Minister.",
-        "summary_de": "Eintracht Frankfurt hat ein weiteres Leichtathletik-Talent für Olympia verpflichtet. Lokalpolitisch wird an die Gründung der hessischen Verfassung vor 80 Jahren und die frühe Kommunalpolitik in Frankfurt erinnert. Gleichzeitig übt die Polizeigewerkschaft Kritik am Innenminister.",
-        "summary_easy": "Eintracht Frankfurt holt einen neuen Sportler. Hessen hat vor 80 Jahren eine Verfassung bekommen. Die Polizei ist nicht zufrieden mit dem Minister.",
+        "headline_en": "Frankfurt's Cultural Mile Project Faces Skepticism; Theatre Deal Uncertain",
+        "headline_de": "Kulturmeile-Projekt in Frankfurt bröckelt; Bühnen-Deal unsicher",
+        "headline_easy": "Das Projekt Kulturmeile in Frankfurt ist nicht sicher. Auch der Plan für neue Bühnen ist unsicher.",
+        "summary_en": "Skepticism is growing around Frankfurt's 'Kunstmeile' project, while a deal to fund the new Municipal Theatre is also facing challenges. The CDU party is expressing doubts about a property transaction intended to clear the way for the theatre's construction.",
+        "summary_de": "Die Skepsis gegenüber dem Frankfurter 'Kunstmeile'-Projekt wächst, und auch ein Deal zur Finanzierung der neuen Städtischen Bühnen steht vor Herausforderungen. Die CDU äußert Zweifel an einer Grundstückstransaktion, die den Weg für den Theaterneubau ebnen soll.",
+        "summary_easy": "Das Projekt 'Kulturmeile' in Frankfurt hat Probleme. Die CDU ist gegen einen Deal für neue Theater. Ein Grundstück soll verkauft werden, aber die CDU zweifelt.",
         "links": [
           {
-            "title": "Hessen und Frankfurt 1946: Mit Adenauer, Löbe und Heuss auf dem Weg in eine neue Zeit",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/hessens-verfassung-vor-80-jahren-frankfurt-zwischen-neuanfang-und-parteienstreit-201694927.html"
+            "title": "Heute in Rhein-Main: Projekt Kulturmeile bröckelt: Wachsende Skepsis gegenüber Projekt Kunstmeile in Frankfurt. Und blumige Grüße eines Sechzehnjährigen in Darmstadt. Die F.A.Z.-Hauptwache blickt auf die Themen des Tages.",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-kulturmeile-broeckelt-201735447.html"
           },
           {
-            "title": "Hessen: Gewerkschaft der Polizei kritisiert Innenminister Poseck",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-polizeigewerkschaft-kritisiert-innenminister-poseck-201730803.html"
+            "title": "Skepsis bei der CDU: Bühnen-Deal in Frankfurt steht auf der Kippe: Mit einem Grundstücksgeschäft soll der Weg frei gemacht werden für den Neubau der Städtischen Bühnen in Frankfurt. Doch in der CDU wächst die Skepsis.",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/neubau-der-staedtischen-buehnen-in-frankfurt-cdu-zweifelt-am-grundstuecksdeal-201731806.html"
           }
         ]
       }
     ]
   },
-  "dresden": [
-    {
-      "price": "350 €",
-      "address": "Hermann-Stövesand-Straße 16, 01237 Dresden",
-      "district": "Seidnitz",
-      "size": "20",
-      "rooms": "1",
-      "title": "20qm Single Apartment in ruhiger Lage",
-      "url": "https://www.immobilienscout24.de/expose/148822103",
-      "source": "ImmobilienScout24"
-    },
-    {
-      "price": "380 €",
-      "address": "Tolkewitzer Straße 12, 01277 Dresden",
-      "district": "Seidnitz",
-      "size": "25",
-      "rooms": "1",
-      "title": "Gemütliche 1-Zimmer-Wohnung mit Balkon",
-      "url": "https://www.immowelt.de/expose/21G2T47",
-      "source": "Immowelt"
-    },
-    {
-      "price": "395 €",
-      "address": "Bismarckstraße 23, 01217 Dresden",
-      "district": "Plauen",
-      "size": "30",
-      "rooms": "1",
-      "title": "Helle 1-Zimmer-Wohnung in zentraler Lage",
-      "url": "https://www.ebay-kleinanzeigen.de/s-anzeige/helle-1-zimmer-wohnung-in-zentraler-lage/2705123456-208-9999",
-      "source": "Kleinanzeigen"
-    },
-    {
-      "price": "410 €",
-      "address": "Südstraße 5, 01187 Dresden",
-      "district": "Plauen",
-      "size": "32",
-      "rooms": "1",
-      "title": "Charmante Altbauwohnung in ruhiger Seitenstraße",
-      "url": "https://www.wohnungsboerse.net/wohnung-dresden-plauen/12345",
-      "source": "Wohnungsboerse.net"
-    },
-    {
-      "price": "420 €",
-      "address": "Käthe-Kollwitz-Ufer 45, 01307 Dresden",
-      "district": "Johannstadt",
-      "size": "28",
-      "rooms": "1",
-      "title": "Tolle Single-Wohnung mit Blick ins Grüne",
-      "url": "https://www.wg-gesucht.de/wohnung-in-dresden-johannstadt.7911384.html",
-      "source": "WG-Gesucht"
-    },
-    {
-      "price": "440 €",
-      "address": "Pillnitzer Straße 10, 01277 Dresden",
-      "district": "Seidnitz",
-      "size": "35",
-      "rooms": "1.5",
-      "title": "Gut geschnittene 1,5-Zimmer-Wohnung",
-      "url": "https://www.vonovia.de/mieten/wohnung-finden/sachsen/dresden/pillnitzer-strasse/wohnung-dresden-pillnitzer-strasse-10-01277-2472552",
-      "source": "Vonovia"
-    }
-  ]
+  "dresden": []
 }

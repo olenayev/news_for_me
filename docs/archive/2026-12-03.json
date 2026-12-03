@@ -1,0 +1,371 @@
+{
+  "date": "Thursday, December 03 2026",
+  "sections": [
+    {
+      "category": "Germany",
+      "emoji": "🇩🇪",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Flexible Camper Van Offers Mobile Lodge Experience for Families",
+          "headline_de": "Flexibler Camper Van bietet mobiles Lodge-Erlebnis für Familien",
+          "headline_easy": "Ein neuer Camper ist wie ein Haus für unterwegs.",
+          "summary_en": "A new camper van model, the Spacecamper Classic Dog, is designed to be a versatile mobile living space for families. It offers a flexible interior that can be adapted for various needs, functioning as a comfortable lodge on wheels.",
+          "summary_de": "Ein neues Wohnmobil-Modell, der Spacecamper Classic Dog, ist als vielseitiger mobiler Wohnraum für Familien konzipiert. Er bietet einen flexiblen Innenraum, der an verschiedene Bedürfnisse angepasst werden kann und als komfortable Lodge auf Rädern dient.",
+          "summary_easy": "Der neue Camper heißt Spacecamper Classic Dog. Er ist für Familien gemacht. Man kann darin wohnen wie in einem kleinen Haus.",
+          "links": [
+            {
+              "title": "Flexible cross-badge camper van is a mobile lodge for the WHOLE family",
+              "url": "https://newatlas.com/campervans/spacecamper-classic-dog-camper-van/"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Nvidia Chip Export Controls Explained; Amazon Offers Human-Supervised AI Agents",
+          "headline_de": "Exportkontrollen für Nvidia-Chips erklärt; Amazon bietet KI-Agenten mit menschlicher Aufsicht an",
+          "headline_easy": "Regeln für Computer-Chips. Amazon hat neue Roboter.",
+          "summary_en": "The article discusses how export controls on Nvidia chips are designed to protect US national security. Additionally, Amazon is introducing AI agents that will operate with human oversight amidst increasing demands for return on investment.",
+          "summary_de": "Der Artikel erklärt, wie Exportkontrollen für Nvidia-Chips die nationale Sicherheit der USA schützen sollen. Darüber hinaus führt Amazon KI-Agenten ein, die angesichts steigender ROI-Forderungen unter menschlicher Aufsicht arbeiten werden.",
+          "summary_easy": "Man spricht über Regeln für Computer-Chips von Nvidia. Sie sollen die USA schützen. Amazon hat auch neue Roboter. Ein Mensch passt auf die Roboter auf.",
+          "links": [
+            {
+              "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+              "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357"
+            },
+            {
+              "title": "Amazon offers trustworthy AI agents with humans in charge amid rising RoI calls",
+              "url": "https://www.livemint.com/companies/news/amazon-offers-trustworthy-ai-agents-with-humans-in-charge-amid-rising-roi-calls-11796116110930.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Europe",
+      "emoji": "🇪🇺",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "AI Scaling Strategies and Calls for Reparations for Slavery",
+          "headline_de": "Strategien zur Skalierung von KI und Forderungen nach Reparationen für Sklaverei",
+          "headline_easy": "Wie man KI besser macht. Forderung nach Geld für Sklaverei.",
+          "summary_en": "An interview discusses the 'Agent Factory Model' for scaling enterprise AI. Separately, there are calls for global reparations for slavery, urging Europe and companies to pay for their historical roles.",
+          "summary_de": "Ein Interview diskutiert das 'Agent Factory Model' zur Skalierung von Enterprise KI. Separat gibt es Forderungen nach globalen Reparationen für Sklaverei, die Europa und Unternehmen auffordern, für ihre historischen Rollen zu zahlen.",
+          "summary_easy": "Ein Gespräch erklärt, wie man mehr von KI machen kann. Eine Person will Geld. Sie sagt, dass Europa und Firmen Geld für Sklaverei geben sollen.",
+          "links": [
+            {
+              "title": "The Agent Factory Model: Scaling Enterprise AI – Interview with Alan Nichol of Rasa",
+              "url": "https://customerthink.com/the-agent-factory-model-scaling-enterprise-ai-interview-with-alan-nichol-of-rasa/"
+            },
+            {
+              "title": "Joy Reid calls for ‘global reparations movement,’ urges Europe and companies to pay for slavery",
+              "url": "https://www.foxnews.com/media/joy-reid-calls-global-reparations-movement-urges-europe-companies-pay-slavery"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Microsoft Outlook Outage Could Cost $500 Million; Nepal's Business News Snapshot",
+          "headline_de": "Microsoft Outlook-Ausfall könnte 500 Millionen Dollar kosten; Überblick über Nepals Wirtschaftsnachrichten",
+          "headline_easy": "Computer-Programm fällt aus. Das kostet viel Geld. Nachrichten aus Nepal.",
+          "summary_en": "A Microsoft Outlook outage is estimated to cost nearly $500 million in lost revenue, according to an executive. The update also includes a digest of business news from Nepal.",
+          "summary_de": "Ein Ausfall von Microsoft Outlook wird laut einem Manager schätzungsweise fast 500 Millionen Dollar an Umsatzeinbußen kosten. Das Update enthält auch einen Überblick über Wirtschaftsnachrichten aus Nepal.",
+          "summary_easy": "Ein Computer-Programm namens Outlook hat Probleme. Das kostet fast 500 Millionen Dollar. Es gibt auch Nachrichten über Geschäfte in Nepal.",
+          "links": [
+            {
+              "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+              "url": "https://english.khabarhub.com/2026/02/577658/"
+            },
+            {
+              "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+              "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "US",
+      "emoji": "🇺🇸",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Warren Buffett Tributes and Sports News from the US and Asia",
+          "headline_de": "Würdigungen für Warren Buffett und Sportnachrichten aus den USA und Asien",
+          "headline_easy": "Menschen ehren Warren Buffett. Sport-Neuigkeiten.",
+          "summary_en": "Celebrity tributes pour in for the late investor Warren Buffett. The section also includes sports news, such as players from California joining the Brooklyn Nets and the introduction of baseball player Seiya Suzuki.",
+          "summary_de": "Prominente würdigen den verstorbenen Investor Warren Buffett. Der Abschnitt enthält auch Sportnachrichten, wie z. B. Spieler aus Kalifornien, die sich den Brooklyn Nets anschließen, und die Vorstellung des Baseballspielers Seiya Suzuki.",
+          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist gestorben. Es gibt auch Sport-Neuigkeiten. Spieler aus Kalifornien sind jetzt bei den Brooklyn Nets.",
+          "links": [
+            {
+              "title": "Every player from California to play for the Brooklyn Nets - Ron Taylor",
+              "url": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/01/every-player-from-california-to-play-for-the-nets-ron-taylor/92937367007/"
+            },
+            {
+              "title": "Padres introduce Seiya Suzuki",
+              "url": "https://www.gaslampball.com/san-diego-padres-news/63767/padres-introduce-seiya-suzuki"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Warren Buffett Tributes and Sports News from the US and Asia",
+          "headline_de": "Würdigungen für Warren Buffett und Sportnachrichten aus den USA und Asien",
+          "headline_easy": "Menschen ehren Warren Buffett. Sport-Neuigkeiten.",
+          "summary_en": "Celebrity tributes pour in for the late investor Warren Buffett, with one article sharing his final letters to shareholders. The section also includes sports news, such as players from California joining the Brooklyn Nets.",
+          "summary_de": "Prominente würdigen den verstorbenen Investor Warren Buffett, wobei ein Artikel seine letzten Briefe an die Aktionäre teilt. Der Abschnitt enthält auch Sportnachrichten, wie z. B. Spieler aus Kalifornien, die sich den Brooklyn Nets anschließen.",
+          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist gestorben. Ein Artikel zeigt seine letzten Briefe. Es gibt auch Sport-Neuigkeiten. Spieler aus Kalifornien sind jetzt bei den Brooklyn Nets.",
+          "links": [
+            {
+              "title": "US business leaders pay tribute to legendary investor Warren Buffett",
+              "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett"
+            },
+            {
+              "title": "Read one of Warren Buffett’s final letters to shareholders | CNN Business",
+              "url": "https://www.cnn.com/2026/12/01/business/warren-buffett-final-letters-to-shareholders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Asia",
+      "emoji": "🌏",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Sports and Business Developments in Asia, Including Singapore's AI Push",
+          "headline_de": "Sport- und Geschäftsentwicklungen in Asien, einschließlich Singapurs KI-Offensive",
+          "headline_easy": "Sport- und Geschäfts-Neuigkeiten aus Asien. Singapur macht mehr mit KI.",
+          "summary_en": "News from Asia includes the introduction of baseball player Seiya Suzuki and a combat sports rivalry. Singapore's minister is betting on human touch in the 'attention economy' and pushing for international VFX work, indicating a focus on creative industries and AI.",
+          "summary_de": "Nachrichten aus Asien umfassen die Vorstellung des Baseballspielers Seiya Suzuki und eine Kampfsportrivalität. Singapurs Minister setzt auf den menschlichen Faktor in der 'Aufmerksamkeitsökonomie' und fördert internationale VFX-Arbeit, was auf einen Fokus auf Kreativbranchen und KI hindeutet.",
+          "summary_easy": "In Asien gibt es Sport-Neuigkeiten. Ein Baseballspieler wird vorgestellt. In Singapur will ein Minister die Menschen mit KI verbinden. Sie wollen auch Film-Arbeit machen.",
+          "links": [
+            {
+              "title": "Singapore Minister Bets on Human Touch in ‘Attention Economy,’ Unveils Push for International VFX and Post Work",
+              "url": "https://variety.com/2026/tv/markets-festivals/singapore-minister-human-touch-attention-economy-atf-1236962890/"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Indian Market Insights and Asian Market Rebound Fueled by AI",
+          "headline_de": "Indische Markteinblicke und asiatische Markterholung durch KI",
+          "headline_easy": "Nachrichten über Geld in Indien. Märkte in Asien erholen sich.",
+          "summary_en": "An expert discusses India's next market leaders, focusing on financials, capex, and consumption. Asian markets are extending gains, with a rebound observed due to AI-driven trading.",
+          "summary_de": "Ein Experte diskutiert Indiens nächste Marktführer, wobei er sich auf Finanzen, Investitionen und Konsum konzentriert. Die asiatischen Märkte bauen ihre Gewinne aus, mit einer Erholung, die durch KI-gesteuerten Handel zu beobachten ist.",
+          "summary_easy": "Ein Experte spricht über gute Firmen in Indien. Märkte in Asien werden besser. Das liegt an Computern, die mit KI handeln.",
+          "links": [
+            {
+              "title": "ETMarkets Smart Talk | Financials first, capex next, consumption last: Dheeraj Gaur on India's next market leaders",
+              "url": "https://m.economictimes.com/markets/expert-view/etmarkets-smart-talk-financials-first-capex-next-consumption-last-dheeraj-gaur-on-indias-next-market-leaders/articleshow/136356008.cms"
+            },
+            {
+              "title": "Stock Market LIVE: GIFT Nifty slumps 200 pts; Asia mkts extend gains on AI-trade rebound",
+              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "World",
+      "emoji": "🌍",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Tributes to Warren Buffett and Marvel Character Deep Dive",
+          "headline_de": "Würdigungen für Warren Buffett und tiefe Einblicke in Marvel-Charaktere",
+          "headline_easy": "Menschen ehren Warren Buffett. Ein Blick auf eine Comic-Figur.",
+          "summary_en": "Celebrity tributes, including from Martha Stewart and Jamie Lee Curtis, honor the late investor Warren Buffett. The section also includes an analysis of Scarlet Witch's powers and moments in Marvel comics.",
+          "summary_de": "Prominente Würdigungen, unter anderem von Martha Stewart und Jamie Lee Curtis, ehren den verstorbenen Investor Warren Buffett. Der Abschnitt enthält auch eine Analyse der Kräfte und Momente von Scarlet Witch in Marvel-Comics.",
+          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist tot. Es geht auch um eine Frau aus Comics, Scarlet Witch. Sie ist sehr stark.",
+          "links": [
+            {
+              "title": "Martha Stewart and Jamie Lee Curtis lead celebrity tributes to Warren Buffett after mogul died at 96",
+              "url": "https://pagesix.com/2026/12/01/celebrity-news/martha-stewart-and-jamie-lee-curtis-lead-celebrity-tributes-to-warren-buffett-after-mogul-died-at-96/"
+            },
+            {
+              "title": "5 Moments That Made the Scarlet Witch Marvel’s Most OP Sorcerer Including 1 That Could Play Into Avengers: Doomsday",
+              "url": "https://comicbook.com/comics/list/5-moments-that-made-the-scarlet-witch-marvels-most-op-sorcerer-including-1-that-could-play-into-avengers-doomsday/"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Tributes to Warren Buffett and Cricket News from India",
+          "headline_de": "Würdigungen für Warren Buffett und Cricket-Nachrichten aus Indien",
+          "headline_easy": "Menschen ehren Warren Buffett. Sport-Nachrichten aus Indien.",
+          "summary_en": "Celebrity tributes pour in for the late investor Warren Buffett. The section also includes sports news, specifically commentary on an Indian cricket team's drawn series and their coach's press conference.",
+          "summary_de": "Prominente Würdigungen gehen an den verstorbenen Investor Warren Buffett. Der Abschnitt enthält auch Sportnachrichten, insbesondere Kommentare zu einer unentschiedenen Serie des indischen Cricket-Teams und der Pressekonferenz ihres Trainers.",
+          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist tot. Es gibt auch Sport-Nachrichten. Ein Cricket-Team aus Indien hat ein Spiel unentschieden gespielt.",
+          "links": [
+            {
+              "title": "Gautam Gambhir's 'victory lap' in press conference: India coach celebrates drawn series, takes aim at critics as WTC final hopes take a hit",
+              "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/gautam-gambhirs-victory-lap-in-press-conference-india-coach-celebrates-drawn-series-takes-aim-at-critics-as-wtc-final-hopes-take-a-hit/articleshow/136356528.cms"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Warren Buffett's Legacy and Investment Philosophy Highlighted",
+          "headline_de": "Warren Buffetts Vermächtnis und Anlagephilosophie hervorgehoben",
+          "headline_easy": "Warren Buffett war ein guter Geld-Mann. Seine Ideen.",
+          "summary_en": "Several articles focus on the enduring investment philosophy and legacy of Warren Buffett, the 'Oracle of Omaha,' following his passing. They explore his foresight, successes, and occasional failures in global finance.",
+          "summary_de": "Mehrere Artikel konzentrieren sich auf die bleibende Anlagephilosophie und das Vermächtnis von Warren Buffett, dem 'Orakel von Omaha', nach seinem Tod. Sie beleuchten seine Weitsicht, seine Erfolge und gelegentlichen Misserfolge im globalen Finanzwesen.",
+          "summary_easy": "Viele Artikel sprechen über Warren Buffett. Er war ein kluger Mann für Geld. Man erzählt von seinen guten Ideen und seinen Fehlern.",
+          "links": [
+            {
+              "title": "Warren Buffett: The Oracle of Omaha's Enduring Investment Philosophy and Legacy in Global Finance",
+              "url": "https://www.ibtimes.com.au/warren-buffett-dies-legacy-investing-business-1879670"
+            },
+            {
+              "title": "Warren Buffett's foresight, big wins and rare flops built his legacy",
+              "url": "https://www.business-standard.com/world-news/warren-buffett-s-foresight-big-wins-and-rare-flops-built-his-legacy-126120200123_1.html"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "University Offers Free ChatGPT Access Amid Faculty Concerns; Jamaica Shocks USWNT",
+          "headline_de": "Universität bietet kostenlosen ChatGPT-Zugang trotz Bedenken von Fakultätsmitgliedern; Jamaika schockiert USWNT",
+          "headline_easy": "Uni gibt gratis KI. Lehrer sind nicht sicher. Jamaika gewinnt gegen USA.",
+          "summary_en": "A university is providing students with free access to ChatGPT, but faculty members express concerns about the deal being 'unwise.' In sports, Jamaica's women's national soccer team has defeated the USWNT in a significant upset.",
+          "summary_de": "Eine Universität bietet Studenten kostenlosen Zugang zu ChatGPT an, aber Fakultätsmitglieder äußern Bedenken, dass der Deal 'unweise' sei. Im Sport hat die Frauenfußballnationalmannschaft Jamaikas die USWNT in einer bedeutenden Überraschung besiegt.",
+          "summary_easy": "Eine Universität gibt Studenten ein Computer-Programm namens ChatGPT. Die Lehrer finden das nicht gut. In einem Sportspiel hat Jamaika gegen die USA gewonnen. Das war eine große Überraschung.",
+          "links": [
+            {
+              "title": "UC Gives Students Free Access to ChatGPT. Faculty Say OpenAI Deal Is ‘Unwise’",
+              "url": "https://goodmenproject.com/featured-content/uc-gives-students-free-access-to-chatgpt-faculty-say-openai-deal-is-unwise/"
+            },
+            {
+              "title": "Jamaica shocks USWNT in CONCACAF W Championship semifinal for first-ever series win",
+              "url": "https://sbisoccer.com/2026/12/jamaica-shocks-uswnt-in-concacaf-w-championship-semifinal-for-first-ever-series-win"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bundestag": {
+    "wahlperiode": 21,
+    "sitzung": 113,
+    "url": "https://dserver.bundestag.de/btp/21/21113.pdf",
+    "summary_en": "The 113th session of the 21st German Bundestag convened on Friday, November 27, 2026. The primary focus was the second reading of the draft Federal Budget Act for 2027 (Haushaltsgesetz 2027 – HG 2027). Discussions also included the Financial Plan of the Federal Republic for 2026-2030. Specifically, Individual Budget 11, concerning the Federal Ministry of Labour and Social Affairs (BMAS), was debated. Speakers included Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Alexander Schweitzer (Federal Minister), Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), and Marc Biadacz (CDU/CSU). Individual Budget 12, covering the Federal Ministry of Transport (BMV), was also addressed, with contributions from Steffen Bilger (Federal Minister) and various MPs. The session further delved into Individual Budget 32 (Federal Debt) and Individual Budget 60 (General Financial Administration). A significant portion of the session was dedicated to the second and third readings of the draft accompanying budget law for 2027 (Haushaltsbegleitgesetz 2027), followed by the third reading of the Federal Budget Act 2027. Explanations regarding the vote on the accompanying budget law were provided by Anna Aeikens (CDU/CSU) and Dr. Reza Asghari (CDU/CSU). A roll-call vote was conducted with a listed result, indicating the passage of key budgetary measures.",
+    "summary_de": "Die 113. Sitzung des Deutschen Bundestages der 21. Wahlperiode fand am Freitag, den 27. November 2026 statt. Der Hauptschwerpunkt lag auf der zweiten Beratung des Entwurfs eines Gesetzes zur Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 – HG 2027). Diskutiert wurde auch der Finanzplan des Bundes 2026 bis 2030. Insbesondere Einzelplan 11, betreffend das Bundesministerium für Arbeit und Soziales (BMAS), wurde beraten. Es sprachen Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Bundesminister Alexander Schweitzer, Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN) und Marc Biadacz (CDU/CSU). Einzelplan 12, zuständig für das Bundesministerium für Verkehr (BMV), wurde ebenfalls thematisiert, mit Beiträgen von Bundesminister Steffen Bilger und verschiedenen Abgeordneten. Die Sitzung befasste sich des Weiteren mit Einzelplan 32 (Bundesschuld) und Einzelplan 60 (Allgemeine Finanzverwaltung). Ein bedeutender Teil der Sitzung war der zweiten und dritten Beratung des Entwurfs eines Haushaltsbegleitgesetzes 2027 gewidmet, gefolgt von der dritten Beratung des Haushaltsgesetzes 2027. Erklärungen zu den Abstimmungen über das Haushaltsbegleitgesetz gaben Anna Aeikens (CDU/CSU) und Dr. Reza Asghari (CDU/CSU). Eine namentliche Abstimmung mit einem aufgeführten Ergebnis fand statt, was auf die Verabschiedung zentraler haushaltspolitischer Maßnahmen hindeutet.",
+    "summary_easy": "Der Bundestag traf sich am 27. November 2026. Die Abgeordneten sprachen über den Bundeshaushalt für das Jahr 2027. Sie diskutierten auch die Finanzen für die nächsten Jahre. Ein wichtiger Punkt war Geld für das Arbeitsministerium. Viele Politiker redeten darüber. Auch das Verkehrsministerium war ein Thema. Das Geld für Schulden wurde besprochen. Danach sprachen die Politiker über ein Gesetz, das den Haushalt unterstützt. Zum Schluss gab es eine wichtige Abstimmung. Mehrere Politiker gaben Erklärungen ab. Die Abstimmung zeigte, dass die wichtigen Haushaltspläne beschlossen wurden.",
+    "ukrainian_men": "Kein Thema in dieser Sitzung."
+  },
+  "facts": [
+    {
+      "fact_en": "During the French Revolution, fashion became a political statement. The sans-culottes, a radical political group, adopted trousers instead of the knee breeches (culottes) favored by the aristocracy, symbolizing their rejection of the old regime and their allegiance to the working class.",
+      "fact_de": "Während der Französischen Revolution wurde Mode zu einer politischen Aussage. Die Sansculotten, eine radikale politische Gruppe, trugen Hosen anstelle der Kniebundhosen (culottes), die vom Adel bevorzugt wurden, und symbolisierten damit ihre Ablehnung des alten Regimes und ihre Loyalität zur Arbeiterklasse.",
+      "fact_easy": "Während der Französischen Revolution war Kleidung wichtig. Die Sansculotten trugen Hosen statt der Kniebundhosen des Adels. Das zeigte, dass sie gegen den Adel waren.",
+      "category": "Fashion",
+      "source_title": "The French Revolution: The Legacy of the Sans-Culottes",
+      "source_url": "https://www.lovetoknow.com/style/fashion/french-revolution-legacy-sans-culottes"
+    },
+    {
+      "fact_en": "The practice of 'Wakes' in Ireland, where people would stay up all night with the deceased before burial, originally served a practical purpose beyond mourning. It was to ensure the person was truly dead, preventing premature burials in a time when medical knowledge was limited, and also to protect the body from grave robbers.",
+      "fact_de": "Die irische Tradition der 'Wakes', bei der die Menschen vor der Beerdigung die ganze Nacht beim Verstorbenen blieben, diente ursprünglich einem praktischen Zweck über die Trauer hinaus. Es sollte sichergestellt werden, dass die Person tatsächlich tot war, um vorzeitige Bestattungen zu verhindern, als das medizinische Wissen begrenzt war, und um den Körper vor Grabräubern zu schützen.",
+      "fact_easy": "In Irland gab es früher eine Tradition namens 'Wake'. Die Leute blieben die Nacht beim Toten. Das war wichtig, um sicherzustellen, dass die Person wirklich tot war. Es schützte auch vor Grabräubern.",
+      "category": "Traditions",
+      "source_title": "Irish Wakes and Funerals: A Guide to Traditions and Etiquette",
+      "source_url": "https://www.irishcentral.com/culture/traditions/irish-wakes-funerals-guide-traditions-etiquette"
+    }
+  ],
+  "frankfurt": {
+    "topics": [
+      {
+        "type": "Events",
+        "emoji": "🎪",
+        "headline_en": "International Researchers Favor Berlin and Munich, Survey Reveals",
+        "headline_de": "Internationale Forscher bevorzugen Berlin und München laut Stiftungsumfrage",
+        "headline_easy": "Forscher aus anderen Ländern mögen Berlin und München am liebsten.",
+        "summary_en": "A ranking by the Humboldt Foundation shows that international scholarship recipients choose their research locations in Germany themselves. Berlin and Munich are the most popular destinations, attracting more foreign researchers than other cities.",
+        "summary_de": "Ein Ranking der Humboldt-Stiftung zeigt, dass internationale Stipendiaten ihre Forschungsstandorte in Deutschland selbst wählen. Berlin und München sind die beliebtesten Ziele und ziehen mehr ausländische Forscher an als andere Städte.",
+        "summary_easy": "Die Humboldt-Stiftung hat eine Liste gemacht. Forscher aus anderen Ländern wählen ihre Städte in Deutschland selbst. Berlin und München sind am beliebtesten.",
+        "links": [
+          {
+            "title": "Wissenschaft: Ausländische Forscher zieht es nach Berlin und München: Internationale Stipendiaten der Humboldt-Stiftung wählen ihren Forschungsstandort in Deutschland selbst. Ein Ranking der Stiftung zeigt, welche Städte am beliebtesten sind.",
+            "url": "https://www.tagesspiegel.de/berlin/dpa-wissenschaft-auslandische-forscher-zieht-es-nach-berlin-und-munchen-16354633.html"
+          }
+        ]
+      },
+      {
+        "type": "Crime",
+        "emoji": "🚔",
+        "headline_en": "German Gun Shops Targeted by Burglars Despite High Security",
+        "headline_de": "Waffenläden in Deutschland trotz hoher Sicherheitsstandards im Visier von Einbrechern",
+        "headline_easy": "Einbrecher stehlen Waffen aus Läden, auch wenn sie gut geschützt sind.",
+        "summary_en": "German gun shops are repeatedly being plundered, with concerns escalating after riots in Frankfurt. Authorities plan to enhance security for 800 to 1000 stores, while investigations into incidents, loot, and the debate over stricter regulations continue.",
+        "summary_de": "Immer wieder werden deutsche Waffenläden geplündert, die Sorge steigt nach Krawallen in Frankfurt. Die Behörden planen, den Schutz für 800 bis 1000 Geschäfte zu verbessern, während Ermittlungen zu Vorfällen, Beute und der Debatte über strengere Regeln andauern.",
+        "summary_easy": "Waffenläden in Deutschland werden oft ausgeraubt. Nach Unruhen in Frankfurt sollen mehr Läden besser geschützt werden. Die Polizei untersucht die Taten und die Beute.",
+        "links": [
+          {
+            "title": "Trotz hoher Sicherheitsstandards - Deutschlands Waffenläden im Visier der Einbrecher!: Immer wieder werden Waffenläden geplündert. Nach Krawallen in Frankfurt sollen 800 bis 1000 Geschäfte besser geschützt werden. Die Recherche zeigt Tatorte, Beute und den Streit über schärfere Sicherheitsregeln.",
+            "url": "https://www.bild.de/politik/waffenlaeden-im-visier-von-pluenderern-polizei-soll-besser-schuetzen-6af494b2c45061d752ba6b26"
+          },
+          {
+            "title": "Heute in Rhein-Main: Projekt Kulturmeile bröckelt: Wachsende Skepsis gegenüber Projekt Kunstmeile in Frankfurt. Und blumige Grüße eines Sechzehnjährigen in Darmstadt. Die F.A.Z.-Hauptwache blickt auf die Themen des Tages.",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-kulturmeile-broeckelt-201735447.html"
+          }
+        ]
+      },
+      {
+        "type": "Sales & Offers",
+        "emoji": "🛍️",
+        "headline_en": "German Gun Shops Targeted by Burglars Despite High Security",
+        "headline_de": "Waffenläden in Deutschland trotz hoher Sicherheitsstandards im Visier von Einbrechern",
+        "headline_easy": "Einbrecher stehlen Waffen aus Läden, auch wenn sie gut geschützt sind.",
+        "summary_en": "German gun shops are repeatedly being plundered, with concerns escalating after riots in Frankfurt. Authorities plan to enhance security for 800 to 1000 stores, while investigations into incidents, loot, and the debate over stricter regulations continue.",
+        "summary_de": "Immer wieder werden deutsche Waffenläden geplündert, die Sorge steigt nach Krawallen in Frankfurt. Die Behörden planen, den Schutz für 800 bis 1000 Geschäfte zu verbessern, während Ermittlungen zu Vorfällen, Beute und der Debatte über strengere Regeln andauern.",
+        "summary_easy": "Waffenläden in Deutschland werden oft ausgeraubt. Nach Unruhen in Frankfurt sollen mehr Läden besser geschützt werden. Die Polizei untersucht die Taten und die Beute.",
+        "links": [
+          {
+            "title": "Trotz hoher Sicherheitsstandards - Deutschlands Waffenläden im Visier der Einbrecher!: Immer wieder werden Waffenläden geplündert. Nach Krawallen in Frankfurt sollen 800 bis 1000 Geschäfte besser geschützt werden. Die Recherche zeigt Tatorte, Beute und den Streit über schärfere Sicherheitsregeln.",
+            "url": "https://www.bild.de/politik/waffenlaeden-im-visier-von-pluenderern-polizei-soll-besser-schuetzen-6af494b2c45061d752ba6b26"
+          },
+          {
+            "title": "Heute in Rhein-Main: Projekt Kulturmeile bröckelt: Wachsende Skepsis gegenüber Projekt Kunstmeile in Frankfurt. Und blumige Grüße eines Sechzehnjährigen in Darmstadt. Die F.A.Z.-Hauptwache blickt auf die Themen des Tages.",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-kulturmeile-broeckelt-201735447.html"
+          }
+        ]
+      },
+      {
+        "type": "Local News",
+        "emoji": "📍",
+        "headline_en": "Frankfurt's Cultural Mile Project Faces Skepticism; Theatre Deal Uncertain",
+        "headline_de": "Kulturmeile-Projekt in Frankfurt bröckelt; Bühnen-Deal unsicher",
+        "headline_easy": "Das Projekt Kulturmeile in Frankfurt ist nicht sicher. Auch der Plan für neue Bühnen ist unsicher.",
+        "summary_en": "Skepticism is growing around Frankfurt's 'Kunstmeile' project, while a deal to fund the new Municipal Theatre is also facing challenges. The CDU party is expressing doubts about a property transaction intended to clear the way for the theatre's construction.",
+        "summary_de": "Die Skepsis gegenüber dem Frankfurter 'Kunstmeile'-Projekt wächst, und auch ein Deal zur Finanzierung der neuen Städtischen Bühnen steht vor Herausforderungen. Die CDU äußert Zweifel an einer Grundstückstransaktion, die den Weg für den Theaterneubau ebnen soll.",
+        "summary_easy": "Das Projekt 'Kulturmeile' in Frankfurt hat Probleme. Die CDU ist gegen einen Deal für neue Theater. Ein Grundstück soll verkauft werden, aber die CDU zweifelt.",
+        "links": [
+          {
+            "title": "Heute in Rhein-Main: Projekt Kulturmeile bröckelt: Wachsende Skepsis gegenüber Projekt Kunstmeile in Frankfurt. Und blumige Grüße eines Sechzehnjährigen in Darmstadt. Die F.A.Z.-Hauptwache blickt auf die Themen des Tages.",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-kulturmeile-broeckelt-201735447.html"
+          },
+          {
+            "title": "Skepsis bei der CDU: Bühnen-Deal in Frankfurt steht auf der Kippe: Mit einem Grundstücksgeschäft soll der Weg frei gemacht werden für den Neubau der Städtischen Bühnen in Frankfurt. Doch in der CDU wächst die Skepsis.",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/neubau-der-staedtischen-buehnen-in-frankfurt-cdu-zweifelt-am-grundstuecksdeal-201731806.html"
+          }
+        ]
+      }
+    ]
+  },
+  "dresden": []
+}
