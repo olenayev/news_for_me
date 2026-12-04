@@ -1,5 +1,5 @@
 {
-  "date": "Thursday, December 03 2026",
+  "date": "Friday, December 04 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,36 +8,48 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Flexible Camper Van Offers Mobile Lodge Experience for Families",
-          "headline_de": "Flexibler Camper Van bietet mobiles Lodge-Erlebnis für Familien",
-          "headline_easy": "Ein neuer Camper ist wie ein Haus für unterwegs.",
-          "summary_en": "A new camper van model, the Spacecamper Classic Dog, is designed to be a versatile mobile living space for families. It offers a flexible interior that can be adapted for various needs, functioning as a comfortable lodge on wheels.",
-          "summary_de": "Ein neues Wohnmobil-Modell, der Spacecamper Classic Dog, ist als vielseitiger mobiler Wohnraum für Familien konzipiert. Er bietet einen flexiblen Innenraum, der an verschiedene Bedürfnisse angepasst werden kann und als komfortable Lodge auf Rädern dient.",
-          "summary_easy": "Der neue Camper heißt Spacecamper Classic Dog. Er ist für Familien gemacht. Man kann darin wohnen wie in einem kleinen Haus.",
+          "headline_en": "German Embassy in Kyiv Hit in Russian Attack; Local Politics and Business Developments Also Noted",
+          "headline_de": "Deutsche Botschaft in Kiew bei russischem Angriff getroffen; auch lokale Politik und Geschäftsentwicklungen bemerkt",
+          "headline_easy": "Die deutsche Botschaft in Kiew wurde von Russland angegriffen. Es gab auch Nachrichten über Politik und Wirtschaft.",
+          "summary_en": "The German embassy in Kyiv was targeted in a Russian attack. Separately, news emerged about Balendra Shah's domestic and foreign policy balance and Craftsman Automation's operational commencement.",
+          "summary_de": "Die deutsche Botschaft in Kiew war Ziel eines russischen Angriffs. Separat gab es Nachrichten über die Balance von Balendra Shahs Innen- und Außenpolitik und den Betriebsbeginn von Craftsman Automation.",
+          "summary_easy": "Die deutsche Botschaft in Kiew wurde von Russland angegriffen. Es gibt auch Nachrichten über Balendra Shah und seine Politik. Eine Firma beginnt mit der Arbeit.",
           "links": [
             {
-              "title": "Flexible cross-badge camper van is a mobile lodge for the WHOLE family",
-              "url": "https://newatlas.com/campervans/spacecamper-classic-dog-camper-van/"
+              "title": "'Deliberate, brazen, vile': German embassy hit in Russian hellfire on Kyiv",
+              "url": "https://timesofindia.indiatimes.com/world/europe/deliberate-brazen-vile-german-embassy-hit-in-russian-hellfire-on-kyiv/articleshow/13640115.cms"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Craftsman Automation Commences Phase II Operations; German Embassy Targeted in Kyiv",
+          "headline_de": "Craftsman Automation nimmt Phase II in Betrieb; deutsche Botschaft in Kiew Ziel eines Angriffs",
+          "headline_easy": "Eine Firma namens Craftsman Automation startet neue Arbeiten. Die deutsche Botschaft in Kiew wurde angegriffen.",
+          "summary_en": "Craftsman Automation has begun commercial operations for Phase II at its manufacturing facility. Meanwhile, the German embassy in Kyiv was struck by Russian forces, described as a deliberate attack.",
+          "summary_de": "Craftsman Automation hat den kommerziellen Betrieb für Phase II in seiner Produktionsstätte aufgenommen. Unterdessen wurde die deutsche Botschaft in Kiew von russischen Streitkräften getroffen, was als absichtlicher Angriff beschrieben wurde.",
+          "summary_easy": "Die Firma Craftsman Automation hat neue Arbeiten begonnen. Die deutsche Botschaft in Kiew wurde von Russland angegriffen.",
+          "links": [
+            {
+              "title": "Craftsman Automation commences commercial operations of Phase II at its Kothavadi manufacturing facility",
+              "url": "https://www.thehindubusinessline.com/companies/craftsman-automation-commences-commercial-operations-of-phase-ii-at-its-kothavadi-manufacturing-facility/article71771847.ece"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Nvidia Chip Export Controls Explained; Amazon Offers Human-Supervised AI Agents",
-          "headline_de": "Exportkontrollen für Nvidia-Chips erklärt; Amazon bietet KI-Agenten mit menschlicher Aufsicht an",
-          "headline_easy": "Regeln für Computer-Chips. Amazon hat neue Roboter.",
-          "summary_en": "The article discusses how export controls on Nvidia chips are designed to protect US national security. Additionally, Amazon is introducing AI agents that will operate with human oversight amidst increasing demands for return on investment.",
-          "summary_de": "Der Artikel erklärt, wie Exportkontrollen für Nvidia-Chips die nationale Sicherheit der USA schützen sollen. Darüber hinaus führt Amazon KI-Agenten ein, die angesichts steigender ROI-Forderungen unter menschlicher Aufsicht arbeiten werden.",
-          "summary_easy": "Man spricht über Regeln für Computer-Chips von Nvidia. Sie sollen die USA schützen. Amazon hat auch neue Roboter. Ein Mensch passt auf die Roboter auf.",
+          "headline_en": "Unusual European Christmas Markets Highlighted; Book Recommendation Offered",
+          "headline_de": "Ungewöhnliche europäische Weihnachtsmärkte hervorgehoben; Buchempfehlung angeboten",
+          "headline_easy": "Es gibt besondere Weihnachtsmärkte in Europa. Ein Buch wird empfohlen.",
+          "summary_en": "The article points to unusual European Christmas markets as a cultural or travel highlight. Another piece offers a book recommendation for the Christmas season.",
+          "summary_de": "Der Artikel weist auf ungewöhnliche europäische Weihnachtsmärkte als kulturelles oder Reisehighlight hin. Ein anderer Beitrag gibt eine Buchempfehlung für die Weihnachtszeit.",
+          "summary_easy": "Der Artikel zeigt besondere Weihnachtsmärkte in Europa. Es gibt auch eine Empfehlung für ein Buch.",
           "links": [
             {
-              "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
-              "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357"
-            },
-            {
-              "title": "Amazon offers trustworthy AI agents with humans in charge amid rising RoI calls",
-              "url": "https://www.livemint.com/companies/news/amazon-offers-trustworthy-ai-agents-with-humans-in-charge-amid-rising-roi-calls-11796116110930.html"
+              "title": "Have You Heard of These Unusual European Christmas Markets?",
+              "url": "https://www.nationalgeographic.com/travel/article/most-unusual-european-christmas-markets"
             }
           ]
         }
@@ -50,40 +62,64 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "AI Scaling Strategies and Calls for Reparations for Slavery",
-          "headline_de": "Strategien zur Skalierung von KI und Forderungen nach Reparationen für Sklaverei",
-          "headline_easy": "Wie man KI besser macht. Forderung nach Geld für Sklaverei.",
-          "summary_en": "An interview discusses the 'Agent Factory Model' for scaling enterprise AI. Separately, there are calls for global reparations for slavery, urging Europe and companies to pay for their historical roles.",
-          "summary_de": "Ein Interview diskutiert das 'Agent Factory Model' zur Skalierung von Enterprise KI. Separat gibt es Forderungen nach globalen Reparationen für Sklaverei, die Europa und Unternehmen auffordern, für ihre historischen Rollen zu zahlen.",
-          "summary_easy": "Ein Gespräch erklärt, wie man mehr von KI machen kann. Eine Person will Geld. Sie sagt, dass Europa und Firmen Geld für Sklaverei geben sollen.",
+          "headline_en": "Deals on Photo Equipment in Europe; Tragic Family Story from Canary Islands",
+          "headline_de": "Angebote für Fotoausrüstung in Europa; tragische Familiengeschichte von den Kanarischen Inseln",
+          "headline_easy": "Es gibt gute Angebote für Kameras in Europa. Eine traurige Geschichte über eine Familie von den Kanaren.",
+          "summary_en": "Several deals on photographic equipment are available across Europe, with specific discounts on Lumix and OM-1 camera models. A somber report details a family's tragic attempt to reach the Canary Islands.",
+          "summary_de": "Mehrere Angebote für Fotoausrüstung sind in ganz Europa verfügbar, mit speziellen Rabatten auf Lumix- und OM-1-Kameramodelle. Ein ernüchternder Bericht beschreibt den tragischen Versuch einer Familie, die Kanarischen Inseln zu erreichen.",
+          "summary_easy": "Es gibt Angebote für Kameras in Europa. Eine Familie versuchte, auf die Kanaren zu gehen, aber alle starben. Das ist eine traurige Geschichte.",
           "links": [
             {
-              "title": "The Agent Factory Model: Scaling Enterprise AI – Interview with Alan Nichol of Rasa",
-              "url": "https://customerthink.com/the-agent-factory-model-scaling-enterprise-ai-interview-with-alan-nichol-of-rasa/"
-            },
+              "title": "MFT deals in Europe (Dec 3): Lumix GH5 II + Leica 12-60mm £1,199 (−25%), OM-1 II + 12-40mm PRO II €2,689 at Calumet and Fotokoch",
+              "url": "https://www.43rumors.com/amazon-deals-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Camera Deals in Europe; Harrowing Account of Siblings Lost at Sea",
+          "headline_de": "Kamera-Angebote in Europa; erschütternder Bericht über verlorene Geschwister auf See",
+          "headline_easy": "Es gibt Angebote für Kameras in Europa. Eine Familie ist gestorben.",
+          "summary_en": "The news includes information on sales for camera equipment across Europe. A deeply concerning report shares the story of seven siblings who died attempting to reach the Canary Islands.",
+          "summary_de": "Die Nachrichten enthalten Informationen über Verkäufe von Kameraausrüstung in ganz Europa. Ein zutiefst beunruhigender Bericht teilt die Geschichte von sieben Geschwistern, die beim Versuch, die Kanarischen Inseln zu erreichen, ums Leben kamen.",
+          "summary_easy": "Es gibt Angebote für Kameras in Europa. Sieben Geschwister sind gestorben, als sie versuchten, zu den Kanaren zu kommen. Das ist sehr traurig.",
+          "links": [
             {
-              "title": "Joy Reid calls for ‘global reparations movement,’ urges Europe and companies to pay for slavery",
-              "url": "https://www.foxnews.com/media/joy-reid-calls-global-reparations-movement-urges-europe-companies-pay-slavery"
+              "title": "'My seven siblings secretly left for Canary Islands, they all died'",
+              "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Microsoft Outlook Outage Could Cost $500 Million; Nepal's Business News Snapshot",
-          "headline_de": "Microsoft Outlook-Ausfall könnte 500 Millionen Dollar kosten; Überblick über Nepals Wirtschaftsnachrichten",
-          "headline_easy": "Computer-Programm fällt aus. Das kostet viel Geld. Nachrichten aus Nepal.",
-          "summary_en": "A Microsoft Outlook outage is estimated to cost nearly $500 million in lost revenue, according to an executive. The update also includes a digest of business news from Nepal.",
-          "summary_de": "Ein Ausfall von Microsoft Outlook wird laut einem Manager schätzungsweise fast 500 Millionen Dollar an Umsatzeinbußen kosten. Das Update enthält auch einen Überblick über Wirtschaftsnachrichten aus Nepal.",
-          "summary_easy": "Ein Computer-Programm namens Outlook hat Probleme. Das kostet fast 500 Millionen Dollar. Es gibt auch Nachrichten über Geschäfte in Nepal.",
+          "headline_en": "Jio Platforms and Accenture Form JV; Nepal's Business News Covered",
+          "headline_de": "Jio Platforms und Accenture bilden Joint Venture; Nepals Wirtschaftsnachrichten abgedeckt",
+          "headline_easy": "Jio Platforms und Accenture machen etwas zusammen. Nachrichten aus Nepal.",
+          "summary_en": "Jio Platforms shares saw a rise following news of a joint venture with Accenture, with analysis provided on the deal's impact. Economic news from Nepal is also summarized.",
+          "summary_de": "Die Aktien von Jio Platforms stiegen nach der Nachricht über ein Joint Venture mit Accenture an, wobei die Auswirkungen des Deals analysiert wurden. Wirtschaftsnachrichten aus Nepal werden ebenfalls zusammengefasst.",
+          "summary_easy": "Die Firma Jio Platforms hat eine neue Partnerschaft mit Accenture. Der Handel mit den Aktien war gut. Es gibt auch Nachrichten über die Wirtschaft in Nepal.",
           "links": [
             {
-              "title": "Economic Digest: A Snapshot of Nepal’s Business News",
-              "url": "https://english.khabarhub.com/2026/02/577658/"
-            },
+              "title": "Jio Platforms shares gain 2% on Accenture JV; MOFSL decodes deal impact",
+              "url": "https://www.business-standard.com/markets/news/jio-platforms-shares-gain-2-on-accenture-jv-mofsl-decodes-deal-impact-126120300161_1.html"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Adidas CEO Comments on Nike; Photography Gear Deals and Tech Manufacturer News",
+          "headline_de": "Adidas-CEO äußert sich zu Nike; Angebote für Fotoausrüstung und Nachrichten von Technologieherstellern",
+          "headline_easy": "Der Chef von Adidas sprach über Nike. Es gibt Angebote für Kameras. Nachrichten über Technik.",
+          "summary_en": "Adidas CEO Bjørn Gulden made comments regarding Nike CFO's revenue statements. Additionally, there are deals available for photographic equipment in Europe and news regarding a manufacturing facility's operations.",
+          "summary_de": "Adidas CEO Bjørn Gulden äußerte sich zu den Umsatzmitteilungen des Nike CFO. Darüber hinaus gibt es Angebote für Fotoausrüstung in Europa und Nachrichten über den Betriebsbeginn einer Produktionsstätte.",
+          "summary_easy": "Der Chef von Adidas hat etwas über Nike gesagt. Es gibt Angebote für Kameras in Europa. Eine Firma startet neue Arbeiten.",
+          "links": [
             {
-              "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-              "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+              "title": "Adidas CEO Bjørn Gulden Calls Out Nike CFO Revenue Comments at 2026 FNAAs",
+              "url": "https://wwd.com/footwear-news/shoe-industry-news/adidas-ceo-bjorn-gulden-nike-cfo-response-fnaa-2026-1239477310/"
             }
           ]
         }
@@ -96,40 +132,80 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Warren Buffett Tributes and Sports News from the US and Asia",
-          "headline_de": "Würdigungen für Warren Buffett und Sportnachrichten aus den USA und Asien",
-          "headline_easy": "Menschen ehren Warren Buffett. Sport-Neuigkeiten.",
-          "summary_en": "Celebrity tributes pour in for the late investor Warren Buffett. The section also includes sports news, such as players from California joining the Brooklyn Nets and the introduction of baseball player Seiya Suzuki.",
-          "summary_de": "Prominente würdigen den verstorbenen Investor Warren Buffett. Der Abschnitt enthält auch Sportnachrichten, wie z. B. Spieler aus Kalifornien, die sich den Brooklyn Nets anschließen, und die Vorstellung des Baseballspielers Seiya Suzuki.",
-          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist gestorben. Es gibt auch Sport-Neuigkeiten. Spieler aus Kalifornien sind jetzt bei den Brooklyn Nets.",
+          "headline_en": "NY School District Criticized for Gaza Lesson; Political Comparison Made",
+          "headline_de": "NY Schulbezirk kritisiert für Gaza-Unterricht; politischer Vergleich gemacht",
+          "headline_easy": "Eine Schule in New York wird kritisiert, weil sie über Gaza gesprochen hat. Ein Politiker vergleicht Dinge.",
+          "summary_en": "A New York school district is facing criticism for its lesson on genocide that specifically mentioned Gaza, reportedly causing division. Separately, a political figure criticized comparisons to Nazi Germany.",
+          "summary_de": "Ein Schulbezirk in New York steht wegen seines Unterrichts über Völkermord, der speziell Gaza erwähnte, in der Kritik und hat Berichten zufolge Spaltungen verursacht. Separat kritisierte eine politische Persönlichkeit Vergleiche mit Nazi-Deutschland.",
+          "summary_easy": "Eine Schule in New York hat über Völkermord gesprochen und Gaza erwähnt. Manche Leute sind nicht glücklich darüber. Ein Politiker hat etwas über Nazi-Deutschland gesagt.",
           "links": [
             {
-              "title": "Every player from California to play for the Brooklyn Nets - Ron Taylor",
-              "url": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/01/every-player-from-california-to-play-for-the-nets-ron-taylor/92937367007/"
-            },
-            {
-              "title": "Padres introduce Seiya Suzuki",
-              "url": "https://www.gaslampball.com/san-diego-padres-news/63767/padres-introduce-seiya-suzuki"
+              "title": "NY school district slammed for singling out Gaza in lesson on genocide: ‘It has torn us apart’",
+              "url": "https://nypost.com/2026/12/02/us-news/ny-school-district-slammed-for-singling-out-gaza-in-lesson-on-genocide-it-has-torn-us-apart/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Warren Buffett Tributes and Sports News from the US and Asia",
-          "headline_de": "Würdigungen für Warren Buffett und Sportnachrichten aus den USA und Asien",
-          "headline_easy": "Menschen ehren Warren Buffett. Sport-Neuigkeiten.",
-          "summary_en": "Celebrity tributes pour in for the late investor Warren Buffett, with one article sharing his final letters to shareholders. The section also includes sports news, such as players from California joining the Brooklyn Nets.",
-          "summary_de": "Prominente würdigen den verstorbenen Investor Warren Buffett, wobei ein Artikel seine letzten Briefe an die Aktionäre teilt. Der Abschnitt enthält auch Sportnachrichten, wie z. B. Spieler aus Kalifornien, die sich den Brooklyn Nets anschließen.",
-          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist gestorben. Ein Artikel zeigt seine letzten Briefe. Es gibt auch Sport-Neuigkeiten. Spieler aus Kalifornien sind jetzt bei den Brooklyn Nets.",
+          "headline_en": "Study Finds Testosterone Levels Increased in US Men; Public Health Topic Explored",
+          "headline_de": "Studie findet erhöhte Testosteronwerte bei Männern in den USA; Thema öffentliche Gesundheit untersucht",
+          "headline_easy": "Männer in den USA haben mehr Testosteron. Es geht um Gesundheit.",
+          "summary_en": "A recent study indicates that testosterone levels among men in the US have actually increased. Another article discusses public health through the lens of mosquitoes.",
+          "summary_de": "Eine aktuelle Studie zeigt, dass die Testosteronspiegel bei Männern in den USA tatsächlich gestiegen sind. Ein weiterer Artikel befasst sich mit der öffentlichen Gesundheit durch die Linse von Mücken.",
+          "summary_easy": "Männer in den USA haben mehr Testosteron, sagt eine Studie. Ein anderer Artikel spricht über Gesundheit und Mücken.",
           "links": [
             {
-              "title": "US business leaders pay tribute to legendary investor Warren Buffett",
-              "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett"
-            },
+              "title": "Testosterone Levels Among Men in The US Have Actually Gone Up, Study Finds",
+              "url": "https://www.sciencealert.com/testosterone-levels-among-men-in-the-us-have-actually-gone-up-study-finds"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Bear Hibernation Facts; Testosterone Levels Rise in US Men",
+          "headline_de": "Fakten zur Bären-Winterruhe; Testosteronspiegel bei Männern in den USA steigen",
+          "headline_easy": "Wie lange schlafen Bären? Männer in den USA haben mehr Testosteron.",
+          "summary_en": "A piece of trivia asks about the duration of bear hibernation. Separately, a study suggests that testosterone levels among men in the US have risen.",
+          "summary_de": "Ein Wissensstück fragt nach der Dauer der Winterruhe von Bären. Separat legt eine Studie nahe, dass die Testosteronspiegel bei Männern in den USA gestiegen sind.",
+          "summary_easy": "Manche Leute fragen, wie lange Bären schlafen. Eine Studie sagt, dass Männer in den USA mehr Testosteron haben.",
+          "links": [
             {
-              "title": "Read one of Warren Buffett’s final letters to shareholders | CNN Business",
-              "url": "https://www.cnn.com/2026/12/01/business/warren-buffett-final-letters-to-shareholders"
+              "title": "How long does a bear stay asleep?",
+              "url": "https://www.lifesciencesworld.com/how-long-does-a-bear-stay-asleep/"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Concerns Raised About Systemic Collapse; Claims Made About Chip Sales to China",
+          "headline_de": "Bedenken hinsichtlich des systemischen Zusammenbruchs geäußert; Behauptungen über Chiphermillen nach China aufgestellt",
+          "headline_easy": "Es gibt Sorgen über den Zusammenbruch des Systems. Es gibt Behauptungen über den Verkauf von Chips nach China.",
+          "summary_en": "Reports discuss concerns over a potential systemic collapse and the lack of a contingency plan. Another article details claims that a former president allowed chip sales to China for personal gain.",
+          "summary_de": "Berichte erörtern Bedenken hinsichtlich eines möglichen systemischen Zusammenbruchs und des Fehlens eines Notfallplans. Ein anderer Artikel beschreibt Behauptungen, dass ein ehemaliger Präsident den Verkauf von Chips nach China zum persönlichen Vorteil genehmigte.",
+          "summary_easy": "Manche Leute machen sich Sorgen, dass das System zusammenbrechen könnte. Es gibt auch eine Behauptung, dass ein früherer Präsident Chips nach China verkauft hat.",
+          "links": [
+            {
+              "title": "We Are Sleepwalking Into A Systemic Collapse — With Zero Plan For What Comes Next",
+              "url": "https://activistpost.com/we-are-sleepwalking-into-a-systemic-collapse-with-zero-plan-for-what-comes-next/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Debate on Brands Blocking AI Agents; Earth Observatory Feature",
+          "headline_de": "Debatte über Marken, die KI-Agenten blockieren; Erdbeobachtungs-Feature",
+          "headline_easy": "Diskussion: Sollen Firmen KI blockieren? Es gibt auch etwas über die Erde.",
+          "summary_en": "An article explores the arguments for and against brands blocking AI agents. Another piece highlights America's first homestead claim, related to earth observation.",
+          "summary_de": "Ein Artikel untersucht die Argumente für und gegen Marken, die KI-Agenten blockieren. Ein weiterer Artikel hebt Amerikas erste Homestead-Ansprüche im Zusammenhang mit der Erdbeobachtung hervor.",
+          "summary_easy": "Manche Firmen wollen nicht, dass KI ihre Webseiten besucht. Es gibt auch einen Artikel über die Erde.",
+          "links": [
+            {
+              "title": "The case for and against brands blocking AI agents",
+              "url": "https://digiday.com/marketing/the-case-for-and-against-brands-blocking-ai-agents/"
             }
           ]
         }
@@ -142,36 +218,64 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Sports and Business Developments in Asia, Including Singapore's AI Push",
-          "headline_de": "Sport- und Geschäftsentwicklungen in Asien, einschließlich Singapurs KI-Offensive",
-          "headline_easy": "Sport- und Geschäfts-Neuigkeiten aus Asien. Singapur macht mehr mit KI.",
-          "summary_en": "News from Asia includes the introduction of baseball player Seiya Suzuki and a combat sports rivalry. Singapore's minister is betting on human touch in the 'attention economy' and pushing for international VFX work, indicating a focus on creative industries and AI.",
-          "summary_de": "Nachrichten aus Asien umfassen die Vorstellung des Baseballspielers Seiya Suzuki und eine Kampfsportrivalität. Singapurs Minister setzt auf den menschlichen Faktor in der 'Aufmerksamkeitsökonomie' und fördert internationale VFX-Arbeit, was auf einen Fokus auf Kreativbranchen und KI hindeutet.",
-          "summary_easy": "In Asien gibt es Sport-Neuigkeiten. Ein Baseballspieler wird vorgestellt. In Singapur will ein Minister die Menschen mit KI verbinden. Sie wollen auch Film-Arbeit machen.",
+          "headline_en": "New Anime Series Announced; Daily Bible Reading Plan Available",
+          "headline_de": "Neue Anime-Serie angekündigt; täglicher Bibel-Leseplan verfügbar",
+          "headline_easy": "Es gibt eine neue Anime-Serie. Man kann jeden Tag in der Bibel lesen.",
+          "summary_en": "A new anime series based on Fujiko Mine's 'Esper Mami' is in development from NHK and Madhouse. A daily chronological reading plan for the Bible is also available.",
+          "summary_de": "Eine neue Anime-Serie basierend auf Fujiko Mines 'Esper Mami' wird von NHK und Madhouse entwickelt. Ein täglicher chronologischer Leseplan für die Bibel ist ebenfalls verfügbar.",
+          "summary_easy": "Eine neue Anime-Serie kommt. Man kann jeden Tag die Bibel lesen. Das ist gut für manche Leute.",
           "links": [
             {
-              "title": "Singapore Minister Bets on Human Touch in ‘Attention Economy,’ Unveils Push for International VFX and Post Work",
-              "url": "https://variety.com/2026/tv/markets-festivals/singapore-minister-human-touch-attention-economy-atf-1236962890/"
+              "title": "‘Doraemon’ Creator’s ‘Esper Mami’ Gets New Anime From NHK and Madhouse",
+              "url": "https://variety.com/2026/tv/markets-festivals/doraemon-creator-esper-mami-new-anime-nhk-madhouse-1236963876/"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Walmart Appoints Flipkart Executive Chair; New Anime Project Announced",
+          "headline_de": "Walmart ernennt Flipkart Executive Chair; neues Anime-Projekt angekündigt",
+          "headline_easy": "Walmart hat einen neuen Chef für Flipkart. Eine neue Anime-Serie kommt.",
+          "summary_en": "Walmart has named Rohit Bhagat as the executive chair and CEO of Flipkart. Meanwhile, a new anime series 'Esper Mami' is being produced by NHK and Madhouse.",
+          "summary_de": "Walmart hat Rohit Bhagat zum Executive Chair und CEO von Flipkart ernannt. Unterdessen wird eine neue Anime-Serie 'Esper Mami' von NHK und Madhouse produziert.",
+          "summary_easy": "Rohit Bhagat ist jetzt der Chef von Flipkart. Eine neue Anime-Serie wird gemacht. Das ist eine gute Nachricht für die Wirtschaft.",
+          "links": [
+            {
+              "title": "Walmart names Rohit Bhagat as Flipkart executive chair, CEO",
+              "url": "https://timesofindia.indiatimes.com/business/india-business/walmart-names-rohit-bhagat-as-flipkart-executive-chair-ceo/articleshow/136401922.cms"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Indian Market Insights and Asian Market Rebound Fueled by AI",
-          "headline_de": "Indische Markteinblicke und asiatische Markterholung durch KI",
-          "headline_easy": "Nachrichten über Geld in Indien. Märkte in Asien erholen sich.",
-          "summary_en": "An expert discusses India's next market leaders, focusing on financials, capex, and consumption. Asian markets are extending gains, with a rebound observed due to AI-driven trading.",
-          "summary_de": "Ein Experte diskutiert Indiens nächste Marktführer, wobei er sich auf Finanzen, Investitionen und Konsum konzentriert. Die asiatischen Märkte bauen ihre Gewinne aus, mit einer Erholung, die durch KI-gesteuerten Handel zu beobachten ist.",
-          "summary_easy": "Ein Experte spricht über gute Firmen in Indien. Märkte in Asien werden besser. Das liegt an Computern, die mit KI handeln.",
+          "headline_en": "Shareholder Perks for Stocks; Jio Platforms and Accenture JV; Stocks to Watch",
+          "headline_de": "Aktionärsvergünstigungen für Aktien; Jio Platforms und Accenture JV; Aktien zu beobachten",
+          "headline_easy": "Vorteile für Aktionäre. Jio und Accenture machen etwas zusammen. Aktien, die man beobachten sollte.",
+          "summary_en": "The article discusses the value of shareholder perks and features stocks to watch, including Jio Platforms. The partnership between Jio Platforms and Accenture is also highlighted.",
+          "summary_de": "Der Artikel erörtert den Wert von Aktionärsvergünstigungen und stellt zu beobachtende Aktien vor, darunter Jio Platforms. Die Partnerschaft zwischen Jio Platforms und Accenture wird ebenfalls hervorgehoben.",
+          "summary_easy": "Manche Aktien geben Vorteile für Leute, die sie kaufen. Jio Platforms und Accenture haben eine neue Partnerschaft. Es gibt auch andere wichtige Aktien.",
           "links": [
             {
-              "title": "ETMarkets Smart Talk | Financials first, capex next, consumption last: Dheeraj Gaur on India's next market leaders",
-              "url": "https://m.economictimes.com/markets/expert-view/etmarkets-smart-talk-financials-first-capex-next-consumption-last-dheeraj-gaur-on-indias-next-market-leaders/articleshow/136356008.cms"
-            },
+              "title": "Free meals, hotel stays and shopping discounts: Do shareholder perks make stocks worth buying?",
+              "url": "https://m.economictimes.com/wealth/invest/free-meals-hotel-stays-and-shopping-discounts-do-shareholder-perks-make-stocks-worth-buying/free-hotel-stays-shopping-discounts-and-burgers-what-do-shareholders-get/slideshow/136401026.cms"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "New Sci-Fi Family Series 'We Will Be Fine' Announced; Anime Production News",
+          "headline_de": "Neue Sci-Fi-Familienserie 'We Will Be Fine' angekündigt; Anime-Produktionsnachrichten",
+          "headline_easy": "Eine neue Science-Fiction-Serie kommt. Es gibt auch Nachrichten über Anime.",
+          "summary_en": "A new sci-fi family series titled 'We Will Be Fine' is being developed by 'Cold War' director Longman Leung. News also includes an upcoming anime production of 'Esper Mami'.",
+          "summary_de": "Eine neue Sci-Fi-Familienserie mit dem Titel 'We Will Be Fine' wird von 'Cold War'-Regisseur Longman Leung entwickelt. Die Nachrichten beinhalten auch eine kommende Anime-Produktion von 'Esper Mami'.",
+          "summary_easy": "Es wird eine neue Science-Fiction-Serie gemacht. Sie heißt 'We Will Be Fine'. Es gibt auch Nachrichten über eine neue Anime-Serie.",
+          "links": [
             {
-              "title": "Stock Market LIVE: GIFT Nifty slumps 200 pts; Asia mkts extend gains on AI-trade rebound",
-              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+              "title": "‘Cold War’ Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series ‘We Will Be Fine’",
+              "url": "https://variety.com/2026/tv/markets-festivals/cold-war-director-longman-leung-sci-fi-series-we-will-be-fine-1236963944/"
             }
           ]
         }
@@ -184,76 +288,80 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Tributes to Warren Buffett and Marvel Character Deep Dive",
-          "headline_de": "Würdigungen für Warren Buffett und tiefe Einblicke in Marvel-Charaktere",
-          "headline_easy": "Menschen ehren Warren Buffett. Ein Blick auf eine Comic-Figur.",
-          "summary_en": "Celebrity tributes, including from Martha Stewart and Jamie Lee Curtis, honor the late investor Warren Buffett. The section also includes an analysis of Scarlet Witch's powers and moments in Marvel comics.",
-          "summary_de": "Prominente Würdigungen, unter anderem von Martha Stewart und Jamie Lee Curtis, ehren den verstorbenen Investor Warren Buffett. Der Abschnitt enthält auch eine Analyse der Kräfte und Momente von Scarlet Witch in Marvel-Comics.",
-          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist tot. Es geht auch um eine Frau aus Comics, Scarlet Witch. Sie ist sehr stark.",
+          "headline_en": "Effective Altruism Movement Expands to Companies; Dietary Advice Discussed",
+          "headline_de": "Bewegung für effektiven Altruismus expandiert zu Unternehmen; diätetische Ratschläge diskutiert",
+          "headline_easy": "Hilfe für andere wird jetzt auch für Firmen angeboten. Es gibt Tipps zum Essen.",
+          "summary_en": "The effective altruism movement, championed by Peter Singer, is now engaging with companies. Advice on dietary choices, such as eating red meat and fruit juice, is also provided.",
+          "summary_de": "Die Bewegung für effektiven Altruismus, angeführt von Peter Singer, engagiert sich nun mit Unternehmen. Ratschläge zu Ernährungsentscheidungen, wie dem Verzehr von rotem Fleisch und Fruchtsaft, werden ebenfalls gegeben.",
+          "summary_easy": "Peter Singer hilft jetzt auch Firmen, gute Dinge zu tun. Es gibt auch Ratschläge, was man essen kann. Zum Beispiel, ob rotes Fleisch gut ist.",
           "links": [
             {
-              "title": "Martha Stewart and Jamie Lee Curtis lead celebrity tributes to Warren Buffett after mogul died at 96",
-              "url": "https://pagesix.com/2026/12/01/celebrity-news/martha-stewart-and-jamie-lee-curtis-lead-celebrity-tributes-to-warren-buffett-after-mogul-died-at-96/"
-            },
-            {
-              "title": "5 Moments That Made the Scarlet Witch Marvel’s Most OP Sorcerer Including 1 That Could Play Into Avengers: Doomsday",
-              "url": "https://comicbook.com/comics/list/5-moments-that-made-the-scarlet-witch-marvels-most-op-sorcerer-including-1-that-could-play-into-avengers-doomsday/"
+              "title": "Peter Singer, a champion of effective altruism, brings his giving movement to new donors: companies",
+              "url": "https://www.livemint.com/companies/peter-singer-a-champion-of-effective-altruism-brings-his-giving-movement-to-new-donors-companies-11796274201100.html"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Tributes to Warren Buffett and Cricket News from India",
-          "headline_de": "Würdigungen für Warren Buffett und Cricket-Nachrichten aus Indien",
-          "headline_easy": "Menschen ehren Warren Buffett. Sport-Nachrichten aus Indien.",
-          "summary_en": "Celebrity tributes pour in for the late investor Warren Buffett. The section also includes sports news, specifically commentary on an Indian cricket team's drawn series and their coach's press conference.",
-          "summary_de": "Prominente Würdigungen gehen an den verstorbenen Investor Warren Buffett. Der Abschnitt enthält auch Sportnachrichten, insbesondere Kommentare zu einer unentschiedenen Serie des indischen Cricket-Teams und der Pressekonferenz ihres Trainers.",
-          "summary_easy": "Bekannte Leute sagen schöne Dinge über Warren Buffett. Er ist tot. Es gibt auch Sport-Nachrichten. Ein Cricket-Team aus Indien hat ein Spiel unentschieden gespielt.",
+          "headline_en": "Effective Altruism Moves to Corporate Donors; Senate to Question Nvidia CEO",
+          "headline_de": "Effektiver Altruismus wechselt zu Unternehmensspendern; Senat wird Nvidia-CEO befragen",
+          "headline_easy": "Gute Taten für Firmen. Der Senat spricht mit dem Chef von Nvidia.",
+          "summary_en": "Peter Singer's effective altruism initiative is now targeting corporate donors. Meanwhile, the Senate is scheduled to question Nvidia CEO Jensen Huang, following his earlier appearance before the House.",
+          "summary_de": "Die Initiative für effektiven Altruismus von Peter Singer zielt nun auf Unternehmensspender ab. Unterdessen soll der Senat den Nvidia-CEO Jensen Huang befragen, nach seinem früheren Auftritt vor dem Repräsentantenhaus.",
+          "summary_easy": "Peter Singer sucht jetzt Hilfe bei Firmen. Der Chef von Nvidia, Jensen Huang, wird vom Senat befragt. Er wurde auch schon vom Repräsentantenhaus befragt.",
           "links": [
             {
-              "title": "Gautam Gambhir's 'victory lap' in press conference: India coach celebrates drawn series, takes aim at critics as WTC final hopes take a hit",
-              "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/gautam-gambhirs-victory-lap-in-press-conference-india-coach-celebrates-drawn-series-takes-aim-at-critics-as-wtc-final-hopes-take-a-hit/articleshow/136356528.cms"
+              "title": "Nvidia CEO's answers frustrated House lawmakers. Now it's the Senate's turn.",
+              "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-testify-publicly-nvidia-050435710.html"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Controversy Over Trump's ICC Stance; Corporate Politics and Lawmakers Questioning Tech CEO",
+          "headline_de": "Kontroverse über Trumps Haltung zum IStGH; Unternehmenspolitik und Gesetzgeber befragen Tech-CEO",
+          "headline_easy": "Probleme mit Trump und dem ICC. Firmenpolitik und Fragen an einen Technik-Chef.",
+          "summary_en": "The article discusses the controversy surrounding former President Trump's desire to change the Rome Statute rules of the International Criminal Court. Separately, corporate political dealings and legislative questioning of a tech CEO are noted.",
+          "summary_de": "Der Artikel erörtert die Kontroverse um den Wunsch des ehemaligen Präsidenten Trump, die Regeln des Römischen Statuts des Internationalen Strafgerichtshofs zu ändern. Separat werden unternehmenspolitische Machenschaften und die Befragung eines Tech-CEOs durch Gesetzgeber erwähnt.",
+          "summary_easy": "Trump will die Regeln des Internationalen Strafgerichtshofs ändern. Das ist umstritten. Es gibt auch politische Dinge bei Firmen und Fragen an einen Technik-Chef.",
+          "links": [
+            {
+              "title": "Trump wants the ICC to change Rome Statute rules: Why that’s controversial",
+              "url": "https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Warren Buffett's Legacy and Investment Philosophy Highlighted",
-          "headline_de": "Warren Buffetts Vermächtnis und Anlagephilosophie hervorgehoben",
-          "headline_easy": "Warren Buffett war ein guter Geld-Mann. Seine Ideen.",
-          "summary_en": "Several articles focus on the enduring investment philosophy and legacy of Warren Buffett, the 'Oracle of Omaha,' following his passing. They explore his foresight, successes, and occasional failures in global finance.",
-          "summary_de": "Mehrere Artikel konzentrieren sich auf die bleibende Anlagephilosophie und das Vermächtnis von Warren Buffett, dem 'Orakel von Omaha', nach seinem Tod. Sie beleuchten seine Weitsicht, seine Erfolge und gelegentlichen Misserfolge im globalen Finanzwesen.",
-          "summary_easy": "Viele Artikel sprechen über Warren Buffett. Er war ein kluger Mann für Geld. Man erzählt von seinen guten Ideen und seinen Fehlern.",
+          "headline_en": "AI Job Market Projections; Corporate Political Influence Detailed",
+          "headline_de": "KI-Arbeitsmarktprognosen; Unternehmenspolitische Einflussnahme detailliert",
+          "headline_easy": "KI schafft und nimmt Arbeitsplätze weg. Firmen haben Einfluss auf Politik.",
+          "summary_en": "A WEF report forecasts AI's impact on the job market, predicting job creation and displacement by 2032. Another piece examines the influence of corporations within the political landscape.",
+          "summary_de": "Ein WEF-Bericht prognostiziert die Auswirkungen von KI auf den Arbeitsmarkt und prognostiziert die Schaffung und Verdrängung von Arbeitsplätzen bis 2032. Ein weiterer Artikel untersucht den Einfluss von Unternehmen in der politischen Landschaft.",
+          "summary_easy": "KI wird neue Jobs schaffen und auch Jobs wegnehmen. Firmen haben viel Einfluss auf die Politik.",
           "links": [
             {
-              "title": "Warren Buffett: The Oracle of Omaha's Enduring Investment Philosophy and Legacy in Global Finance",
-              "url": "https://www.ibtimes.com.au/warren-buffett-dies-legacy-investing-business-1879670"
-            },
-            {
-              "title": "Warren Buffett's foresight, big wins and rare flops built his legacy",
-              "url": "https://www.business-standard.com/world-news/warren-buffett-s-foresight-big-wins-and-rare-flops-built-his-legacy-126120200123_1.html"
+              "title": "AI to create 19 million jobs, displace 18 million globally by 2032: WEF",
+              "url": "https://www.business-standard.com/technology/tech-news/ai-to-create-19-million-jobs-displace-18-million-globally-by-2032-wef-126120300151_1.html"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "University Offers Free ChatGPT Access Amid Faculty Concerns; Jamaica Shocks USWNT",
-          "headline_de": "Universität bietet kostenlosen ChatGPT-Zugang trotz Bedenken von Fakultätsmitgliedern; Jamaika schockiert USWNT",
-          "headline_easy": "Uni gibt gratis KI. Lehrer sind nicht sicher. Jamaika gewinnt gegen USA.",
-          "summary_en": "A university is providing students with free access to ChatGPT, but faculty members express concerns about the deal being 'unwise.' In sports, Jamaica's women's national soccer team has defeated the USWNT in a significant upset.",
-          "summary_de": "Eine Universität bietet Studenten kostenlosen Zugang zu ChatGPT an, aber Fakultätsmitglieder äußern Bedenken, dass der Deal 'unweise' sei. Im Sport hat die Frauenfußballnationalmannschaft Jamaikas die USWNT in einer bedeutenden Überraschung besiegt.",
-          "summary_easy": "Eine Universität gibt Studenten ein Computer-Programm namens ChatGPT. Die Lehrer finden das nicht gut. In einem Sportspiel hat Jamaika gegen die USA gewonnen. Das war eine große Überraschung.",
+          "headline_en": "Debate on AI Agents and Brands; Corporate Political Dealings and Tech CEO Questioning",
+          "headline_de": "Debatte über KI-Agenten und Marken; Unternehmenspolitische Deals und Befragung von Tech-CEOs",
+          "headline_easy": "Diskussion über KI und Firmen. Politische Deals und Fragen an Technik-Chefs.",
+          "summary_en": "The discussion covers whether brands should block AI agents. Additionally, it touches upon corporate political activities and the questioning of a tech CEO by lawmakers.",
+          "summary_de": "Die Diskussion behandelt die Frage, ob Marken KI-Agenten blockieren sollten. Darüber hinaus werden unternehmenspolitische Aktivitäten und die Befragung eines Tech-CEOs durch Gesetzgeber angesprochen.",
+          "summary_easy": "Manche Firmen wollen KI nicht auf ihren Seiten haben. Es gibt auch Nachrichten über Politik und Firmen. Ein Chef von einer Technikfirma wird befragt.",
           "links": [
             {
-              "title": "UC Gives Students Free Access to ChatGPT. Faculty Say OpenAI Deal Is ‘Unwise’",
-              "url": "https://goodmenproject.com/featured-content/uc-gives-students-free-access-to-chatgpt-faculty-say-openai-deal-is-unwise/"
-            },
-            {
-              "title": "Jamaica shocks USWNT in CONCACAF W Championship semifinal for first-ever series win",
-              "url": "https://sbisoccer.com/2026/12/jamaica-shocks-uswnt-in-concacaf-w-championship-semifinal-for-first-ever-series-win"
+              "title": "Choosing Schumer, Senate Corporate Democrats Showed Us Who They Are — and Why We Should Not Trust Them",
+              "url": "https://www.juancole.com/2026/12/choosing-corporate-democrats.html"
             }
           ]
         }
@@ -264,27 +372,27 @@
     "wahlperiode": 21,
     "sitzung": 113,
     "url": "https://dserver.bundestag.de/btp/21/21113.pdf",
-    "summary_en": "The 113th session of the 21st German Bundestag convened on Friday, November 27, 2026. The primary focus was the second reading of the draft Federal Budget Act for 2027 (Haushaltsgesetz 2027 – HG 2027). Discussions also included the Financial Plan of the Federal Republic for 2026-2030. Specifically, Individual Budget 11, concerning the Federal Ministry of Labour and Social Affairs (BMAS), was debated. Speakers included Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Alexander Schweitzer (Federal Minister), Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), and Marc Biadacz (CDU/CSU). Individual Budget 12, covering the Federal Ministry of Transport (BMV), was also addressed, with contributions from Steffen Bilger (Federal Minister) and various MPs. The session further delved into Individual Budget 32 (Federal Debt) and Individual Budget 60 (General Financial Administration). A significant portion of the session was dedicated to the second and third readings of the draft accompanying budget law for 2027 (Haushaltsbegleitgesetz 2027), followed by the third reading of the Federal Budget Act 2027. Explanations regarding the vote on the accompanying budget law were provided by Anna Aeikens (CDU/CSU) and Dr. Reza Asghari (CDU/CSU). A roll-call vote was conducted with a listed result, indicating the passage of key budgetary measures.",
-    "summary_de": "Die 113. Sitzung des Deutschen Bundestages der 21. Wahlperiode fand am Freitag, den 27. November 2026 statt. Der Hauptschwerpunkt lag auf der zweiten Beratung des Entwurfs eines Gesetzes zur Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 – HG 2027). Diskutiert wurde auch der Finanzplan des Bundes 2026 bis 2030. Insbesondere Einzelplan 11, betreffend das Bundesministerium für Arbeit und Soziales (BMAS), wurde beraten. Es sprachen Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Bundesminister Alexander Schweitzer, Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN) und Marc Biadacz (CDU/CSU). Einzelplan 12, zuständig für das Bundesministerium für Verkehr (BMV), wurde ebenfalls thematisiert, mit Beiträgen von Bundesminister Steffen Bilger und verschiedenen Abgeordneten. Die Sitzung befasste sich des Weiteren mit Einzelplan 32 (Bundesschuld) und Einzelplan 60 (Allgemeine Finanzverwaltung). Ein bedeutender Teil der Sitzung war der zweiten und dritten Beratung des Entwurfs eines Haushaltsbegleitgesetzes 2027 gewidmet, gefolgt von der dritten Beratung des Haushaltsgesetzes 2027. Erklärungen zu den Abstimmungen über das Haushaltsbegleitgesetz gaben Anna Aeikens (CDU/CSU) und Dr. Reza Asghari (CDU/CSU). Eine namentliche Abstimmung mit einem aufgeführten Ergebnis fand statt, was auf die Verabschiedung zentraler haushaltspolitischer Maßnahmen hindeutet.",
-    "summary_easy": "Der Bundestag traf sich am 27. November 2026. Die Abgeordneten sprachen über den Bundeshaushalt für das Jahr 2027. Sie diskutierten auch die Finanzen für die nächsten Jahre. Ein wichtiger Punkt war Geld für das Arbeitsministerium. Viele Politiker redeten darüber. Auch das Verkehrsministerium war ein Thema. Das Geld für Schulden wurde besprochen. Danach sprachen die Politiker über ein Gesetz, das den Haushalt unterstützt. Zum Schluss gab es eine wichtige Abstimmung. Mehrere Politiker gaben Erklärungen ab. Die Abstimmung zeigte, dass die wichtigen Haushaltspläne beschlossen wurden.",
+    "summary_en": "The 113th session of the 21st legislative period of the German Bundestag convened on Friday, November 27, 2026. The primary agenda item was the second reading of the federal budget for 2027 (Haushaltsgesetz 2027). This was followed by a discussion of the Federal Government's financial plan for 2026-2030. Specifically, the budget for Individual Plan 11, covering the Federal Ministry of Labour and Social Affairs (BMAS), was debated. Speakers included Marc Biadacz (CDU/CSU), Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Alexander Schweitzer (Minister), Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), Timon Dzienus (BÜNDNIS 90/DIE GRÜNEN), Cansin Köktürk (Die Linke), Sylvia Rietenberg (BÜNDNIS 90/DIE GRÜNEN), Peter Aumer (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Thomas Stephan (AfD), Pascal Reddig (CDU/CSU), Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN), René Springer (AfD), Marcus Bühl (AfD), Peter Bohnhof (AfD), Johannes Winkel (CDU/CSU), Karoline Otte (BÜNDNIS 90/DIE GRÜNEN), Annika Klose (SPD), Florian Oßner (CDU/CSU), Dr. Paula Piechotta (BÜNDNIS 90/DIE GRÜNEN), Uwe Schmidt (SPD), Sascha Wagner (Die Linke), Steffen Bilger (Minister), Wolfgang Wiehle (AfD), Jan Feser (AfD), Armand Zorn (SPD), Dr. Julia Verlinden (BÜNDNIS 90/DIE GRÜNEN), Vinzenz Glaser (Die Linke), Carl-Philipp Sassenrath (CDU/CSU), Maximilian Kneller (AfD), Isabel Cademartori (SPD), Swantje Henrike Michaelsen (BÜNDNIS 90/DIE GRÜNEN), Ines Schwerdtner (Die Linke), Lars Klingbeil (Minister), Peter Boehringer (AfD), Katrin Uhlig (BÜNDNIS 90/DIE GRÜNEN), Doris Achelwilm (Die Linke), Kathrin Michel (SPD), Jörn König (AfD), Lukas Krieger (CDU/CSU), Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), Daniel Walter (SPD), Daniel Kölbl (CDU/CSU), Matthias Gastel (BÜNDNIS 90/DIE GRÜNEN), Ulrich von Zons (AfD), Stephan Brandner (AfD), Dr. Michael Meister (CDU/CSU), and Oliver Pöpsel (CDU/CSU). The session also addressed Individual Plan 12, concerning the Federal Ministry of Transport. Additionally, discussions included Individual Plan 32 (Federal Debt) and Individual Plan 60 (General Financial Administration). The agenda concluded with the second and third readings of the Budgetary Accompanying Law 2027 and the third reading of the Haushaltsgesetz 2027, followed by explanations regarding the vote on the Budgetary Accompanying Law.",
+    "summary_de": "Die 113. Sitzung der 21. Wahlperiode des Deutschen Bundestages fand am Freitag, den 27. November 2026 statt. Hauptpunkt der Tagesordnung war die zweite Beratung des Gesetzes zur Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027). Daran schloss sich die Beratung des Finanzplans des Bundes 2026 bis 2030 an. Insbesondere wurde der Einzelplan 11 des Bundesministeriums für Arbeit und Soziales (BMAS) debattiert. Redner waren unter anderem Marc Biadacz (CDU/CSU), Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Bundesminister Alexander Schweitzer, Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), Timon Dzienus (BÜNDNIS 90/DIE GRÜNEN), Cansin Köktürk (Die Linke), Sylvia Rietenberg (BÜNDNIS 90/DIE GRÜNEN), Peter Aumer (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Thomas Stephan (AfD), Pascal Reddig (CDU/CSU), Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN), René Springer (AfD), Marcus Bühl (AfD), Peter Bohnhof (AfD), Johannes Winkel (CDU/CSU), Karoline Otte (BÜNDNIS 90/DIE GRÜNEN), Annika Klose (SPD), Florian Oßner (CDU/CSU), Dr. Paula Piechotta (BÜNDNIS 90/DIE GRÜNEN), Uwe Schmidt (SPD), Sascha Wagner (Die Linke), Bundesminister Steffen Bilger, Wolfgang Wiehle (AfD), Jan Feser (AfD), Armand Zorn (SPD), Dr. Julia Verlinden (BÜNDNIS 90/DIE GRÜNEN), Vinzenz Glaser (Die Linke), Carl-Philipp Sassenrath (CDU/CSU), Maximilian Kneller (AfD), Isabel Cademartori (SPD), Swantje Henrike Michaelsen (BÜNDNIS 90/DIE GRÜNEN), Ines Schwerdtner (Die Linke), Bundesminister Lars Klingbeil, Peter Boehringer (AfD), Katrin Uhlig (BÜNDNIS 90/DIE GRÜNEN), Doris Achelwilm (Die Linke), Kathrin Michel (SPD), Jörn König (AfD), Lukas Krieger (CDU/CSU), Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), Daniel Walter (SPD), Daniel Kölbl (CDU/CSU), Matthias Gastel (BÜNDNIS 90/DIE GRÜNEN), Ulrich von Zons (AfD), Stephan Brandner (AfD), Dr. Michael Meister (CDU/CSU) und Oliver Pöpsel (CDU/CSU). Weiterhin wurden Einzelplan 12 (Bundesministerium für Verkehr), Einzelplan 32 (Bundesschuld) und Einzelplan 60 (Allgemeine Finanzverwaltung) behandelt. Die Sitzung endete mit der zweiten und dritten Beratung des Haushaltsbegleitgesetzes 2027 sowie der dritten Beratung des Haushaltsgesetzes 2027, gefolgt von Erklärungen zu der Abstimmung über das Haushaltsbegleitgesetz.",
+    "summary_easy": "Der Bundestag traf sich am 27. November 2026. Es ging um den neuen Bundeshaushalt für das Jahr 2027. Politiker sprachen über viele wichtige Themen. Ein großes Thema war Geld für das Arbeitsministerium. Auch das Verkehrsministerium wurde besprochen. Es ging um Schulden und allgemeine Finanzen. Politiker von CDU/CSU, AfD, SPD, Bündnis 90/Die Grünen und Die Linke sagten ihre Meinung. Es gab auch ein Gesetz, das den Haushalt begleitet. Am Ende wurde darüber abgestimmt. Alle wichtigen Entscheidungen sind im Protokoll.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the French Revolution, fashion became a political statement. The sans-culottes, a radical political group, adopted trousers instead of the knee breeches (culottes) favored by the aristocracy, symbolizing their rejection of the old regime and their allegiance to the working class.",
-      "fact_de": "Während der Französischen Revolution wurde Mode zu einer politischen Aussage. Die Sansculotten, eine radikale politische Gruppe, trugen Hosen anstelle der Kniebundhosen (culottes), die vom Adel bevorzugt wurden, und symbolisierten damit ihre Ablehnung des alten Regimes und ihre Loyalität zur Arbeiterklasse.",
-      "fact_easy": "Während der Französischen Revolution war Kleidung wichtig. Die Sansculotten trugen Hosen statt der Kniebundhosen des Adels. Das zeigte, dass sie gegen den Adel waren.",
+      "fact_en": "During the French Revolution, the sans-culottes, a radical political group, became known for their distinctive clothing which rejected the knee-breeches (culottes) worn by the aristocracy. Instead, they favored long trousers and the Phrygian cap, a symbol of liberty.",
+      "fact_de": "Während der Französischen Revolution wurde die radikale politische Gruppe der Sansculotten für ihre charakteristische Kleidung bekannt, die die Kniehosen (Culottes) der Aristokratie ablehnte. Stattdessen bevorzugten sie lange Hosen und die phrygische Mütze als Symbol der Freiheit.",
+      "fact_easy": "Während der Französischen Revolution trugen die Sansculotten lange Hosen. Sie mochten die Kleidung der reichen Leute nicht. Die phrygische Mütze war ein Symbol für Freiheit.",
       "category": "Fashion",
-      "source_title": "The French Revolution: The Legacy of the Sans-Culottes",
-      "source_url": "https://www.lovetoknow.com/style/fashion/french-revolution-legacy-sans-culottes"
+      "source_title": "Sans-culottes",
+      "source_url": "https://en.wikipedia.org/wiki/Sans-culottes"
     },
     {
-      "fact_en": "The practice of 'Wakes' in Ireland, where people would stay up all night with the deceased before burial, originally served a practical purpose beyond mourning. It was to ensure the person was truly dead, preventing premature burials in a time when medical knowledge was limited, and also to protect the body from grave robbers.",
-      "fact_de": "Die irische Tradition der 'Wakes', bei der die Menschen vor der Beerdigung die ganze Nacht beim Verstorbenen blieben, diente ursprünglich einem praktischen Zweck über die Trauer hinaus. Es sollte sichergestellt werden, dass die Person tatsächlich tot war, um vorzeitige Bestattungen zu verhindern, als das medizinische Wissen begrenzt war, und um den Körper vor Grabräubern zu schützen.",
-      "fact_easy": "In Irland gab es früher eine Tradition namens 'Wake'. Die Leute blieben die Nacht beim Toten. Das war wichtig, um sicherzustellen, dass die Person wirklich tot war. Es schützte auch vor Grabräubern.",
+      "fact_en": "The origins of the Christmas tree tradition are debated, but many historians trace it back to 16th-century Germany. Martin Luther is often credited with being one of the first to bring a decorated evergreen tree inside his home, inspired by the sight of stars twinkling through fir trees.",
+      "fact_de": "Die Ursprünge des Weihnachtsbaum-Brauchs sind umstritten, aber viele Historiker führen ihn auf das Deutschland des 16. Jahrhunderts zurück. Martin Luther wird oft als einer der ersten genannt, der einen geschmückten Nadelbaum in sein Haus brachte, inspiriert vom Anblick der Sterne, die durch Tannenbäume funkelten.",
+      "fact_easy": "Weihnachtsbäume kommen vielleicht aus Deutschland. Im 16. Jahrhundert schmückte Martin Luther einen Baum mit Lichtern. Er sah die Sterne durch die Bäume und fand das schön.",
       "category": "Traditions",
-      "source_title": "Irish Wakes and Funerals: A Guide to Traditions and Etiquette",
-      "source_url": "https://www.irishcentral.com/culture/traditions/irish-wakes-funerals-guide-traditions-etiquette"
+      "source_title": "Christmas tree",
+      "source_url": "https://en.wikipedia.org/wiki/Christmas_tree"
     }
   ],
   "frankfurt": {
@@ -292,76 +400,76 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "International Researchers Favor Berlin and Munich, Survey Reveals",
-        "headline_de": "Internationale Forscher bevorzugen Berlin und München laut Stiftungsumfrage",
-        "headline_easy": "Forscher aus anderen Ländern mögen Berlin und München am liebsten.",
-        "summary_en": "A ranking by the Humboldt Foundation shows that international scholarship recipients choose their research locations in Germany themselves. Berlin and Munich are the most popular destinations, attracting more foreign researchers than other cities.",
-        "summary_de": "Ein Ranking der Humboldt-Stiftung zeigt, dass internationale Stipendiaten ihre Forschungsstandorte in Deutschland selbst wählen. Berlin und München sind die beliebtesten Ziele und ziehen mehr ausländische Forscher an als andere Städte.",
-        "summary_easy": "Die Humboldt-Stiftung hat eine Liste gemacht. Forscher aus anderen Ländern wählen ihre Städte in Deutschland selbst. Berlin und München sind am beliebtesten.",
+        "headline_en": "Suicide Rates Rising in Germany, Prevention Can Save Lives",
+        "headline_de": "Suizidzahlen steigen in Deutschland – Prävention kann Leben retten",
+        "headline_easy": "Es gibt mehr Suizide in Deutschland. Hilfe kann Leben retten.",
+        "summary_en": "Suicide claims more lives in Germany annually than traffic accidents, illegal drugs, and violent crimes combined. However, individuals facing suicidal thoughts are not without options, as prevention methods can effectively save lives.",
+        "summary_de": "In Deutschland sterben jedes Jahr mehr Menschen durch Suizid als durch Verkehrsunfälle, Drogen und Gewaltverbrechen zusammen. Dennoch ist man nicht hilflos, denn Prävention kann Leben retten.",
+        "summary_easy": "In Deutschland sterben viele Menschen durch Suizid. Mehr als durch Unfälle oder Drogen. Es gibt Hilfe. Prävention rettet Leben.",
         "links": [
           {
-            "title": "Wissenschaft: Ausländische Forscher zieht es nach Berlin und München: Internationale Stipendiaten der Humboldt-Stiftung wählen ihren Forschungsstandort in Deutschland selbst. Ein Ranking der Stiftung zeigt, welche Städte am beliebtesten sind.",
-            "url": "https://www.tagesspiegel.de/berlin/dpa-wissenschaft-auslandische-forscher-zieht-es-nach-berlin-und-munchen-16354633.html"
+            "title": "Notfälle: Suizidzahlen steigen – Prävention kann Leben retten",
+            "url": "https://www.tagesspiegel.de/wissen/dpa-notfalle-suizidzahlen-steigen--pravention-kann-leben-retten-16359905.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "German Gun Shops Targeted by Burglars Despite High Security",
-        "headline_de": "Waffenläden in Deutschland trotz hoher Sicherheitsstandards im Visier von Einbrechern",
-        "headline_easy": "Einbrecher stehlen Waffen aus Läden, auch wenn sie gut geschützt sind.",
-        "summary_en": "German gun shops are repeatedly being plundered, with concerns escalating after riots in Frankfurt. Authorities plan to enhance security for 800 to 1000 stores, while investigations into incidents, loot, and the debate over stricter regulations continue.",
-        "summary_de": "Immer wieder werden deutsche Waffenläden geplündert, die Sorge steigt nach Krawallen in Frankfurt. Die Behörden planen, den Schutz für 800 bis 1000 Geschäfte zu verbessern, während Ermittlungen zu Vorfällen, Beute und der Debatte über strengere Regeln andauern.",
-        "summary_easy": "Waffenläden in Deutschland werden oft ausgeraubt. Nach Unruhen in Frankfurt sollen mehr Läden besser geschützt werden. Die Polizei untersucht die Taten und die Beute.",
+        "headline_en": "Eintracht Frankfurt Thrills in DFB-Pokal Quarter-Final with 5:2 Victory Over Dortmund",
+        "headline_de": "Eintracht Frankfurt triumphiert im Pokal-Viertelfinale mit 5:2 gegen Dortmund",
+        "headline_easy": "Eintracht Frankfurt gewinnt im Pokal gegen Dortmund.",
+        "summary_en": "Eintracht Frankfurt secured a spectacular 5:2 victory against Borussia Dortmund in the DFB-Pokal quarter-finals. After a thrilling second half, Frankfurt overcame a strong-playing Dortmund, who faltered in the closing minutes.",
+        "summary_de": "Eintracht Frankfurt hat im DFB-Pokal-Viertelfinale einen spektakulären 5:2-Sieg gegen Borussia Dortmund errungen. Nach einer torreichen zweiten Halbzeit schlug Frankfurt den BVB, der in der Schlussphase einbrach.",
+        "summary_easy": "Eintracht Frankfurt hat ein Pokalspiel gewonnen. Sie spielten gegen Dortmund. Das Ergebnis war 5:2 für Frankfurt. Dortmund hat am Ende Fehler gemacht.",
         "links": [
           {
-            "title": "Trotz hoher Sicherheitsstandards - Deutschlands Waffenläden im Visier der Einbrecher!: Immer wieder werden Waffenläden geplündert. Nach Krawallen in Frankfurt sollen 800 bis 1000 Geschäfte besser geschützt werden. Die Recherche zeigt Tatorte, Beute und den Streit über schärfere Sicherheitsregeln.",
-            "url": "https://www.bild.de/politik/waffenlaeden-im-visier-von-pluenderern-polizei-soll-besser-schuetzen-6af494b2c45061d752ba6b26"
+            "title": "DFB-Pokal: Einer für den BVB? Book lobt Frankfurts Pokalheld Ebnoutalib",
+            "url": "https://www.tagesspiegel.de/sport/dpa-dfb-pokal-einer-fur-den-bvb-book-lobt-frankfurts-pokalheld-ebnoutalib-16359827.html"
           },
           {
-            "title": "Heute in Rhein-Main: Projekt Kulturmeile bröckelt: Wachsende Skepsis gegenüber Projekt Kunstmeile in Frankfurt. Und blumige Grüße eines Sechzehnjährigen in Darmstadt. Die F.A.Z.-Hauptwache blickt auf die Themen des Tages.",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-kulturmeile-broeckelt-201735447.html"
+            "title": "5:2 gegen Dortmund: Eintracht Frankfurt spektakulär im Pokal-Viertelfinale",
+            "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/dfb-pokal-eintracht-frankfurt-schlaegt-borussia-dortmund-mit-5-2-201712059.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "German Gun Shops Targeted by Burglars Despite High Security",
-        "headline_de": "Waffenläden in Deutschland trotz hoher Sicherheitsstandards im Visier von Einbrechern",
-        "headline_easy": "Einbrecher stehlen Waffen aus Läden, auch wenn sie gut geschützt sind.",
-        "summary_en": "German gun shops are repeatedly being plundered, with concerns escalating after riots in Frankfurt. Authorities plan to enhance security for 800 to 1000 stores, while investigations into incidents, loot, and the debate over stricter regulations continue.",
-        "summary_de": "Immer wieder werden deutsche Waffenläden geplündert, die Sorge steigt nach Krawallen in Frankfurt. Die Behörden planen, den Schutz für 800 bis 1000 Geschäfte zu verbessern, während Ermittlungen zu Vorfällen, Beute und der Debatte über strengere Regeln andauern.",
-        "summary_easy": "Waffenläden in Deutschland werden oft ausgeraubt. Nach Unruhen in Frankfurt sollen mehr Läden besser geschützt werden. Die Polizei untersucht die Taten und die Beute.",
+        "headline_en": "Eintracht Frankfurt's Pokal Hero Ebnoutalib Sparks Transfer Speculation",
+        "headline_de": "Frankfurts Pokalheld Ebnoutalib weckt Wechselgerüchte",
+        "headline_easy": "Ein Spieler von Frankfurt ist gut. Vielleicht wechselt er zum BVB.",
+        "summary_en": "Younes Ebnoutalib, Eintracht Frankfurt's striker, is generating significant buzz with a hat-trick against Borussia Dortmund and 12 goals in 14 games. His impressive performance has led to transfer rumors, with BVB Sporting Director Ole Book acknowledging his talent.",
+        "summary_de": "Frankfurts Stürmer Younes Ebnoutalib sorgt mit einem Hattrick gegen Borussia Dortmund und 12 Toren in 14 Spielen für Gesprächsstoff. Seine Leistung weckt Wechselgerüchte, BVB-Sportdirektor Ole Book lobt ihn.",
+        "summary_easy": "Younes Ebnoutalib ist ein guter Spieler für Frankfurt. Er hat viele Tore geschossen. Es gibt Gerüchte, dass er zu Dortmund wechseln könnte. Der Sportdirektor von Dortmund findet ihn gut.",
         "links": [
           {
-            "title": "Trotz hoher Sicherheitsstandards - Deutschlands Waffenläden im Visier der Einbrecher!: Immer wieder werden Waffenläden geplündert. Nach Krawallen in Frankfurt sollen 800 bis 1000 Geschäfte besser geschützt werden. Die Recherche zeigt Tatorte, Beute und den Streit über schärfere Sicherheitsregeln.",
-            "url": "https://www.bild.de/politik/waffenlaeden-im-visier-von-pluenderern-polizei-soll-besser-schuetzen-6af494b2c45061d752ba6b26"
+            "title": "DFB-Pokal: Einer für den BVB? Book lobt Frankfurts Pokalheld Ebnoutalib",
+            "url": "https://www.tagesspiegel.de/sport/dpa-dfb-pokal-einer-fur-den-bvb-book-lobt-frankfurts-pokalheld-ebnoutalib-16359827.html"
           },
           {
-            "title": "Heute in Rhein-Main: Projekt Kulturmeile bröckelt: Wachsende Skepsis gegenüber Projekt Kunstmeile in Frankfurt. Und blumige Grüße eines Sechzehnjährigen in Darmstadt. Die F.A.Z.-Hauptwache blickt auf die Themen des Tages.",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-kulturmeile-broeckelt-201735447.html"
+            "title": "5:2 gegen Dortmund: Eintracht Frankfurt spektakulär im Pokal-Viertelfinale",
+            "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/dfb-pokal-eintracht-frankfurt-schlaegt-borussia-dortmund-mit-5-2-201712059.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Frankfurt's Cultural Mile Project Faces Skepticism; Theatre Deal Uncertain",
-        "headline_de": "Kulturmeile-Projekt in Frankfurt bröckelt; Bühnen-Deal unsicher",
-        "headline_easy": "Das Projekt Kulturmeile in Frankfurt ist nicht sicher. Auch der Plan für neue Bühnen ist unsicher.",
-        "summary_en": "Skepticism is growing around Frankfurt's 'Kunstmeile' project, while a deal to fund the new Municipal Theatre is also facing challenges. The CDU party is expressing doubts about a property transaction intended to clear the way for the theatre's construction.",
-        "summary_de": "Die Skepsis gegenüber dem Frankfurter 'Kunstmeile'-Projekt wächst, und auch ein Deal zur Finanzierung der neuen Städtischen Bühnen steht vor Herausforderungen. Die CDU äußert Zweifel an einer Grundstückstransaktion, die den Weg für den Theaterneubau ebnen soll.",
-        "summary_easy": "Das Projekt 'Kulturmeile' in Frankfurt hat Probleme. Die CDU ist gegen einen Deal für neue Theater. Ein Grundstück soll verkauft werden, aber die CDU zweifelt.",
+        "headline_en": "Eintracht Frankfurt Advances in DFB-Pokal with Dominant 5:2 Win Over Dortmund",
+        "headline_de": "Eintracht Frankfurt erreicht Pokal-Halbfinale mit souveränem 5:2-Sieg gegen Dortmund",
+        "headline_easy": "Eintracht Frankfurt gewinnt ein wichtiges Pokalspiel.",
+        "summary_en": "Eintracht Frankfurt has advanced to the DFB-Pokal quarter-finals after a remarkable 5:2 victory against a strong Borussia Dortmund side. The match saw a thrilling second half, with the visitors losing momentum and their composure in the final minutes.",
+        "summary_de": "Eintracht Frankfurt ist nach einem beeindruckenden 5:2-Sieg gegen einen stark aufspielenden BVB ins Pokal-Viertelfinale eingezogen. Das Spiel war von einer mitreißenden zweiten Halbzeit geprägt, in der die Gäste in den Schlussminuten nachließen.",
+        "summary_easy": "Eintracht Frankfurt hat ein Spiel im DFB-Pokal gewonnen. Sie haben gegen Dortmund 5:2 gewonnen. Das war ein sehr gutes Spiel für Frankfurt. Dortmund hat danach schlechter gespielt.",
         "links": [
           {
-            "title": "Heute in Rhein-Main: Projekt Kulturmeile bröckelt: Wachsende Skepsis gegenüber Projekt Kunstmeile in Frankfurt. Und blumige Grüße eines Sechzehnjährigen in Darmstadt. Die F.A.Z.-Hauptwache blickt auf die Themen des Tages.",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-kulturmeile-broeckelt-201735447.html"
+            "title": "DFB-Pokal: Einer für den BVB? Book lobt Frankfurts Pokalheld Ebnoutalib",
+            "url": "https://www.tagesspiegel.de/sport/dpa-dfb-pokal-einer-fur-den-bvb-book-lobt-frankfurts-pokalheld-ebnoutalib-16359827.html"
           },
           {
-            "title": "Skepsis bei der CDU: Bühnen-Deal in Frankfurt steht auf der Kippe: Mit einem Grundstücksgeschäft soll der Weg frei gemacht werden für den Neubau der Städtischen Bühnen in Frankfurt. Doch in der CDU wächst die Skepsis.",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/neubau-der-staedtischen-buehnen-in-frankfurt-cdu-zweifelt-am-grundstuecksdeal-201731806.html"
+            "title": "5:2 gegen Dortmund: Eintracht Frankfurt spektakulär im Pokal-Viertelfinale",
+            "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/dfb-pokal-eintracht-frankfurt-schlaegt-borussia-dortmund-mit-5-2-201712059.html"
           }
         ]
       }
