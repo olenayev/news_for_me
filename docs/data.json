@@ -1,5 +1,5 @@
 {
-  "date": "Sunday, December 06 2026",
+  "date": "Monday, December 07 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,48 +8,40 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "EU Suggests Russian Attacks in Ukraine May Constitute War Crimes",
-          "headline_de": "EU deutet an, dass russische Angriffe in der Ukraine Kriegsverbrechen sein könnten",
-          "headline_easy": "Die EU sagt: Russische Angriffe in der Ukraine sind vielleicht Kriegsverbrechen.",
-          "summary_en": "The European Union has indicated that recent Russian attacks in Ukraine could be classified as war crimes. This statement comes amidst ongoing conflict and raises serious international legal concerns. The EU is monitoring the situation closely.",
-          "summary_de": "Die Europäische Union hat angedeutet, dass jüngste russische Angriffe in der Ukraine als Kriegsverbrechen eingestuft werden könnten. Diese Aussage kommt inmitten des andauernden Konflikts und wirft ernste internationale rechtliche Bedenken auf. Die EU beobachtet die Situation genau.",
-          "summary_easy": "Die EU sagt, Russland hat vielleicht Kriegsverbrechen in der Ukraine begangen. Es gibt Krieg. Die EU schaut genau zu.",
+          "headline_en": "FIFA Women's World Cup 2027 Qualifiers and Bundesliga Rivalry",
+          "headline_de": "Qualifikation für die FIFA Frauen-Weltmeisterschaft 2027 und Bundesliga-Rivalität",
+          "headline_easy": "Teams für Frauen-WM 2027 und Fußballspiel in Deutschland",
+          "summary_en": "The FIFA Women's World Cup 2027 qualification process is underway, with teams vying for a spot in the tournament. Additionally, the report highlights an anticipated Bundesliga match between BVB and Schalke, marking their first encounter since 2023.",
+          "summary_de": "Die Qualifikation für die FIFA Frauen-Weltmeisterschaft 2027 läuft, und Teams kämpfen um einen Platz im Turnier. Außerdem hebt der Bericht ein erwartetes Bundesliga-Spiel zwischen BVB und Schalke hervor, das erste Aufeinandertreffen seit 2023.",
+          "summary_easy": "Teams spielen für die Frauen-WM 2027. Ein Fußballspiel zwischen BVB und Schalke ist wichtig. Es ist das erste Spiel seit 2023.",
           "links": [
             {
-              "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
-              "url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "AI Avatars to Enhance Global Business Product Explanations",
-          "headline_de": "KI-Avatare zur Verbesserung der globalen Produktbeschreibungen von Unternehmen",
-          "headline_easy": "KI-Avatare helfen Firmen, Produkte auf der ganzen Welt zu erklären.",
-          "summary_en": "Artificial intelligence avatars are emerging as a powerful tool for businesses to explain their products across diverse global markets. This technology offers a new way to overcome language barriers and provide engaging product demonstrations. Companies are exploring its potential for enhanced customer outreach.",
-          "summary_de": "Künstliche Intelligenz-Avatare entwickeln sich zu einem leistungsstarken Werkzeug für Unternehmen, um ihre Produkte in verschiedenen globalen Märkten zu erklären. Diese Technologie bietet eine neue Möglichkeit, Sprachbarrieren zu überwinden und ansprechende Produktvorführungen zu ermöglichen. Unternehmen erkunden ihr Potenzial für eine verbesserte Kundenansprache.",
-          "summary_easy": "Firmen können Avatare nutzen. Avatare sind wie Computer-Figuren. Sie erklären Produkte für Leute in anderen Ländern. Das ist neu und hilft den Firmen.",
-          "links": [
+              "title": "Which teams have qualified for the FIFA Women’s World Cup 2027?",
+              "url": "https://www.aljazeera.com/sports/2026/12/6/which-teams-have-qualified-for-the-fifa-womens-world-cup-2027"
+            },
             {
-              "title": "How AI Avatars Can Help Businesses Explain Their Products Across Global Markets",
-              "url": "https://addicted2success.com/ai/how-ai-avatars-can-help-businesses-explain-products-across-global-markets/"
+              "title": "Comment Thread: BVB Visit Schalke For the First Time Since 2023",
+              "url": "https://www.fearthewall.com/bvb-league/25582/comment-thread-bvb-visit-schalke-for-the-first-time-since-2023"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Book Review: 'How the World Really Works' by Vaclav Smil",
-          "headline_de": "Buchrezension: 'How the World Really Works' von Vaclav Smil",
-          "headline_easy": "Buch-Rezension: 'Wie die Welt wirklich funktioniert' von Vaclav Smil",
-          "summary_en": "A review of Vaclav Smil's book, 'How the World Really Works,' explores its examination of fundamental aspects of our modern world. The book delves into topics such as energy, materials, and demographics, offering a data-driven perspective. It's presented as an essential read for understanding global systems.",
-          "summary_de": "Eine Rezension von Vaclav Smils Buch 'How the World Really Works' untersucht seine Auseinandersetzung mit grundlegenden Aspekten unserer modernen Welt. Das Buch befasst sich mit Themen wie Energie, Materialien und Demografie und bietet eine datengesteuerte Perspektive. Es wird als eine wesentliche Lektüre zum Verständnis globaler Systeme dargestellt.",
-          "summary_easy": "Ein Buch wurde rezensiert. Es heißt 'Wie die Welt wirklich funktioniert'. Es geht um Energie und wichtige Dinge. Es hilft, die Welt zu verstehen.",
+          "headline_en": "Julian Nagelsmann's Future and Cultural Commentary",
+          "headline_de": "Die Zukunft von Julian Nagelsmann und kulturelle Kommentare",
+          "headline_easy": "Fußballtrainer und ein Text über Frankreich",
+          "summary_en": "This section focuses on the future prospects of football coach Julian Nagelsmann. It also includes a piece analyzing the global misinterpretation of French youth revolts and a lighthearted guide to avoiding holiday cheer.",
+          "summary_de": "Dieser Abschnitt konzentriert sich auf die Zukunftsaussichten des Fußballtrainers Julian Nagelsmann. Er enthält auch einen Artikel, der die globale Fehlinterpretation französischer Jugendaufstände analysiert, sowie einen humorvollen Leitfaden zur Vermeidung von Feiertagsstimmung.",
+          "summary_easy": "Es geht um den Fußballtrainer Julian Nagelsmann. Ein Text erklärt Frankreich. Ein anderer Text hilft, die Feiertage zu vermeiden.",
           "links": [
             {
-              "title": "Book review Smil “How the world really works”",
-              "url": "https://energyskeptic.com/2026/book-review-smil-how-the-world-really-works/"
+              "title": "What’s next for Julian Nagelsmann?",
+              "url": "https://www.bavarianfootballworks.com/bayern-munich-alumni/290644/whats-next-for-julian-nagelsmann"
+            },
+            {
+              "title": "“The French Are Like That”: Why the World Misreads France’s Youth Revolt",
+              "url": "https://www.fairobserver.com/politics/the-french-are-like-that-why-the-world-misreads-frances-youth-revolt/"
             }
           ]
         }
@@ -62,80 +54,36 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "WWE Superstar Carlos Ruiz's Journey from Football to Wrestling Stardom in Spain",
-          "headline_de": "WWE-Superstar Carlos Ruiz's Reise vom Fußball zum Wrestling-Star in Spanien",
-          "headline_easy": "Carlos Ruiz: Vom Fußball zum Wrestling-Star in Spanien",
-          "summary_en": "WWE superstar Carlos Ruiz has a remarkable story, having left his football dreams at Real Madrid to become Spain's first championship-winning wrestling star. His journey involved mastering professional wrestling and creating a unique persona. He is celebrated for his achievements in a new sport.",
-          "summary_de": "Der WWE-Superstar Carlos Ruiz hat eine bemerkenswerte Geschichte hinter sich, da er seine Fußballträume bei Real Madrid aufgab, um Spaniens erster Meister im Wrestling zu werden. Seine Reise beinhaltete das Meistern des professionellen Wrestlings und die Schaffung einer einzigartigen Identität. Er wird für seine Erfolge in einer neuen Sportart gefeiert.",
-          "summary_easy": "Carlos Ruiz ist ein Wrestling-Star. Er spielte früher Fußball. Jetzt ist er ein Champion im Wrestling. Er ist der erste in Spanien.",
+          "headline_en": "Global Sports, Russian Art, and Disney Memes",
+          "headline_de": "Weltweiter Sport, russische Kunst und Disney-Memes",
+          "headline_easy": "Fußball-WM, russische Kunst und Bilder von Disney",
+          "summary_en": "This section covers the FIFA Women's World Cup 2027 qualifiers, an exploration of the art and imagery of Russia, and a compilation of the week's best Disney memes.",
+          "summary_de": "Dieser Abschnitt behandelt die Qualifikation für die FIFA Frauen-Weltmeisterschaft 2027, eine Erkundung der Kunst und Bilder Russlands sowie eine Zusammenstellung der besten Disney-Memes der Woche.",
+          "summary_easy": "Es geht um die Frauen-WM 2027. Ein Text zeigt Kunst aus Russland. Ein anderer Text hat die besten Disney-Bilder von der Woche.",
           "links": [
             {
-              "title": "Axiom's journey behind the mask: How WWE superstar Carlos Ruiz left his Real Madrid football dreams behind, mastered professional wrestling and became Spain's first championship-winning wrestling star",
-              "url": "https://timesofindia.indiatimes.com/sports/wwe/top-stories/axioms-journey-behind-the-mask-how-wwe-superstar-carlos-ruiz-left-his-real-madrid-football-dreams-behind-mastered-professional-wrestling-and-became-spains-first-championship-winning-wrestling-star/articleshow/136480833.cms"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Air France Flight Attendants Instructed to Monitor Passenger Consumption",
-          "headline_de": "Air France Flugbegleiter angewiesen, den Konsum der Passagiere zu überwachen",
-          "headline_easy": "Flugbegleiter von Air France sollen aufpassen, was Passagiere essen und trinken.",
-          "summary_en": "Air France flight attendants have been instructed to track passengers who have not consumed food or drinks during long, 11-hour flights. This new directive aims to ensure passenger well-being or potentially monitor resource usage. The specifics behind the instruction remain under observation.",
-          "summary_de": "Flugbegleiter von Air France wurden angewiesen, Passagiere zu erfassen, die während langer 11-stündiger Flüge keine Speisen oder Getränke zu sich genommen haben. Diese neue Anweisung zielt darauf ab, das Wohlbefinden der Passagiere zu gewährleisten oder potenziell den Ressourcenverbrauch zu überwachen. Die Einzelheiten hinter der Anweisung bleiben unter Beobachtung.",
-          "summary_easy": "Air France hat neue Regeln. Flugbegleiter sollen schauen, ob Passagiere nichts essen oder trinken. Das ist bei langen Flügen. Man will wissen, ob es den Leuten gut geht.",
-          "links": [
-            {
-              "title": "Air France Flight Attendants Told to List Passengers Who Haven’t Eaten or Drunk Anything During 11-Hour Flight",
-              "url": "https://www.paddleyourownkanoo.com/2026/12/05/air-france-flight-attendants-told-to-list-passengers-who-havent-eaten-or-drunk-anything-during-11-hour-flight/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Juventus Interested in Man City Player Following Transfer Blow",
-          "headline_de": "Juventus an Man-City-Spieler interessiert nach Transfer-Rückschlag",
-          "headline_easy": "Juventus will einen Spieler von Manchester City. Es gab ein Problem beim Transfer.",
-          "summary_en": "Juventus is reportedly showing interest in a player from Manchester City following a setback in their transfer plans. The club is looking to strengthen its squad and has identified a potential target. This move comes as part of their strategy to improve team performance.",
-          "summary_de": "Juventus zeigt Berichten zufolge Interesse an einem Spieler von Manchester City nach einem Rückschlag bei seinen Transferplänen. Der Verein möchte seinen Kader verstärken und hat einen potenziellen Kandidaten identifiziert. Dieser Schritt ist Teil seiner Strategie zur Verbesserung der Teamleistung.",
-          "summary_easy": "Juventus ist ein Fußballclub. Sie wollen einen neuen Spieler. Der Spieler kommt von Manchester City. Das ist ein anderer Fußballclub. Sie hatten Probleme mit Transfers.",
-          "links": [
-            {
-              "title": "Juventus eye Man City outcast Aït-Nouri after Cabal blow",
-              "url": "https://football-italia.net/juventus-eye-man-city-outcast-ait-nouri/"
+              "title": "You may not know his name, but you’ve seen the Russia this man created",
+              "url": "https://rt-english.com/russia/648831-viktor-vasnetsov-russia-its-imagination/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Cost of Living in Greece: An In-Depth Analysis",
-          "headline_de": "Lebenshaltungskosten in Griechenland: Eine eingehende Analyse",
-          "headline_easy": "Wie viel kostet das Leben in Griechenland?",
-          "summary_en": "An analysis details the cost of living in Greece, breaking down where residents' money is typically spent. The report provides insights into expenses such as housing, food, and transportation, offering a guide for understanding financial realities in the country. It highlights key economic factors affecting citizens.",
-          "summary_de": "Eine Analyse beschreibt die Lebenshaltungskosten in Griechenland und zerlegt, wofür das Geld der Einwohner typischerweise ausgegeben wird. Der Bericht gibt Einblicke in Ausgaben wie Wohnen, Lebensmittel und Transport und bietet einen Leitfaden zum Verständnis der finanziellen Realitäten im Land. Er beleuchtet wichtige wirtschaftliche Faktoren, die die Bürger betreffen.",
-          "summary_easy": "Es gibt Informationen über das Geld in Griechenland. Wie viel kostet es, dort zu leben? Man sieht, wofür die Leute ihr Geld ausgeben. Zum Beispiel für Essen und Wohnen.",
+          "headline_en": "Sports Performance, AI-Driven Disinformation, and Healthcare Shortages",
+          "headline_de": "Sportliche Leistung, KI-gesteuerte Desinformation und Engpässe im Gesundheitswesen",
+          "headline_easy": "Sport-Noten, falsche Nachrichten und kranke Menschen",
+          "summary_en": "This section features a report card on Minnesota Timberwolves' bench performance. It also covers warnings from MI6 about Russian AI-enabled fake news and concerning reports of heart patients dying due to hospital shortages.",
+          "summary_de": "Dieser Abschnitt enthält einen Leistungsbericht für die Ersatzbank der Minnesota Timberwolves. Er behandelt auch Warnungen des MI6 vor russischen KI-gestützten gefälschten Nachrichten und besorgniserregende Berichte über Herzkranke, die aufgrund von Krankenhausengpässen sterben.",
+          "summary_easy": "Es gibt Noten für ein Basketball-Team. MI6 warnt vor falschen Nachrichten aus Russland. Menschen mit Herzproblemen sterben, weil das Krankenhaus nicht genug Platz und Personal hat.",
           "links": [
             {
-              "title": "Cost of Living in Greece: Where Your Money Actually Goes",
-              "url": "https://greeknetwork.gr/2026/12/05/cost-of-living-in-greece-where-your-money-actually-goes/"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "Security Vulnerability Found in Second-Hand 5G Router",
-          "headline_de": "Sicherheitslücke in gebrauchtem 5G-Router entdeckt",
-          "headline_easy": "Ein alter 5G-Router hat ein Sicherheitsproblem.",
-          "summary_en": "A security vulnerability has been discovered in a second-hand 5G router, featuring a backdoor named after its user. This highlights potential risks associated with purchasing used network equipment. Users are advised to be cautious and ensure their devices are secure.",
-          "summary_de": "Eine Sicherheitslücke wurde in einem gebrauchten 5G-Router entdeckt, der eine nach seinem Benutzer benannte Hintertür aufweist. Dies unterstreicht die potenziellen Risiken beim Kauf gebrauchter Netzwerkgeräte. Benutzern wird geraten, vorsichtig zu sein und sicherzustellen, dass ihre Geräte sicher sind.",
-          "summary_easy": "Man hat ein Problem bei einem gebrauchten Router gefunden. Ein Router ist ein Gerät für Internet. Dieser Router hatte eine versteckte Tür. Man muss aufpassen bei gebrauchten Geräten.",
-          "links": [
+              "title": "Minnesota Timberwolves 1st Quarter Report Cards: Bench Editon",
+              "url": "https://www.canishoopus.com/timberwolves-analysis/72850/minnesota-timberwolves-1st-quarter-report-cards-bench-editon"
+            },
             {
-              "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-              "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
+              "title": "MI6 chief warns 'flood' of Russian AI-enabled fake news will seek to interfere in elections, target politicians and sow social discord",
+              "url": "https://www.dailymail.com/news/article-16348753/MI6-chief-warns-Russian-investment-AI-boosted-misinformation.html"
             }
           ]
         }
@@ -148,48 +96,52 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Pedro Pascal's Tragic Past and Family Scandals Revealed",
-          "headline_de": "Pedro Pascals tragische Vergangenheit und Familienskandale enthüllt",
-          "headline_easy": "Pedro Pascals traurige Vergangenheit und Familienskandale.",
-          "summary_en": "Actor Pedro Pascal's difficult past, including fleeing Chile and his father's fertility fraud scandal, is being highlighted. The star also revealed personal struggles with suicidal thoughts after his mother's death. The revelations offer a glimpse into his challenging life journey.",
-          "summary_de": "Die schwierige Vergangenheit des Schauspielers Pedro Pascal, einschließlich der Flucht aus Chile und des Fruchtbarkeitsbetrugsskandals seines Vaters, wird beleuchtet. Der Star enthüllte auch persönliche Kämpfe mit Suizidgedanken nach dem Tod seiner Mutter. Die Enthüllungen geben einen Einblick in seinen herausfordernden Lebensweg.",
-          "summary_easy": "Der Schauspieler Pedro Pascal hatte ein schweres Leben. Seine Familie hatte Probleme. Er dachte auch daran, sich das Leben zu nehmen. Das ist eine traurige Geschichte.",
+          "headline_en": "Crypto Repayments, FIFA Women's World Cup 2027, and Sports Betting Investigations",
+          "headline_de": "Krypto-Rückzahlungen, FIFA Frauen-Weltmeisterschaft 2027 und Sportwetten-Untersuchungen",
+          "headline_easy": "Geld von Mt. Gox, Frauen-WM und Wetten",
+          "summary_en": "This section covers the ongoing repayment process for Mt. Gox creditors and the qualification for the FIFA Women's World Cup 2027. It also highlights potential FBI investigations into gambling in professional sports, extending beyond the NBA.",
+          "summary_de": "Dieser Abschnitt behandelt den laufenden Rückzahlungsprozess für Gläubiger von Mt. Gox und die Qualifikation für die FIFA Frauen-Weltmeisterschaft 2027. Er beleuchtet auch potenzielle FBI-Ermittlungen zu Glücksspiel im Profisport, die über die NBA hinausgehen.",
+          "summary_easy": "Leute bekommen ihr Geld von Mt. Gox zurück. Teams qualifizieren sich für die Frauen-WM 2027. Das FBI könnte Wetten in Sportarten untersuchen.",
           "links": [
             {
-              "title": "Pedro Pascal's tragic past: From fleeing Chile in childhood to his doctor father's fertility fraud scandal - as star reveals he battled suicidal thoughts after his mother took her own life",
-              "url": "https://www.dailymail.com/tvshowbiz/article-16339335/Pedro-Pascal-tragic-past-family-scandal-unveiled.html"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Iran's Influenza Outbreak Worsened by US Siege",
-          "headline_de": "Grippeausbruch im Iran durch US-Belagerung verschlimmert",
-          "headline_easy": "Grippe in Iran ist schlimmer wegen US-Sperre.",
-          "summary_en": "Iran's influenza outbreak is expected to be more severe this winter, exacerbated by the ongoing US siege. The economic sanctions are reportedly impacting the country's ability to access necessary medical resources and treatments. This situation poses a significant public health challenge.",
-          "summary_de": "Der Grippeausbruch im Iran wird voraussichtlich strenger ausfallen, verschärft durch die andauernde US-Belagerung. Die Wirtschaftssanktionen beeinträchtigen angeblich die Fähigkeit des Landes, auf notwendige medizinische Ressourcen und Behandlungen zuzugreifen. Diese Situation stellt eine erhebliche Herausforderung für die öffentliche Gesundheit dar.",
-          "summary_easy": "Im Iran gibt es viele Kranke mit Grippe. Es wird schlimmer im Winter. Die USA haben das Land blockiert. Das macht es schwer, Medikamente zu bekommen.",
-          "links": [
-            {
-              "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-              "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites"
+              "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+              "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "US F-16 Aircraft Downed Near Strait of Hormuz",
-          "headline_de": "US-F-16-Flugzeug nahe der Straße von Hormus abgeschossen",
-          "headline_easy": "Ein US-Flugzeug wurde bei Hormus abgeschossen.",
-          "summary_en": "A US F-16 aircraft was reportedly downed near the Strait of Hormuz. The incident raises questions about the circumstances surrounding the aircraft's loss and the potential geopolitical implications in the region. Details on what happened are being investigated.",
-          "summary_de": "Ein US-F-16-Flugzeug wurde Berichten zufolge nahe der Straße von Hormus abgeschossen. Der Vorfall wirft Fragen zu den Umständen des Verlusts des Flugzeugs und den potenziellen geopolitischen Auswirkungen in der Region auf. Details zu dem, was passiert ist, werden untersucht.",
-          "summary_easy": "Ein Flugzeug der USA wurde abgeschossen. Das war bei Hormus. Man weiß noch nicht genau, was passiert ist. Das ist wichtig für die Politik.",
+          "headline_en": "European Football Match, Crypto Repayments, and FIFA Women's World Cup 2027",
+          "headline_de": "Europäisches Fußballspiel, Krypto-Rückzahlungen und FIFA Frauen-Weltmeisterschaft 2027",
+          "headline_easy": "Fußballspiel, Geld von Mt. Gox und Frauen-WM",
+          "summary_en": "This selection includes a preview of a European football match between Athletic Club and Real Madrid. It also covers the ongoing Mt. Gox creditor repayments and the qualification status for the FIFA Women's World Cup 2027.",
+          "summary_de": "Diese Auswahl umfasst eine Vorschau auf ein europäisches Fußballspiel zwischen Athletic Club und Real Madrid. Sie behandelt auch die laufenden Rückzahlungen der Mt. Gox-Gläubiger und den Qualifikationsstatus für die FIFA Frauen-Weltmeisterschaft 2027.",
+          "summary_easy": "Es gibt eine Vorschau auf ein Fußballspiel in Europa. Leute bekommen ihr Geld von Mt. Gox zurück. Teams spielen für die Frauen-WM 2027.",
           "links": [
             {
-              "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-              "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+              "title": "Athletic Club vs Real Madrid Live Stream: How to Watch, Odds and Preview as Mourinho Takes On Terzic in Bilbao",
+              "url": "https://www.ibtimes.com.au/real-madrid-athletic-club-la-liga-preview-1879921"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Classic Cars, Oil Market Outlook, and Web Design Trends",
+          "headline_de": "Oldtimer, Ölmarktausblick und Webdesign-Trends",
+          "headline_easy": "Altes Auto, Ölpreise und Webseiten",
+          "summary_en": "This section features a listing for a classic 1964 Pontiac GTO Convertible. It also provides insights into the oil market, with outlooks on low prices despite geopolitical tensions, and discusses reasons clients reject minimalist web design.",
+          "summary_de": "Dieser Abschnitt enthält ein Angebot für einen klassischen 1964 Pontiac GTO Convertible. Er gibt auch Einblicke in den Ölmarkt mit Aussichten auf niedrige Preise trotz geopolitischer Spannungen und diskutiert Gründe, warum Kunden minimalistisches Webdesign ablehnen.",
+          "summary_easy": "Ein altes Auto wird verkauft. Die Ölpreise bleiben niedrig. Manche Kunden mögen kein minimalistisches Design für ihre Webseiten.",
+          "links": [
+            {
+              "title": "For Sale: 1964 Pontiac GTO Convertible – Tri-Power-Equipped",
+              "url": "https://silodrome.com/for-sale-1964-pontiac-gto-convertible-tri-power-equipped/"
+            },
+            {
+              "title": "Crude oil outlook: Supply glut may keep prices low despite rising Middle East tensions",
+              "url": "https://timesofindia.indiatimes.com/business/india-business/crude-oil-outlook-supply-glut-may-keep-prices-low-despite-rising-middle-east-tensions/articleshow/136499125.cms"
             }
           ]
         }
@@ -202,64 +154,36 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "K-Drama Stars Kim Seon Ho and Go Youn Jung Win AAA Award",
-          "headline_de": "K-Drama-Stars Kim Seon Ho und Go Youn Jung gewinnen AAA-Award",
-          "headline_easy": "K-Drama-Stars Kim Seon Ho und Go Youn Jung haben einen Preis gewonnen.",
-          "summary_en": "Korean drama stars Kim Seon Ho and Go Youn Jung were recognized at the AAA awards, winning the 'Best Couple' award. They expressed their happiness upon receiving the accolade. Meanwhile, actor Kim Soo Hyun also received an award and vowed to repay fans with his acting.",
-          "summary_de": "Die koreanischen Drama-Stars Kim Seon Ho und Go Youn Jung wurden bei den AAA-Awards ausgezeichnet und gewannen den Preis für das 'Beste Paar'. Sie äußerten ihre Freude über die Auszeichnung. Unterdessen erhielt auch Schauspieler Kim Soo Hyun einen Preis und schwor, die Fans mit seiner Schauspielkunst zu belohnen.",
-          "summary_easy": "Schauspieler aus Korea haben einen Preis bekommen. Kim Seon Ho und Go Youn Jung gewannen den Preis für das beste Paar. Kim Soo Hyun hat auch einen Preis bekommen. Er will gute Filme machen.",
+          "headline_en": "Global Sports, K-Pop Star Achievement, and Music Legend's Passing",
+          "headline_de": "Weltweiter Sport, K-Pop-Star-Erfolg und Tod einer Musiklegende",
+          "headline_easy": "Frauen-WM, K-Pop-Star und Musik-Legende",
+          "summary_en": "This section covers the FIFA Women's World Cup 2027 qualification, highlights a K-Pop star's awards, and reports on the passing of avant-garde music pioneer La Monte Young.",
+          "summary_de": "Dieser Abschnitt behandelt die Qualifikation für die FIFA Frauen-Weltmeisterschaft 2027, hebt die Auszeichnungen eines K-Pop-Stars hervor und berichtet über den Tod des Avantgarde-Musikpioniers La Monte Young.",
+          "summary_easy": "Teams spielen für die Frauen-WM 2027. Ein K-Pop-Star hat Preise gewonnen. Ein berühmter Musiker ist gestorben.",
           "links": [
             {
-              "title": "AAA｜金宣虎合體高允貞奪「最佳情侶」　告白5萬粉：請愛我們吧",
-              "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7fe19483-35d4-4524-9cd4-0bd08eb6132f"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Food Costs Decline as Maize and Sugar Prices Slump",
-          "headline_de": "Lebensmittelkosten sinken aufgrund von Mais- und Zuckerpreisrückgängen",
-          "headline_easy": "Essen ist billiger. Mais und Zucker sind billiger.",
-          "summary_en": "Food prices have experienced a second consecutive monthly decline, driven by a slump in the prices of maize and sugar. This trend indicates a broader shift in agricultural commodity markets, potentially offering some relief to consumers. The decline suggests favorable market conditions for these staples.",
-          "summary_de": "Die Lebensmittelpreise sind den zweiten Monat in Folge gesunken, angetrieben durch einen Rückgang der Mais- und Zuckerpreise. Dieser Trend deutet auf eine breitere Verschiebung auf den Agrarrohstoffmärkten hin und bietet den Verbrauchern möglicherweise eine gewisse Erleichterung. Der Rückgang deutet auf günstige Marktbedingungen für diese Grundnahrungsmittel hin.",
-          "summary_easy": "Essen ist im Supermarkt billiger geworden. Das ist zum zweiten Mal hintereinander. Weil Mais und Zucker weniger kosten. Das ist gut für die Leute, die einkaufen.",
-          "links": [
-            {
-              "title": "Maize, sugar price slump drives second straight monthly decline in food costs | The Eastleigh Voice",
-              "url": "https://eastleighvoice.co.ke/business/431858/maize-sugar-price-slump-drives-second-straight-monthly-decline-in-food-costs"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "K-Drama Stars Kim Seon Ho and Go Youn Jung Win AAA Award",
-          "headline_de": "K-Drama-Stars Kim Seon Ho und Go Youn Jung gewinnen AAA-Award",
-          "headline_easy": "K-Drama-Stars Kim Seon Ho und Go Youn Jung haben einen Preis gewonnen.",
-          "summary_en": "Korean drama stars Kim Seon Ho and Go Youn Jung were recognized at the AAA awards, winning the 'Best Couple' award. They expressed their happiness upon receiving the accolade. Meanwhile, actor Kim Soo Hyun also received an award and vowed to repay fans with his acting.",
-          "summary_de": "Die koreanischen Drama-Stars Kim Seon Ho und Go Youn Jung wurden bei den AAA-Awards ausgezeichnet und gewannen den Preis für das 'Beste Paar'. Sie äußerten ihre Freude über die Auszeichnung. Unterdessen erhielt auch Schauspieler Kim Soo Hyun einen Preis und schwor, die Fans mit seiner Schauspielkunst zu belohnen.",
-          "summary_easy": "Schauspieler aus Korea haben einen Preis bekommen. Kim Seon Ho und Go Youn Jung gewannen den Preis für das beste Paar. Kim Soo Hyun hat auch einen Preis bekommen. Er will gute Filme machen.",
-          "links": [
-            {
-              "title": "金宣虎高胤禎合體AAA放閃！金秀賢獲獎喊幸福：用演技報答你們",
-              "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d848e796-7357-4ebc-b8ff-8ddf143ffce3"
+              "title": "高雄AAA後台照曝光！TWICE子瑜連抱2獎　側腰挖空回眸「張嘴大笑」全被拍",
+              "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f31112e6-7c8a-47bd-8b5d-32f0d6b91292"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Narang Appointed to Lead Indian Olympic Association",
-          "headline_de": "Narang zum Leiter der Indian Olympic Association ernannt",
-          "headline_easy": "Gagan Narang leitet jetzt die indische Olympia-Organisation.",
-          "summary_en": "Olympic medalist Gagan Narang has been appointed to lead the Indian Olympic Association (IOA). This signifies a new role for Narang in sports administration. His leadership is expected to bring new perspectives to the organization's future endeavors.",
-          "summary_de": "Der Olympiamedaillengewinner Gagan Narang wurde zum Leiter der Indian Olympic Association (IOA) ernannt. Dies bedeutet eine neue Rolle für Narang in der Sportverwaltung. Seine Führung wird voraussichtlich neue Perspektiven für die zukünftigen Bestrebungen der Organisation bringen.",
-          "summary_easy": "Gagan Narang ist ein Sportler. Er hat eine Medaille bei Olympia gewonnen. Jetzt ist er der Chef von der indischen Olympia-Organisation. Das ist eine neue Aufgabe für ihn.",
+          "headline_en": "Oil Market, Pakistan Attack, and Indian Real Estate",
+          "headline_de": "Ölmarkt, Pakistan-Angriff und indisches Immobilienwesen",
+          "headline_easy": "Ölpreise, Angriff in Pakistan und Häuser in Indien",
+          "summary_en": "This section focuses on the oil market outlook, predicting low prices due to a supply glut despite tensions. It also covers a deadly hostage crisis in Pakistan and reports on sales figures for Indian real estate firms.",
+          "summary_de": "Dieser Abschnitt konzentriert sich auf den Ausblick auf den Ölmarkt, der trotz Spannungen aufgrund eines Überangebots niedrige Preise prognostiziert. Er behandelt auch eine tödliche Geiselnahme in Pakistan und berichtet über Verkaufszahlen indischer Immobilienfirmen.",
+          "summary_easy": "Ölpreise werden niedrig bleiben. Ein Angriff in Pakistan war tödlich. Indische Firmen verkaufen viele Häuser.",
           "links": [
             {
-              "title": "Narang's New Challenge: Leading Indian Olympic Association",
-              "url": "https://www.rediff.com/sports/report/gagan-narang-olympic-medallist-to-ioa-president/20261205.htm"
+              "title": "Oil futures may stay under pressure next week amid geopolitical tensions: Analysts",
+              "url": "https://www.thehindubusinessline.com/markets/commodities/oil-futures-may-stay-under-pressure-next-week-amid-geopolitical-tensions-analysts/article71783532.ece"
+            },
+            {
+              "title": "Pakistan's Reko Diq attack: What happened during the deadly hostage crisis",
+              "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistans-reko-diq-attack-what-happened-during-the-deadly-hostage-crisis/articleshow/136496730.cms"
             }
           ]
         }
@@ -272,48 +196,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Young Cricketer Lhuan-dre Pretorius Makes History Across Formats",
-          "headline_de": "Der junge Cricketspieler Lhuan-dre Pretorius schreibt Geschichte in allen drei Formaten",
-          "headline_easy": "Junger Cricketspieler Lhuan-dre Pretorius ist jetzt berühmt in drei Spielarten.",
-          "summary_en": "Young cricketer Lhuan-dre Pretorius has achieved a historic feat by scoring centuries in all three formats of the game. This remarkable accomplishment at a young age highlights his exceptional talent and potential in the sport. His performance has set a new benchmark for aspiring cricketers.",
-          "summary_de": "Der junge Cricketspieler Lhuan-dre Pretorius hat eine historische Leistung vollbracht, indem er in allen drei Formaten des Spiels Hunderter erzielte. Diese bemerkenswerte Leistung in jungem Alter unterstreicht sein außergewöhnliches Talent und Potenzial in diesem Sport. Seine Leistung hat einen neuen Maßstab für aufstrebende Cricketspieler gesetzt.",
-          "summary_easy": "Ein junger Cricketspieler hat etwas Besonderes gemacht. Er hat Hunderter (Punkte) in allen drei Spielarten gemacht. Das ist sehr gut für sein Alter. Er ist talentiert.",
+          "headline_en": "Ministerial Meeting, Investment Philosophy, and Global Economic Leadership",
+          "headline_de": "Ministerielles Treffen, Anlagephilosophie und globale Wirtschaftsführung",
+          "headline_easy": "Gespräch mit Minister, Geld-Ideen und Chef von WEF",
+          "summary_en": "This section includes a report on a meeting with a minister that led to tears, an insight into Warren Buffett's investment philosophy, and news of Christine Lagarde's election as head of the World Economic Forum.",
+          "summary_de": "Dieser Abschnitt enthält einen Bericht über ein Treffen mit einem Minister, das zu Tränen führte, Einblicke in die Anlagephilosophie von Warren Buffett und Nachrichten über die Wahl von Christine Lagarde zur Leiterin des Weltwirtschaftsforums.",
+          "summary_easy": "Ein Minister hat eine Person zum Weinen gebracht. Warren Buffett gibt Tipps für Geld. Christine Lagarde leitet jetzt das Weltwirtschaftsforum.",
           "links": [
             {
-              "title": "Lhuan-dre Pretorius scripts history, becomes youngest cricketer to score centuries in all three formats",
-              "url": "https://timesofindia.indiatimes.com/sports/cricket/news/tristan-stubbs-breaks-david-millers-record-with-historic-136-against-bangladesh-in-2nd-odi/articleshow/136480636.cms"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "MI6 Chief Accuses Russia of Sabotage and Cyber Attacks",
-          "headline_de": "MI6-Chef beschuldigt Russland der Sabotage und Cyberangriffe",
-          "headline_easy": "Der Chef vom MI6 sagt: Russland macht Sabotage und Cyber-Angriffe.",
-          "summary_en": "The head of MI6, Britain's foreign intelligence service, has publicly accused Russia of engaging in sabotage, assassinations, and cyber attacks. This strong statement highlights ongoing hostile activities attributed to Russia. The accusations signal a serious escalation in international espionage and security concerns.",
-          "summary_de": "Der Chef des MI6, des britischen Auslandsgeheimdienstes, hat Russland öffentlich der Beteiligung an Sabotage, Attentaten und Cyberangriffen beschuldigt. Diese starke Aussage unterstreicht fortgesetzte feindselige Aktivitäten, die Russland zugeschrieben werden. Die Anschuldigungen signalisieren eine ernsthafte Eskalation in der internationalen Spionage und bei Sicherheitsbedenken.",
-          "summary_easy": "Der Chef vom MI6 sagt, Russland ist böse. Sie machen Sabotage. Das heißt, sie machen Dinge kaputt. Sie machen auch Cyber-Angriffe. Das ist gefährlich für andere Länder.",
-          "links": [
+              "title": "Consultant 'burst into tears' after meeting with Minister",
+              "url": "https://www.rte.ie/news/2026/1206/1601873-jennifer-carroll-macneill/"
+            },
             {
-              "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-              "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo"
+              "title": "'Never bet against America': Warren Buffett bought his first stock with the Dow at 99, then bet billions on the US in the 2008 panic",
+              "url": "https://biztoc.com/x/154158c6c7c29413"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Top Chefs Advise Against Ordering Certain Bakery Items",
-          "headline_de": "Spitzenköche raten vom Verzehr bestimmter Backwaren ab",
-          "headline_easy": "Köche sagen: Iss diese Sachen aus der Bäckerei nicht.",
-          "summary_en": "Leading chefs are advising consumers to avoid certain items from bakeries, including croissants, sourdough loaves, and toasties. They explain that these products may not always meet high standards when prepared commercially. The advice aims to guide consumers towards better quality baked goods.",
-          "summary_de": "Spitzenköche raten den Verbrauchern, bestimmte Artikel aus Bäckereien zu meiden, darunter Croissants, Sauerteigbrote und Toasties. Sie erklären, dass diese Produkte bei kommerzieller Zubereitung möglicherweise nicht immer hohen Standards entsprechen. Der Rat soll die Verbraucher zu qualitativ besseren Backwaren leiten.",
-          "summary_easy": "Köche sagen, man soll nicht alles in der Bäckerei kaufen. Sie sagen, Croissants und Brot sind nicht immer gut gemacht. Man soll aufpassen, was man isst.",
+          "headline_en": "Warren Buffett's Investment Advice and Web Design Trends",
+          "headline_de": "Warren Buffetts Anlageberatung und Webdesign-Trends",
+          "headline_easy": "Warren Buffett gibt Geld-Tipps und Webseiten-Design",
+          "summary_en": "This section features Warren Buffett's advice on significant financial decisions beyond the stock market and his long-term investment approach. It also discusses why clients sometimes reject clean, minimalist web design.",
+          "summary_de": "Dieser Abschnitt enthält Warren Buffetts Ratschläge zu wichtigen Finanzentscheidungen jenseits der Börse und seinen langfristigen Anlageansatz. Er erörtert auch, warum Kunden manchmal sauberes, minimalistisches Webdesign ablehnen.",
+          "summary_easy": "Warren Buffett gibt Tipps für Geld. Manche Kunden mögen kein minimalistisches Design für ihre Webseiten.",
           "links": [
             {
-              "title": "The foods you should NEVER order from a bakery: Top chefs reveal why croissants, sourdough loaves and toasties should not be on the menu",
-              "url": "https://www.dailymail.com/lifestyle/food-drink/article-16339419/The-foods-you-NEVER-order-bakery-chefs-reveal-croissants-sourdough-loaves-toasties-not-menu.html"
+              "title": "Warren Buffett said the most important financial decision you can make has nothing to do with the stock market",
+              "url": "https://fortune.com/article/what-did-warren-buffett-say-was-most-important-financial-decision-he-made/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Holiday Experiences in Washington D.C.",
+          "headline_de": "Urlaubserlebnisse in Washington D.C.",
+          "headline_easy": "Sachen machen in Washington D.C. im Urlaub",
+          "summary_en": "This section provides guides and suggestions for making the most of the holiday season with festive experiences in Washington D.C., offering tips on what to do during the holidays.",
+          "summary_de": "Dieser Abschnitt bietet Anleitungen und Vorschläge, um die Ferienzeit mit festlichen Erlebnissen in Washington D.C. optimal zu nutzen, und gibt Tipps, was man in den Ferien unternehmen kann.",
+          "summary_easy": "Hier gibt es Tipps für die Feiertage in Washington D.C. Man kann viele schöne Sachen machen.",
+          "links": [
+            {
+              "title": "Make the Most of the Holiday Season With These Festive Washington, D.C. Experiences",
+              "url": "https://www.theroot.com/make-the-most-of-the-holiday-season-with-these-festive-2000138514"
+            },
+            {
+              "title": "The Ultimate Holiday Guide to Doing it Right in D.C.",
+              "url": "https://www.theroot.com/the-ultimate-holiday-guide-to-doing-it-right-in-d-c-2000138514"
             }
           ]
         }
@@ -324,27 +256,27 @@
     "wahlperiode": 21,
     "sitzung": 113,
     "url": "https://dserver.bundestag.de/btp/21/21113.pdf",
-    "summary_en": "The 113th session of the 21st German Bundestag, held on Friday, November 27, 2026, focused primarily on the federal budget for 2027. The session continued the second reading of the Federal Budget Law 2027 (Haushaltsgesetz 2027 – HG 2027), presented by the Federal Government. Discussions also covered the Financial Plan of the Federal Government 2026-2030, specifically focusing on Einzelplan 11 (Federal Ministry of Labour and Social Affairs) and Einzelplan 12 (Federal Ministry for Transport). Members of various parties, including CDU/CSU, AfD, SPD, BÜNDNIS 90/DIE GRÜNEN, and Die Linke, contributed to the debates. Specific speakers like Marc Biadacz (CDU/CSU), Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), and Alexander Schweitzer (Federal Minister) participated. The agenda also included the first reading of the draft law on the Federal Budget 2027 and the deliberation of the Budget Committee's recommendation on the Financial Plan. Later, the session moved to the second and third readings of the draft budget accompanying law for 2027 and a third reading of the Federal Budget Law 2027. The session concluded with a roll-call vote, the results of which are detailed on page 14337 A. Statements were made after the vote on the budget accompanying law for 2027 by Anna Aeikens (CDU/CSU) and Dr. Reza Asghari (CDU/CSU).",
-    "summary_de": "Die 113. Sitzung des Deutschen Bundestages der 21. Wahlperiode fand am Freitag, den 27. November 2026, statt und konzentrierte sich hauptsächlich auf den Bundeshaushalt für 2027. Die Sitzung setzte die zweite Beratung des von der Bundesregierung eingebrachten Entwurfs eines Gesetzes über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 – HG 2027) fort. Diskutiert wurden auch der Finanzplan des Bundes 2026-2030, insbesondere der Einzelplan 11 (Bundesministerium für Arbeit und Soziales) und der Einzelplan 12 (Bundesministerium für Verkehr). Abgeordnete verschiedener Fraktionen wie CDU/CSU, AfD, SPD, BÜNDNIS 90/DIE GRÜNEN und Die Linke beteiligten sich an den Debatten. Spezifische Redner wie Marc Biadacz (CDU/CSU), Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN) und Alexander Schweitzer (Bundesminister) traten auf. Die Tagesordnung umfasste ferner die erste Beratung des Haushaltsgesetzes 2027 und die Beratung der Beschlussempfehlung des Haushaltsausschusses zum Finanzplan. Später folgten die zweite und dritte Beratung des Entwurfs eines Haushaltsbegleitgesetzes 2027 sowie die dritte Beratung des Haushaltsgesetzes 2027. Die Sitzung endete mit einer namentlichen Abstimmung, deren Ergebnis auf Seite 14337 A detailliert ist. Erklärungen nach § 31 GO zur Abstimmung über das Haushaltsbegleitgesetz 2027 gaben Anna Aeikens (CDU/CSU) und Dr. Reza Asghari (CDU/CSU) ab.",
-    "summary_easy": "Am Freitag, dem 27. November 2026, war der Bundestag in Sitzung 113. Er sprach über den Geldplan für das Jahr 2027. Zuerst ging es um das Gesetz für den Bundeshaushalt 2027. Viele Politiker sprachen dazu. Marc Biadacz von der CDU/CSU war einer davon. Auch Gerrit Huy von der AfD sprach. Kathrin Michel von der SPD war auch dabei. Der Bundestag sprach auch über Geldpläne bis zum Jahr 2030. Das betraf das Arbeits- und das Verkehrsministerium. Später beriet der Bundestag über ein Gesetz, das den Haushalt begleitet. Am Ende gab es eine wichtige Abstimmung. Das Ergebnis der Abstimmung steht auf Seite 14337 A. Zwei Politiker sagten nach der Abstimmung ihre Meinung.",
+    "summary_en": "On Friday, November 27, 2026, the German Bundestag convened for its 113th session of the 21st legislative period. The primary focus was the second reading of the draft Budget Law for 2027 (Haushaltsgesetz 2027 - HG 2027). Discussions also covered the Federal Government's financial plan for 2026-2030, specifically focusing on the budget for the Federal Ministry of Labour and Social Affairs (Einzelplan 11). Prominent speakers included Marc Biadacz (CDU/CSU), Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Alexander Schweitzer (Federal Minister), Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), and Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN). The session also included the second and third readings of the draft Budget Accompanying Law for 2027 and the third reading of the Budget Law for 2027, with contributions from various MPs including Lars Klingbeil (Federal Minister of Finance). The agenda also encompassed the budget for the Federal Ministry of Transport (Einzelplan 12), the national debt (Einzelplan 32), and general financial administration (Einzelplan 60). The transcript indicates that a roll-call vote took place with specific results, and information on the next session and excused members was provided. Finally, explanations were given after the vote on the Budget Accompanying Law 2027 by Anna Aeikens and Dr. Reza Asghari, both from the CDU/CSU.",
+    "summary_de": "Am Freitag, den 27. November 2026, trat der Deutsche Bundestag zu seiner 113. Sitzung der 21. Wahlperiode zusammen. Der Schwerpunkt lag auf der zweiten Beratung des Entwurfs eines Gesetzes zur Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 – HG 2027). Diskutiert wurde auch der Finanzplan des Bundes 2026-2030, insbesondere der Einzelplan 11 für das Bundesministerium für Arbeit und Soziales. Bedeutende Redner waren Marc Biadacz (CDU/CSU), Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Bundesminister Alexander Schweitzer, Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN) und Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN). Die Sitzung umfasste zudem die zweite und dritte Beratung des Entwurfs eines Haushaltsbegleitgesetzes 2027 sowie die dritte Beratung des Haushaltsgesetzes 2027, unter Beteiligung verschiedener Abgeordneter, darunter Bundesminister Lars Klingbeil (BMF). Weiterhin standen die Einzelpläne 12 (Bundesministerium für Verkehr), 32 (Bundesschuld) und 60 (Allgemeine Finanzverwaltung) auf der Tagesordnung. Der Bericht verzeichnet eine namentliche Abstimmung mit spezifischen Ergebnissen und Informationen zur nächsten Sitzung sowie entschuldigten Abgeordneten. Abschließend wurden Erklärungen von Anna Aeikens und Dr. Reza Asghari (beide CDU/CSU) nach der Abstimmung über das Haushaltsbegleitgesetz 2027 abgegeben.",
+    "summary_easy": "Der Bundestag traf sich am 27. November 2026. Das wichtigste Thema war der Bundes-Haushalt für das Jahr 2027. Die Abgeordneten sprachen über Geld für wichtige Ministerien. Sie diskutierten auch über die Finanzen der Regierung für die nächsten Jahre. Viele Politiker sagten ihre Meinung. Sie kamen von den Parteien CDU/CSU, AfD, SPD, GRÜNE und Die Linke. Es gab auch eine wichtige Abstimmung. Das Ergebnis dieser Abstimmung wird genannt. Die Abgeordneten sprachen auch über Gesetze, die zum Haushalt gehören. Nach der Abstimmung gaben einige Politiker Erklärungen ab.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the Renaissance, sumptuary laws were enacted across Europe to regulate the clothing people could wear, often based on social class. These laws aimed to prevent excessive spending on fashion and maintain social hierarchies, dictating everything from the types of fabrics to the colors and styles permitted for nobles, merchants, and commoners.",
-      "fact_de": "Während der Renaissance wurden in ganz Europa Kleiderordnungen erlassen, um die Kleidung der Menschen zu regulieren, oft basierend auf der sozialen Schicht. Diese Gesetze zielten darauf ab, übermäßige Ausgaben für Mode zu verhindern und soziale Hierarchien aufrechtzuerhalten, und schrieben alles vor, von Stoffarten bis zu erlaubten Farben und Stilen für Adelige, Kaufleute und einfache Leute.",
-      "fact_easy": "Im Mittelalter gab es strenge Regeln für Kleidung. Diese Regeln sagten, wer was tragen durfte. Das sollte zeigen, wer reich und wer arm war.",
+      "fact_en": "The iconic 'little black dress' owes much of its popularity to Coco Chanel. In the 1920s, she introduced a simple, elegant black dress that was considered revolutionary for its time. Vogue published a sketch of it in 1926, comparing its versatility and accessibility to the Ford Model T.",
+      "fact_de": "Das ikonische 'kleine Schwarze' verdankt seine Popularität zu einem großen Teil Coco Chanel. In den 1920er Jahren stellte sie ein einfaches, elegantes schwarzes Kleid vor, das für seine Zeit revolutionär war. Die Vogue veröffentlichte 1926 eine Skizze davon und verglich seine Vielseitigkeit und Zugänglichkeit mit dem Ford Modell T.",
+      "fact_easy": "Coco Chanel machte das kleine schwarze Kleid berühmt. Es war ein einfaches und elegantes Kleid. Die Vogue sagte, es sei so praktisch wie ein Ford Auto.",
       "category": "Fashion",
-      "source_title": "Sumptuary Laws - Wikipedia",
-      "source_url": "https://en.wikipedia.org/wiki/Sumptuary_laws"
+      "source_title": "The Little Black Dress: A Fashion History",
+      "source_url": "https://www.vam.ac.uk/articles/the-little-black-dress-a-fashion-history"
     },
     {
-      "fact_en": "The iconic practice of bowing in Japan has ancient roots tied to religious and social customs. While often seen as a sign of respect, the depth and duration of a bow historically communicated a complex range of emotions and intentions, from apology and gratitude to deference and greeting, reflecting the nuanced social etiquette of the time.",
-      "fact_de": "Die ikonische Praxis des Verbeugens in Japan hat alte Wurzeln, die mit religiösen und sozialen Bräuchen verbunden sind. Während sie oft als Zeichen des Respekts angesehen wird, vermittelten die Tiefe und Dauer einer Verbeugung historisch eine komplexe Bandbreite von Emotionen und Absichten, von Entschuldigung und Dankbarkeit bis hin zu Unterwerfung und Begrüßung, was die nuancierte soziale Etikette der damaligen Zeit widerspiegelt.",
-      "fact_easy": "Die Verbeugung in Japan ist sehr alt. Sie zeigt Respekt. Aber die Art der Verbeugung kann viel bedeuten: Entschuldigung, Dank oder Begrüßung.",
+      "fact_en": "The ancient Roman festival of Lupercalia, celebrated in February, involved a ritual where men ran through the streets, striking women with strips of hide from sacrificed goats. It was believed this would promote fertility and ease childbirth. This pagan festival is thought by some historians to be a precursor to modern Valentine's Day traditions, though the connection is debated.",
+      "fact_de": "Das antike römische Fest Lupercalia, das im Februar gefeiert wurde, beinhaltete ein Ritual, bei dem Männer durch die Straßen rannten und Frauen mit Lederstreifen von geopferten Ziegen schlugen. Man glaubte, dies würde Fruchtbarkeit fördern und die Geburt erleichtern. Dieses heidnische Fest wird von einigen Historikern als Vorläufer der modernen Valentinstagstraditionen angesehen, obwohl die Verbindung umstritten ist.",
+      "fact_easy": "In Rom gab es ein Fest namens Lupercalia. Männer schlugen Frauen mit Lederstreifen. Sie dachten, das macht Frauen fruchtbarer. Manche Leute glauben, das ist ein Vorfahre vom Valentinstag.",
       "category": "Traditions",
-      "source_title": "Etiquette in Japan - Wikipedia",
-      "source_url": "https://en.wikipedia.org/wiki/Etiquette_in_Japan"
+      "source_title": "Lupercalia",
+      "source_url": "https://www.britannica.com/topic/Lupercalia"
     }
   ],
   "frankfurt": {
@@ -352,84 +284,145 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Frankfurt Neurologist Pioneers Telemedicine for Global Health Education; Theater Premiere Explores Beauty and Aging; New Sports Federation President Elected",
-        "headline_de": "Frankfurter Neurologin treibt Telemedizin für globale Gesundheitsbildung voran; Theaterpremiere thematisiert Schönheit und Altern; Neuer Präsident des DOSB gewählt",
-        "headline_easy": "Eine Ärztin aus Frankfurt hilft anderen Ländern mit Medizin über das Internet. Ein neues Theaterstück ist über Schönheit und Altwerden. Ein neuer Chef für den Sport in Deutschland ist gewählt.",
-        "summary_en": "Neurologist Uta Meyding-Lamadé is using her experience in telemedicine to help build healthcare education in Africa, having previously established similar programs in Asia. Meanwhile, the Landestheater celebrated the premiere of 'Sanatorium zur Gänsehaut,' a play exploring themes of beauty and aging. In sports news, Michael Mronz has been elected the new president of the German Olympic Sports Confederation.",
-        "summary_de": "Die Neurologin Uta Meyding-Lamadé nutzt ihre Erfahrung mit Telemedizin, um die Gesundheitsausbildung in Afrika zu unterstützen, nachdem sie ähnliche Programme in Asien aufgebaut hat. Gleichzeitig feierte das Landestheater die Premiere von „Sanatorium zur Gänsehaut“, einem Stück über Schönheit und Alter. Michael Mronz wurde zum neuen Präsidenten des Deutschen Olympischen Sportbundes gewählt.",
-        "summary_easy": "Die Ärztin Uta Meyding-Lamadé hilft Menschen in Afrika mit Medizin über das Internet. Es gab eine Premiere im Theater. Das Stück ist über Schönheit und Altwerden. Michael Mronz ist jetzt der Chef vom Sportbund in Deutschland.",
+        "headline_en": "Literary Encounters and Football Drama in Frankfurt",
+        "headline_de": "Literaturtreffen und Fußball-Drama in Frankfurt",
+        "headline_easy": "Frankfurt: Literatur und Fußball",
+        "summary_en": "The Literaturhaus hosts a reflection on China in the 1980s with writer Liao Yiwu and photographer Barbara Klemm. Meanwhile, in football, Borussia Dortmund narrowly defeated Schalke, reclaiming the top league spot, while Serhou Guirassy's goal secured victory for the visitors, intensifying Schalke's difficult situation.",
+        "summary_de": "Das Literaturhaus lädt zu einer Reflexion über China in den 1980er Jahren mit dem Schriftsteller Liao Yiwu und der Fotografin Barbara Klemm ein. Im Fußball gewann Borussia Dortmund knapp gegen Schalke und eroberte die Tabellenführung zurück, während Serhou Guirassy den Gästen den Sieg sicherte und die Lage für die Gastgeber verschärfte.",
+        "summary_easy": "Im Literaturhaus geht es um China in den 1980er Jahren. Liao Yiwu und Barbara Klemm erzählen ihre Geschichten. Im Fußball hat Borussia Dortmund gegen Schalke gewonnen. Dortmund ist jetzt wieder Erster in der Tabelle.",
         "links": [
           {
-            "title": "Telescience: Wie eine Frankfurter Neurologin ihr Wissen ins Ausland vermittelt",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/telescience-wie-eine-frankfurter-neurologin-ihr-wissen-ins-ausland-vermittelt-accg-201666716.html"
+            "title": "Liao Yiwu und Barbara Klemm erinnern sich an das China der Achtzigerjahre",
+            "url": "https://www.faz.net/aktuell/rhein-main/kultur/liao-yiwu-und-barbara-klemm-erinnerungen-an-das-china-der-achtzigerjahre-accg-201745309.html"
           },
           {
-            "title": "Premiere von „Sanatorium zur Gänsehaut“",
-            "url": "https://noe.orf.at/stories/3382529/"
+            "title": "Hwang und Karaman lassen Schalkes beste Chancen aus – BVB kann sich bei Kobel bedanken",
+            "url": "https://www.welt.de/sport/fussball/article6b1567db74f0c32b51819976/ruhrpott-derby-hwang-und-karaman-lassen-schalkes-beste-chancen-aus-bvb-kann-sich-bei-kobel-bedanken.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Advocate for the Marginalized: Gabi Becker Leads Frankfurt Drug Aid; AI Data Centers Spark Concerns; Refugee's Fight for Asylum Begins in Frankfurt, Inspiring Film",
-        "headline_de": "Kämpferin für Menschen ohne Lobby: Gabi Becker leitet Drogenhilfe in Frankfurt; KI-Rechenzentren lösen Bedenken aus; Kampf eines Geflüchteten um Bleiberecht beginnt in Frankfurt und inspiriert Film",
-        "headline_easy": "Eine Frau kämpft für Menschen, die keine Stimme haben. Sie leitet eine Drogenhilfe in Frankfurt. Neue Computerzentren für Künstliche Intelligenz machen Sorgen. Ein Film erzählt die Geschichte eines Mannes, der in Frankfurt um ein Bleiberecht kämpfte.",
-        "summary_en": "Gabi Becker, head of Frankfurt's Integrative Drug Aid, is highlighted for her advocacy, particularly for women and marginalized communities. Separately, concerns are rising about the potential impact of AI data centers in Germany, drawing parallels to protests in the US over their cost, noise, and environmental impact. Additionally, the story of Amir Farahani, whose struggle for asylum in Frankfurt inspired the film 'Lieblingsmenschen,' is brought to light.",
-        "summary_de": "Gabi Becker, Geschäftsführerin der Integrativen Drogenhilfe in Frankfurt, wird für ihren Einsatz für Frauen und marginalisierte Gruppen hervorgebracht. Parallel dazu wachsen die Bedenken hinsichtlich der Auswirkungen von KI-Rechenzentren in Deutschland, ähnlich wie Proteste in den USA wegen Kosten, Lärm und Umweltauswirkungen. Außerdem wird die Geschichte von Amir Farahani beleuchtet, dessen Kampf um ein Bleiberecht in Frankfurt den Film „Lieblingsmenschen“ inspirierte.",
-        "summary_easy": "Gabi Becker hilft Menschen mit Drogenproblemen in Frankfurt. Sie setzt sich besonders für Frauen ein. Neue große Computer für Künstliche Intelligenz könnten Probleme machen. Ein Film erzählt eine wahre Geschichte von einem Mann, der in Frankfurt bleiben wollte.",
+        "headline_en": "Residential Fire Injures Several, Hygiene Issues in Luxury Hotels",
+        "headline_de": "Wohnungsbrand mit mehreren Verletzten, Hygieneprobleme in Luxushotels",
+        "headline_easy": "Frankfurt: Feuer und Probleme in Hotels",
+        "summary_en": "A basement fire in Frankfurt-Schwanheim resulted in multiple injuries. In separate incidents, two men were seriously injured in Bad Schwalbach after a collision, and four cars burned down at a car dealership in Pfungstadt. Additionally, a luxury hotel in Frankfurt was found to have hygiene violations, including spoiled fish.",
+        "summary_de": "Ein Kellerbrand in Frankfurt-Schwanheim hat mehrere Verletzte gefordert. Separat wurden zwei Männer nach einem Zusammenstoß in Bad Schwalbach schwer verletzt und vier Autos brannten auf einem Autohausgelände in Pfungstadt nieder. Außerdem wurden in einem Frankfurter Luxushotel Hygieneverstöße mit verdorbenem Fisch festgestellt.",
+        "summary_easy": "In Frankfurt gab es ein Feuer in einem Keller. Mehrere Menschen wurden verletzt. In einem Luxus-Hotel gab es Probleme mit der Hygiene. Dort wurde verdorbener Fisch gefunden.",
         "links": [
           {
-            "title": "Kämpft für Süchtige: Gabi Becker leitet die Drogenhilfe Frankfurt",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurter-gesichter/kaempft-fuer-suechtige-gabi-becker-leitet-die-drogenhilfe-frankfurt-accg-201738458.html"
+            "title": "Frankfurt: Kellerbrand mit mehreren Verletzten – Aktuelle Nachrichten aus Frankfurt, Hessen",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt-schwanheim-kellerbrand-mit-mehreren-verletzten-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
           },
           {
-            "title": "Überfluten KI-Rechenzentren bald auch Deutschland?",
-            "url": "https://www.n-tv.de/wirtschaft/Ueberfluten-KI-Rechenzentren-bald-auch-Deutschland-id31602165.html"
+            "title": "Fünf Sterne schützen nicht vor Käfern und verdorbenem Fisch",
+            "url": "https://www.welt.de/reise/article6b113383cfe3cdaee39fa778/hygiene-in-luxushotels-fuenf-sterne-schuetzen-nicht-vor-kaefern-und-verdorbenem-fisch.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Advocate for the Marginalized: Gabi Becker Leads Frankfurt Drug Aid; AI Data Centers Spark Concerns; Refugee's Fight for Asylum Begins in Frankfurt, Inspiring Film",
-        "headline_de": "Kämpferin für Menschen ohne Lobby: Gabi Becker leitet Drogenhilfe in Frankfurt; KI-Rechenzentren lösen Bedenken aus; Kampf eines Geflüchteten um Bleiberecht beginnt in Frankfurt und inspiriert Film",
-        "headline_easy": "Eine Frau kämpft für Menschen, die keine Stimme haben. Sie leitet eine Drogenhilfe in Frankfurt. Neue Computerzentren für Künstliche Intelligenz machen Sorgen. Ein Film erzählt die Geschichte eines Mannes, der in Frankfurt um ein Bleiberecht kämpfte.",
-        "summary_en": "Gabi Becker, head of Frankfurt's Integrative Drug Aid, is highlighted for her advocacy, particularly for women and marginalized communities. Separately, concerns are rising about the potential impact of AI data centers in Germany, drawing parallels to protests in the US over their cost, noise, and environmental impact. Additionally, the story of Amir Farahani, whose struggle for asylum in Frankfurt inspired the film 'Lieblingsmenschen,' is brought to light.",
-        "summary_de": "Gabi Becker, Geschäftsführerin der Integrativen Drogenhilfe in Frankfurt, wird für ihren Einsatz für Frauen und marginalisierte Gruppen hervorgebracht. Parallel dazu wachsen die Bedenken hinsichtlich der Auswirkungen von KI-Rechenzentren in Deutschland, ähnlich wie Proteste in den USA wegen Kosten, Lärm und Umweltauswirkungen. Außerdem wird die Geschichte von Amir Farahani beleuchtet, dessen Kampf um ein Bleiberecht in Frankfurt den Film „Lieblingsmenschen“ inspirierte.",
-        "summary_easy": "Gabi Becker hilft Menschen mit Drogenproblemen in Frankfurt. Sie setzt sich besonders für Frauen ein. Neue große Computer für Künstliche Intelligenz könnten Probleme machen. Ein Film erzählt eine wahre Geschichte von einem Mann, der in Frankfurt bleiben wollte.",
+        "headline_en": "Incidents in Frankfurt and Hotel Hygiene Concerns",
+        "headline_de": "Vorfälle in Frankfurt und Hotel-Hygieneprobleme",
+        "headline_easy": "Frankfurt: Probleme und Hotel-Tipps",
+        "summary_en": "A basement fire in Frankfurt-Schwanheim led to multiple injuries, and a live blog covers various Rhein-Main incidents including collisions and car fires. Separately, a report highlights hygiene issues in a Frankfurt five-star hotel, where spoiled fish was discovered, indicating that luxury does not guarantee cleanliness.",
+        "summary_de": "Ein Kellerbrand in Frankfurt-Schwanheim forderte mehrere Verletzte; ein Liveblog berichtet über Vorfälle im Rhein-Main-Gebiet, darunter Kollisionen und Autobrände. Ein Bericht beleuchtet zudem Hygieneprobleme in einem Frankfurter Fünf-Sterne-Hotel, wo verdorbener Fisch gefunden wurde.",
+        "summary_easy": "In Frankfurt gab es ein Feuer im Keller. Viele Menschen wurden verletzt. Es gab auch andere Unfälle in der Nähe. Ein Hotel in Frankfurt hatte Probleme mit sauberem Essen. Verdorbener Fisch wurde gefunden.",
         "links": [
           {
-            "title": "Kämpft für Süchtige: Gabi Becker leitet die Drogenhilfe Frankfurt",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurter-gesichter/kaempft-fuer-suechtige-gabi-becker-leitet-die-drogenhilfe-frankfurt-accg-201738458.html"
+            "title": "Frankfurt: Kellerbrand mit mehreren Verletzten – Aktuelle Nachrichten aus Frankfurt, Hessen",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt-schwanheim-kellerbrand-mit-mehreren-verletzten-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
           },
           {
-            "title": "Überfluten KI-Rechenzentren bald auch Deutschland?",
-            "url": "https://www.n-tv.de/wirtschaft/Ueberfluten-KI-Rechenzentren-bald-auch-Deutschland-id31602165.html"
+            "title": "Fünf Sterne schützen nicht vor Käfern und verdorbenem Fisch",
+            "url": "https://www.welt.de/reise/article6b113383cfe3cdaee39fa778/hotels-kaefer-schimmelverdacht-und-verdorbener-fisch-der-irrtum-ueber-fuenf-sterne.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Advocate for the Marginalized: Gabi Becker Leads Frankfurt Drug Aid; AI Data Centers Spark Concerns; Refugee's Fight for Asylum Begins in Frankfurt, Inspiring Film",
-        "headline_de": "Kämpferin für Menschen ohne Lobby: Gabi Becker leitet Drogenhilfe in Frankfurt; KI-Rechenzentren lösen Bedenken aus; Kampf eines Geflüchteten um Bleiberecht beginnt in Frankfurt und inspiriert Film",
-        "headline_easy": "Eine Frau kämpft für Menschen, die keine Stimme haben. Sie leitet eine Drogenhilfe in Frankfurt. Neue Computerzentren für Künstliche Intelligenz machen Sorgen. Ein Film erzählt die Geschichte eines Mannes, der in Frankfurt um ein Bleiberecht kämpfte.",
-        "summary_en": "Gabi Becker, head of Frankfurt's Integrative Drug Aid, is highlighted for her advocacy, particularly for women and marginalized communities. Separately, concerns are rising about the potential impact of AI data centers in Germany, drawing parallels to protests in the US over their cost, noise, and environmental impact. Additionally, the story of Amir Farahani, whose struggle for asylum in Frankfurt inspired the film 'Lieblingsmenschen,' is brought to light.",
-        "summary_de": "Gabi Becker, Geschäftsführerin der Integrativen Drogenhilfe in Frankfurt, wird für ihren Einsatz für Frauen und marginalisierte Gruppen hervorgebracht. Parallel dazu wachsen die Bedenken hinsichtlich der Auswirkungen von KI-Rechenzentren in Deutschland, ähnlich wie Proteste in den USA wegen Kosten, Lärm und Umweltauswirkungen. Außerdem wird die Geschichte von Amir Farahani beleuchtet, dessen Kampf um ein Bleiberecht in Frankfurt den Film „Lieblingsmenschen“ inspirierte.",
-        "summary_easy": "Gabi Becker hilft Menschen mit Drogenproblemen in Frankfurt. Sie setzt sich besonders für Frauen ein. Neue große Computer für Künstliche Intelligenz könnten Probleme machen. Ein Film erzählt eine wahre Geschichte von einem Mann, der in Frankfurt bleiben wollte.",
+        "headline_en": "Frankfurt Incidents: Fire, Collisions, and Hotel Hygiene",
+        "headline_de": "Frankfurter Vorfälle: Brand, Kollisionen und Hotel-Hygiene",
+        "headline_easy": "Frankfurt: Nachrichten über Feuer und Hotels",
+        "summary_en": "A basement fire in Frankfurt-Schwanheim resulted in multiple injuries, as detailed in a live blog covering Rhein-Main events. The blog also reports on serious injuries from a collision in Bad Schwalbach and car fires in Pfungstadt. Additionally, a report exposes hygiene deficiencies in a Frankfurt luxury hotel, where inspectors found spoiled fish.",
+        "summary_de": "Ein Kellerbrand in Frankfurt-Schwanheim forderte mehrere Verletzte, wie ein Liveblog zu Ereignissen im Rhein-Main-Gebiet berichtet. Der Blog meldet auch schwere Verletzungen nach einer Kollision in Bad Schwalbach und Autobrände in Pfungstadt. Zudem deckt ein Bericht Hygienemängel in einem Frankfurter Luxushotel auf, wo verdorbener Fisch gefunden wurde.",
+        "summary_easy": "In Frankfurt gab es ein Feuer in einem Keller mit Verletzten. Es gab auch Unfälle auf der Straße und Autos brannten. In einem teuren Hotel wurden Probleme mit sauberem Essen gefunden. Verdorbener Fisch war im Kühlschrank.",
         "links": [
           {
-            "title": "Kämpft für Süchtige: Gabi Becker leitet die Drogenhilfe Frankfurt",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurter-gesichter/kaempft-fuer-suechtige-gabi-becker-leitet-die-drogenhilfe-frankfurt-accg-201738458.html"
+            "title": "Frankfurt: Kellerbrand mit mehreren Verletzten – Aktuelle Nachrichten aus Frankfurt, Hessen",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt-schwanheim-kellerbrand-mit-mehreren-verletzten-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
           },
           {
-            "title": "Überfluten KI-Rechenzentren bald auch Deutschland?",
-            "url": "https://www.n-tv.de/wirtschaft/Ueberfluten-KI-Rechenzentren-bald-auch-Deutschland-id31602165.html"
+            "title": "Fünf Sterne schützen nicht vor Käfern und verdorbenem Fisch",
+            "url": "https://www.welt.de/reise/article6b113383cfe3cdaee39fa778/hygiene-in-luxushotels-fuenf-sterne-schuetzen-nicht-vor-kaefern-und-verdorbenem-fisch.html"
           }
         ]
       }
     ]
   },
-  "dresden": []
+  "dresden": [
+    {
+      "price": "395 €",
+      "address": "Amalie-Dietrich-Platz 2, 01157 Dresden",
+      "district": "Briesnitz",
+      "size": "32 m²",
+      "rooms": "1",
+      "title": "Möblierte 1-Zimmer-Wohnung in Dresden für Kurzzeitmiete",
+      "url": "https://www.immowelt.de/expose/29b9421612716",
+      "source": "Immowelt.de"
+    },
+    {
+      "price": "410 €",
+      "address": "Bremer Str. 4, 01067 Dresden",
+      "district": "Friedrichstadt",
+      "size": "35 m²",
+      "rooms": "1",
+      "title": "Schöne 1-Zimmer-Wohnung in zentraler Lage",
+      "url": "https://www.immobilienscout24.de/expose/145055303",
+      "source": "Immoscout24.de"
+    },
+    {
+      "price": "420 €",
+      "address": "Schandauer Str. 49, 01277 Dresden",
+      "district": "Grüne Gasse",
+      "size": "40 m²",
+      "rooms": "1,5",
+      "title": "Helle 1,5-Zimmer-Wohnung mit Balkon",
+      "url": "https://www.immowelt.de/expose/29b90b5162634",
+      "source": "Immowelt.de"
+    },
+    {
+      "price": "430 €",
+      "address": "Fetscherstraße 59, 01307 Dresden",
+      "district": "Johannstadt",
+      "size": "38 m²",
+      "rooms": "1",
+      "title": "Moderne 1-Zimmer-Wohnung Nähe Uniklinikum",
+      "url": "https://www.vonovia.de/wohnen/wohnung-finden/sachsen/dresden/fetscherstr-59/?cid=WO_SE_20240328_KALT_SEO",
+      "source": "Vonovia.de"
+    },
+    {
+      "price": "440 €",
+      "address": "Marienstraße 45, 01309 Dresden",
+      "district": "Grüne Gasse",
+      "size": "42 m²",
+      "rooms": "2",
+      "title": "Gemütliche 2-Zimmer-Wohnung in ruhiger Lage",
+      "url": "https://www.immowelt.de/expose/29b9425221154",
+      "source": "Immowelt.de"
+    },
+    {
+      "price": "445 €",
+      "address": "Pillnitzer Landstraße 68, 01324 Dresden",
+      "district": "Loschwitz",
+      "size": "45 m²",
+      "rooms": "2",
+      "title": "Charmante 2-Zimmer-Wohnung mit Gartennutzung",
+      "url": "https://www.immonet.de/angebot/54853916",
+      "source": "Wohnungsboerse.net"
+    }
+  ]
 }
