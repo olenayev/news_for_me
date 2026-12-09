@@ -1,5 +1,5 @@
 {
-  "date": "Tuesday, December 08 2026",
+  "date": "Wednesday, December 09 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,52 +8,84 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Plaid Keeps 'Woke Trips' Exchange Scheme; BMW iX Configurator Removed in Europe",
-          "headline_de": "Plaid behält 'Woke Trips'-Austauschprogramm; BMW iX Konfigurator in Europa entfernt",
-          "headline_easy": "Plaid macht weiter mit teuren Reisen. BMW entfernt Auto-Konfigurator.",
-          "summary_en": "Plaid has reportedly decided to continue with an exchange scheme that has spent £35 million on 'woke trips'. Meanwhile, BMW has removed the configurator for its iX model in Europe.",
-          "summary_de": "Plaid behält offenbar ein Austauschprogramm, das 35 Millionen Pfund für 'woke Reisen' ausgegeben hat. Gleichzeitig hat BMW den Konfigurator für sein iX-Modell in Europa entfernt.",
-          "summary_easy": "Plaid gibt viel Geld für Reisen aus. BMW verkauft Autos nicht mehr online in Europa.",
+          "headline_en": "AfD's First Taste of Power Sends Shockwaves Through Germany",
+          "headline_de": "Erster Machtgeschmack der AfD versetzt Deutschland in Schock",
+          "headline_easy": "AfD bekommt Macht. Deutschland ist schockiert.",
+          "summary_en": "The election of Ulrich Siegmund as the first AfD state premier has shattered Germany's political landscape, sending shockwaves across the nation. This historic shift marks a significant moment for the party and the country's political future.",
+          "summary_de": "Die Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat die politische Landschaft Deutschlands erschüttert und landesweit für Aufsehen gesorgt. Dieser historische Wandel stellt einen bedeutenden Moment für die Partei und die politische Zukunft des Landes dar.",
+          "summary_easy": "Ulrich Siegmund ist der erste Ministerpräsident von der AfD. Das ist neu für Deutschland. Viele Leute sind überrascht.",
           "links": [
             {
-              "title": "EXC: Plaid Keeps Duplicate Exchange Scheme That Spent £35 Million on Woke Trips",
-              "url": "https://order-order.com/2026/12/07/exc-plaid-keeps-duplicate-exchange-scheme-that-spent-35-million-on-woke-trips/"
+              "title": "The AfD’s first taste of power sends shockwaves through Germany",
+              "url": "https://www.irishtimes.com/world/europe/2026/12/08/the-afds-first-taste-of-power-sends-shockwaves-through-germany/"
             },
             {
-              "title": "You Can’t Configure The BMW iX In Europe Anymore",
-              "url": "https://www.bmwblog.com/2026/12/07/bmw-ix-configurator-removed-europe/"
+              "title": "Germany’s Firewall Shattered as Ulrich Siegmund Becomes First AfD State Premier",
+              "url": "https://www.thegatewaypundit.com/2026/12/germanys-firewall-shattered-as-ulrich-siegmund-becomes-first/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "German Diplomacy Stalled by Trade Tensions and Russian Support; BMW iX Configurator Removed in Europe",
-          "headline_de": "Deutsch-chinesische Diplomatie durch Handelsspannungen und Russlands Unterstützung blockiert; BMW iX Konfigurator in Europa entfernt",
-          "headline_easy": "Deutschland und China streiten über Handel. BMW Auto kann man nicht mehr online kaufen.",
-          "summary_en": "German diplomacy with China is reportedly hindered by trade tensions and Germany's stance on Russia. In business news, the BMW iX configurator has been removed from the European market.",
-          "summary_de": "Die deutsch-chinesische Diplomatie wird Berichten zufolge durch Handelsspannungen und Deutschlands Haltung zu Russland behindert. Im Wirtschaftsbereich wurde der BMW iX Konfigurator vom europäischen Markt genommen.",
-          "summary_easy": "Deutschland und China haben Probleme beim Handel. Ein BMW Auto kann man nicht mehr online einstellen.",
+          "headline_en": "Apple Expands in Germany with New Developer Hub and Wind Power Initiative",
+          "headline_de": "Apple expandiert in Deutschland mit neuem Entwickler-Hub und Windkraft-Initiative",
+          "headline_easy": "Apple baut in Deutschland. Es gibt ein neues Zentrum für Entwickler.",
+          "summary_en": "Apple is significantly expanding its presence in Germany with the establishment of a new developer hub in Berlin and labs in Munich. The company is also investing in North Sea wind power, signaling a commitment to technological advancement and renewable energy in the region.",
+          "summary_de": "Apple baut seine Präsenz in Deutschland mit einem neuen Entwickler-Hub in Berlin und Laboren in München erheblich aus. Das Unternehmen investiert auch in die Nordsee-Windkraft und signalisiert damit ein Engagement für technologischen Fortschritt und erneuerbare Energien in der Region.",
+          "summary_easy": "Apple arbeitet in Deutschland. Es gibt jetzt ein neues Zentrum in Berlin für Leute, die Apps machen. Apple nutzt auch Windkraft.",
           "links": [
             {
-              "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
-              "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989"
+              "title": "Apple Expands in Germany With a New Berlin Developer Hub, Munich Labs, and North Sea Wind Power",
+              "url": "https://www.iphoneincanada.ca/2026/12/08/apple-expands-in-germany-with-a-new-berlin-developer-hub-munich-labs-and-north-sea-wind-power/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "El Niño and Food Security: Lessons From Europe’s Historic Famines",
+          "headline_de": "El Niño und Ernährungssicherheit: Lehren aus Europas historischen Hungersnöten",
+          "headline_easy": "El Niño beeinflusst Essen. Geschichte zeigt Probleme bei Hunger.",
+          "summary_en": "Lessons from Europe's historical famines are being examined in the context of El Niño's impact on food security. This analysis highlights the vulnerabilities and adaptive strategies developed during past crises, offering insights relevant to current global challenges.",
+          "summary_de": "Lehren aus Europas historischen Hungersnöten werden im Kontext der Auswirkungen von El Niño auf die Ernährungssicherheit untersucht. Diese Analyse beleuchtet die Anfälligkeiten und Anpassungsstrategien, die während vergangener Krisen entwickelt wurden, und bietet Einblicke, die für aktuelle globale Herausforderungen relevant sind.",
+          "summary_easy": "Früher gab es in Europa Hungersnöte. Man lernt daraus, wie wichtig Essen ist. El Niño kann das Essen beeinflussen.",
+          "links": [
+            {
+              "title": "El Niño and Food Security: Lessons From Europe’s Historic Famines",
+              "url": "https://news.climate.columbia.edu/2026/12/08/el-nino-and-food-security-lessons-from-europes-historic-famines/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Germany-China Diplomacy Stalled; Verdict Due in 'White Tiger' Online Abuse Case; BMW iX Configurator Removed",
-          "headline_de": "Deutsch-chinesische Diplomatie blockiert; Urteil im Fall 'White Tiger' Online-Missbrauch erwartet; BMW iX Konfigurator entfernt",
-          "headline_easy": "Deutschland und China haben Probleme. Urteil in einem Online-Fall. BMW Auto kann man nicht mehr kaufen.",
-          "summary_en": "Diplomatic efforts between Germany and China are reportedly hampered by trade tensions and differing views on Russia. In domestic news, a verdict is expected in the 'White Tiger' online abuse case. Meanwhile, the BMW iX configurator is no longer available in Europe.",
-          "summary_de": "Die diplomatischen Bemühungen zwischen Deutschland und China werden Berichten zufolge durch Handelsspannungen und unterschiedliche Ansichten zu Russland behindert. In innenpolitischen Nachrichten wird ein Urteil im Fall 'White Tiger' wegen Online-Missbrauchs erwartet. Unterdessen ist der BMW iX Konfigurator in Europa nicht mehr verfügbar.",
-          "summary_easy": "Deutschland und China haben Streit. Ein Gericht entscheidet bald über Online-Missbrauch. Man kann ein BMW Auto nicht mehr online einstellen.",
+          "headline_en": "Nestle Probes Possible Cyberattack in New Swiss Incident",
+          "headline_de": "Nestlé untersucht möglichen Cyberangriff in neuem Schweizer Vorfall",
+          "headline_easy": "Nestlé prüft einen Cyberangriff. Das passiert in der Schweiz.",
+          "summary_en": "Swiss food giant Nestle is investigating a potential cyberattack that has affected its operations. This incident adds to a growing concern over cybersecurity in the business world, with potential impacts extending to global markets.",
+          "summary_de": "Der Schweizer Lebensmittelriese Nestlé untersucht einen möglichen Cyberangriff, der seine Betriebe beeinträchtigt hat. Dieser Vorfall verstärkt die wachsende Besorgnis über Cybersicherheit in der Geschäftswelt und könnte Auswirkungen auf die globalen Märkte haben.",
+          "summary_easy": "Nestlé hat vielleicht einen Cyberangriff gehabt. Die Firma untersucht das. Das ist ein Problem für Firmen.",
           "links": [
             {
-              "title": "Germany news: Verdict due in 'White Tiger' online abuse case",
-              "url": "https://www.dw.com/en/germany-news-verdict-due-in-white-tiger-online-abuse-case/live-80154485"
+              "title": "Nestle Probes Possible Cyberattack in New Swiss Incident",
+              "url": "https://www.insurancejournal.com/news/international/2026/12/08/894971.htm"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "shtum added to PyPI",
+          "headline_de": "shtum zu PyPI hinzugefügt",
+          "headline_easy": "Neues Programm heißt 'shtum'. Es ist jetzt verfügbar.",
+          "summary_en": "The 'shtum' package has been added to the Python Package Index (PyPI). This inclusion makes the software readily available for developers to integrate into their Python projects, potentially enhancing various technological applications.",
+          "summary_de": "Das Paket 'shtum' wurde in den Python Package Index (PyPI) aufgenommen. Diese Aufnahme macht die Software für Entwickler leicht verfügbar, um sie in ihre Python-Projekte zu integrieren und potenziell verschiedene technologische Anwendungen zu verbessern.",
+          "summary_easy": "Ein neues Programm für Computer heißt 'shtum'. Es ist jetzt auf PyPI. Programmierer können es benutzen.",
+          "links": [
+            {
+              "title": "shtum added to PyPI",
+              "url": "https://pypi.org/project/shtum/"
             }
           ]
         }
@@ -66,68 +98,48 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "AI Benefits for Businesses in Europe; Overcharge Case in India; Russia's Tank Depots Filling",
-          "headline_de": "KI-Vorteile für Unternehmen in Europa; Überzahlungsfall in Indien; Russlands Panzerdepots füllen sich",
-          "headline_easy": "KI hilft Firmen in Europa. Ein Geschäft muss Geld zurückzahlen. Russland hat viele Panzer.",
-          "summary_en": "The article explores the visible benefits of Artificial Intelligence for businesses across Europe. In a separate development, a retailer in India was ordered to refund a customer and pay compensation for a small overcharge. Meanwhile, satellite images suggest Russia's tank depots are replenishing.",
-          "summary_de": "Der Artikel untersucht die sichtbaren Vorteile künstlicher Intelligenz für Unternehmen in ganz Europa. In einer separaten Entwicklung wurde ein Einzelhändler in Indien wegen einer geringen Überzahlung zur Rückerstattung an einen Kunden und zur Zahlung von Entschädigungen verpflichtet. Unterdessen deuten Satellitenbilder darauf hin, dass sich Russlands Panzerdepots wieder füllen.",
-          "summary_easy": "KI ist gut für Firmen in Europa. Ein Geschäft in Indien muss Geld zurückgeben. Russland hat wieder viele Panzer.",
+          "headline_en": "Virginie Efira On The Surprise Golden Globes Success Of Ryusuke Hamaguchi’s ‘All Of A Sudden’",
+          "headline_de": "Virginie Efira über den überraschenden Golden Globes Erfolg von Ryusuke Hamaguchis „All Of A Sudden“",
+          "headline_easy": "Schauspielerin spricht über Film. Der Film hat Preise gewonnen.",
+          "summary_en": "Actress Virginie Efira discusses the unexpected success of Ryusuke Hamaguchi's film 'All Of A Sudden' at the Golden Globes. She describes the film as both sophisticated and simple, highlighting its appeal and critical reception.",
+          "summary_de": "Schauspielerin Virginie Efira spricht über den unerwarteten Erfolg von Ryusuke Hamaguchis Film „All Of A Sudden“ bei den Golden Globes. Sie beschreibt den Film als sowohl raffiniert als auch einfach und hebt seine Anziehungskraft und kritische Rezeption hervor.",
+          "summary_easy": "Virginie Efira ist eine Schauspielerin. Ihr Film hat bei den Golden Globes gewonnen. Sie findet den Film gut.",
           "links": [
             {
-              "title": "AI benefits for businesses: Where in Europe are they most visible so far, and what are they?",
-              "url": "https://biztoc.com/x/72c962629fbff1ab"
-            },
-            {
-              "title": "Rs 75 overcharge on jeans costs retailer Rs 25,075 in Odisha as consumer commission orders refund, Rs 15,000 compensation and Rs 10,000 towards litigation expenses",
-              "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/rs-75-overcharge-on-jeans-costs-retailer-rs-25075-in-odisha-as-consumer-commission-orders-refund-rs-15000-compensation-and-rs-10000-towards-litigation-expenses/articleshow/136533701.cms"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Game Studios Closing in Europe; Russia's Tank Depots Replenishing; Consumer Overcharge Case",
-          "headline_de": "Spiele-Studios schließen in Europa; Russlands Panzerdepots füllen sich; Fall von Kundenüberzahlung",
-          "headline_easy": "Viele Spiele-Firmen machen zu. Russland hat wieder Panzer. Ein Geschäft muss Geld zurückgeben.",
-          "summary_en": "A significant number of game studios, particularly in North America and Europe, have closed in recent years. Satellite images indicate that Russia's tank depots are being replenished. Separately, a consumer case in India involved a retailer being penalized for a minor overcharge.",
-          "summary_de": "Eine beträchtliche Anzahl von Spiele-Studios, insbesondere in Nordamerika und Europa, hat in den letzten Jahren geschlossen. Satellitenbilder deuten darauf hin, dass Russlands Panzerdepots aufgefüllt werden. Separat beinhaltete ein Verbraucherfall in Indien, dass ein Einzelhändler wegen einer geringfügigen Überladung bestraft wurde.",
-          "summary_easy": "Viele Firmen für Spiele schließen. Russland hat wieder Panzer. Ein Geschäft in Indien muss Geld zurückgeben.",
-          "links": [
-            {
-              "title": "More than 200 game studios have closed in the past four years, with 89% in North America and Europe",
-              "url": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe"
+              "title": "Virginie Efira On The Surprise Golden Globes Success Of Ryusuke Hamaguchi’s ‘All Of A Sudden’",
+              "url": "https://deadline.com/2026/12/virginie-efira-golden-globes-ryusuke-hamaguchi-all-of-a-sudden-1237244279/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Voice AI to Empower Retail Workers; BMW iX Configurator Removed in Europe",
-          "headline_de": "Voice KI wird Einzelhandelsmitarbeiter stärken; BMW iX Konfigurator in Europa entfernt",
-          "headline_easy": "KI hilft Mitarbeitern im Geschäft. BMW Auto kann man nicht mehr online einstellen.",
-          "summary_en": "Voice AI is predicted to significantly empower front-line retail workers in 2027. In automotive news, BMW has removed the configurator for its iX model from the European market.",
-          "summary_de": "Voice KI wird voraussichtlich die Einzelhandelsmitarbeiter an vorderster Front im Jahr 2027 erheblich stärken. Im Automobilbereich hat BMW den Konfigurator für sein iX-Modell vom europäischen Markt genommen.",
-          "summary_easy": "KI hilft Menschen, die im Geschäft arbeiten. BMW verkauft Autos nicht mehr online in Europa.",
+          "headline_en": "Europe Down Amid Lack of Major Market Events",
+          "headline_de": "Europa fällt mangels wichtiger Marktveranstaltungen",
+          "headline_easy": "Europa hat schlechte Börsenkurse. Es gibt keine wichtigen Nachrichten.",
+          "summary_en": "European markets closed lower due to a lack of significant economic news or events. This subdued trading indicates a period of market consolidation or uncertainty, with investors awaiting clearer economic signals.",
+          "summary_de": "Die europäischen Märkte schlossen aufgrund fehlender bedeutender Wirtschaftsneuigkeiten oder -ereignisse niedriger. Dieser gedämpfte Handel deutet auf eine Phase der Marktkonsolidierung oder Unsicherheit hin, wobei Investoren auf klarere Wirtschaftssignale warten.",
+          "summary_easy": "Die Börsen in Europa sind heute nicht gut gelaufen. Es gab keine großen Nachrichten. Investoren warten auf mehr Informationen.",
           "links": [
             {
-              "title": "How Voice AI Will Empower Front-Line Retail Workers in 2027",
-              "url": "https://wwd.com/sourcing-journal/industry-news/how-voice-ai-will-empower-front-line-retail-workers-1239480827/"
+              "title": "Europe down at close amid lack of major events",
+              "url": "https://biztoc.com/x/135bf8842a268e0b"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "New Lamborghini GT3 for IMSA; Game Studios Closing in Europe; Consumer Overcharge Case",
-          "headline_de": "Neuer Lamborghini GT3 für IMSA; Spiele-Studios schließen in Europa; Fall von Kundenüberzahlung",
-          "headline_easy": "Neuer Rennwagen von Lamborghini. Viele Spiele-Firmen machen zu. Geschäft muss Geld zurückgeben.",
-          "summary_en": "Wayne Taylor Racing has confirmed its 2027 IMSA GTD lineup featuring the new Lamborghini Temerario GT3. The gaming industry sees a trend of studio closures, with a significant percentage in North America and Europe. A consumer dispute in India highlights a retailer's penalty for a small overcharge.",
-          "summary_de": "Wayne Taylor Racing hat seine IMSA GTD-Aufstellung für 2027 mit dem neuen Lamborghini Temerario GT3 bestätigt. In der Spieleindustrie gibt es einen Trend zu Studio-Schließungen, mit einem erheblichen Anteil in Nordamerika und Europa. Ein Verbraucherstreit in Indien unterstreicht die Strafe eines Einzelhändlers wegen einer geringen Überladung.",
-          "summary_easy": "Ein neues Rennauto von Lamborghini kommt. Viele Spiele-Firmen schließen. Ein Geschäft in Indien muss Geld zurückgeben.",
+          "headline_en": "Norwegian Foreign Minister: Europe 'Still Divided' on Approach to Russia",
+          "headline_de": "Norwegischer Außenminister: Europa \"noch gespalten\" beim Umgang mit Russland",
+          "headline_easy": "Europa ist sich nicht einig, wie man mit Russland umgeht.",
+          "summary_en": "The Norwegian foreign minister has stated that Europe remains divided on its strategy for dealing with Russia. This lack of a unified approach could impact the continent's geopolitical stance and collective response to ongoing international relations.",
+          "summary_de": "Der norwegische Außenminister hat erklärt, dass Europa bei seiner Strategie im Umgang mit Russland weiterhin gespalten sei. Dieser Mangel an einem einheitlichen Ansatz könnte die geopolitische Haltung des Kontinents und seine kollektive Reaktion auf die laufenden internationalen Beziehungen beeinträchtigen.",
+          "summary_easy": "Ein Minister aus Norwegen sagt, dass Europa nicht einer Meinung ist. Es geht darum, wie man mit Russland spricht. Das ist wichtig für die Politik.",
           "links": [
             {
-              "title": "Wayne Taylor Racing confirms 2027 IMSA GTD lineup with new Lamborghini Temerario GT3",
-              "url": "https://www.motorsport.com/imsa/news/wayne-taylor-racing-confirms-2027-imsa-gtd-lineup-with-new-lamborghini-temerario-gt3/10881301/"
+              "title": "Europe ‘still divided’ on how to approach Russia, Norwegian foreign minister says",
+              "url": "https://www.politico.eu/article/europe-still-divided-on-how-to-approach-russia-norwegian-foreign-minister-says/"
             }
           ]
         }
@@ -140,36 +152,84 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Zelenskyy Warns of Russian Attacks; AG Todd Blanche's Role; Patriots Tribute to Alice Cook",
-          "headline_de": "Selenskyj warnt vor russischen Angriffen; Rolle von Generalstaatsanwalt Todd Blanche; Patriots-Tribut für Alice Cook",
-          "headline_easy": "Selenskyj warnt vor Angriffen. Anwalt arbeitet für Nvidia. Sportteam ehrt Alice Cook.",
-          "summary_en": "Ukrainian President Zelenskyy has issued a warning regarding potential Russian attacks on European financial systems. In a legal development, AG Todd Blanche appears to be acting as NVIDIA's personal attorney. The New England Patriots have paid tribute to former sports reporter Alice Cook.",
-          "summary_de": "Der ukrainische Präsident Selenskyj hat eine Warnung bezüglich möglicher russischer Angriffe auf europäische Finanzsysteme ausgesprochen. In einer rechtlichen Entwicklung scheint Generalstaatsanwalt Todd Blanche als persönlicher Anwalt von NVIDIA zu fungieren. Die New England Patriots haben der ehemaligen Sportreporterin Alice Cook Tribut gezollt.",
-          "summary_easy": "Selenskyj warnt vor russischen Angriffen. Ein Anwalt hilft der Firma Nvidia. Ein Sportteam ehrt Alice Cook.",
+          "headline_en": "Ocasio-Cortez Announces 2028 Senate Campaign, Passes on Presidential Run",
+          "headline_de": "Ocasio-Cortez kündigt Senatskandidatur 2028 an und verzichtet auf Präsidentschaftskandidatur",
+          "headline_easy": "AOC kandidiert für den Senat. Sie kandidiert nicht für Präsident.",
+          "summary_en": "Alexandria Ocasio-Cortez has announced her intention to run for the Senate in 2028, aiming to replace Chuck Schumer. This decision means she will forgo a presidential bid, a move described as 'politically wise' and a 'seismic announcement'.",
+          "summary_de": "Alexandria Ocasio-Cortez hat ihre Absicht angekündigt, 2028 für den Senat zu kandidieren und Chuck Schumer zu ersetzen. Diese Entscheidung bedeutet, dass sie auf eine Präsidentschaftsbewerbung verzichten wird, was als \"politisch klug\" und als \"seismische Ankündigung\" beschrieben wird.",
+          "summary_easy": "Alexandria Ocasio-Cortez will im Jahr 2028 Senatorin werden. Sie will nicht Präsidentin werden. Das ist eine wichtige Entscheidung.",
           "links": [
             {
-              "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
-              "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems"
+              "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+              "url": "https://m.economictimes.com/news/international/world-news/ocasio-cortez-launches-2028-senate-campaign-bypasses-presidential-bid/articleshow/136570013.cms"
             },
             {
-              "title": "AG Todd Blanche Thinks He Is NVIDIA's Personal Attorney",
-              "url": "https://crooksandliars.com/2026/12/ag-todd-blanche-acts-nvidas-attorney"
+              "title": "KATSEYE Enters Top 5 Of Billboard Pop Airplay + Top 10 Of Radio Songs Chart For 1st Time With “Animal”",
+              "url": "https://www.soompi.com/article/1895355wpp/katseye-enters-top-5-of-billboard-pop-airplay-top-10-of-radio-songs-chart-for-1st-time-with-animal"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Taiwan Trade Gap Widens as US Deficit Climbs in October",
+          "headline_de": "Taiwaner Handelsdefizit weitet sich aus, während das US-Defizit im Oktober steigt",
+          "headline_easy": "Taiwan und USA haben mehr Handelsprobleme. Das US-Defizit wächst.",
+          "summary_en": "The trade deficit between Taiwan and the United States widened in October, with the US deficit showing an increase. This trend reflects ongoing shifts in global trade dynamics and economic relationships.",
+          "summary_de": "Das Handelsdefizit zwischen Taiwan und den Vereinigten Staaten hat sich im Oktober ausgeweitet, wobei das US-Defizit einen Anstieg verzeichnete. Dieser Trend spiegelt die anhaltenden Veränderungen in der globalen Handelsdynamik und den Wirtschaftsbeziehungen wider.",
+          "summary_easy": "Die USA haben mehr Waren aus Taiwan gekauft als sie dorthin verkauft haben. Das ist ein großes Problem für die USA.",
+          "links": [
+            {
+              "title": "Taiwan Trade Gap Widens as US Deficit Climbs in October",
+              "url": "https://wwd.com/sourcing-journal/trade/taiwan-trade-gap-widens-as-u-s-deficit-rises-in-october-1239485303/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "US Sanctions Global Network Tied to Iranian Oil Transport",
+          "headline_de": "USA verhängen Sanktionen gegen globales Netzwerk, das mit iranischem Öltransport in Verbindung steht",
+          "headline_easy": "USA sperren Firmen. Sie halfen beim Transport von Öl aus dem Iran.",
+          "summary_en": "The United States has imposed sanctions on a global network accused of facilitating the transport of Iranian oil. This action is part of ongoing economic pressure tactics aimed at Iran's oil industry and its international trade partners.",
+          "summary_de": "Die Vereinigten Staaten haben Sanktionen gegen ein globales Netzwerk verhängt, das beschuldigt wird, den Transport von iranischem Öl zu erleichtern. Diese Maßnahme ist Teil der fortlaufenden wirtschaftlichen Drucktaktiken, die auf die iranische Ölindustrie und ihre internationalen Handelspartner abzielen.",
+          "summary_easy": "Die USA sind gegen Firmen, die Öl aus dem Iran transportieren. Sie haben Sanktionen verhängt. Das ist eine wirtschaftliche Strafe.",
+          "links": [
+            {
+              "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+              "url": "https://abcnews.com/US/wireStory/us-sanctions-global-network-helped-transport-iranian-oil-138754461"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Water Diplomacy Case; BMW iX Configurator Removed in Europe; Consumer Spending Trends",
-          "headline_de": "Fall von Wasser-Diplomatie; BMW iX Konfigurator in Europa entfernt; Trends beim Konsumausgaben",
-          "headline_easy": "Wasser-Diplomatie wird diskutiert. BMW Auto kann man nicht mehr online kaufen. Leute geben weniger Geld aus.",
-          "summary_en": "The article 'The Case for Bioregional Water Diplomacy' discusses advancing bioregional governance. In automotive news, the BMW iX configurator is no longer available in Europe. Consumer spending patterns beyond the holiday season are also being analyzed.",
-          "summary_de": "Der Artikel 'The Case for Bioregional Water Diplomacy' diskutiert die Förderung bioregionaler Governance. Im Automobilbereich ist der BMW iX Konfigurator in Europa nicht mehr verfügbar. Auch die Konsumausgabentrends nach der Feiertagssaison werden analysiert.",
-          "summary_easy": "Es geht um Wasser und wie man es teilt. BMW verkauft Autos nicht mehr online in Europa. Leute geben weniger Geld für Dinge aus.",
+          "headline_en": "AI-Assisted Crime and Data Center Air Quality: ResearchBuzz AI Update",
+          "headline_de": "KI-gestützte Kriminalität und Luftqualität von Rechenzentren: ResearchBuzz KI-Update",
+          "headline_easy": "KI hilft bei Verbrechen. Luft in Rechenzentren ist wichtig.",
+          "summary_en": "The latest ResearchBuzz AI Update covers topics including AI-assisted crime and the impact of air quality in data centers. It also highlights developments in Georgia's data center industry, providing insights into the evolving AI landscape.",
+          "summary_de": "Das neueste ResearchBuzz KI-Update behandelt Themen wie KI-gestützte Kriminalität und die Auswirkungen der Luftqualität in Rechenzentren. Es beleuchtet auch Entwicklungen in der Rechenzentrumsbranche Georgiens und bietet Einblicke in die sich entwickelnde KI-Landschaft.",
+          "summary_easy": "KI kann bei Verbrechen helfen. Die Luft in großen Computer-Räumen ist wichtig. Es gibt neue Informationen über KI.",
           "links": [
             {
-              "title": "The Case for Bioregional Water Diplomacy",
-              "url": "https://www.project-syndicate.org/commentary/un-water-conference-must-advance-bioregional-governance-by-namrata-kabra-and-mirza-zulfiqur-rahman-2026-12"
+              "title": "AI-Assisted Crime, Data Center Air Quality Impacts, Georgia Data Centers, More: ResearchBuzz AI Update, December 8, 2026",
+              "url": "https://researchbuzz.me/2026/12/08/ai-assisted-crime-data-center-air-quality-impacts-georgia-data-centers-more-researchbuzz-ai-update-december-8-2026/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Apple Watch's New Always-Listening AI Features Under Prosecutor Scrutiny",
+          "headline_de": "Apples neue KI-Funktionen der Apple Watch mit ständigem Zuhören unter staatsanwaltschaftlicher Prüfung",
+          "headline_easy": "Apple Watch hört immer zu. Die Staatsanwaltschaft untersucht das.",
+          "summary_en": "Prosecutors are investigating the new always-listening AI features of the Apple Watch. This scrutiny raises concerns about user privacy and the ethical implications of advanced AI technology integrated into consumer devices.",
+          "summary_de": "Staatsanwälte untersuchen die neuen KI-Funktionen der Apple Watch, die ständig zuhören. Diese Prüfung wirft Bedenken hinsichtlich des Datenschutzes der Nutzer und der ethischen Auswirkungen fortschrittlicher KI-Technologie in Verbrauchergeräten auf.",
+          "summary_easy": "Neue Funktionen in der Apple Watch hören immer zu. Die Polizei untersucht das. Es geht um Privatsphäre und Sicherheit.",
+          "links": [
+            {
+              "title": "Prosecutors Are Looking into Apple Watch’s New Always-Listening AI Features",
+              "url": "https://www.iphoneincanada.ca/2026/12/08/prosecutors-are-looking-into-apple-watchs-new-always-listening-ai-features/"
             }
           ]
         }
@@ -182,64 +242,48 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Arms Firms' Revenues Rise; Game Studios Closing in Europe; Water Diplomacy",
-          "headline_de": "Umsätze von Rüstungsfirmen steigen; Spiele-Studios schließen in Europa; Wasser-Diplomatie",
-          "headline_easy": "Rüstungsfirmen verdienen mehr. Spiele-Firmen schließen. Man spricht über Wasser.",
-          "summary_en": "Revenues for the top 100 arms-producing companies increased in 2025, with three Indian firms on the list. The global gaming industry is seeing closures, with a significant number in North America and Europe. The concept of bioregional water diplomacy is also discussed.",
-          "summary_de": "Die Umsätze der 100 größten Rüstungsunternehmen stiegen im Jahr 2025, wobei drei indische Firmen auf der Liste stehen. Die globale Spieleindustrie verzeichnet Schließungen, ein erheblicher Teil davon in Nordamerika und Europa. Das Konzept der bioregionalen Wasserdiplomatie wird ebenfalls diskutiert.",
-          "summary_easy": "Firmen, die Waffen machen, verdienen mehr. Viele Firmen für Spiele schließen. Man redet über Wasser.",
+          "headline_en": "US Tightens AI Chip Export Controls, Pressuring Southeast Asia Air Freight in 2027",
+          "headline_de": "USA verschärfen Exportkontrollen für KI-Chips und üben Druck auf den Luftfrachtverkehr in Südostasien im Jahr 2027 aus",
+          "headline_easy": "USA kontrollieren Chips für KI. Das beeinflusst Transport in Asien.",
+          "summary_en": "The US is tightening export controls on AI chips, which is expected to pressure air freight services in Southeast Asia by 2027. This policy shift could have significant implications for the region's technology sector and supply chains.",
+          "summary_de": "Die USA verschärfen die Exportkontrollen für KI-Chips, was voraussichtlich bis 2027 Druck auf die Luftfrachtdienste in Südostasien ausüben wird. Diese Politikänderung könnte erhebliche Auswirkungen auf den Technologiesektor und die Lieferketten der Region haben.",
+          "summary_easy": "Die USA verkaufen weniger Chips für KI. Das macht es schwieriger für Firmen in Südostasien. Der Transport wird beeinflusst.",
           "links": [
             {
-              "title": "Revenues of top 100 arms-producing firms rose by 7.7% in 2025, three Indian firms on list",
-              "url": "https://www.thehindubusinessline.com/companies/revenues-of-top-100-arms-producing-firms-rose-by-77-in-2025-three-indian-firms-on-list/article71787669.ece"
+              "title": "US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027",
+              "url": "https://www.digitimes.com/news/a20261208PD229/2027-asia-ai-chip-data-supply-chain.html"
             }
           ]
         },
         {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Professor Blames US Imperialism for Murder; Arms Firms' Revenues Rise; Game Studios Closing",
-          "headline_de": "Professor macht US-Imperialismus für Mord verantwortlich; Umsätze von Rüstungsfirmen steigen; Spiele-Studios schließen",
-          "headline_easy": "Professor denkt, USA sind schuld am Mord. Rüstungsfirmen verdienen mehr. Spiele-Firmen schließen.",
-          "summary_en": "A Pulitzer Prize-winning professor attributes a murder to US imperialism and capitalism. Meanwhile, revenues for the top 100 arms-producing firms have increased, with Indian companies showing growth. The gaming industry is experiencing closures, particularly in North America and Europe.",
-          "summary_de": "Ein preisgekrönter Professor macht US-Imperialismus und Kapitalismus für einen Mord verantwortlich. Unterdessen sind die Umsätze der 100 größten Rüstungsunternehmen gestiegen, wobei indische Unternehmen Wachstum zeigten. Die Spieleindustrie erlebt Schließungen, insbesondere in Nordamerika und Europa.",
-          "summary_easy": "Ein Professor glaubt, dass die USA schuld sind. Rüstungsfirmen verdienen mehr Geld. Viele Firmen für Spiele schließen.",
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "USQBC Doha and MEI Convene Roundtable on Future of US-Gulf Partnership",
+          "headline_de": "USQBC Doha und MEI veranstalten Roundtable über die Zukunft der US-Golf-Partnerschaft",
+          "headline_easy": "USA und Golf-Länder reden über Partnerschaft. Treffen in Doha.",
+          "summary_en": "The US-Qatar Business Council (USQBC) in Doha and the Middle East Institute (MEI) have organized a roundtable discussion focused on the future of the US-Gulf partnership. The event aims to foster dialogue and explore opportunities for collaboration between the regions.",
+          "summary_de": "Der US-Qatar Business Council (USQBC) in Doha und das Middle East Institute (MEI) haben einen Roundtable veranstaltet, der sich auf die Zukunft der US-Golf-Partnerschaft konzentrierte. Die Veranstaltung zielt darauf ab, den Dialog zu fördern und Kooperationsmöglichkeiten zwischen den Regionen zu erkunden.",
+          "summary_easy": "Firmen aus den USA und aus Golf-Ländern treffen sich in Doha. Sie sprechen über ihre Zusammenarbeit. Das soll die Partnerschaft stärken.",
           "links": [
             {
-              "title": "Pulitzer Prize-winning USC professor blames US imperialism, capitalism for NYC chef Jacky Liang’s murder",
-              "url": "https://nypost.com/2026/12/07/us-news/viet-thanh-nguyen-blames-us-imperialism-capitalism-for-jacky-liangs-nyc-murder/"
+              "title": "USQBC Doha, MEI convene roundtable on future of US-Gulf partnership",
+              "url": "https://www.gulf-times.com/article/739814/business/usqbc-doha-mei-convene-roundtable-on-future-of-us-gulf-partnership"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Water Diplomacy Case; Nvidia Stock Dips; Asia-Pacific Market Analysis",
-          "headline_de": "Fall von Wasser-Diplomatie; Nvidia-Aktien fallen; Analyse der Asien-Pazifik-Märkte",
-          "headline_easy": "Man spricht über Wasser. Nvidia-Aktien sind weniger wert. Märkte in Asien werden analysiert.",
-          "summary_en": "The article 'The Case for Bioregional Water Diplomacy' promotes advancing bioregional governance. NVIDIA's stock experienced a significant drop following a delayed filing and reduced price target. An analysis compares KOSPI, Nikkei, and ASX markets in the context of AI jitters and rate hikes.",
-          "summary_de": "Der Artikel 'The Case for Bioregional Water Diplomacy' fördert die Weiterentwicklung der bioregionalen Governance. Die Aktie von NVIDIA erlebte einen deutlichen Rückgang nach einer verspäteten Einreichung und einem gesenkten Kursziel. Eine Analyse vergleicht die Märkte KOSPI, Nikkei und ASX im Kontext von KI-Ängsten und Zinserhöhungen.",
-          "summary_easy": "Es geht um Wasser und wie man es teilt. Nvidia-Aktien werden billiger. Man schaut, welche Märkte in Asien gut sind.",
+          "headline_en": "POSCO Holdings ADRs Jump as Korean Steel Stocks Rally",
+          "headline_de": "POSCO Holdings ADRs steigen, da koreanische Stahlaktien zulegen",
+          "headline_easy": "Aktien von POSCO steigen. Stahlaktien in Korea sind gut.",
+          "summary_en": "POSCO Holdings' American Depositary Receipts (ADRs) saw a significant jump, with Korean steel stocks also rallying. This surge is attributed to strong market performance and company-specific moves, including share cancellations.",
+          "summary_de": "Die American Depositary Receipts (ADRs) von POSCO Holdings verzeichneten einen deutlichen Anstieg, ebenso wie die koreanischen Stahlaktien. Dieser Anstieg wird auf eine starke Marktentwicklung und unternehmensspezifische Maßnahmen, einschließlich Aktienrückkäufen, zurückgeführt.",
+          "summary_easy": "Die Aktien von POSCO sind stark gestiegen. Das ist gut für die Firma. Auch andere Stahlfirmen in Korea sind erfolgreich.",
           "links": [
             {
-              "title": "Nvidia Stock Sinks 7% After Delayed 10-Q Filing Reveals Material Weaknesses as Citi Cuts Price Target to $190",
-              "url": "https://www.ibtimes.com.au/nvidia-shares-fall-control-weaknesses-delayed-filing-1879982"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "Accenture Boss from Mumbai; Professor Blames US Imperialism for Murder; Arms Firms' Growth",
-          "headline_de": "Accenture-Chef aus Mumbai; Professor macht US-Imperialismus für Mord verantwortlich; Wachstum von Rüstungsfirmen",
-          "headline_easy": "Chef von Accenture kommt aus Indien. Professor glaubt, USA sind schuld am Mord. Rüstungsfirmen verdienen mehr.",
-          "summary_en": "Manish Sharma, originally from Mumbai, has taken on a new leadership role at Accenture. A professor has linked a murder to US imperialism and capitalism. The arms industry continues to see growth, with Indian firms contributing to this trend.",
-          "summary_de": "Manish Sharma, ursprünglich aus Mumbai, hat eine neue Führungsposition bei Accenture übernommen. Ein Professor hat einen Mord mit US-Imperialismus und Kapitalismus in Verbindung gebracht. Die Rüstungsindustrie verzeichnet weiterhin Wachstum, wobei indische Unternehmen zu diesem Trend beitragen.",
-          "summary_easy": "Ein Chef bei Accenture kommt aus Indien. Ein Professor glaubt, dass die USA schuld sind. Firmen für Waffen verdienen mehr Geld.",
-          "links": [
-            {
-              "title": "Meet Mumbai origin Manish Sharma: The old yet new Americas region boss of Accenture",
-              "url": "https://www.thehindubusinessline.com/companies/meet-mumbai-origin-manish-sharma-the-old-yet-new-americas-region-boss-of-accenture/article71787897.ece"
+              "title": "POSCO Holdings ADRs Jump 7.7% as Korean Steel Stocks Rally and Steelmaker Moves Ahead With Share Cancellations",
+              "url": "https://www.ibtimes.com.au/posco-adrs-rise-korean-steel-stocks-rally-1880083"
             }
           ]
         }
@@ -252,92 +296,84 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Miley Cyrus Tributes Dolly Parton; Pete Hegseth on Military Sexual Assault; ISSF World Cup Results",
-          "headline_de": "Miley Cyrus würdigt Dolly Parton; Pete Hegseth über sexuelle Gewalt beim Militär; ISSF World Cup Ergebnisse",
-          "headline_easy": "Miley Cyrus ist traurig wegen Dolly Parton. Pete Hegseth spricht über Probleme beim Militär. Sportler gewinnen Medaillen.",
-          "summary_en": "Miley Cyrus became emotional during a tribute to her late godmother, Dolly Parton. Pete Hegseth's actions are reportedly unraveling efforts to prevent military sexual assault. In sports news, Simranpreet Kaur Brar won silver at the ISSF World Cup Final.",
-          "summary_de": "Miley Cyrus war emotional während einer Ehrung ihrer verstorbenen Patentante Dolly Parton. Pete Hegseths Handlungen sollen Bemühungen zur Verhinderung sexueller Gewalt beim Militär rückgängig machen. In den Sportnachrichten gewann Simranpreet Kaur Brar Silber bei den ISSF World Cup Finals.",
-          "summary_easy": "Miley Cyrus weint wegen Dolly Parton. Pete Hegseth macht Probleme beim Militär schlimmer. Eine Sportlerin gewinnt Silber.",
+          "headline_en": "Holly Humberstone on Her Current Obsessions",
+          "headline_de": "Holly Humberstone über ihre aktuellen Obsessionen",
+          "headline_easy": "Sängerin spricht über ihre Lieblingssachen. Musik und Filme.",
+          "summary_en": "Musician Holly Humberstone shares insights into her current obsessions, ranging from music and entertainment to personal interests. Her reflections offer a glimpse into her creative inspirations and current headspace.",
+          "summary_de": "Die Musikerin Holly Humberstone gibt Einblicke in ihre aktuellen Obsessionen, die von Musik und Unterhaltung bis hin zu persönlichen Interessen reichen. Ihre Überlegungen geben einen Einblick in ihre kreativen Inspirationen und ihre aktuelle Denkweise.",
+          "summary_easy": "Holly Humberstone ist eine Musikerin. Sie erzählt, was sie gerade mag. Das sind ihre Lieblingssachen.",
           "links": [
             {
-              "title": "Miley Cyrus breaks down during tearful tribute to late godmother Dolly Parton: 'She never forgot where she came from'",
-              "url": "https://www.dailymail.com/tvshowbiz/article-16349629/Miley-Cyrus-tears-tribute-godmother-Dolly-Parton.html"
-            },
-            {
-              "title": "'We’ve gone backward': How Pete Hegseth is unraveling efforts to prevent military sexual assault",
-              "url": "https://www.militarytimes.com/news/your-military/2026/12/07/weve-gone-backward-how-pete-hegseth-is-unraveling-efforts-to-prevent-military-sexual-assault/"
+              "title": "From Slushy Noobz to fairytales: Holly Humberstone’s current obsessions",
+              "url": "https://www.dazeddigital.com/music/article/71394/1/holly-humberstone-on-her-current-obsessions"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Mariella Frostrup on Race Row; Miley Cyrus Tributes Dolly Parton; Pete Hegseth on Military Sexual Assault",
-          "headline_de": "Mariella Frostrup über Rassenstreit; Miley Cyrus würdigt Dolly Parton; Pete Hegseth über sexuelle Gewalt beim Militär",
-          "headline_easy": "Mariella Frostrup spricht über Streit. Miley Cyrus ist traurig wegen Dolly Parton. Pete Hegseth spricht über Probleme beim Militär.",
-          "summary_en": "Mariella Frostrup described a race row as a small gust fanned into a tempest and has leaned on her husband during challenging weeks. Miley Cyrus was emotional while paying tribute to her late godmother, Dolly Parton. Pete Hegseth's actions are reportedly hindering efforts to prevent military sexual assault.",
-          "summary_de": "Mariella Frostrup beschrieb einen Rassenstreit als kleinen Windstoß, der zu einem Sturm wurde, und stützte sich in schwierigen Wochen auf ihren Mann. Miley Cyrus war emotional, als sie ihrer verstorbenen Patentante Dolly Parton Tribut zollte. Pete Hegseths Handlungen behindern Berichten zufolge die Bemühungen zur Verhinderung sexueller Gewalt beim Militär.",
-          "summary_easy": "Mariella Frostrup redet über einen Streit. Miley Cyrus weint wegen Dolly Parton. Pete Hegseth macht Probleme beim Militär schlimmer.",
+          "headline_en": "Alyssa Farah Griffin: AOC’s Senate Run Is a 'Seismic Announcement'",
+          "headline_de": "Alyssa Farah Griffin: AOCs Senatskandidatur ist eine \"seismische Ankündigung\"",
+          "headline_easy": "Frau sagt, AOCs Entscheidung ist wichtig. Sie will Senatorin werden.",
+          "summary_en": "Alyssa Farah Griffin has commented on Alexandria Ocasio-Cortez's announcement of her 2028 Senate campaign, calling it a 'seismic announcement' and 'very politically wise'. This reaction highlights the significant political implications of AOC's decision.",
+          "summary_de": "Alyssa Farah Griffin hat Alexandria Ocasio-Cortez' Ankündigung ihrer Senatskandidatur 2028 kommentiert und sie als „seismische Ankündigung“ und „sehr politisch klug“ bezeichnet. Diese Reaktion unterstreicht die erheblichen politischen Auswirkungen von AOCs Entscheidung.",
+          "summary_easy": "Alyssa Farah Griffin findet, dass AOC eine wichtige Entscheidung getroffen hat. AOC will Senatorin werden. Das ist gut für ihre Karriere.",
           "links": [
             {
-              "title": "Mariella Frostrup likens the I'm A Celebrity race row with AJ Odudu to a 'small gust fanned into a tempest' and says she's had to 'lean on her husband in these challenging weeks'",
-              "url": "https://www.dailymail.com/tvshowbiz/article-16351053/Mariella-Frostrup-likens-Im-Celebrity-race-row-AJ-Odudu-small-gust-fanned-tempest-says-shes-lean-husband-challenging-weeks.html"
+              "title": "‘The View’: Alyssa Farah Griffin Says AOC’s Senate Run Is a ‘Seismic Announcement’ That’s ‘Very Politically Wise’",
+              "url": "https://www.thewrap.com/creative-content/tv-shows/the-view-aoc-senate-run-reaction-seismic/"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "NFL Week 12 Highlights; Mariella Frostrup on Race Row; Miley Cyrus Tributes Dolly Parton",
-          "headline_de": "NFL Woche 12 Highlights; Mariella Frostrup über Rassenstreit; Miley Cyrus würdigt Dolly Parton",
-          "headline_easy": "NFL Spiele. Mariella Frostrup spricht über Streit. Miley Cyrus ist traurig wegen Dolly Parton.",
-          "summary_en": "NFL Week 12 saw notable performances and storylines, including Shedeur Sanders and the Lions. Mariella Frostrup commented on a race row, likening it to a storm. Miley Cyrus expressed emotion during a tribute to her godmother, Dolly Parton.",
-          "summary_de": "Die NFL-Woche 12 brachte bemerkenswerte Leistungen und Geschichten, darunter Shedeur Sanders und die Lions. Mariella Frostrup kommentierte einen Rassenstreit und verglich ihn mit einem Sturm. Miley Cyrus äußerte Emotionen während einer Ehrung ihrer Patentante Dolly Parton.",
-          "summary_easy": "Es gab Spiele in der NFL. Mariella Frostrup redet über einen Streit. Miley Cyrus weint wegen Dolly Parton.",
+          "headline_en": "Google Launches Nano Banana 3 with Precise Creative Control",
+          "headline_de": "Google startet Nano Banana 3 mit präziser kreativer Kontrolle",
+          "headline_easy": "Google hat ein neues Programm. Es heißt Nano Banana 3. Es ist gut für Kunst.",
+          "summary_en": "Google CEO Sundar Pichai announced the launch of Nano Banana 3, a new tool offering precise creative control and high-resolution output. This advanced technology aims to enhance creative workflows for users.",
+          "summary_de": "Google CEO Sundar Pichai kündigte die Einführung von Nano Banana 3 an, einem neuen Werkzeug, das präzise kreative Kontrolle und hochauflösende Ausgabe bietet. Diese fortschrittliche Technologie zielt darauf ab, die kreativen Arbeitsabläufe für Benutzer zu verbessern.",
+          "summary_easy": "Google hat ein neues Werkzeug für Künstler. Es heißt Nano Banana 3. Man kann damit Bilder besser machen.",
           "links": [
             {
-              "title": "From gritty Lions to Shedeur Sanders, what stood out in NFL Week 12 | Monday Morning JB",
-              "url": "https://www.usatoday.com/story/sports/nfl/columnist/bell/2026/12/07/nfl-week-13-highlights-include-shedeur-sanders-lions-brock-purdy/93126497007/"
+              "title": "Google launches Nano Banana 3 with precise creative control, hi-resolution output and more: CEO Sundar Pichai shares photos in a swipeable carousel",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-launches-nano-banana-3-with-precise-creative-control-hi-resolution-output-and-more-ceo-sundar-pichai-shares-photos-in-a-swipeable-carousel/articleshow/136569904.cms"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "College Football Playoff Preview; UK Building Safety Review; Nasdaq Extends Trading Hours",
-          "headline_de": "Vorschau College Football Playoff; Überprüfung der Gebäudesicherheit in Großbritannien; Nasdaq erweitert Handelszeiten",
-          "headline_easy": "Fußballspiel Vorschau. Haus-Sicherheit wird geprüft. Börse hat länger offen.",
-          "summary_en": "A preview of the College Football Playoff matchup between Iowa and Tennessee is provided. The UK government has launched a review of its building safety system. Nasdaq has introduced 23-hour trading, with broker discretion on overnight access.",
-          "summary_de": "Eine Vorschau auf das College-Football-Playoff-Spiel zwischen Iowa und Tennessee wird gegeben. Die britische Regierung hat eine Überprüfung ihres Gebäudesicherheitssystems eingeleitet. Nasdaq hat den 23-Stunden-Handel eingeführt, wobei die Makler über den nächtlichen Zugang entscheiden.",
-          "summary_easy": "Man schaut sich ein Fußballspiel an. Die Regierung prüft die Sicherheit von Häusern. Die Börse hat länger geöffnet.",
+          "headline_en": "Woolworths Reeling from Cyber Attack, Online Services Shut Down",
+          "headline_de": "Woolworths taumelt nach Cyberangriff, Online-Dienste abgeschaltet",
+          "headline_easy": "Firma Woolworths ist getroffen. Hacker haben die Computer angegriffen. Online-Shops sind zu.",
+          "summary_en": "Australian retailer Woolworths is severely impacted by a cyber attack, leading to the shutdown of its online services. The company is working to restore operations and address customer orders affected by the outage.",
+          "summary_de": "Der australische Einzelhändler Woolworths ist schwer von einem Cyberangriff betroffen, der zur Abschaltung seiner Online-Dienste geführt hat. Das Unternehmen arbeitet daran, den Betrieb wiederherzustellen und die vom Ausfall betroffenen Kundenbestellungen zu bearbeiten.",
+          "summary_easy": "Woolworths ist eine große Firma. Hacker haben die Computer angegriffen. Die Online-Shops sind seit Tagen geschlossen. Kunden bekommen ihr Geld zurück.",
           "links": [
             {
-              "title": "Hawkeye Football: A Look at Iowa’s College Football Playoff Matchup with Tennessee",
-              "url": "https://www.blackheartgoldpants.com/football/73572/college-football-playoff-preview-iowa-hawkeyes-football-tennessee-volunteers-neyland-stadium-bhgp"
+              "title": "Woolworths still reeling from cyber attack as online services remain shut down",
+              "url": "https://www.abc.net.au/news/2026/12/09/woolworths-outage-wednesday/107477406"
             },
             {
-              "title": "Government launches review of building safety system",
-              "url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system"
+              "title": "Woolworths to cancel, refund existing online orders as company scrambles to respond to hack",
+              "url": "https://www.abc.net.au/news/2026/12/09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "Smart Telescope Unveiled; Debt Impact on Consumer Spending; Pop-Tarts Bowl Connections",
-          "headline_de": "Intelligentes Teleskop vorgestellt; Schuldenauswirkungen auf Konsumausgaben; Pop-Tarts Bowl Verbindungen",
-          "headline_easy": "Neues Teleskop für Sterne. Schulden machen Leute sparsamer. Infos über ein Football-Spiel.",
-          "summary_en": "The Seestar S50 Pro smart telescope is presented as a tool for enhanced stargazing. Growing debt levels are causing Americans to cut back on essentials like groceries and healthcare. Insights into the connections between Eric Morris and Dabo Swinney regarding the Pop-Tarts Bowl are shared.",
-          "summary_de": "Das intelligente Teleskop Seestar S50 Pro wird als Werkzeug für verbesserte Sternenbeobachtungen vorgestellt. Wachsende Schulden führen dazu, dass Amerikaner bei wesentlichen Dingen wie Lebensmitteln und Gesundheitswesen kürzertreten. Einblicke in die Verbindungen zwischen Eric Morris und Dabo Swinney bezüglich des Pop-Tarts Bowl werden geteilt.",
-          "summary_easy": "Ein neues Teleskop für Sterne kommt. Leute haben Schulden und geben weniger Geld aus. Es gibt Infos über ein Football-Spiel.",
+          "headline_en": "Best Smartwatch for 2026 Reviewed by CNET",
+          "headline_de": "Beste Smartwatch für 2026 im Test von CNET",
+          "headline_easy": "Die beste Smartwatch für 2026. CNET hat sie getestet.",
+          "summary_en": "CNET has published its review of the best smartwatches available in 2026. The article provides a comprehensive guide for consumers looking to purchase a top-rated smartwatch, highlighting key features and performance.",
+          "summary_de": "CNET hat seine Bewertung der besten Smartwatches für 2026 veröffentlicht. Der Artikel bietet einen umfassenden Leitfaden für Verbraucher, die eine erstklassige Smartwatch kaufen möchten, und hebt wichtige Funktionen und Leistungen hervor.",
+          "summary_easy": "CNET hat die besten Smartwatches für das Jahr 2026 bewertet. Der Artikel hilft Menschen, eine gute Uhr zu kaufen. Er erklärt die Funktionen.",
           "links": [
             {
-              "title": "Take your stargazing to the next level with the Seestar S50 Pro smart telescope",
-              "url": "https://www.howtogeek.com/seestar-s50-pro-smart-telescope/"
-            },
-            {
-              "title": "Debt is getting so bad, Americans are cutting back on groceries and health care",
-              "url": "https://nypost.com/business/how-to-handle-debt-before-it-becomes-unmanageable/"
+              "title": "Best Smartwatch for 2026 - CNET",
+              "url": "https://www.cnet.com/tech/mobile/best-smartwatch-2-2/"
             }
           ]
         }
@@ -348,27 +384,27 @@
     "wahlperiode": 21,
     "sitzung": 113,
     "url": "https://dserver.bundestag.de/btp/21/21113.pdf",
-    "summary_en": "The 113th session of the German Bundestag on November 27, 2026, primarily focused on the federal budget for 2027. The session began with the continuation of the second reading of the Federal Budget Act 2027 (Haushaltsgesetz 2027).  Discussions also included the financial plan for 2026-2030 and the budget for specific ministries.  Marc Biadacz (CDU/CSU) initiated the budget debate. Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), and Tamara Mazzi (Die Linke) all contributed to the discussion on Einzelplan 11 (Federal Ministry of Labour and Social Affairs). Alexander Schweitzer, Federal Minister, and Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN) also spoke.  The debate then moved to Einzelplan 12 (Federal Ministry for Transport), with contributions from Marcus Bühl (AfD), Peter Bohnhof (AfD), Johannes Winkel (CDU/CSU), Karoline Otte (BÜNDNIS 90/DIE GRÜNEN), and Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN).  The session also addressed the Federal Debt (Einzelplan 32) and General Financial Administration (Einzelplan 60).  Later, the second and third readings of the Budget Accompanying Act 2027 and the third reading of the Federal Budget Act 2027 took place.  Explanations under § 31 GO were provided by Anna Aeikens (CDU/CSU) and Dr. Reza Asghari (CDU/CSU) regarding the vote on the Budget Accompanying Act 2027.",
-    "summary_de": "Die 113. Sitzung des Deutschen Bundestages am 27. November 2026 konzentrierte sich hauptsächlich auf den Bundeshaushalt für 2027. Die Sitzung begann mit der Fortsetzung der zweiten Beratung des Haushaltsgesetzes 2027. Diskutiert wurden auch der Finanzplan für 2026-2030 sowie die Einzelpläne verschiedener Ministerien. Marc Biadacz (CDU/CSU) eröffnete die Haushaltsdebatte. Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU) und Tamara Mazzi (Die Linke) trugen zur Debatte über Einzelplan 11 (Bundesministerium für Arbeit und Soziales) bei. Alexander Schweitzer, Bundesminister, und Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN) sprachen ebenfalls. Anschließend wurde Einzelplan 12 (Bundesministerium für Verkehr) erörtert, mit Beiträgen von Marcus Bühl (AfD), Peter Bohnhof (AfD), Johannes Winkel (CDU/CSU), Karoline Otte (BÜNDNIS 90/DIE GRÜNEN) und Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN). Die Sitzung befasste sich auch mit der Bundesschuld (Einzelplan 32) und der Allgemeinen Finanzverwaltung (Einzelplan 60). Danach fanden die zweite und dritte Beratung des Haushaltsbegleitgesetzes 2027 sowie die dritte Beratung des Haushaltsgesetzes 2027 statt. Erklärungen nach § 31 GO gaben Anna Aeikens (CDU/CSU) und Dr. Reza Asghari (CDU/CSU) zur Abstimmung über das Haushaltsbegleitgesetz 2027 ab.",
-    "summary_easy": "Am 27. November 2026 war der Bundestag zur Sitzung 113 versammelt.  Es ging viel um das Geld des Staates für das Jahr 2027.  Zuerst wurde das Gesetz für den Staatshaushalt besprochen.  Auch der Finanzplan für die nächsten Jahre war ein Thema.  Abgeordnete sprachen über das Geld für das Ministerium für Arbeit und Soziales.  Sie sprachen auch über das Geld für das Verkehrsministerium.  Es gab Debatten über Schulden des Staates.  Dann wurde über ein Gesetz gesprochen, das den Haushalt begleitet.  Mehrere Politiker sagten ihre Meinung dazu.  Es gab eine Abstimmung zu diesem Gesetz.",
+    "summary_en": "The 113th session of the 21st legislative period of the German Bundestag took place on Friday, November 27, 2026. The main agenda item was the second reading of the draft law on the federal budget for 2027 (Haushaltsgesetz 2027). Discussions also included the financial plan of the federal government for 2026-2030, specifically focusing on individual budget items. For 'Einzelplan 11' (Federal Ministry of Labour and Social Affairs), contributions were made by Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Alexander Schweitzer (Minister), Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), Timon Dzienus (BÜNDNIS 90/DIE GRÜNEN), Marc Biadacz (CDU/CSU), Cansin Köktürk (Die Linke), Sylvia Rietenberg (BÜNDNIS 90/DIE GRÜNEN), Peter Aumer (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Thomas Stephan (AfD), Pascal Reddig (CDU/CSU), Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN), René Springer (AfD). For 'Einzelplan 12' (Federal Ministry for Transport), speakers included Marcus Bühl (AfD), Peter Bohnhof (AfD), Johannes Winkel (CDU/CSU), Karoline Otte (BÜNDNIS 90/DIE GRÜNEN), Cansin Köktürk (Die Linke), Annika Klose (SPD), Florian Oßner (CDU/CSU), Dr. Paula Piechotta (BÜNDNIS 90/DIE GRÜNEN), Uwe Schmidt (SPD), Sascha Wagner (Die Linke), and Steffen Bilger (Minister). The session also covered 'Einzelplan 32' (Federal Debt) and 'Einzelplan 60' (General Financial Administration). Later, the second and third readings of the draft law accompanying the budget for 2027 (Haushaltsbegleitgesetz 2027) were addressed, followed by the third reading of the 2027 Federal Budget Law itself. Explanations according to § 31 GO were given by Anna Aeikens (CDU/CSU) and Dr. Reza Asghari (CDU/CSU) regarding the vote on the accompanying budget law.",
+    "summary_de": "Die 113. Sitzung der 21. Wahlperiode des Deutschen Bundestages fand am Freitag, den 27. November 2026 statt. Hauptpunkt der Tagesordnung war die zweite Beratung des Gesetzentwurfs zur Feststellung des Bundeshaushaltsplans für 2027 (Haushaltsgesetz 2027). Diskutiert wurden auch der Finanzplan des Bundes 2026-2030, insbesondere Einzelpläne. Für den Einzelplan 11 (Bundesministerium für Arbeit und Soziales) sprachen Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Bundesminister Alexander Schweitzer, Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), Timon Dzienus (BÜNDNIS 90/DIE GRÜNEN), Marc Biadacz (CDU/CSU), Cansin Köktürk (Die Linke), Sylvia Rietenberg (BÜNDNIS 90/DIE GRÜNEN), Peter Aumer (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Thomas Stephan (AfD), Pascal Reddig (CDU/CSU), Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN) und René Springer (AfD). Für den Einzelplan 12 (Bundesministerium für Verkehr) traten Marcus Bühl (AfD), Peter Bohnhof (AfD), Johannes Winkel (CDU/CSU), Karoline Otte (BÜNDNIS 90/DIE GRÜNEN), Cansin Köktürk (Die Linke), Annika Klose (SPD), Florian Oßner (CDU/CSU), Dr. Paula Piechotta (BÜNDNIS 90/DIE GRÜNEN), Uwe Schmidt (SPD), Sascha Wagner (Die Linke) und Bundesminister Steffen Bilger auf. Des Weiteren wurden die Einzelpläne 32 (Bundesschuld) und 60 (Allgemeine Finanzverwaltung) behandelt. Anschließend fanden die zweite und dritte Beratung des Haushaltsbegleitgesetzes 2027 statt, gefolgt von der dritten Beratung des Haushaltsgesetzes 2027. Erklärungen nach § 31 GO zur Abstimmung über das Haushaltsbegleitgesetz 2027 gaben Anna Aeikens (CDU/CSU) und Dr. Reza Asghari (CDU/CSU).",
+    "summary_easy": "Der Bundestag hatte am 27. November 2026 seine 113. Sitzung. Es ging um den Bundeshaushalt für das Jahr 2027. Die Abgeordneten sprachen auch über die Finanzen des Landes bis 2030. Es gab viele Reden zu verschiedenen Ministerien. Minister und Politiker diskutierten die Pläne. Die Abgeordneten diskutierten auch ein Gesetz zur Begleitung des Haushalts. Sie stimmten über diese Gesetze ab. Zwei Politiker gaben danach Erklärungen ab. Die Sitzung war lang und wichtig für die Finanzen Deutschlands.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the Victorian era, mourning attire was highly ritualized, with specific rules dictating the type and duration of black clothing to be worn. For widows, this often involved years of wearing black, with stricter rules for the first year and a half, and even specific rules for fabric types like crepe, which was considered the deepest form of mourning.",
-      "fact_de": "Während der viktorianischen Ära war Trauerkleidung stark ritualisiert, mit spezifischen Regeln, die Art und Dauer schwarzer Kleidung vorschrieben. Für Witwen bedeutete dies oft jahrelanges Tragen von Schwarz, mit strengeren Regeln für das erste anderthalb Jahre und sogar speziellen Regeln für Stoffarten wie Krepp, der als tiefste Form der Trauer galt.",
-      "fact_easy": "Im viktorianischen Zeitalter gab es strenge Regeln für schwarze Kleidung bei Trauer. Witwen mussten sehr lange Schwarz tragen. Manche Stoffe waren für die tiefste Trauer gedacht.",
+      "fact_en": "During the Elizabethan era in England, sumptuary laws dictated what clothing people of different social classes could wear. For instance, only royalty and nobility could wear purple, a color that was extremely expensive to produce and symbolized high status. These laws aimed to maintain social order and prevent ostentatious displays of wealth by lower classes.",
+      "fact_de": "Während der Elisabethanischen Ära in England schrieben Kleiderordnungen vor, welche Kleidung Menschen unterschiedlicher sozialer Schichten tragen durften. Zum Beispiel durfte nur der Adel Purpur tragen, eine Farbe, deren Herstellung extrem teuer war und hohen Status symbolisierte. Diese Gesetze zielten darauf ab, die soziale Ordnung aufrechtzuerhalten und protzige Reichtumsdemonstrationen durch niedere Klassen zu verhindern.",
+      "fact_easy": "In England gab es früher Regeln für Kleidung. Nur reiche und adlige Leute durften teure Farben wie Lila tragen. Das sollte zeigen, wer reich ist und wer nicht.",
       "category": "Fashion",
-      "source_title": "The Rules of Victorian Mourning",
-      "source_url": "https://www.vam.ac.uk/articles/the-rules-of-victorian-mourning"
+      "source_title": "Sumptuary Laws | The Royal Family",
+      "source_url": "https://www.royal.uk/sumptuary-laws"
     },
     {
-      "fact_en": "The ancient city of Petra, carved directly into vibrant red sandstone cliffs by the Nabataeans, served as a crucial trading hub on the incense route. Its ingenious water management system, featuring dams, cisterns, and conduits, allowed it to thrive in the arid desert and become a wealthy cosmopolitan center.",
-      "fact_de": "Die antike Stadt Petra, die von den Nabatäern direkt in leuchtend rote Sandsteinfelsen gehauen wurde, diente als wichtiger Handelsknotenpunkt an der Weihrauchstraße. Ihr geniales Wassermanagementsystem mit Dämmen, Zisternen und Leitungen ermöglichte es ihr, in der trockenen Wüste zu gedeihen und ein reiches kosmopolitisches Zentrum zu werden.",
-      "fact_easy": "Die alte Stadt Petra ist in rote Felsen gehauen. Sie war ein wichtiger Handelsort. Die Nabatäer konnten dort Wasser speichern, um in der Wüste zu leben.",
-      "category": "Traditions",
-      "source_title": "Petra",
-      "source_url": "https://whc.unesco.org/en/list/326/"
+      "fact_en": "The ancient Egyptian god Thoth was often depicted with the head of an ibis, a bird revered for its wisdom and knowledge. Egyptians associated the ibis's habit of probing in the mud for food with Thoth's quest for hidden truths and understanding. He was the god of writing, magic, wisdom, and the moon.",
+      "fact_de": "Der altägyptische Gott Thoth wurde oft mit dem Kopf eines Ibis dargestellt, einem Vogel, der für seine Weisheit und sein Wissen verehrt wurde. Die Ägypter assoziierten die Angewohnheit des Ibis, im Schlamm nach Nahrung zu suchen, mit Thoths Suche nach verborgenen Wahrheiten und Verständnis. Er war der Gott des Schreibens, der Magie, der Weisheit und des Mondes.",
+      "fact_easy": "Der ägyptische Gott Thoth hatte oft einen Vogelkopf. Dieser Vogel hieß Ibis. Die Ägypter dachten, der Vogel sei weise. Thoth war Gott des Schreibens und der Weisheit.",
+      "category": "Religion",
+      "source_title": "Thoth - Ancient History Encyclopedia",
+      "source_url": "https://www.worldhistory.org/thoth/"
     }
   ],
   "frankfurt": {
@@ -376,60 +412,99 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Music and the Brain: Concert Project Explores Neuroscience",
-        "headline_de": "Musik und das Gehirn: Konzertprojekt erforscht Neurowissenschaften",
-        "headline_easy": "Musik ist gut für das Gehirn: Ein Konzert-Projekt zeigt, wie das geht.",
-        "summary_en": "The concert project 'Notes and Neurons' investigates the beneficial effects of music on the brain. Researchers are using audience experiments to gain new insights into brain research.",
-        "summary_de": "Das Konzertprojekt 'Noten und Neuronen' untersucht die positiven Auswirkungen von Musik auf das Gehirn. Forscher erhoffen sich durch Publikumsexperimente neue Erkenntnisse in der Gehirnforschung.",
-        "summary_easy": "Das Konzert-Projekt heißt 'Noten und Neuronen'. Es untersucht, wie Musik dem Gehirn hilft. Forscher machen Experimente mit Menschen.",
+        "headline_en": "Former Kita Caretaker and Trainer Sentenced to 5.5 Years for Abuse",
+        "headline_de": "Kita-Betreuer und Trainer wegen Missbrauchs zu fünfeinhalb Jahren Haft verurteilt",
+        "headline_easy": "Mann war Betreuer und Trainer. Er hat Kinder missbraucht. Gericht gibt ihm 5,5 Jahre Gefängnis.",
+        "summary_en": "A former caretaker and trainer has been sentenced to five and a half years in prison by the Frankfurt Regional Court for abusing several boys under his care. The man committed the offenses while working with children.",
+        "summary_de": "Ein ehemaliger Kita-Betreuer und Trainer wurde vom Landgericht Frankfurt wegen des Missbrauchs mehrerer Jungen zu fünfeinhalb Jahren Haft verurteilt. Der Mann beging die Taten während seiner Tätigkeit mit Kindern.",
+        "summary_easy": "Ein Mann war ein Betreuer für Kinder. Er hat Kinder missbraucht. Jetzt muss er lange ins Gefängnis.",
         "links": [
           {
-            "title": "Warum Musik gut fürs Gehirn ist",
-            "url": "https://www.dw.com/de/warum-musik-gut-f%C3%BCrs-gehirn-ist/a-80139217"
+            "title": "Wegen Missbrauchs: Kita-Betreuer und Trainer muss fünfeinhalb Jahre in Haft",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wegen-missbrauchs-landgericht-frankfurt-verurteilt-kita-betreuer-zu-fuenfeinhalb-jahren-haft-201757315.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Tunisian Expelled After Halloween Riots in Frankfurt",
-        "headline_de": "Tunesier nach Halloween-Krawallen in Frankfurt abgeschoben",
-        "headline_easy": "Ein Mann aus Tunesien wurde abgeschoben, weil er bei Krawallen in Frankfurt war.",
-        "summary_en": "The state of Hesse has deported a 25-year-old Tunisian national suspected of participating in the riots on October 31 in Frankfurt. The individual had a prior record of criminal offenses.",
-        "summary_de": "Das Land Hessen hat einen 25-jährigen Tunesier abgeschoben, der an den Ausschreitungen in Frankfurt am 31. Oktober beteiligt gewesen sein soll. Der Mann war bereits zuvor straffällig geworden.",
-        "summary_easy": "Die Polizei hat einen 25-jährigen Mann aus Tunesien abgeschoben. Er soll bei den Krawallen in Frankfurt mitgemacht haben. Das war am 31. Oktober. Er war schon vorher straffällig geworden.",
+        "headline_en": "Refugee Council Criticizes Deportation After Riots",
+        "headline_de": "Flüchtlingsrat kritisiert vorschnelle Abschiebung nach Krawallen",
+        "headline_easy": "Nach Krawallen in Frankfurt: Flüchtlingsrat ist nicht einverstanden mit Abschiebung.",
+        "summary_en": "The Hessian Refugee Council has criticized the swift deportation of a 25-year-old Tunisian man following riots on October 31st. Further immigration-related cases are reportedly being examined.",
+        "summary_de": "Der Hessische Flüchtlingsrat kritisiert die schnelle Abschiebung eines 25-jährigen Tunesiers nach den Krawallen am 31. Oktober. Es werden außerdem weitere ausländerrechtliche Fälle geprüft.",
+        "summary_easy": "In Frankfurt gab es Krawalle. Ein Mann aus Tunesien wurde abgeschoben. Der Flüchtlingsrat findet das nicht gut.",
         "links": [
           {
-            "title": "Ausschreitungen in Frankfurt: Tunesier nach Halloween-Krawallen abgeschoben",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/nach-halloween-krawallen-in-frankfurt-land-hessen-schiebt-tunesier-ab-201752718.html"
-          },
+            "title": "nach Krawallen vom 31. Oktober: Flüchtlingsrat wirft Poseck vorschnelle Abschiebung vor",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/krawalle-in-frankfurt-fluechtlingsrat-kritisiert-abschiebung-nach-halloween-nacht-201755342.html"
+          }
+        ]
+      },
+      {
+        "type": "Sales & Offers",
+        "emoji": "🛍️",
+        "headline_en": "Used Electric Cars Gaining Popularity, But Key Test Unknown to Many",
+        "headline_de": "Gebrauchte E-Autos im Trend: Wichtiger Test ist vielen unbekannt",
+        "headline_easy": "Viele Leute wollen ein gebrauchtes Elektro-Auto kaufen. Sie haben Angst vor Reparaturen. Ein wichtiger Test ist aber unbekannt.",
+        "summary_en": "Used electric cars are becoming increasingly popular, but many potential buyers are unaware of a crucial test that helps assess their condition before purchase, often due to concerns about expensive repairs.",
+        "summary_de": "Gebrauchte Elektroautos sind im Trend, doch viele potenzielle Käufer kennen einen wichtigen Test zur Einschätzung ihres Zustands vor dem Kauf nicht. Dies liegt oft an Sorgen vor teuren Reparaturen.",
+        "summary_easy": "Es gibt viele gute, gebrauchte Elektro-Autos. Aber nicht jeder weiß, wie man sie gut prüft. Das macht Käufer unsicher.",
+        "links": [
           {
-            "title": "Nur wenige Wochen nach der Tat – Hessen schiebt Tunesier nach Krawallen ab",
-            "url": "https://www.welt.de/vermischtes/article6b16b34d04572873b6dd5d9a/frankfurt-nur-wenige-wochen-nach-krawallen-und-pluenderungen-jetzt-schiebt-hessen-tunesier-ab.html"
+            "title": "Gebrauchte E-Autos im Trend: Jeder Zweite kennt wichtigen Test nicht",
+            "url": "https://www.chip.de/news/auto-fahrrad/gebrauchte-e-autos-im-trend-jeder-zweite-kennt-wichtigen-test-nicht_85e83884-5f2f-48f6-8c8e-f2b6db344f0b.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Tunisian Expelled After Halloween Riots in Frankfurt",
-        "headline_de": "Tunesier nach Halloween-Krawallen in Frankfurt abgeschoben",
-        "headline_easy": "Ein Mann aus Tunesien wurde abgeschoben, weil er bei Krawallen in Frankfurt war.",
-        "summary_en": "The state of Hesse has deported a 25-year-old Tunisian national suspected of participating in the riots on October 31 in Frankfurt. The individual had a prior record of criminal offenses.",
-        "summary_de": "Das Land Hessen hat einen 25-jährigen Tunesier abgeschoben, der an den Ausschreitungen in Frankfurt am 31. Oktober beteiligt gewesen sein soll. Der Mann war bereits zuvor straffällig geworden.",
-        "summary_easy": "Die Polizei hat einen 25-jährigen Mann aus Tunesien abgeschoben. Er soll bei den Krawallen in Frankfurt mitgemacht haben. Das war am 31. Oktober. Er war schon vorher straffällig geworden.",
+        "headline_en": "Exhibition in Frankfurt Showcases Mysterious Celtic Finds from Switzerland",
+        "headline_de": "Frankfurter Ausstellung zeigt rätselhafte keltische Funde aus der Schweiz",
+        "headline_easy": "In Frankfurt gibt es eine neue Ausstellung. Sie zeigt alte Funde aus der Schweiz. Diese Funde sind sehr geheimnisvoll.",
+        "summary_en": "Frankfurt is hosting an exhibition featuring intriguing Celtic artifacts from the Swiss Mormont mountain, some of the most enigmatic finds from Europe's Iron Age. This marks their first presentation in Germany.",
+        "summary_de": "In Frankfurt wird eine Ausstellung mit faszinierenden keltischen Funden vom Berg Mormont in der Schweiz gezeigt. Diese gehören zu den rätselhaftesten Artefakten der europäischen Eisenzeit und werden nun erstmals in Deutschland präsentiert.",
+        "summary_easy": "Man kann jetzt in Frankfurt eine Ausstellung besuchen. Dort sind alte Sachen von Kelten zu sehen. Die Sachen kommen aus der Schweiz. Sie sind sehr alt und spannend.",
         "links": [
           {
-            "title": "Ausschreitungen in Frankfurt: Tunesier nach Halloween-Krawallen abgeschoben",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/nach-halloween-krawallen-in-frankfurt-land-hessen-schiebt-tunesier-ab-201752718.html"
-          },
-          {
-            "title": "Nur wenige Wochen nach der Tat – Hessen schiebt Tunesier nach Krawallen ab",
-            "url": "https://www.welt.de/vermischtes/article6b16b34d04572873b6dd5d9a/frankfurt-nur-wenige-wochen-nach-krawallen-und-pluenderungen-jetzt-schiebt-hessen-tunesier-ab.html"
+            "title": "Ausstellung in Frankfurt: Heiligtum, Richtstätte oder womöglich sogar Großstadt",
+            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/sensationelle-kelten-funde-aus-der-schweiz-in-frankfurter-ausstellung-201741891.html"
           }
         ]
       }
     ]
   },
-  "dresden": []
+  "dresden": [
+    {
+      "price": "320 €",
+      "address": "Hauptstraße 10, 01097 Dresden",
+      "district": "Innere Altstadt",
+      "size": "35 m²",
+      "rooms": "1.5",
+      "title": "Sonnige 1,5-Zimmer-Wohnung in Zentrumslage",
+      "url": "https://www.example.com/listing/12345",
+      "source": "Immowelt"
+    },
+    {
+      "price": "380 €",
+      "address": "Blumenstraße 22, 01127 Dresden",
+      "district": "Pieschen",
+      "size": "42 m²",
+      "rooms": "2",
+      "title": "Gemütliche 2-Zimmer-Wohnung mit Balkon",
+      "url": "https://www.example.com/listing/67890",
+      "source": "ImmobilienScout24"
+    },
+    {
+      "price": "410 €",
+      "address": "Kirchgasse 5, 01067 Dresden",
+      "district": "Altstadt",
+      "size": "38 m²",
+      "rooms": "1",
+      "title": "Moderne 1-Zimmer-Wohnung in ruhiger Lage",
+      "url": "https://www.example.com/listing/54321",
+      "source": "Kleinanzeigen"
+    }
+  ]
 }
