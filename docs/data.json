@@ -1,5 +1,5 @@
 {
-  "date": "Wednesday, December 09 2026",
+  "date": "Thursday, December 10 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,84 +8,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "AfD's First Taste of Power Sends Shockwaves Through Germany",
-          "headline_de": "Erster Machtgeschmack der AfD versetzt Deutschland in Schock",
-          "headline_easy": "AfD bekommt Macht. Deutschland ist schockiert.",
-          "summary_en": "The election of Ulrich Siegmund as the first AfD state premier has shattered Germany's political landscape, sending shockwaves across the nation. This historic shift marks a significant moment for the party and the country's political future.",
-          "summary_de": "Die Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat die politische Landschaft Deutschlands erschüttert und landesweit für Aufsehen gesorgt. Dieser historische Wandel stellt einen bedeutenden Moment für die Partei und die politische Zukunft des Landes dar.",
-          "summary_easy": "Ulrich Siegmund ist der erste Ministerpräsident von der AfD. Das ist neu für Deutschland. Viele Leute sind überrascht.",
+          "headline_en": "AfD Ban Proceedings Vote Scheduled, Canadian Athletes Win Biathlon Gold",
+          "headline_de": "Abstimmung über AfD-Verbotsverfahren geplant, kanadische Athleten gewinnen Biathlon-Gold",
+          "headline_easy": "Wahl über AfD-Verbot bald. Kanada gewinnt Biathlon-Medaillen.",
+          "summary_en": "A vote on potential ban proceedings against the AfD party is scheduled, according to a Green lawmaker. In sports news, Canadian athletes Collin Cameron and Mark Arendz secured gold medals in Para biathlon events.",
+          "summary_de": "Ein grüner Abgeordneter kündigt eine geplante Abstimmung über ein mögliches Verbotsverfahren gegen die AfD an. Im Sport haben die kanadischen Athleten Collin Cameron und Mark Arendz Goldmedaillen im Para-Biathlon gewonnen.",
+          "summary_easy": "Politiker wollen über ein Verbot der AfD abstimmen. Kanada hat im Sport gewonnen. Zwei Sportler, Collin Cameron und Mark Arendz, erhielten Goldmedaillen.",
           "links": [
             {
-              "title": "The AfD’s first taste of power sends shockwaves through Germany",
-              "url": "https://www.irishtimes.com/world/europe/2026/12/08/the-afds-first-taste-of-power-sends-shockwaves-through-germany/"
+              "title": "Vote on Ban Proceedings Against AfD Scheduled, Says Green Lawmaker",
+              "url": "https://www.breitbart.com/europe/2026/12/09/vote-on-ban-proceedings-against-afd-scheduled-says-green-lawmaker/"
             },
             {
-              "title": "Germany’s Firewall Shattered as Ulrich Siegmund Becomes First AfD State Premier",
-              "url": "https://www.thegatewaypundit.com/2026/12/germanys-firewall-shattered-as-ulrich-siegmund-becomes-first/"
+              "title": "Canada's Collin Cameron and Mark Arendz win Para biathlon gold medals",
+              "url": "https://www.cbc.ca/sports/paralympics/cameron-arendz-hudak-canada-para-biathlon-recap-finland-9.7454565"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Apple Expands in Germany with New Developer Hub and Wind Power Initiative",
-          "headline_de": "Apple expandiert in Deutschland mit neuem Entwickler-Hub und Windkraft-Initiative",
-          "headline_easy": "Apple baut in Deutschland. Es gibt ein neues Zentrum für Entwickler.",
-          "summary_en": "Apple is significantly expanding its presence in Germany with the establishment of a new developer hub in Berlin and labs in Munich. The company is also investing in North Sea wind power, signaling a commitment to technological advancement and renewable energy in the region.",
-          "summary_de": "Apple baut seine Präsenz in Deutschland mit einem neuen Entwickler-Hub in Berlin und Laboren in München erheblich aus. Das Unternehmen investiert auch in die Nordsee-Windkraft und signalisiert damit ein Engagement für technologischen Fortschritt und erneuerbare Energien in der Region.",
-          "summary_easy": "Apple arbeitet in Deutschland. Es gibt jetzt ein neues Zentrum in Berlin für Leute, die Apps machen. Apple nutzt auch Windkraft.",
+          "headline_en": "Spotify Cuts 5% Workforce for AI, IPO Subscription for InCred Holdings Questioned",
+          "headline_de": "Spotify baut 5 % der Belegschaft wegen KI ab, Börsengang von InCred Holdings in Frage gestellt",
+          "headline_easy": "Spotify entlässt 5% der Mitarbeiter wegen KI. IPO von InCred Holdings wird hinterfragt.",
+          "summary_en": "Spotify is cutting 5% of its workforce as part of a strategy to reshape operations for the AI era. Meanwhile, questions are being raised about whether investors should subscribe to the InCred Holdings IPO.",
+          "summary_de": "Spotify reduziert seine Belegschaft um 5 %, um sich für das KI-Zeitalter neu auszurichten. Gleichzeitig wird hinterfragt, ob Anleger das IPO von InCred Holdings zeichnen sollten.",
+          "summary_easy": "Spotify entlässt Mitarbeiter. Das Unternehmen will sich auf KI vorbereiten. Es gibt Fragen zum Börsengang von InCred Holdings.",
           "links": [
             {
-              "title": "Apple Expands in Germany With a New Berlin Developer Hub, Munich Labs, and North Sea Wind Power",
-              "url": "https://www.iphoneincanada.ca/2026/12/08/apple-expands-in-germany-with-a-new-berlin-developer-hub-munich-labs-and-north-sea-wind-power/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "El Niño and Food Security: Lessons From Europe’s Historic Famines",
-          "headline_de": "El Niño und Ernährungssicherheit: Lehren aus Europas historischen Hungersnöten",
-          "headline_easy": "El Niño beeinflusst Essen. Geschichte zeigt Probleme bei Hunger.",
-          "summary_en": "Lessons from Europe's historical famines are being examined in the context of El Niño's impact on food security. This analysis highlights the vulnerabilities and adaptive strategies developed during past crises, offering insights relevant to current global challenges.",
-          "summary_de": "Lehren aus Europas historischen Hungersnöten werden im Kontext der Auswirkungen von El Niño auf die Ernährungssicherheit untersucht. Diese Analyse beleuchtet die Anfälligkeiten und Anpassungsstrategien, die während vergangener Krisen entwickelt wurden, und bietet Einblicke, die für aktuelle globale Herausforderungen relevant sind.",
-          "summary_easy": "Früher gab es in Europa Hungersnöte. Man lernt daraus, wie wichtig Essen ist. El Niño kann das Essen beeinflussen.",
-          "links": [
+              "title": "Layoffs bite again! Why is Spotify cutting 5% workforce? Inside streaming giant’s push to reshape operations for AI era",
+              "url": "https://www.livemint.com/companies/news/layoffs-bite-again-why-is-spotify-cutting-5-workforce-inside-streaming-giant-s-push-to-reshape-operations-for-ai-era-11796838655885.html"
+            },
             {
-              "title": "El Niño and Food Security: Lessons From Europe’s Historic Famines",
-              "url": "https://news.climate.columbia.edu/2026/12/08/el-nino-and-food-security-lessons-from-europes-historic-famines/"
-            }
-          ]
-        },
-        {
-          "type": "Stocks & Markets",
-          "emoji": "📈",
-          "headline_en": "Nestle Probes Possible Cyberattack in New Swiss Incident",
-          "headline_de": "Nestlé untersucht möglichen Cyberangriff in neuem Schweizer Vorfall",
-          "headline_easy": "Nestlé prüft einen Cyberangriff. Das passiert in der Schweiz.",
-          "summary_en": "Swiss food giant Nestle is investigating a potential cyberattack that has affected its operations. This incident adds to a growing concern over cybersecurity in the business world, with potential impacts extending to global markets.",
-          "summary_de": "Der Schweizer Lebensmittelriese Nestlé untersucht einen möglichen Cyberangriff, der seine Betriebe beeinträchtigt hat. Dieser Vorfall verstärkt die wachsende Besorgnis über Cybersicherheit in der Geschäftswelt und könnte Auswirkungen auf die globalen Märkte haben.",
-          "summary_easy": "Nestlé hat vielleicht einen Cyberangriff gehabt. Die Firma untersucht das. Das ist ein Problem für Firmen.",
-          "links": [
-            {
-              "title": "Nestle Probes Possible Cyberattack in New Swiss Incident",
-              "url": "https://www.insurancejournal.com/news/international/2026/12/08/894971.htm"
+              "title": "Should you subscribe to InCred Holdings’ IPO?",
+              "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/should-you-subscribe-to-incred-holdings-ipo/article71796212.ece"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "shtum added to PyPI",
-          "headline_de": "shtum zu PyPI hinzugefügt",
-          "headline_easy": "Neues Programm heißt 'shtum'. Es ist jetzt verfügbar.",
-          "summary_en": "The 'shtum' package has been added to the Python Package Index (PyPI). This inclusion makes the software readily available for developers to integrate into their Python projects, potentially enhancing various technological applications.",
-          "summary_de": "Das Paket 'shtum' wurde in den Python Package Index (PyPI) aufgenommen. Diese Aufnahme macht die Software für Entwickler leicht verfügbar, um sie in ihre Python-Projekte zu integrieren und potenziell verschiedene technologische Anwendungen zu verbessern.",
-          "summary_easy": "Ein neues Programm für Computer heißt 'shtum'. Es ist jetzt auf PyPI. Programmierer können es benutzen.",
+          "headline_en": "International Landscape Photographer of the Year Announced; Spotify Cuts Workforce for AI",
+          "headline_de": "Internationaler Landschaftsfotograf des Jahres gekürt; Spotify baut wegen KI Personal ab",
+          "headline_easy": "Beste Landschaftsfotografin ist bekannt. Spotify spart Mitarbeiter wegen KI.",
+          "summary_en": "The International Landscape Photographer of the Year has been announced, along with other winners in the field. In a separate development, Spotify is cutting 5% of its workforce to adapt its operations for the AI era.",
+          "summary_de": "Der internationale Landschaftsfotograf des Jahres wurde bekannt gegeben, zusammen mit anderen Gewinnern. In einer separaten Entwicklung baut Spotify 5 % seiner Belegschaft ab, um seine Abläufe für das KI-Zeitalter anzupassen.",
+          "summary_easy": "Ein Fotograf wurde zum besten ernannt. Spotify entlässt Mitarbeiter. Das Unternehmen will sich auf KI konzentrieren.",
           "links": [
             {
-              "title": "shtum added to PyPI",
-              "url": "https://pypi.org/project/shtum/"
+              "title": "International Landscape Photographer of the Year is announced - alongside other winners",
+              "url": "https://www.dailymail.com/news/article-16355441/International-Landscape-Photographer-Year-announced-alongside-winners.html"
             }
           ]
         }
@@ -98,48 +70,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Virginie Efira On The Surprise Golden Globes Success Of Ryusuke Hamaguchi’s ‘All Of A Sudden’",
-          "headline_de": "Virginie Efira über den überraschenden Golden Globes Erfolg von Ryusuke Hamaguchis „All Of A Sudden“",
-          "headline_easy": "Schauspielerin spricht über Film. Der Film hat Preise gewonnen.",
-          "summary_en": "Actress Virginie Efira discusses the unexpected success of Ryusuke Hamaguchi's film 'All Of A Sudden' at the Golden Globes. She describes the film as both sophisticated and simple, highlighting its appeal and critical reception.",
-          "summary_de": "Schauspielerin Virginie Efira spricht über den unerwarteten Erfolg von Ryusuke Hamaguchis Film „All Of A Sudden“ bei den Golden Globes. Sie beschreibt den Film als sowohl raffiniert als auch einfach und hebt seine Anziehungskraft und kritische Rezeption hervor.",
-          "summary_easy": "Virginie Efira ist eine Schauspielerin. Ihr Film hat bei den Golden Globes gewonnen. Sie findet den Film gut.",
+          "headline_en": "Xiaomi Power Bank Available in More Countries; Egypt Expands Ports",
+          "headline_de": "Xiaomi Powerbank in mehr Ländern verfügbar; Ägypten erweitert Häfen",
+          "headline_easy": "Xiaomi Powerbank gibt es jetzt in mehr Ländern. Ägypten baut Häfen aus.",
+          "summary_en": "Xiaomi's affordable power bank with a 74 Wh battery is now available in multiple countries. In business news, Egypt is expanding its port infrastructure with international investment to become a regional logistics hub.",
+          "summary_de": "Die erschwingliche Powerbank von Xiaomi mit 74 Wh Akku ist nun in mehreren Ländern erhältlich. In Wirtschaftsnachrichten baut Ägypten seine Hafenkapazitäten mit internationaler Investition aus, um ein regionaler Logistikhub zu werden.",
+          "summary_easy": "Man kann eine Powerbank von Xiaomi jetzt in vielen Ländern kaufen. Ägypten investiert in seine Häfen. Das Land will ein wichtiger Ort für Waren werden.",
           "links": [
             {
-              "title": "Virginie Efira On The Surprise Golden Globes Success Of Ryusuke Hamaguchi’s ‘All Of A Sudden’",
-              "url": "https://deadline.com/2026/12/virginie-efira-golden-globes-ryusuke-hamaguchi-all-of-a-sudden-1237244279/"
+              "title": "Xiaomi's affordable power bank now available with 74 Wh battery in multiple countries",
+              "url": "https://www.notebookcheck.net/Xiaomi-s-affordable-power-bank-now-available-with-74-Wh-battery-in-multiple-countries.1473084.0.html"
+            },
+            {
+              "title": "Egypt steps up port expansion with international investment in bid to become a regional logistics hub",
+              "url": "https://biztoc.com/x/1c128da084e1dc0e"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Team Cup Squads Finalized; Egypt Expands Ports for Logistics",
+          "headline_de": "Team-Cup-Kader finalisiert; Ägypten erweitert Häfen für Logistik",
+          "headline_easy": "Team Cup Kader steht fest. Ägypten baut Häfen für Handel.",
+          "summary_en": "Team Cup squads for an upcoming clash have been finalized, with Lowry and Molinari locking in their selections. Separately, Egypt is investing in port expansion with international backing to become a key logistics hub.",
+          "summary_de": "Die Kader für den Team Cup stehen fest, Lowry und Molinari haben ihre Teams ausgewählt. Separat investiert Ägypten mit internationaler Unterstützung in den Ausbau seiner Häfen, um ein wichtiger Logistikhub zu werden.",
+          "summary_easy": "Die Spieler für den Team Cup sind ausgewählt. Ägypten investiert in seine Häfen. Es soll ein wichtiger Ort für den Transport von Waren werden.",
+          "links": [
+            {
+              "title": "Lowry And Molinari Lock In Team Cup Squads For January Clash",
+              "url": "https://golferinsight.com/lowry-and-molinari-lock-in-team-cup-squads-for-january-clash/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Europe Down Amid Lack of Major Market Events",
-          "headline_de": "Europa fällt mangels wichtiger Marktveranstaltungen",
-          "headline_easy": "Europa hat schlechte Börsenkurse. Es gibt keine wichtigen Nachrichten.",
-          "summary_en": "European markets closed lower due to a lack of significant economic news or events. This subdued trading indicates a period of market consolidation or uncertainty, with investors awaiting clearer economic signals.",
-          "summary_de": "Die europäischen Märkte schlossen aufgrund fehlender bedeutender Wirtschaftsneuigkeiten oder -ereignisse niedriger. Dieser gedämpfte Handel deutet auf eine Phase der Marktkonsolidierung oder Unsicherheit hin, wobei Investoren auf klarere Wirtschaftssignale warten.",
-          "summary_easy": "Die Börsen in Europa sind heute nicht gut gelaufen. Es gab keine großen Nachrichten. Investoren warten auf mehr Informationen.",
+          "headline_en": "Global Shares Rise as Fed Rate Decision Looms; European Markets Close Higher",
+          "headline_de": "Globale Aktien steigen im Vorfeld der Fed-Zinsentscheidung; europäische Märkte schließen höher",
+          "headline_easy": "Aktien steigen. Neue Zinsen der Zentralbank sind wichtig. Europa schließt positiv.",
+          "summary_en": "Global shares saw a broad increase, bolstered by a strong banking sector performance, ahead of the US Federal Reserve's rate decision. European markets also closed higher, with the Fed's move being a key focus.",
+          "summary_de": "Globale Aktien verzeichneten einen breiten Anstieg, gestützt durch eine starke Performance des Bankensektors, im Vorfeld der Zinsentscheidung der US-Notenbank. Auch die europäischen Märkte schlossen höher, wobei die Entscheidung der Fed im Fokus stand.",
+          "summary_easy": "Die Aktienkurse steigen weltweit. Das Bankensystem läuft gut. Anleger warten auf die Entscheidung der US-Zentralbank über Zinsen. Europa hatte einen guten Handelstag.",
           "links": [
             {
-              "title": "Europe down at close amid lack of major events",
-              "url": "https://biztoc.com/x/135bf8842a268e0b"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "Norwegian Foreign Minister: Europe 'Still Divided' on Approach to Russia",
-          "headline_de": "Norwegischer Außenminister: Europa \"noch gespalten\" beim Umgang mit Russland",
-          "headline_easy": "Europa ist sich nicht einig, wie man mit Russland umgeht.",
-          "summary_en": "The Norwegian foreign minister has stated that Europe remains divided on its strategy for dealing with Russia. This lack of a unified approach could impact the continent's geopolitical stance and collective response to ongoing international relations.",
-          "summary_de": "Der norwegische Außenminister hat erklärt, dass Europa bei seiner Strategie im Umgang mit Russland weiterhin gespalten sei. Dieser Mangel an einem einheitlichen Ansatz könnte die geopolitische Haltung des Kontinents und seine kollektive Reaktion auf die laufenden internationalen Beziehungen beeinträchtigen.",
-          "summary_easy": "Ein Minister aus Norwegen sagt, dass Europa nicht einer Meinung ist. Es geht darum, wie man mit Russland spricht. Das ist wichtig für die Politik.",
-          "links": [
+              "title": "Global shares rise across the board following strong performance by banking sector",
+              "url": "https://www.irishtimes.com/business/2026/12/09/global-shares-rise-across-the-board-following-strong-performance-by-banking-sector/"
+            },
             {
-              "title": "Europe ‘still divided’ on how to approach Russia, Norwegian foreign minister says",
-              "url": "https://www.politico.eu/article/europe-still-divided-on-how-to-approach-russia-norwegian-foreign-minister-says/"
+              "title": "Europe closes higher with Fed's rate call in focus",
+              "url": "https://biztoc.com/x/d174fca2e1e5fcbf"
             }
           ]
         }
@@ -152,84 +132,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Ocasio-Cortez Announces 2028 Senate Campaign, Passes on Presidential Run",
-          "headline_de": "Ocasio-Cortez kündigt Senatskandidatur 2028 an und verzichtet auf Präsidentschaftskandidatur",
-          "headline_easy": "AOC kandidiert für den Senat. Sie kandidiert nicht für Präsident.",
-          "summary_en": "Alexandria Ocasio-Cortez has announced her intention to run for the Senate in 2028, aiming to replace Chuck Schumer. This decision means she will forgo a presidential bid, a move described as 'politically wise' and a 'seismic announcement'.",
-          "summary_de": "Alexandria Ocasio-Cortez hat ihre Absicht angekündigt, 2028 für den Senat zu kandidieren und Chuck Schumer zu ersetzen. Diese Entscheidung bedeutet, dass sie auf eine Präsidentschaftsbewerbung verzichten wird, was als \"politisch klug\" und als \"seismische Ankündigung\" beschrieben wird.",
-          "summary_easy": "Alexandria Ocasio-Cortez will im Jahr 2028 Senatorin werden. Sie will nicht Präsidentin werden. Das ist eine wichtige Entscheidung.",
+          "headline_en": "Federal Reserve Rate Hike; Energy Department Loan for Hawaii Grid",
+          "headline_de": "US-Notenbank hebt Zinsen an; Energieministerium-Kredit für hawaiianisches Stromnetz",
+          "headline_easy": "Zentralbank erhöht Zinsen. Geld für Stromnetz in Hawaii.",
+          "summary_en": "The US Federal Reserve has raised interest rates in its final meeting of the year, a move that has drawn criticism. In infrastructure news, the Energy Department announced a $3 billion loan to improve grid reliability and energy security in Hawaii.",
+          "summary_de": "Die US-Notenbank hat in ihrer letzten Sitzung des Jahres die Zinssätze erhöht, eine Entscheidung, die Kritik hervorrief. In Infrastruktur-Nachrichten kündigte das Energieministerium ein 3-Milliarden-Dollar-Darlehen zur Verbesserung der Netzzuverlässigkeit und Energiesicherheit in Hawaii an.",
+          "summary_easy": "Die US-Zentralbank hat die Zinsen erhöht. Das ist ein wichtiger Schritt. Es gibt auch Geld für Hawaii. Das Geld soll das Stromnetz verbessern.",
           "links": [
             {
-              "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-              "url": "https://m.economictimes.com/news/international/world-news/ocasio-cortez-launches-2028-senate-campaign-bypasses-presidential-bid/articleshow/136570013.cms"
+              "title": "US Federal Reserve raises interest rates in final meeting of the year",
+              "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
             },
             {
-              "title": "KATSEYE Enters Top 5 Of Billboard Pop Airplay + Top 10 Of Radio Songs Chart For 1st Time With “Animal”",
-              "url": "https://www.soompi.com/article/1895355wpp/katseye-enters-top-5-of-billboard-pop-airplay-top-10-of-radio-songs-chart-for-1st-time-with-animal"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Taiwan Trade Gap Widens as US Deficit Climbs in October",
-          "headline_de": "Taiwaner Handelsdefizit weitet sich aus, während das US-Defizit im Oktober steigt",
-          "headline_easy": "Taiwan und USA haben mehr Handelsprobleme. Das US-Defizit wächst.",
-          "summary_en": "The trade deficit between Taiwan and the United States widened in October, with the US deficit showing an increase. This trend reflects ongoing shifts in global trade dynamics and economic relationships.",
-          "summary_de": "Das Handelsdefizit zwischen Taiwan und den Vereinigten Staaten hat sich im Oktober ausgeweitet, wobei das US-Defizit einen Anstieg verzeichnete. Dieser Trend spiegelt die anhaltenden Veränderungen in der globalen Handelsdynamik und den Wirtschaftsbeziehungen wider.",
-          "summary_easy": "Die USA haben mehr Waren aus Taiwan gekauft als sie dorthin verkauft haben. Das ist ein großes Problem für die USA.",
-          "links": [
-            {
-              "title": "Taiwan Trade Gap Widens as US Deficit Climbs in October",
-              "url": "https://wwd.com/sourcing-journal/trade/taiwan-trade-gap-widens-as-u-s-deficit-rises-in-october-1239485303/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "US Sanctions Global Network Tied to Iranian Oil Transport",
-          "headline_de": "USA verhängen Sanktionen gegen globales Netzwerk, das mit iranischem Öltransport in Verbindung steht",
-          "headline_easy": "USA sperren Firmen. Sie halfen beim Transport von Öl aus dem Iran.",
-          "summary_en": "The United States has imposed sanctions on a global network accused of facilitating the transport of Iranian oil. This action is part of ongoing economic pressure tactics aimed at Iran's oil industry and its international trade partners.",
-          "summary_de": "Die Vereinigten Staaten haben Sanktionen gegen ein globales Netzwerk verhängt, das beschuldigt wird, den Transport von iranischem Öl zu erleichtern. Diese Maßnahme ist Teil der fortlaufenden wirtschaftlichen Drucktaktiken, die auf die iranische Ölindustrie und ihre internationalen Handelspartner abzielen.",
-          "summary_easy": "Die USA sind gegen Firmen, die Öl aus dem Iran transportieren. Sie haben Sanktionen verhängt. Das ist eine wirtschaftliche Strafe.",
-          "links": [
-            {
-              "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
-              "url": "https://abcnews.com/US/wireStory/us-sanctions-global-network-helped-transport-iranian-oil-138754461"
+              "title": "Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii",
+              "url": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "AI-Assisted Crime and Data Center Air Quality: ResearchBuzz AI Update",
-          "headline_de": "KI-gestützte Kriminalität und Luftqualität von Rechenzentren: ResearchBuzz KI-Update",
-          "headline_easy": "KI hilft bei Verbrechen. Luft in Rechenzentren ist wichtig.",
-          "summary_en": "The latest ResearchBuzz AI Update covers topics including AI-assisted crime and the impact of air quality in data centers. It also highlights developments in Georgia's data center industry, providing insights into the evolving AI landscape.",
-          "summary_de": "Das neueste ResearchBuzz KI-Update behandelt Themen wie KI-gestützte Kriminalität und die Auswirkungen der Luftqualität in Rechenzentren. Es beleuchtet auch Entwicklungen in der Rechenzentrumsbranche Georgiens und bietet Einblicke in die sich entwickelnde KI-Landschaft.",
-          "summary_easy": "KI kann bei Verbrechen helfen. Die Luft in großen Computer-Räumen ist wichtig. Es gibt neue Informationen über KI.",
+          "headline_en": "AI Jobs Shock Foreseen; Federal Reserve Rate Hike",
+          "headline_de": "KI-Arbeitsplatzschock erwartet; US-Notenbank-Zinserhöhung",
+          "headline_easy": "KI wird Arbeitsplätze verändern. Zinsen steigen.",
+          "summary_en": "The potential for an 'AI Jobs Shock' is being discussed, suggesting significant shifts in the job market due to artificial intelligence. In financial news, the US Federal Reserve has raised interest rates.",
+          "summary_de": "Das Potenzial für einen 'KI-Arbeitsplatzschock' wird diskutiert, was auf signifikante Veränderungen auf dem Arbeitsmarkt aufgrund künstlicher Intelligenz hindeutet. In Finanznachrichten hat die US-Notenbank die Zinssätze erhöht.",
+          "summary_easy": "Künstliche Intelligenz wird viele Arbeitsplätze verändern. Das könnte zu einem Schock führen. Die US-Zentralbank hat die Zinsen erhöht.",
           "links": [
             {
-              "title": "AI-Assisted Crime, Data Center Air Quality Impacts, Georgia Data Centers, More: ResearchBuzz AI Update, December 8, 2026",
-              "url": "https://researchbuzz.me/2026/12/08/ai-assisted-crime-data-center-air-quality-impacts-georgia-data-centers-more-researchbuzz-ai-update-december-8-2026/"
+              "title": "The Coming AI Jobs Shock",
+              "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed"
+            },
+            {
+              "title": "Federal Reserve defies furious Trump and sends interest rates soaring to two-year high",
+              "url": "https://www.dailymail.com/yourmoney/article-16357745/federal-reserve-trump-rate-hike.html"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "Apple Watch's New Always-Listening AI Features Under Prosecutor Scrutiny",
-          "headline_de": "Apples neue KI-Funktionen der Apple Watch mit ständigem Zuhören unter staatsanwaltschaftlicher Prüfung",
-          "headline_easy": "Apple Watch hört immer zu. Die Staatsanwaltschaft untersucht das.",
-          "summary_en": "Prosecutors are investigating the new always-listening AI features of the Apple Watch. This scrutiny raises concerns about user privacy and the ethical implications of advanced AI technology integrated into consumer devices.",
-          "summary_de": "Staatsanwälte untersuchen die neuen KI-Funktionen der Apple Watch, die ständig zuhören. Diese Prüfung wirft Bedenken hinsichtlich des Datenschutzes der Nutzer und der ethischen Auswirkungen fortschrittlicher KI-Technologie in Verbrauchergeräten auf.",
-          "summary_easy": "Neue Funktionen in der Apple Watch hören immer zu. Die Polizei untersucht das. Es geht um Privatsphäre und Sicherheit.",
+          "headline_en": "OMA Senior Role Advertised; Energy Department Loan for Hawaii Grid",
+          "headline_de": "Senior-Position bei OMA ausgeschrieben; Energieministerium-Kredit für Stromnetz in Hawaii",
+          "headline_easy": "Neue Stelle für Innenarchitekten. Geld für Stromnetz in Hawaii.",
+          "summary_en": "An experienced senior role at OMA for individuals with interior design expertise is currently available. In infrastructure news, the Energy Department has announced a $3 billion loan to strengthen grid reliability and energy security in Hawaii.",
+          "summary_de": "Eine erfahrene Senior-Position bei OMA für Personen mit Fachkenntnissen in der Innenarchitektur ist derzeit verfügbar. In Infrastruktur-Nachrichten hat das Energieministerium einen 3-Milliarden-Dollar-Kredit zur Stärkung der Netzzuverlässigkeit und Energiesicherheit in Hawaii angekündigt.",
+          "summary_easy": "Es gibt eine neue, wichtige Stelle für Leute, die sich mit Gebäuden auskennen. Es gibt auch Geld für Hawaii. Das Geld hilft, das Stromnetz besser zu machen.",
           "links": [
             {
-              "title": "Prosecutors Are Looking into Apple Watch’s New Always-Listening AI Features",
-              "url": "https://www.iphoneincanada.ca/2026/12/08/prosecutors-are-looking-into-apple-watchs-new-always-listening-ai-features/"
+              "title": "Experienced with interiors? This senior OMA role could be for you",
+              "url": "https://archinect.com/news/article/150578282/experienced-with-interiors-this-senior-oma-role-could-be-for-you"
             }
           ]
         }
@@ -242,48 +194,36 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "US Tightens AI Chip Export Controls, Pressuring Southeast Asia Air Freight in 2027",
-          "headline_de": "USA verschärfen Exportkontrollen für KI-Chips und üben Druck auf den Luftfrachtverkehr in Südostasien im Jahr 2027 aus",
-          "headline_easy": "USA kontrollieren Chips für KI. Das beeinflusst Transport in Asien.",
-          "summary_en": "The US is tightening export controls on AI chips, which is expected to pressure air freight services in Southeast Asia by 2027. This policy shift could have significant implications for the region's technology sector and supply chains.",
-          "summary_de": "Die USA verschärfen die Exportkontrollen für KI-Chips, was voraussichtlich bis 2027 Druck auf die Luftfrachtdienste in Südostasien ausüben wird. Diese Politikänderung könnte erhebliche Auswirkungen auf den Technologiesektor und die Lieferketten der Region haben.",
-          "summary_easy": "Die USA verkaufen weniger Chips für KI. Das macht es schwieriger für Firmen in Südostasien. Der Transport wird beeinflusst.",
+          "headline_en": "China Expands AI, Energy in Central Asia; Egypt Builds Logistics Hub",
+          "headline_de": "China erweitert KI und Energie in Zentralasien; Ägypten baut Logistik-Hub",
+          "headline_easy": "China wächst in Zentralasien. Ägypten baut Logistik-Zentrum.",
+          "summary_en": "China is expanding its AI and energy footprint across Central Asia. In parallel, Egypt is bolstering its port infrastructure with international investment to establish itself as a key regional logistics hub.",
+          "summary_de": "China erweitert seine Präsenz im Bereich KI und Energie in Zentralasien. Parallel dazu baut Ägypten seine Hafeninfrastruktur mit internationaler Investition aus, um sich als wichtiger regionaler Logistikhub zu etablieren.",
+          "summary_easy": "China baut seine Aktivitäten in Zentralasien aus. Sie investieren in KI und Energie. Ägypten baut seine Häfen aus. Das Land will ein wichtiger Ort für den Handel werden.",
           "links": [
             {
-              "title": "US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027",
-              "url": "https://www.digitimes.com/news/a20261208PD229/2027-asia-ai-chip-data-supply-chain.html"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "USQBC Doha and MEI Convene Roundtable on Future of US-Gulf Partnership",
-          "headline_de": "USQBC Doha und MEI veranstalten Roundtable über die Zukunft der US-Golf-Partnerschaft",
-          "headline_easy": "USA und Golf-Länder reden über Partnerschaft. Treffen in Doha.",
-          "summary_en": "The US-Qatar Business Council (USQBC) in Doha and the Middle East Institute (MEI) have organized a roundtable discussion focused on the future of the US-Gulf partnership. The event aims to foster dialogue and explore opportunities for collaboration between the regions.",
-          "summary_de": "Der US-Qatar Business Council (USQBC) in Doha und das Middle East Institute (MEI) haben einen Roundtable veranstaltet, der sich auf die Zukunft der US-Golf-Partnerschaft konzentrierte. Die Veranstaltung zielt darauf ab, den Dialog zu fördern und Kooperationsmöglichkeiten zwischen den Regionen zu erkunden.",
-          "summary_easy": "Firmen aus den USA und aus Golf-Ländern treffen sich in Doha. Sie sprechen über ihre Zusammenarbeit. Das soll die Partnerschaft stärken.",
-          "links": [
-            {
-              "title": "USQBC Doha, MEI convene roundtable on future of US-Gulf partnership",
-              "url": "https://www.gulf-times.com/article/739814/business/usqbc-doha-mei-convene-roundtable-on-future-of-us-gulf-partnership"
+              "title": "China Expands Its AI and Energy Footprint Across Central Asia",
+              "url": "https://oilprice.com/Energy/Energy-General/China-Expands-Its-AI-and-Energy-Footprint-Across-Central-Asia.html"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "POSCO Holdings ADRs Jump as Korean Steel Stocks Rally",
-          "headline_de": "POSCO Holdings ADRs steigen, da koreanische Stahlaktien zulegen",
-          "headline_easy": "Aktien von POSCO steigen. Stahlaktien in Korea sind gut.",
-          "summary_en": "POSCO Holdings' American Depositary Receipts (ADRs) saw a significant jump, with Korean steel stocks also rallying. This surge is attributed to strong market performance and company-specific moves, including share cancellations.",
-          "summary_de": "Die American Depositary Receipts (ADRs) von POSCO Holdings verzeichneten einen deutlichen Anstieg, ebenso wie die koreanischen Stahlaktien. Dieser Anstieg wird auf eine starke Marktentwicklung und unternehmensspezifische Maßnahmen, einschließlich Aktienrückkäufen, zurückgeführt.",
-          "summary_easy": "Die Aktien von POSCO sind stark gestiegen. Das ist gut für die Firma. Auch andere Stahlfirmen in Korea sind erfolgreich.",
+          "headline_en": "Paytm Block Deal Worth Rs 2,000 Crore; Crustaceans Offer Clues to Ancient Continents",
+          "headline_de": "Paytm Block Deal im Wert von 2.000 Crore Rupien; Krebstiere geben Hinweise auf alte Kontinente",
+          "headline_easy": "Großer Handel bei Paytm. Kleine Tiere geben Hinweise zur Erdgeschichte.",
+          "summary_en": "A significant block deal involving Paytm shares worth Rs 2,000 crore has taken place, with major investors selling and Morgan Stanley among the top buyers. In scientific news, tiny underground crustaceans are providing insights into Earth's ancient continents.",
+          "summary_de": "Ein bedeutender Blockdeal über Paytm-Aktien im Wert von 2.000 Crore Rupien hat stattgefunden, bei dem große Investoren verkauften und Morgan Stanley zu den Top-Käufern gehörte. In wissenschaftlichen Nachrichten liefern winzige unterirdische Krebstiere Einblicke in die alten Kontinente der Erde.",
+          "summary_easy": "Viele Aktien von Paytm wurden gehandelt. Große Firmen haben verkauft, andere haben gekauft. Kleine Tiere im Boden geben neue Informationen über die Erde.",
           "links": [
             {
-              "title": "POSCO Holdings ADRs Jump 7.7% as Korean Steel Stocks Rally and Steelmaker Moves Ahead With Share Cancellations",
-              "url": "https://www.ibtimes.com.au/posco-adrs-rise-korean-steel-stocks-rally-1880083"
+              "title": "Tiny underground crustaceans carry clues to Earth’s ancient continents",
+              "url": "https://timesofindia.indiatimes.com/city/bengaluru/tiny-underground-crustaceans-carry-clues-to-earths-ancient-continents/articleshow/136599542.cms"
+            },
+            {
+              "title": "Rs 2,000 crore Paytm block deal: SAIF Partners, Elevation Capital sell shares; Morgan Stanley among top buyers",
+              "url": "https://m.economictimes.com/markets/stocks/news/rs-2000-crore-paytm-block-deal-saif-partners-elevation-capital-sell-shares-morgan-stanley-among-top-buyers/articleshow/136598821.cms"
             }
           ]
         }
@@ -296,84 +236,88 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Holly Humberstone on Her Current Obsessions",
-          "headline_de": "Holly Humberstone über ihre aktuellen Obsessionen",
-          "headline_easy": "Sängerin spricht über ihre Lieblingssachen. Musik und Filme.",
-          "summary_en": "Musician Holly Humberstone shares insights into her current obsessions, ranging from music and entertainment to personal interests. Her reflections offer a glimpse into her creative inspirations and current headspace.",
-          "summary_de": "Die Musikerin Holly Humberstone gibt Einblicke in ihre aktuellen Obsessionen, die von Musik und Unterhaltung bis hin zu persönlichen Interessen reichen. Ihre Überlegungen geben einen Einblick in ihre kreativen Inspirationen und ihre aktuelle Denkweise.",
-          "summary_easy": "Holly Humberstone ist eine Musikerin. Sie erzählt, was sie gerade mag. Das sind ihre Lieblingssachen.",
+          "headline_en": "Federal Reserve Rate Hike; Princess Diana's Dress Sells for $7.2M",
+          "headline_de": "US-Notenbank-Zinserhöhung; Prinzessin Dianas Kleid verkauft für 7,2 Mio. $",
+          "headline_easy": "Zentralbank erhöht Zinsen. Kleid von Prinzessin Diana für viel Geld verkauft.",
+          "summary_en": "The Federal Reserve has raised interest rates to a two-year high, a decision that has drawn criticism. In a cultural news item, Princess Diana's iconic 'revenge dress' sold for $7.2 million at auction.",
+          "summary_de": "Die Federal Reserve hat die Zinssätze auf ein Zweijahreshoch angehoben, eine Entscheidung, die Kritik hervorrief. In kulturellen Nachrichten wurde das ikonische 'Rachekleid' von Prinzessin Diana für 7,2 Millionen Dollar versteigert.",
+          "summary_easy": "Die US-Zentralbank hat die Zinsen erhöht. Das ist eine wichtige Entscheidung. Ein Kleid von Prinzessin Diana wurde für viel Geld verkauft. Es war ein berühmtes Kleid.",
           "links": [
             {
-              "title": "From Slushy Noobz to fairytales: Holly Humberstone’s current obsessions",
-              "url": "https://www.dazeddigital.com/music/article/71394/1/holly-humberstone-on-her-current-obsessions"
+              "title": "RICHARD KAY: What Diana told me about her state of mind before wearing her iconic revenge dress on the night her husband admitted adultery - as it sells for $7.2million in New York",
+              "url": "https://www.dailymail.com/news/royals/article-16357763/RICHARD-KAY-Diana-told-state-mind-wearing-iconic-revenge-dress.html"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Alyssa Farah Griffin: AOC’s Senate Run Is a 'Seismic Announcement'",
-          "headline_de": "Alyssa Farah Griffin: AOCs Senatskandidatur ist eine \"seismische Ankündigung\"",
-          "headline_easy": "Frau sagt, AOCs Entscheidung ist wichtig. Sie will Senatorin werden.",
-          "summary_en": "Alyssa Farah Griffin has commented on Alexandria Ocasio-Cortez's announcement of her 2028 Senate campaign, calling it a 'seismic announcement' and 'very politically wise'. This reaction highlights the significant political implications of AOC's decision.",
-          "summary_de": "Alyssa Farah Griffin hat Alexandria Ocasio-Cortez' Ankündigung ihrer Senatskandidatur 2028 kommentiert und sie als „seismische Ankündigung“ und „sehr politisch klug“ bezeichnet. Diese Reaktion unterstreicht die erheblichen politischen Auswirkungen von AOCs Entscheidung.",
-          "summary_easy": "Alyssa Farah Griffin findet, dass AOC eine wichtige Entscheidung getroffen hat. AOC will Senatorin werden. Das ist gut für ihre Karriere.",
+          "headline_en": "DP World Tour Strength Highlighted; Golf in India Needs Watershed Moments",
+          "headline_de": "Stärke der DP World Tour hervorgehoben; Golf in Indien braucht Wendepunkte",
+          "headline_easy": "DP World Tour ist stark. Golf in Indien braucht wichtige Momente.",
+          "summary_en": "Bubba Watson commented on the strength of the DP World Tour, especially following the collapse of LIV. Meanwhile, Shubhankar Sharma believes golf in India needs significant moments similar to the 1983 World Cup triumph.",
+          "summary_de": "Bubba Watson hob die Stärke der DP World Tour hervor, insbesondere nach dem Zusammenbruch von LIV. Unterdessen glaubt Shubhankar Sharma, dass der Golfsport in Indien bedeutende Momente wie den Triumph bei der Weltmeisterschaft 1983 benötigt.",
+          "summary_easy": "Ein Golfer sagt, dass die DP World Tour gut ist. Golf in Indien muss wichtige Erfolge haben. Ähnlich wie beim Cricket vor langer Zeit.",
           "links": [
             {
-              "title": "‘The View’: Alyssa Farah Griffin Says AOC’s Senate Run Is a ‘Seismic Announcement’ That’s ‘Very Politically Wise’",
-              "url": "https://www.thewrap.com/creative-content/tv-shows/the-view-aoc-senate-run-reaction-seismic/"
+              "title": "Bubba Watson Highlights DP World Tour Strength After LIV Collapse",
+              "url": "https://golferinsight.com/bubba-watson-highlights-dp-world-tour-strength-after-liv-collapse/"
+            },
+            {
+              "title": "Golf in India needs watershed moments like 1983 World Cup triumph, says Shubhankar Sharma",
+              "url": "https://timesofindia.indiatimes.com/city/jaipur/golf-in-india-needs-watershed-moments-like-1983-world-cup-triumph-says-shubhankar-sharma/articleshow/136604037.cms"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "Google Launches Nano Banana 3 with Precise Creative Control",
-          "headline_de": "Google startet Nano Banana 3 mit präziser kreativer Kontrolle",
-          "headline_easy": "Google hat ein neues Programm. Es heißt Nano Banana 3. Es ist gut für Kunst.",
-          "summary_en": "Google CEO Sundar Pichai announced the launch of Nano Banana 3, a new tool offering precise creative control and high-resolution output. This advanced technology aims to enhance creative workflows for users.",
-          "summary_de": "Google CEO Sundar Pichai kündigte die Einführung von Nano Banana 3 an, einem neuen Werkzeug, das präzise kreative Kontrolle und hochauflösende Ausgabe bietet. Diese fortschrittliche Technologie zielt darauf ab, die kreativen Arbeitsabläufe für Benutzer zu verbessern.",
-          "summary_easy": "Google hat ein neues Werkzeug für Künstler. Es heißt Nano Banana 3. Man kann damit Bilder besser machen.",
+          "headline_en": "Saudi Soccer League Expands Foreign Player Limit; DP World Tour Strength",
+          "headline_de": "Saudi-Fußballliga erweitert Ausländerregel; Stärke der DP World Tour",
+          "headline_easy": "Saudi-Arabien erlaubt mehr ausländische Spieler. DP World Tour ist stark.",
+          "summary_en": "The Saudi soccer league is planning to expand the limit on foreign players per club to 16. In golf news, Bubba Watson has highlighted the strength of the DP World Tour following the collapse of LIV.",
+          "summary_de": "Die saudische Fußballliga plant, die Obergrenze für ausländische Spieler pro Verein auf 16 zu erhöhen. Im Golfsport hob Bubba Watson die Stärke der DP World Tour nach dem Zusammenbruch von LIV hervor.",
+          "summary_easy": "Fußball in Saudi-Arabien erlaubt mehr ausländische Spieler. Ein Sportler sagt, dass die DP World Tour eine gute Liga ist.",
           "links": [
             {
-              "title": "Google launches Nano Banana 3 with precise creative control, hi-resolution output and more: CEO Sundar Pichai shares photos in a swipeable carousel",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-launches-nano-banana-3-with-precise-creative-control-hi-resolution-output-and-more-ceo-sundar-pichai-shares-photos-in-a-swipeable-carousel/articleshow/136569904.cms"
+              "title": "Saudi soccer league to expand limit on foreign players to 16 per club",
+              "url": "https://sports.yahoo.com/soccer/articles/saudi-soccer-league-expand-limit-191428078.html"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Woolworths Reeling from Cyber Attack, Online Services Shut Down",
-          "headline_de": "Woolworths taumelt nach Cyberangriff, Online-Dienste abgeschaltet",
-          "headline_easy": "Firma Woolworths ist getroffen. Hacker haben die Computer angegriffen. Online-Shops sind zu.",
-          "summary_en": "Australian retailer Woolworths is severely impacted by a cyber attack, leading to the shutdown of its online services. The company is working to restore operations and address customer orders affected by the outage.",
-          "summary_de": "Der australische Einzelhändler Woolworths ist schwer von einem Cyberangriff betroffen, der zur Abschaltung seiner Online-Dienste geführt hat. Das Unternehmen arbeitet daran, den Betrieb wiederherzustellen und die vom Ausfall betroffenen Kundenbestellungen zu bearbeiten.",
-          "summary_easy": "Woolworths ist eine große Firma. Hacker haben die Computer angegriffen. Die Online-Shops sind seit Tagen geschlossen. Kunden bekommen ihr Geld zurück.",
+          "headline_en": "US Interest Rates Rise; Democrats on Cusp of Generational Change",
+          "headline_de": "US-Zinsen steigen; Demokraten am Rande eines Generationenwechsels",
+          "headline_easy": "Zinsen steigen in den USA. Politiker wechseln ihre Führung.",
+          "summary_en": "The US Federal Reserve has raised interest rates to a two-year high, a move that has drawn criticism. In political news, Democrats are reportedly on the cusp of generational change as leaders like Schumer and Pelosi prepare to make way for new figures.",
+          "summary_de": "Die US-Notenbank hat die Zinssätze auf ein Zweijahreshoch angehoben, eine Entscheidung, die Kritik hervorrief. In politischen Nachrichten stehen die Demokraten angeblich am Rande eines Generationenwechsels, da Führungspersönlichkeiten wie Schumer und Pelosi Platz für neue Figuren machen.",
+          "summary_easy": "Die US-Zentralbank hat die Zinsen erhöht. Das ist eine wichtige Nachricht. Es gibt auch Nachrichten über die Politik. Wichtige Politiker der Demokraten treten ab.",
           "links": [
             {
-              "title": "Woolworths still reeling from cyber attack as online services remain shut down",
-              "url": "https://www.abc.net.au/news/2026/12/09/woolworths-outage-wednesday/107477406"
-            },
-            {
-              "title": "Woolworths to cancel, refund existing online orders as company scrambles to respond to hack",
-              "url": "https://www.abc.net.au/news/2026/12/09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406"
+              "title": "Democrats are on the cusp of generational change as Schumer, Pelosi make way for new leaders",
+              "url": "https://abcnews.com/US/wireStory/democrats-cusp-generational-change-schumer-pelosi-make-new-138793464"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "Best Smartwatch for 2026 Reviewed by CNET",
-          "headline_de": "Beste Smartwatch für 2026 im Test von CNET",
-          "headline_easy": "Die beste Smartwatch für 2026. CNET hat sie getestet.",
-          "summary_en": "CNET has published its review of the best smartwatches available in 2026. The article provides a comprehensive guide for consumers looking to purchase a top-rated smartwatch, highlighting key features and performance.",
-          "summary_de": "CNET hat seine Bewertung der besten Smartwatches für 2026 veröffentlicht. Der Artikel bietet einen umfassenden Leitfaden für Verbraucher, die eine erstklassige Smartwatch kaufen möchten, und hebt wichtige Funktionen und Leistungen hervor.",
-          "summary_easy": "CNET hat die besten Smartwatches für das Jahr 2026 bewertet. Der Artikel hilft Menschen, eine gute Uhr zu kaufen. Er erklärt die Funktionen.",
+          "headline_en": "Apple TV's Neuromancer Footage Revealed; Nipah Virus Update",
+          "headline_de": "Apple TV's Neuromancer-Aufnahmen enthüllt; Nipah-Virus-Update",
+          "headline_easy": "Neues Material von 'Neuromancer' gezeigt. Infos zum Nipah-Virus.",
+          "summary_en": "New footage from Apple TV's upcoming sci-fi series 'Neuromancer' has been revealed, showcasing the next masterpiece from the streaming platform. In health news, updates are provided on the Nipah virus outbreak in Telangana.",
+          "summary_de": "Neues Filmmaterial aus der kommenden Sci-Fi-Serie 'Neuromancer' von Apple TV wurde enthüllt und präsentiert das nächste Meisterwerk der Streaming-Plattform. In Gesundheitsnachrichten werden Updates zum Nipah-Virus-Ausbruch in Telangana bereitgestellt.",
+          "summary_easy": "Es gibt neue Bilder von einer neuen Serie namens 'Neuromancer'. Die Serie ist von Apple TV. Es gibt auch neue Informationen über das Nipah-Virus in Indien.",
           "links": [
             {
-              "title": "Best Smartwatch for 2026 - CNET",
-              "url": "https://www.cnet.com/tech/mobile/best-smartwatch-2-2/"
+              "title": "Apple TV’s Next Sci-Fi Masterpiece Revealed in New Neuromancer Footage – WATCH",
+              "url": "https://comicbook.com/tv-shows/news/apple-tvs-next-sci-fi-masterpiece-revealed-in-new-neuromancer-footage-watch/"
+            },
+            {
+              "title": "Nipah virus in Telangana: what we know so far",
+              "url": "https://crisptimes.com/health/nipah-virus-in-telangana-what-we-know-about-the-deaths-the-contacts-and-the-toddy-link"
             }
           ]
         }
@@ -382,29 +326,29 @@
   ],
   "bundestag": {
     "wahlperiode": 21,
-    "sitzung": 113,
-    "url": "https://dserver.bundestag.de/btp/21/21113.pdf",
-    "summary_en": "The 113th session of the 21st legislative period of the German Bundestag took place on Friday, November 27, 2026. The main agenda item was the second reading of the draft law on the federal budget for 2027 (Haushaltsgesetz 2027). Discussions also included the financial plan of the federal government for 2026-2030, specifically focusing on individual budget items. For 'Einzelplan 11' (Federal Ministry of Labour and Social Affairs), contributions were made by Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Alexander Schweitzer (Minister), Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), Timon Dzienus (BÜNDNIS 90/DIE GRÜNEN), Marc Biadacz (CDU/CSU), Cansin Köktürk (Die Linke), Sylvia Rietenberg (BÜNDNIS 90/DIE GRÜNEN), Peter Aumer (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Thomas Stephan (AfD), Pascal Reddig (CDU/CSU), Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN), René Springer (AfD). For 'Einzelplan 12' (Federal Ministry for Transport), speakers included Marcus Bühl (AfD), Peter Bohnhof (AfD), Johannes Winkel (CDU/CSU), Karoline Otte (BÜNDNIS 90/DIE GRÜNEN), Cansin Köktürk (Die Linke), Annika Klose (SPD), Florian Oßner (CDU/CSU), Dr. Paula Piechotta (BÜNDNIS 90/DIE GRÜNEN), Uwe Schmidt (SPD), Sascha Wagner (Die Linke), and Steffen Bilger (Minister). The session also covered 'Einzelplan 32' (Federal Debt) and 'Einzelplan 60' (General Financial Administration). Later, the second and third readings of the draft law accompanying the budget for 2027 (Haushaltsbegleitgesetz 2027) were addressed, followed by the third reading of the 2027 Federal Budget Law itself. Explanations according to § 31 GO were given by Anna Aeikens (CDU/CSU) and Dr. Reza Asghari (CDU/CSU) regarding the vote on the accompanying budget law.",
-    "summary_de": "Die 113. Sitzung der 21. Wahlperiode des Deutschen Bundestages fand am Freitag, den 27. November 2026 statt. Hauptpunkt der Tagesordnung war die zweite Beratung des Gesetzentwurfs zur Feststellung des Bundeshaushaltsplans für 2027 (Haushaltsgesetz 2027). Diskutiert wurden auch der Finanzplan des Bundes 2026-2030, insbesondere Einzelpläne. Für den Einzelplan 11 (Bundesministerium für Arbeit und Soziales) sprachen Gerrit Huy (AfD), Kathrin Michel (SPD), Leon Eckert (BÜNDNIS 90/DIE GRÜNEN), Dr. Yannick Bury (CDU/CSU), Tamara Mazzi (Die Linke), Bundesminister Alexander Schweitzer, Dr. Sebastian Schäfer (BÜNDNIS 90/DIE GRÜNEN), Timon Dzienus (BÜNDNIS 90/DIE GRÜNEN), Marc Biadacz (CDU/CSU), Cansin Köktürk (Die Linke), Sylvia Rietenberg (BÜNDNIS 90/DIE GRÜNEN), Peter Aumer (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Thomas Stephan (AfD), Pascal Reddig (CDU/CSU), Ricarda Lang (BÜNDNIS 90/DIE GRÜNEN) und René Springer (AfD). Für den Einzelplan 12 (Bundesministerium für Verkehr) traten Marcus Bühl (AfD), Peter Bohnhof (AfD), Johannes Winkel (CDU/CSU), Karoline Otte (BÜNDNIS 90/DIE GRÜNEN), Cansin Köktürk (Die Linke), Annika Klose (SPD), Florian Oßner (CDU/CSU), Dr. Paula Piechotta (BÜNDNIS 90/DIE GRÜNEN), Uwe Schmidt (SPD), Sascha Wagner (Die Linke) und Bundesminister Steffen Bilger auf. Des Weiteren wurden die Einzelpläne 32 (Bundesschuld) und 60 (Allgemeine Finanzverwaltung) behandelt. Anschließend fanden die zweite und dritte Beratung des Haushaltsbegleitgesetzes 2027 statt, gefolgt von der dritten Beratung des Haushaltsgesetzes 2027. Erklärungen nach § 31 GO zur Abstimmung über das Haushaltsbegleitgesetz 2027 gaben Anna Aeikens (CDU/CSU) und Dr. Reza Asghari (CDU/CSU).",
-    "summary_easy": "Der Bundestag hatte am 27. November 2026 seine 113. Sitzung. Es ging um den Bundeshaushalt für das Jahr 2027. Die Abgeordneten sprachen auch über die Finanzen des Landes bis 2030. Es gab viele Reden zu verschiedenen Ministerien. Minister und Politiker diskutierten die Pläne. Die Abgeordneten diskutierten auch ein Gesetz zur Begleitung des Haushalts. Sie stimmten über diese Gesetze ab. Zwei Politiker gaben danach Erklärungen ab. Die Sitzung war lang und wichtig für die Finanzen Deutschlands.",
+    "sitzung": 114,
+    "url": "https://dserver.bundestag.de/btp/21/21114.pdf",
+    "summary_en": "The 114th session of the 21st legislative period of the German Bundestag convened on Wednesday, December 9, 2026. The session began with the expansion and adoption of the agenda, and the subsequent removal of several agenda items (8c, 28b, 14, and 24). A subsequent committee referral was also noted. The main focus of the session was the questioning of the Federal Government. Chancellor Friedrich Merz (CDU/CSU) engaged in exchanges with various MPs, including Martin Hess (AfD) on unspecified matters, and later with Siemtje Möller (SPD). Dr. Bernd Baumann (AfD) also addressed the Chancellor, as did Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN). Frauke Heiligenstadt (SPD) and Katharina Dröge (BÜNDNIS 90/DIE GRÜNEN) also questioned the Chancellor, as did Florian Oest (CDU/CSU) and Luigi Pantisano (Die Linke). Further inquiries were made by Tilman Kuban (CDU/CSU), Ines Schwerdtner (Die Linke), and Dr. Paul Schmidt (AfD). The session also included a question hour. Sören Bartol, Parliamentary State Secretary at the Federal Ministry for Economic Affairs and Climate Action (BMWSB), responded to several oral questions concerning housing. Dr. Ingo Hahn (AfD) raised concerns about the consequences of immigration on housing needs, soil sealing, and urban climate, to which Bartol responded. Hahn also questioned planned government measures against the housing shortage, with Bartol providing an answer. Hanna Steinmüller (BÜNDNIS 90/DIE GRÜNEN) inquired about the ownership and administration of the federal housing company, with Bartol responding. The questioning of the government also involved additional questions from MPs like Stephan Brandner (AfD), Caren Lay (Die Linke), Dr. Rainer Kraft (AfD), Hanna Steinmüller (BÜNDNIS 90/DIE GRÜNEN), and Luke Hoß (Die Linke).)",
+    "summary_de": "Die 114. Sitzung der 21. Wahlperiode des Deutschen Bundestages fand am Mittwoch, dem 9. Dezember 2026, statt. Die Sitzung begann mit der Erweiterung und Verabschiedung der Tagesordnung sowie der Absetzung mehrerer Tagesordnungspunkte (8c, 28b, 14 und 24). Eine nachträgliche Ausschussüberweisung wurde ebenfalls vermerkt. Der Schwerpunkt der Sitzung lag auf der Befragung der Bundesregierung. Bundeskanzler Friedrich Merz (CDU/CSU) trat in den Austausch mit verschiedenen Abgeordneten, darunter Martin Hess (AfD) zu nicht spezifizierten Themen, und später mit Siemtje Möller (SPD). Auch Dr. Bernd Baumann (AfD) wandte sich an den Bundeskanzler, ebenso wie Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN). Frauke Heiligenstadt (SPD) und Katharina Dröge (BÜNDNIS 90/DIE GRÜNEN) befragten den Kanzler ebenfalls, ebenso wie Florian Oest (CDU/CSU) und Luigi Pantisano (Die Linke). Weitere Anfragen kamen von Tilman Kuban (CDU/CSU), Ines Schwerdtner (Die Linke) und Dr. Paul Schmidt (AfD). Die Sitzung beinhaltete auch eine Fragestunde. Sören Bartol, Parlamentarischer Staatssekretär im Bundesministerium für Wirtschaft und Klimaschutz (BMWSB), beantwortete mehrere mündliche Fragen zum Thema Wohnraum. Dr. Ingo Hahn (AfD) äußerte Bedenken hinsichtlich der Folgen der Zuwanderung auf Wohnraumbedarf, Bodenversiegelung und Stadtklima, worauf Bartol antwortete. Hahn befragte auch geplante Maßnahmen der Regierung gegen die Wohnungsnot, wozu Bartol eine Antwort gab. Hanna Steinmüller (BÜNDNIS 90/DIE GRÜNEN) erkundigte sich nach der Eigentümerschaft und Verwaltung der geplanten bundeseigenen Wohnungsbaugesellschaft, was Bartol beantwortete. Die Befragung der Regierung umfasste auch Zusatzfragen von Abgeordneten wie Stephan Brandner (AfD), Caren Lay (Die Linke), Dr. Rainer Kraft (AfD), Hanna Steinmüller (BÜNDNIS 90/DIE GRÜNEN) und Luke Hoß (Die Linke).",
+    "summary_easy": "Am Mittwoch, dem 9. Dezember 2026, fand eine Sitzung des Bundestages statt. Zuerst wurde die Tagesordnung besprochen. Einige Punkte wurden von der Tagesordnung gestrichen. Dann durfte die Regierung Fragen beantworten. Bundeskanzler Friedrich Merz sprach mit vielen Abgeordneten. Abgeordnete sprachen über die Wohnungsnot. Sören Bartol, ein Staatssekretär, gab Antworten. Er sprach über Zuwanderung und Wohnraum. Er sprach auch über neue Wohnungen. Eine Abgeordnete fragte nach einer neuen Wohnungsfirma des Bundes. Es gab viele Fragen und Antworten dazu. Andere Abgeordnete stellten auch Fragen.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the Elizabethan era in England, sumptuary laws dictated what clothing people of different social classes could wear. For instance, only royalty and nobility could wear purple, a color that was extremely expensive to produce and symbolized high status. These laws aimed to maintain social order and prevent ostentatious displays of wealth by lower classes.",
-      "fact_de": "Während der Elisabethanischen Ära in England schrieben Kleiderordnungen vor, welche Kleidung Menschen unterschiedlicher sozialer Schichten tragen durften. Zum Beispiel durfte nur der Adel Purpur tragen, eine Farbe, deren Herstellung extrem teuer war und hohen Status symbolisierte. Diese Gesetze zielten darauf ab, die soziale Ordnung aufrechtzuerhalten und protzige Reichtumsdemonstrationen durch niedere Klassen zu verhindern.",
-      "fact_easy": "In England gab es früher Regeln für Kleidung. Nur reiche und adlige Leute durften teure Farben wie Lila tragen. Das sollte zeigen, wer reich ist und wer nicht.",
+      "fact_en": "The iconic Little Black Dress, often credited to Coco Chanel, actually has roots in the early 20th century. While Chanel popularized it and made it a symbol of chic sophistication, earlier forms of simple, dark dresses were already being worn as mourning attire or by working-class women.",
+      "fact_de": "Das ikonische Kleine Schwarze Kleid, das oft Coco Chanel zugeschrieben wird, hat tatsächlich Wurzeln im frühen 20. Jahrhundert. Während Chanel es populär machte und zu einem Symbol für schicke Raffinesse machte, wurden frühere Formen von einfachen, dunklen Kleidern bereits als Trauerkleidung oder von Frauen der Arbeiterklasse getragen.",
+      "fact_easy": "Das Kleine Schwarze Kleid ist sehr berühmt. Coco Chanel hat es populär gemacht. Aber ähnliche Kleider gab es schon früher.",
       "category": "Fashion",
-      "source_title": "Sumptuary Laws | The Royal Family",
-      "source_url": "https://www.royal.uk/sumptuary-laws"
+      "source_title": "The Little Black Dress: A History",
+      "source_url": "https://www.vam.ac.uk/articles/the-little-black-dress-a-history"
     },
     {
-      "fact_en": "The ancient Egyptian god Thoth was often depicted with the head of an ibis, a bird revered for its wisdom and knowledge. Egyptians associated the ibis's habit of probing in the mud for food with Thoth's quest for hidden truths and understanding. He was the god of writing, magic, wisdom, and the moon.",
-      "fact_de": "Der altägyptische Gott Thoth wurde oft mit dem Kopf eines Ibis dargestellt, einem Vogel, der für seine Weisheit und sein Wissen verehrt wurde. Die Ägypter assoziierten die Angewohnheit des Ibis, im Schlamm nach Nahrung zu suchen, mit Thoths Suche nach verborgenen Wahrheiten und Verständnis. Er war der Gott des Schreibens, der Magie, der Weisheit und des Mondes.",
-      "fact_easy": "Der ägyptische Gott Thoth hatte oft einen Vogelkopf. Dieser Vogel hieß Ibis. Die Ägypter dachten, der Vogel sei weise. Thoth war Gott des Schreibens und der Weisheit.",
-      "category": "Religion",
-      "source_title": "Thoth - Ancient History Encyclopedia",
-      "source_url": "https://www.worldhistory.org/thoth/"
+      "fact_en": "During the Cold War, the United States government secretly used jazz musicians as cultural diplomats to promote American ideals. Artists like Louis Armstrong and Dizzy Gillespie toured extensively, their music seen as a symbol of freedom and creativity, helping to counter Soviet propaganda.",
+      "fact_de": "Während des Kalten Krieges nutzte die US-Regierung heimlich Jazzmusiker als Kulturdiplomaten, um amerikanische Ideale zu fördern. Künstler wie Louis Armstrong und Dizzy Gillespie tourten ausgiebig, ihre Musik galt als Symbol für Freiheit und Kreativität und half, die sowjetische Propaganda zu kontern.",
+      "fact_easy": "Während des Kalten Krieges gab es einen Konflikt zwischen Amerika und der Sowjetunion. Amerika schickte Jazzmusiker in andere Länder. Ihre Musik zeigte die Freiheit Amerikas.",
+      "category": "Politics",
+      "source_title": "Jazz, Diplomacy, and the Cold War",
+      "source_url": "https://www.smithsonianmag.com/history/jazz-diplomacy-cold-war-180959222/"
     }
   ],
   "frankfurt": {
@@ -412,99 +356,84 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Former Kita Caretaker and Trainer Sentenced to 5.5 Years for Abuse",
-        "headline_de": "Kita-Betreuer und Trainer wegen Missbrauchs zu fünfeinhalb Jahren Haft verurteilt",
-        "headline_easy": "Mann war Betreuer und Trainer. Er hat Kinder missbraucht. Gericht gibt ihm 5,5 Jahre Gefängnis.",
-        "summary_en": "A former caretaker and trainer has been sentenced to five and a half years in prison by the Frankfurt Regional Court for abusing several boys under his care. The man committed the offenses while working with children.",
-        "summary_de": "Ein ehemaliger Kita-Betreuer und Trainer wurde vom Landgericht Frankfurt wegen des Missbrauchs mehrerer Jungen zu fünfeinhalb Jahren Haft verurteilt. Der Mann beging die Taten während seiner Tätigkeit mit Kindern.",
-        "summary_easy": "Ein Mann war ein Betreuer für Kinder. Er hat Kinder missbraucht. Jetzt muss er lange ins Gefängnis.",
+        "headline_en": "Feldberg Cable Car Plans Halted, Frankfurt (Oder) Prepares for Kleist Anniversary",
+        "headline_de": "Seilbahnpläne am Feldberg gestoppt, Frankfurt (Oder) plant Kleist-Jubiläum",
+        "headline_easy": "Die Seilbahn am Feldberg wird nicht gebaut. Frankfurt (Oder) feiert den Dichter Kleist.",
+        "summary_en": "Plans for a tourist cable car on the Großer Feldberg in the Taunus have been stopped due to nature conservation and financial concerns. Meanwhile, Frankfurt (Oder) is gearing up to celebrate the 250th birthday of poet Heinrich von Kleist with a program unveiled at the Potsdam state parliament.",
+        "summary_de": "Pläne für eine touristische Seilbahn auf den Großen Feldberg im Taunus sind wegen Naturschutz und Finanzen gestoppt worden. Parallel bereitet sich Frankfurt (Oder) auf das 250. Jubiläum des Dichters Heinrich von Kleist vor, mit einem Programm, das im Potsdamer Landtag vorgestellt wurde.",
+        "summary_easy": "Eine Seilbahn am Feldberg wird es nicht geben. Das liegt am Naturschutz und am Geld. In Frankfurt (Oder) gibt es ein Fest für den Dichter Kleist. Er wird 250 Jahre alt.",
         "links": [
           {
-            "title": "Wegen Missbrauchs: Kita-Betreuer und Trainer muss fünfeinhalb Jahre in Haft",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wegen-missbrauchs-landgericht-frankfurt-verurteilt-kita-betreuer-zu-fuenfeinhalb-jahren-haft-201757315.html"
+            "title": "Kreis stoppt Planung: Keine Seilbahn auf den Feldberg",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/seilbahn-im-taunus-scheitert-an-naturschutz-und-finanzen-201759278.html"
+          },
+          {
+            "title": "„Er ist unser aller Kleist“: Was Frankfurt (Oder) zum 250. Geburtstag des Dichters plant",
+            "url": "https://www.tagesspiegel.de/potsdam/brandenburg/er-ist-unser-aller-kleist-was-frankfurt-oder-zum-250-geburtstag-des-dichters-plant-16389744.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Refugee Council Criticizes Deportation After Riots",
-        "headline_de": "Flüchtlingsrat kritisiert vorschnelle Abschiebung nach Krawallen",
-        "headline_easy": "Nach Krawallen in Frankfurt: Flüchtlingsrat ist nicht einverstanden mit Abschiebung.",
-        "summary_en": "The Hessian Refugee Council has criticized the swift deportation of a 25-year-old Tunisian man following riots on October 31st. Further immigration-related cases are reportedly being examined.",
-        "summary_de": "Der Hessische Flüchtlingsrat kritisiert die schnelle Abschiebung eines 25-jährigen Tunesiers nach den Krawallen am 31. Oktober. Es werden außerdem weitere ausländerrechtliche Fälle geprüft.",
-        "summary_easy": "In Frankfurt gab es Krawalle. Ein Mann aus Tunesien wurde abgeschoben. Der Flüchtlingsrat findet das nicht gut.",
+        "headline_en": "Feldberg Cable Car Canceled, Night Flight Violations to Be Punished More Severely",
+        "headline_de": "Seilbahn am Feldberg abgesagt, Nachtflugverstöße werden härter geahndet",
+        "headline_easy": "Die Seilbahn am Feldberg kommt nicht. Verstöße gegen das Nachtflugverbot werden teurer.",
+        "summary_en": "The planned tourist cable car on the Großer Feldberg in the Taunus has been halted due to nature conservation and financial issues. In other news, violations of night flight bans are set to be punished more strictly, and a planned data center will not be built.",
+        "summary_de": "Die geplante touristische Seilbahn auf den Großen Feldberg im Taunus wurde aufgrund von Naturschutz und finanziellen Gründen gestoppt. Zudem sollen Verstöße gegen Nachtflugverbote härter bestraft werden und ein geplantes Rechenzentrum wird doch nicht gebaut.",
+        "summary_easy": "Die Seilbahn am Feldberg ist abgesagt. Grund sind Natur und Geld. Nachtflüge, die zu laut sind, werden jetzt mehr bestraft. Ein Rechenzentrum wird auch nicht gebaut.",
         "links": [
           {
-            "title": "nach Krawallen vom 31. Oktober: Flüchtlingsrat wirft Poseck vorschnelle Abschiebung vor",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/krawalle-in-frankfurt-fluechtlingsrat-kritisiert-abschiebung-nach-halloween-nacht-201755342.html"
+            "title": "Kreis stoppt Planung: Keine Seilbahn auf den Feldberg",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/seilbahn-im-taunus-scheitert-an-naturschutz-und-finanzen-201759278.html"
+          },
+          {
+            "title": "Heute in Rhein-Main: Ein Fohlen, kein Rechenzentrum",
+            "url": "https://www.faz.net/aktuell/rhein-main/newsletter-hauptwache/heute-in-rhein-main-hoehere-strafen-fuer-verstoesse-gegen-nachtflugverbot-201761000.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Used Electric Cars Gaining Popularity, But Key Test Unknown to Many",
-        "headline_de": "Gebrauchte E-Autos im Trend: Wichtiger Test ist vielen unbekannt",
-        "headline_easy": "Viele Leute wollen ein gebrauchtes Elektro-Auto kaufen. Sie haben Angst vor Reparaturen. Ein wichtiger Test ist aber unbekannt.",
-        "summary_en": "Used electric cars are becoming increasingly popular, but many potential buyers are unaware of a crucial test that helps assess their condition before purchase, often due to concerns about expensive repairs.",
-        "summary_de": "Gebrauchte Elektroautos sind im Trend, doch viele potenzielle Käufer kennen einen wichtigen Test zur Einschätzung ihres Zustands vor dem Kauf nicht. Dies liegt oft an Sorgen vor teuren Reparaturen.",
-        "summary_easy": "Es gibt viele gute, gebrauchte Elektro-Autos. Aber nicht jeder weiß, wie man sie gut prüft. Das macht Käufer unsicher.",
+        "headline_en": "Feldberg Cable Car Scrapped, Stricter Penalties for Night Flight Violations",
+        "headline_de": "Seilbahn am Feldberg gestrichen, strengere Strafen für Nachtflugverstöße",
+        "headline_easy": "Die Seilbahn am Feldberg ist nicht mehr geplant. Strafen für Nachtflüge werden strenger.",
+        "summary_en": "Plans for a tourist cable car on the Großer Feldberg have been canceled due to environmental and financial reasons. Separately, a report notes that violations of night flight bans will be punished more severely, and a data center project has been halted.",
+        "summary_de": "Die Pläne für eine touristische Seilbahn auf den Großen Feldberg wurden aus ökologischen und finanziellen Gründen eingestellt. Des Weiteren wird berichtet, dass Verstöße gegen Nachtflugverbote strenger geahndet werden und ein Rechenzentrumsprojekt gestoppt wurde.",
+        "summary_easy": "Die Seilbahn am Feldberg wird nicht gebaut. Das liegt am Naturschutz und am Geld. Nachtflüge, die verboten sind, werden jetzt teurer. Auch ein Rechenzentrum kommt nicht.",
         "links": [
           {
-            "title": "Gebrauchte E-Autos im Trend: Jeder Zweite kennt wichtigen Test nicht",
-            "url": "https://www.chip.de/news/auto-fahrrad/gebrauchte-e-autos-im-trend-jeder-zweite-kennt-wichtigen-test-nicht_85e83884-5f2f-48f6-8c8e-f2b6db344f0b.html"
+            "title": "Kreis stoppt Planung: Keine Seilbahn auf den Feldberg",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/seilbahn-im-taunus-scheitert-an-naturschutz-und-finanzen-201759278.html"
+          },
+          {
+            "title": "Heute in Rhein-Main: Ein Fohlen, kein Rechenzentrum",
+            "url": "https://www.faz.net/aktuell/rhein-main/newsletter-hauptwache/heute-in-rhein-main-hoehere-strafen-fuer-verstoesse-gegen-nachtflugverbot-201761000.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Exhibition in Frankfurt Showcases Mysterious Celtic Finds from Switzerland",
-        "headline_de": "Frankfurter Ausstellung zeigt rätselhafte keltische Funde aus der Schweiz",
-        "headline_easy": "In Frankfurt gibt es eine neue Ausstellung. Sie zeigt alte Funde aus der Schweiz. Diese Funde sind sehr geheimnisvoll.",
-        "summary_en": "Frankfurt is hosting an exhibition featuring intriguing Celtic artifacts from the Swiss Mormont mountain, some of the most enigmatic finds from Europe's Iron Age. This marks their first presentation in Germany.",
-        "summary_de": "In Frankfurt wird eine Ausstellung mit faszinierenden keltischen Funden vom Berg Mormont in der Schweiz gezeigt. Diese gehören zu den rätselhaftesten Artefakten der europäischen Eisenzeit und werden nun erstmals in Deutschland präsentiert.",
-        "summary_easy": "Man kann jetzt in Frankfurt eine Ausstellung besuchen. Dort sind alte Sachen von Kelten zu sehen. Die Sachen kommen aus der Schweiz. Sie sind sehr alt und spannend.",
+        "headline_en": "Feldberg Cable Car Plans Canceled, Night Flight Violations to Face Harsher Penalties",
+        "headline_de": "Seilbahnpläne am Feldberg eingestellt, Nachtflugverstöße werden härter bestraft",
+        "headline_easy": "Die Seilbahn am Feldberg wird nicht gebaut. Strafen für Lärm in der Nacht werden höher.",
+        "summary_en": "The construction of a tourist cable car on the Großer Feldberg has been stopped due to concerns over nature conservation and finances. Additionally, violations of night flight bans are slated for stricter enforcement, and a planned data center will not proceed.",
+        "summary_de": "Der Bau einer touristischen Seilbahn auf den Großen Feldberg wurde aufgrund von Bedenken hinsichtlich Naturschutz und Finanzen gestoppt. Darüber hinaus sollen Verstöße gegen Nachtflugverbote strenger geahndet werden und ein geplantes Rechenzentrum wird nicht realisiert.",
+        "summary_easy": "Eine Seilbahn am Feldberg wird es nicht geben. Das liegt am Naturschutz und am Geld. Nachtflüge werden ab sofort strenger bestraft. Ein Rechenzentrum wird auch nicht gebaut.",
         "links": [
           {
-            "title": "Ausstellung in Frankfurt: Heiligtum, Richtstätte oder womöglich sogar Großstadt",
-            "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/sensationelle-kelten-funde-aus-der-schweiz-in-frankfurter-ausstellung-201741891.html"
+            "title": "Kreis stoppt Planung: Keine Seilbahn auf den Feldberg",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/seilbahn-im-taunus-scheitert-an-naturschutz-und-finanzen-201759278.html"
+          },
+          {
+            "title": "Heute in Rhein-Main: Ein Fohlen, kein Rechenzentrum",
+            "url": "https://www.faz.net/aktuell/rhein-main/newsletter-hauptwache/heute-in-rhein-main-hoehere-strafen-fuer-verstoesse-gegen-nachtflugverbot-201761000.html"
           }
         ]
       }
     ]
   },
-  "dresden": [
-    {
-      "price": "320 €",
-      "address": "Hauptstraße 10, 01097 Dresden",
-      "district": "Innere Altstadt",
-      "size": "35 m²",
-      "rooms": "1.5",
-      "title": "Sonnige 1,5-Zimmer-Wohnung in Zentrumslage",
-      "url": "https://www.example.com/listing/12345",
-      "source": "Immowelt"
-    },
-    {
-      "price": "380 €",
-      "address": "Blumenstraße 22, 01127 Dresden",
-      "district": "Pieschen",
-      "size": "42 m²",
-      "rooms": "2",
-      "title": "Gemütliche 2-Zimmer-Wohnung mit Balkon",
-      "url": "https://www.example.com/listing/67890",
-      "source": "ImmobilienScout24"
-    },
-    {
-      "price": "410 €",
-      "address": "Kirchgasse 5, 01067 Dresden",
-      "district": "Altstadt",
-      "size": "38 m²",
-      "rooms": "1",
-      "title": "Moderne 1-Zimmer-Wohnung in ruhiger Lage",
-      "url": "https://www.example.com/listing/54321",
-      "source": "Kleinanzeigen"
-    }
-  ]
+  "dresden": []
 }
