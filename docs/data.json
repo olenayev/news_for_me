@@ -1,5 +1,5 @@
 {
-  "date": "Thursday, December 10 2026",
+  "date": "Friday, December 11 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,56 +8,80 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "AfD Ban Proceedings Vote Scheduled, Canadian Athletes Win Biathlon Gold",
-          "headline_de": "Abstimmung über AfD-Verbotsverfahren geplant, kanadische Athleten gewinnen Biathlon-Gold",
-          "headline_easy": "Wahl über AfD-Verbot bald. Kanada gewinnt Biathlon-Medaillen.",
-          "summary_en": "A vote on potential ban proceedings against the AfD party is scheduled, according to a Green lawmaker. In sports news, Canadian athletes Collin Cameron and Mark Arendz secured gold medals in Para biathlon events.",
-          "summary_de": "Ein grüner Abgeordneter kündigt eine geplante Abstimmung über ein mögliches Verbotsverfahren gegen die AfD an. Im Sport haben die kanadischen Athleten Collin Cameron und Mark Arendz Goldmedaillen im Para-Biathlon gewonnen.",
-          "summary_easy": "Politiker wollen über ein Verbot der AfD abstimmen. Kanada hat im Sport gewonnen. Zwei Sportler, Collin Cameron und Mark Arendz, erhielten Goldmedaillen.",
+          "headline_en": "Aldi Finds to Transform Your Home into EPCOT's Germany Pavilion",
+          "headline_de": "ALDI-Fundstücke verwandeln Ihr Zuhause in EPCOTs Deutschland-Pavillon",
+          "headline_easy": "Mit ALDI-Sachen wird Ihr Haus wie ein Teil von Disney.",
+          "summary_en": "Discover 18 ALDI finds that can help you recreate the atmosphere of EPCOT's Germany Pavilion in your own home. This article offers creative ideas for bringing a touch of German culture and theming to your living space.",
+          "summary_de": "Entdecken Sie 18 ALDI-Fundstücke, die Ihnen helfen können, die Atmosphäre des deutschen Pavillons in EPCOT in Ihrem eigenen Zuhause nachzubilden. Dieser Artikel bietet kreative Ideen, um ein Stück deutscher Kultur und Thematisierung in Ihren Wohnraum zu bringen.",
+          "summary_easy": "Sie können 18 Dinge bei ALDI finden. Diese Dinge machen Ihr Haus wie den Deutschland-Pavillon in EPCOT. Das ist eine Idee, um deutsches Flair nach Hause zu bringen.",
           "links": [
             {
-              "title": "Vote on Ban Proceedings Against AfD Scheduled, Says Green Lawmaker",
-              "url": "https://www.breitbart.com/europe/2026/12/09/vote-on-ban-proceedings-against-afd-scheduled-says-green-lawmaker/"
-            },
-            {
-              "title": "Canada's Collin Cameron and Mark Arendz win Para biathlon gold medals",
-              "url": "https://www.cbc.ca/sports/paralympics/cameron-arendz-hudak-canada-para-biathlon-recap-finland-9.7454565"
+              "title": "Transform Your Home into EPCOT’s Germany Pavilion With These 18 ALDI Finds",
+              "url": "https://www.disneyfoodblog.com/2026/12/10/transform-your-home-into-epcots-germany-pavilion-with-these-18-aldi-finds/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Spotify Cuts 5% Workforce for AI, IPO Subscription for InCred Holdings Questioned",
-          "headline_de": "Spotify baut 5 % der Belegschaft wegen KI ab, Börsengang von InCred Holdings in Frage gestellt",
-          "headline_easy": "Spotify entlässt 5% der Mitarbeiter wegen KI. IPO von InCred Holdings wird hinterfragt.",
-          "summary_en": "Spotify is cutting 5% of its workforce as part of a strategy to reshape operations for the AI era. Meanwhile, questions are being raised about whether investors should subscribe to the InCred Holdings IPO.",
-          "summary_de": "Spotify reduziert seine Belegschaft um 5 %, um sich für das KI-Zeitalter neu auszurichten. Gleichzeitig wird hinterfragt, ob Anleger das IPO von InCred Holdings zeichnen sollten.",
-          "summary_easy": "Spotify entlässt Mitarbeiter. Das Unternehmen will sich auf KI vorbereiten. Es gibt Fragen zum Börsengang von InCred Holdings.",
+          "headline_en": "Wirecard Trial: Prosecutors Seek 13-Year Sentence for Ex-CEO",
+          "headline_de": "Wirecard-Prozess: Staatsanwaltschaft fordert 13 Jahre Haft für Ex-CEO",
+          "headline_easy": "Der Chef von Wirecard soll 13 Jahre ins Gefängnis.",
+          "summary_en": "Prosecutors in the Wirecard trial are seeking a 13-year prison sentence for the company's former CEO. This development marks a significant stage in the legal proceedings related to the massive accounting fraud scandal.",
+          "summary_de": "Die Staatsanwaltschaft im Wirecard-Prozess fordert eine Haftstrafe von 13 Jahren für den ehemaligen CEO des Unternehmens. Diese Entwicklung markiert eine wichtige Phase in den Gerichtsverfahren im Zusammenhang mit dem massiven Bilanzskandal.",
+          "summary_easy": "In einem Prozess gegen Wirecard will die Staatsanwaltschaft den Chef. Sie sagen, er soll 13 Jahre im Gefängnis sein. Das ist wegen großer Probleme mit den Büchern der Firma.",
           "links": [
             {
-              "title": "Layoffs bite again! Why is Spotify cutting 5% workforce? Inside streaming giant’s push to reshape operations for AI era",
-              "url": "https://www.livemint.com/companies/news/layoffs-bite-again-why-is-spotify-cutting-5-workforce-inside-streaming-giant-s-push-to-reshape-operations-for-ai-era-11796838655885.html"
-            },
+              "title": "Prosecutors in Wirecard trial seek 13-year sentence for ex-CEO",
+              "url": "https://www.channelnewsasia.com/world/wirecard-markus-braun-ceo-trial-germany-6708591/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "2027 FIFA Women's World Cup Draw Details",
+          "headline_de": "Details zur Auslosung der FIFA Frauen-Weltmeisterschaft 2027",
+          "headline_easy": "Bald ist die WM für Frauen. Hier sind Infos zur Auslosung.",
+          "summary_en": "This article provides all the essential information regarding the draw for the 2027 FIFA Women's World Cup. It covers the procedures, participating teams, and expectations for the upcoming tournament.",
+          "summary_de": "Dieser Artikel liefert alle wesentlichen Informationen zur Auslosung der FIFA Frauen-Weltmeisterschaft 2027. Er behandelt die Verfahren, teilnehmenden Mannschaften und Erwartungen für das bevorstehende Turnier.",
+          "summary_easy": "Hier gibt es wichtige Informationen. Es geht um die Auslosung für die Fußball-Weltmeisterschaft der Frauen im Jahr 2027. Man erfährt, wie es abläuft und wer mitmacht.",
+          "links": [
             {
-              "title": "Should you subscribe to InCred Holdings’ IPO?",
-              "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/should-you-subscribe-to-incred-holdings-ipo/article71796212.ece"
+              "title": "2027 FIFA Women's World Cup draw: All you need to know",
+              "url": "https://www.rte.ie/sport/soccer/2026/1210/1602476-2027-fifa-womens-world-cup-draw-all-you-need-to-know/"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Darts Champion Luke Littler Faces Ally Pally Crowd Ahead of World Championship Return",
+          "headline_de": "Darts-Champion Luke Littler trifft auf Ally Pally-Publikum vor Rückkehr zur Weltmeisterschaft",
+          "headline_easy": "Ein Dartspieler wird vom Publikum kritisiert.",
+          "summary_en": "Young darts sensation Luke Littler is expected to face vocal criticism from the Ally Pally crowd as he prepares for his return to the World Darts Championship. The article highlights the intense atmosphere and the player's readiness for the challenge.",
+          "summary_de": "Der junge Darts-Star Luke Littler wird voraussichtlich mit lautstarker Kritik vom Ally Pally-Publikum konfrontiert, während er sich auf seine Rückkehr zur Darts-Weltmeisterschaft vorbereitet. Der Artikel beleuchtet die intensive Atmosphäre und die Bereitschaft des Spielers für die Herausforderung.",
+          "summary_easy": "Der Dartspieler Luke Littler ist jung. Das Publikum in Ally Pally wird ihn vielleicht kritisieren. Er spielt bald bei der Weltmeisterschaft mit. Der Artikel spricht über die Stimmung.",
+          "links": [
+            {
+              "title": "Luke Littler is finally acting his age - but can expect more stick from the Ally Pally crowd ahead of World Darts Championship return, writes RIATH AL-SAMARRAI",
+              "url": "https://www.dailymail.com/sport/darts/article-16359229/Luke-Littler-Ally-Pally-crowd-World-Darts-Championship.html"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "International Landscape Photographer of the Year Announced; Spotify Cuts Workforce for AI",
-          "headline_de": "Internationaler Landschaftsfotograf des Jahres gekürt; Spotify baut wegen KI Personal ab",
-          "headline_easy": "Beste Landschaftsfotografin ist bekannt. Spotify spart Mitarbeiter wegen KI.",
-          "summary_en": "The International Landscape Photographer of the Year has been announced, along with other winners in the field. In a separate development, Spotify is cutting 5% of its workforce to adapt its operations for the AI era.",
-          "summary_de": "Der internationale Landschaftsfotograf des Jahres wurde bekannt gegeben, zusammen mit anderen Gewinnern. In einer separaten Entwicklung baut Spotify 5 % seiner Belegschaft ab, um seine Abläufe für das KI-Zeitalter anzupassen.",
-          "summary_easy": "Ein Fotograf wurde zum besten ernannt. Spotify entlässt Mitarbeiter. Das Unternehmen will sich auf KI konzentrieren.",
+          "headline_en": "How to Stand Out as a Creator in the Age of AI (2027)",
+          "headline_de": "Wie man als Kreativer im Zeitalter der KI (2027) hervorsticht",
+          "headline_easy": "Wie man gut ist als Künstler, wenn es KI gibt.",
+          "summary_en": "This article offers advice for creators on how to differentiate themselves and thrive in the increasingly AI-driven landscape of 2027. It explores strategies for maintaining relevance and uniqueness in creative fields.",
+          "summary_de": "Dieser Artikel bietet Kreativen Ratschläge, wie sie sich im zunehmend KI-gesteuerten Umfeld von 2027 abheben und erfolgreich sein können. Er untersucht Strategien, um Relevanz und Einzigartigkeit in kreativen Bereichen zu erhalten.",
+          "summary_easy": "Der Artikel gibt Tipps für Künstler. Er erklärt, wie man gut ist, wenn künstliche Intelligenz (KI) wichtig ist. Das ist für das Jahr 2027. Man lernt, wie man einzigartig bleibt.",
           "links": [
             {
-              "title": "International Landscape Photographer of the Year is announced - alongside other winners",
-              "url": "https://www.dailymail.com/news/article-16355441/International-Landscape-Photographer-Year-announced-alongside-winners.html"
+              "title": "How to Stand Out as a Creator in the Age of AI (2027) | 158",
+              "url": "https://nathanbarry.com/how-to-stand-out-as-a-creator-in-the-age-of-ai-2027-158/"
             }
           ]
         }
@@ -70,56 +94,84 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Xiaomi Power Bank Available in More Countries; Egypt Expands Ports",
-          "headline_de": "Xiaomi Powerbank in mehr Ländern verfügbar; Ägypten erweitert Häfen",
-          "headline_easy": "Xiaomi Powerbank gibt es jetzt in mehr Ländern. Ägypten baut Häfen aus.",
-          "summary_en": "Xiaomi's affordable power bank with a 74 Wh battery is now available in multiple countries. In business news, Egypt is expanding its port infrastructure with international investment to become a regional logistics hub.",
-          "summary_de": "Die erschwingliche Powerbank von Xiaomi mit 74 Wh Akku ist nun in mehreren Ländern erhältlich. In Wirtschaftsnachrichten baut Ägypten seine Hafenkapazitäten mit internationaler Investition aus, um ein regionaler Logistikhub zu werden.",
-          "summary_easy": "Man kann eine Powerbank von Xiaomi jetzt in vielen Ländern kaufen. Ägypten investiert in seine Häfen. Das Land will ein wichtiger Ort für Waren werden.",
+          "headline_en": "Premier League Predictions and Arsenal's Winless Run",
+          "headline_de": "Premier League Vorhersagen und Arsenals Sieglosigkeit",
+          "headline_easy": "Was passiert in der Premier League? Arsenal gewinnt nicht.",
+          "summary_en": "This piece offers predictions for Matchday 15 of the Premier League, focusing on whether Arsenal can break their winless streak. It analyzes the current form and prospects of the team.",
+          "summary_de": "Dieser Beitrag bietet Vorhersagen für den 15. Spieltag der Premier League und konzentriert sich darauf, ob Arsenal seine Sieglosigkeit beenden kann. Er analysiert die aktuelle Form und die Aussichten des Teams.",
+          "summary_easy": "Hier gibt es Tipps für Spiele in der Premier League. Es geht um den 15. Spieltag. Kann Arsenal wieder gewinnen? Der Artikel spricht über das Team.",
           "links": [
             {
-              "title": "Xiaomi's affordable power bank now available with 74 Wh battery in multiple countries",
-              "url": "https://www.notebookcheck.net/Xiaomi-s-affordable-power-bank-now-available-with-74-Wh-battery-in-multiple-countries.1473084.0.html"
-            },
+              "title": "Dan’s Premier League Predictions Matchday 15: Can Arsenal End Their Winless Run?",
+              "url": "https://www.justarsenal.com/dans-premier-league-predictions-matchday-15-can-arsenal-end-their-winless-run/427533"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Textron Aviation Delivers 500th Cessna Citation Latitude",
+          "headline_de": "Textron Aviation liefert die 500. Cessna Citation Latitude aus",
+          "headline_easy": "Eine Firma hat 500 Flugzeuge verkauft.",
+          "summary_en": "Textron Aviation has celebrated a milestone by delivering the 500th Cessna Citation Latitude aircraft. The first of these aircraft is now part of LUMINAIR's expanding fleet, highlighting growth in the aviation sector.",
+          "summary_de": "Textron Aviation hat einen Meilenstein gefeiert und die 500. Cessna Citation Latitude ausgeliefert. Das erste dieser Flugzeuge ist nun Teil der wachsenden Flotte von LUMINAIR, was das Wachstum im Luftfahrtsektor unterstreicht.",
+          "summary_easy": "Textron Aviation hat ein wichtiges Flugzeug geliefert. Es ist die 500. Cessna Citation Latitude. Ein Flugzeug ist jetzt bei LUMINAIR. Das zeigt Wachstum in der Luftfahrt.",
+          "links": [
             {
-              "title": "Egypt steps up port expansion with international investment in bid to become a regional logistics hub",
-              "url": "https://biztoc.com/x/1c128da084e1dc0e"
+              "title": "Textron Aviation Delivers the 500th Cessna Citation Latitude, the First in LUMINAIR’s Growing Fleet",
+              "url": "https://biztoc.com/x/5bad7773b8b23445"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "Team Cup Squads Finalized; Egypt Expands Ports for Logistics",
-          "headline_de": "Team-Cup-Kader finalisiert; Ägypten erweitert Häfen für Logistik",
-          "headline_easy": "Team Cup Kader steht fest. Ägypten baut Häfen für Handel.",
-          "summary_en": "Team Cup squads for an upcoming clash have been finalized, with Lowry and Molinari locking in their selections. Separately, Egypt is investing in port expansion with international backing to become a key logistics hub.",
-          "summary_de": "Die Kader für den Team Cup stehen fest, Lowry und Molinari haben ihre Teams ausgewählt. Separat investiert Ägypten mit internationaler Unterstützung in den Ausbau seiner Häfen, um ein wichtiger Logistikhub zu werden.",
-          "summary_easy": "Die Spieler für den Team Cup sind ausgewählt. Ägypten investiert in seine Häfen. Es soll ein wichtiger Ort für den Transport von Waren werden.",
+          "headline_en": "Juventus Takes Top Spot, Bournemouth's Run Ended by Plzen",
+          "headline_de": "Juventus übernimmt die Tabellenführung, Bournemouths Serie endet durch Plzen",
+          "headline_easy": "Juventus ist jetzt Nummer eins. Bournemouth hat verloren.",
+          "summary_en": "In a significant shift in football standings, Juventus has ascended to the top of the league. Meanwhile, Bournemouth's impressive unbeaten run has been halted by a loss to Plzen.",
+          "summary_de": "In einer bedeutenden Verschiebung der Fußballtabellen ist Juventus an die Spitze der Liga aufgestiegen. Unterdessen wurde die beeindruckende ungeschlagene Serie von Bournemouth durch eine Niederlage gegen Pilsen gestoppt.",
+          "summary_easy": "Im Fußball hat Juventus jetzt den ersten Platz. Eine andere Mannschaft, Bournemouth, hat ein Spiel verloren. Damit ist ihre lange Serie ohne Niederlage vorbei. Sie haben gegen Pilsen verloren.",
           "links": [
             {
-              "title": "Lowry And Molinari Lock In Team Cup Squads For January Clash",
-              "url": "https://golferinsight.com/lowry-and-molinari-lock-in-team-cup-squads-for-january-clash/"
+              "title": "Juventus go top, Bournemouth's perfect run ended by Plzen",
+              "url": "https://www.channelnewsasia.com/sport/juventus-go-top-bournemouths-perfect-run-ended-plzen-6708796"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Global Shares Rise as Fed Rate Decision Looms; European Markets Close Higher",
-          "headline_de": "Globale Aktien steigen im Vorfeld der Fed-Zinsentscheidung; europäische Märkte schließen höher",
-          "headline_easy": "Aktien steigen. Neue Zinsen der Zentralbank sind wichtig. Europa schließt positiv.",
-          "summary_en": "Global shares saw a broad increase, bolstered by a strong banking sector performance, ahead of the US Federal Reserve's rate decision. European markets also closed higher, with the Fed's move being a key focus.",
-          "summary_de": "Globale Aktien verzeichneten einen breiten Anstieg, gestützt durch eine starke Performance des Bankensektors, im Vorfeld der Zinsentscheidung der US-Notenbank. Auch die europäischen Märkte schlossen höher, wobei die Entscheidung der Fed im Fokus stand.",
-          "summary_easy": "Die Aktienkurse steigen weltweit. Das Bankensystem läuft gut. Anleger warten auf die Entscheidung der US-Zentralbank über Zinsen. Europa hatte einen guten Handelstag.",
+          "headline_en": "Global Stocks Reverse Gains Amid Firm Fed Outlook",
+          "headline_de": "Weltweite Aktien geben Gewinne nach fester Fed-Prognose zurück",
+          "headline_easy": "Aktien auf der Welt fallen wieder.",
+          "summary_en": "Global stock markets have reversed earlier gains, influenced by a firm outlook from the Federal Reserve. This development indicates a cautious sentiment among investors regarding future economic conditions.",
+          "summary_de": "Die weltweiten Aktienmärkte haben frühere Gewinne umgekehrt, beeinflusst durch eine feste Prognose der Federal Reserve. Diese Entwicklung deutet auf eine vorsichtige Stimmung unter den Anlegern hinsichtlich zukünftiger wirtschaftlicher Bedingungen hin.",
+          "summary_easy": "Aktien auf der ganzen Welt waren besser, aber jetzt sind sie wieder schlechter. Das liegt an der US-Zentralbank (Fed). Anleger sind vorsichtig.",
           "links": [
             {
-              "title": "Global shares rise across the board following strong performance by banking sector",
-              "url": "https://www.irishtimes.com/business/2026/12/09/global-shares-rise-across-the-board-following-strong-performance-by-banking-sector/"
+              "title": "Global stocks reverse gains made only a day before",
+              "url": "https://www.irishtimes.com/business/2026/12/10/global-stocks-reverse-gains-made-only-a-day-before/"
             },
             {
-              "title": "Europe closes higher with Fed's rate call in focus",
-              "url": "https://biztoc.com/x/d174fca2e1e5fcbf"
+              "title": "Europe closes lower following firm Fed outlook",
+              "url": "https://biztoc.com/x/2a0fec819a229f6a"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "The 2026 Libertarian Gift Guide: Ideas for Independent Thinkers",
+          "headline_de": "Der libertäre Geschenke-Guide 2026: Ideen für unabhängige Denker",
+          "headline_easy": "Geschenke für Leute, die anders denken.",
+          "summary_en": "This gift guide offers 26 ideas tailored for 'misfit toys, tinkerers, and independent thinkers' in 2026. It focuses on unique and unconventional presents that appeal to those with specific interests and values.",
+          "summary_de": "Dieser Geschenke-Guide bietet 26 Ideen für 'Außenseiter-Spielzeuge, Bastler und unabhängige Denker' im Jahr 2026. Er konzentriert sich auf einzigartige und unkonventionelle Geschenke, die diejenigen ansprechen, die spezifische Interessen und Werte haben.",
+          "summary_easy": "Hier gibt es Ideen für Geschenke im Jahr 2026. Sie sind für Leute, die gerne basteln oder anders denken. Es sind 26 Ideen für besondere Geschenke.",
+          "links": [
+            {
+              "title": "The 2026 Libertarian Gift Guide: 26 Ideas For Misfit Toys, Tinkerers, and Independent Thinkers",
+              "url": "https://reason.com/2026/12/10/the-2026-libertarian-gift-guide-26-ideas-for-misfit-toys-tinkerers-and-independent-thinkers/"
             }
           ]
         }
@@ -132,56 +184,84 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Federal Reserve Rate Hike; Energy Department Loan for Hawaii Grid",
-          "headline_de": "US-Notenbank hebt Zinsen an; Energieministerium-Kredit für hawaiianisches Stromnetz",
-          "headline_easy": "Zentralbank erhöht Zinsen. Geld für Stromnetz in Hawaii.",
-          "summary_en": "The US Federal Reserve has raised interest rates in its final meeting of the year, a move that has drawn criticism. In infrastructure news, the Energy Department announced a $3 billion loan to improve grid reliability and energy security in Hawaii.",
-          "summary_de": "Die US-Notenbank hat in ihrer letzten Sitzung des Jahres die Zinssätze erhöht, eine Entscheidung, die Kritik hervorrief. In Infrastruktur-Nachrichten kündigte das Energieministerium ein 3-Milliarden-Dollar-Darlehen zur Verbesserung der Netzzuverlässigkeit und Energiesicherheit in Hawaii an.",
-          "summary_easy": "Die US-Zentralbank hat die Zinsen erhöht. Das ist ein wichtiger Schritt. Es gibt auch Geld für Hawaii. Das Geld soll das Stromnetz verbessern.",
+          "headline_en": "Maryland's Potential Solution to America's Healthcare Costs Explored",
+          "headline_de": "Marylands mögliche Lösung für Amerikas Gesundheitskosten untersucht",
+          "headline_easy": "Kann Maryland Amerikas Probleme mit Gesundheitspreisen lösen?",
+          "summary_en": "This article investigates whether Maryland has found a solution to America's persistent healthcare cost problem. It examines the state's approach to healthcare budgeting and its implications for universal healthcare.",
+          "summary_de": "Dieser Artikel untersucht, ob Maryland eine Lösung für Amerikas hartnäckiges Problem mit den Gesundheitskosten gefunden hat. Er untersucht den Ansatz des Staates zur Gesundheitsbudgetierung und seine Auswirkungen auf die allgemeine Gesundheitsversorgung.",
+          "summary_easy": "Der Artikel fragt, ob Maryland ein Problem in Amerika lösen kann. Es geht um die hohen Kosten für Gesundheit. Maryland hat vielleicht eine neue Idee für das Geld für Krankenhäuser.",
           "links": [
             {
-              "title": "US Federal Reserve raises interest rates in final meeting of the year",
-              "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
-            },
+              "title": "Has Maryland already solved America’s healthcare cost problem?",
+              "url": "https://www.vox.com/good-medicine-newsletter/513910/universal-healthcare-hospital-budgets-medicare-for-all"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Trial Delayed for Teen Accused in Fatal NYC Subway Attack",
+          "headline_de": "Prozess gegen Teenager wegen tödlichen U-Bahn-Angriffs in New York verschoben",
+          "headline_easy": "Der Prozess gegen einen jungen Mann ist verschoben.",
+          "summary_en": "The trial of a teenager accused of provoking a fatal subway attack in New York City has been delayed. This postponement raises questions about the legal proceedings and the circumstances surrounding the incident.",
+          "summary_de": "Der Prozess gegen einen Teenager, der beschuldigt wird, einen tödlichen U-Bahn-Angriff in New York City provoziert zu haben, wurde verschoben. Diese Verschiebung wirft Fragen zu den Gerichtsverfahren und den Umständen des Vorfalls auf.",
+          "summary_easy": "Ein Prozess gegen einen jungen Mann ist verschoben. Er soll einen Angriff in der U-Bahn provoziert haben. Dabei ist jemand gestorben. Die Gerichtsverhandlung ist nun später.",
+          "links": [
             {
-              "title": "Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii",
-              "url": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security"
+              "title": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack",
+              "url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "WWE Plans to Counter AEW Revolution Ahead of WrestleMania 43",
+          "headline_de": "WWE plant, der AEW-Revolution vor WrestleMania 43 entgegenzuwirken",
+          "headline_easy": "WWE plant etwas gegen AEW.",
+          "summary_en": "Reports indicate that WWE is devising new strategies to counter the 'AEW Revolution' as the professional wrestling promotion gears up for WrestleMania 43. This move suggests a competitive landscape in the wrestling industry.",
+          "summary_de": "Berichten zufolge entwickelt die WWE neue Strategien, um der 'AEW-Revolution' entgegenzuwirken, während sich die Wrestling-Organisation auf WrestleMania 43 vorbereitet. Dieser Schritt deutet auf eine wettbewerbsorientierte Landschaft in der Wrestling-Industrie hin.",
+          "summary_easy": "Es gibt neue Pläne bei WWE. Sie wollen etwas tun, um mit AEW (einer anderen Wrestling-Organisation) mithalten zu können. Das passiert vor dem großen Event WrestleMania 43.",
+          "links": [
+            {
+              "title": "Rumor Reveals New WWE Plan to Combat AEW Revolution Going Up Against WrestleMania 43",
+              "url": "https://sportsnaut.com/wwe/new-wwe-plan-to-combat-aew-revolution-against-wrestlemania-43"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "AI Jobs Shock Foreseen; Federal Reserve Rate Hike",
-          "headline_de": "KI-Arbeitsplatzschock erwartet; US-Notenbank-Zinserhöhung",
-          "headline_easy": "KI wird Arbeitsplätze verändern. Zinsen steigen.",
-          "summary_en": "The potential for an 'AI Jobs Shock' is being discussed, suggesting significant shifts in the job market due to artificial intelligence. In financial news, the US Federal Reserve has raised interest rates.",
-          "summary_de": "Das Potenzial für einen 'KI-Arbeitsplatzschock' wird diskutiert, was auf signifikante Veränderungen auf dem Arbeitsmarkt aufgrund künstlicher Intelligenz hindeutet. In Finanznachrichten hat die US-Notenbank die Zinssätze erhöht.",
-          "summary_easy": "Künstliche Intelligenz wird viele Arbeitsplätze verändern. Das könnte zu einem Schock führen. Die US-Zentralbank hat die Zinsen erhöht.",
+          "headline_en": "Trump Blames Fed for $2.3T Stock Market Loss, Cites Concerns About Country's Performance",
+          "headline_de": "Trump gibt der Fed Schuld für 2,3 Billionen Dollar Börsenverlust und äußert Bedenken über die Leistung des Landes",
+          "headline_easy": "Trump sagt, die US-Bank hat die Börse kaputt gemacht.",
+          "summary_en": "Former President Trump has blamed the Federal Reserve for a $2.3 trillion loss in the stock market, expressing his belief that the Fed's actions are detrimental to the country's economic performance. He suggested the Fed might want to see the nation perform poorly.",
+          "summary_de": "Der ehemalige Präsident Trump hat die Federal Reserve für einen Börsenverlust von 2,3 Billionen Dollar verantwortlich gemacht und seine Überzeugung geäußert, dass die Maßnahmen der Fed der Wirtschaftsleistung des Landes schaden. Er deutete an, dass die Fed möglicherweise möchte, dass die Nation schlecht abschneidet.",
+          "summary_easy": "Donald Trump sagt, die US-Zentralbank (die Fed) ist schuld. Sie hat den Aktienmarkt um 2,3 Billionen Dollar geschwächt. Trump glaubt, die Fed will, dass Amerika schlecht dasteht.",
           "links": [
             {
-              "title": "The Coming AI Jobs Shock",
-              "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed"
+              "title": "Trump says Fed rate hike erased $2.3T from stock market",
+              "url": "https://biztoc.com/x/a4ef155c68fa866c"
             },
             {
-              "title": "Federal Reserve defies furious Trump and sends interest rates soaring to two-year high",
-              "url": "https://www.dailymail.com/yourmoney/article-16357745/federal-reserve-trump-rate-hike.html"
+              "title": "Trump Blames The Fed For Driving Down The Stock Market, Claims It’s as if ‘They Want To See Our Country Do Badly’",
+              "url": "https://www.mediaite.com/media/news/trump-blames-the-fed-for-driving-down-the-stock-market-claims-its-as-if-they-want-to-see-our-country-do-badly/"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "OMA Senior Role Advertised; Energy Department Loan for Hawaii Grid",
-          "headline_de": "Senior-Position bei OMA ausgeschrieben; Energieministerium-Kredit für Stromnetz in Hawaii",
-          "headline_easy": "Neue Stelle für Innenarchitekten. Geld für Stromnetz in Hawaii.",
-          "summary_en": "An experienced senior role at OMA for individuals with interior design expertise is currently available. In infrastructure news, the Energy Department has announced a $3 billion loan to strengthen grid reliability and energy security in Hawaii.",
-          "summary_de": "Eine erfahrene Senior-Position bei OMA für Personen mit Fachkenntnissen in der Innenarchitektur ist derzeit verfügbar. In Infrastruktur-Nachrichten hat das Energieministerium einen 3-Milliarden-Dollar-Kredit zur Stärkung der Netzzuverlässigkeit und Energiesicherheit in Hawaii angekündigt.",
-          "summary_easy": "Es gibt eine neue, wichtige Stelle für Leute, die sich mit Gebäuden auskennen. Es gibt auch Geld für Hawaii. Das Geld hilft, das Stromnetz besser zu machen.",
+          "headline_en": "Spending Christmas in Britain: What's Open and Why Trains Stop",
+          "headline_de": "Weihnachten in Großbritannien: Was ist geöffnet und warum die Züge anhalten",
+          "headline_easy": "Was man an Weihnachten in England machen kann.",
+          "summary_en": "This guide provides essential information for those spending Christmas in Britain, detailing which attractions and services will be open and explaining the reasons behind train service disruptions on Christmas Day.",
+          "summary_de": "Dieser Leitfaden bietet wichtige Informationen für diejenigen, die Weihnachten in Großbritannien verbringen. Er beschreibt, welche Attraktionen und Dienstleistungen geöffnet sein werden und erklärt die Gründe für Zugunterbrechungen am Weihnachtstag.",
+          "summary_easy": "Dieser Text erklärt, was man in England an Weihnachten machen kann. Er sagt, was geöffnet ist. Er erklärt auch, warum die Züge an Weihnachten nicht fahren.",
           "links": [
             {
-              "title": "Experienced with interiors? This senior OMA role could be for you",
-              "url": "https://archinect.com/news/article/150578282/experienced-with-interiors-this-senior-oma-role-could-be-for-you"
+              "title": "Spending Christmas in Britain? What’s Open, What’s Shut and Why the Trains Stop on Christmas Day",
+              "url": "https://anglotopia.net/british-travel/christmas-in-britain-whats-open-whats-shut-trains-christmas-day/"
             }
           ]
         }
@@ -194,36 +274,88 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "China Expands AI, Energy in Central Asia; Egypt Builds Logistics Hub",
-          "headline_de": "China erweitert KI und Energie in Zentralasien; Ägypten baut Logistik-Hub",
-          "headline_easy": "China wächst in Zentralasien. Ägypten baut Logistik-Zentrum.",
-          "summary_en": "China is expanding its AI and energy footprint across Central Asia. In parallel, Egypt is bolstering its port infrastructure with international investment to establish itself as a key regional logistics hub.",
-          "summary_de": "China erweitert seine Präsenz im Bereich KI und Energie in Zentralasien. Parallel dazu baut Ägypten seine Hafeninfrastruktur mit internationaler Investition aus, um sich als wichtiger regionaler Logistikhub zu etablieren.",
-          "summary_easy": "China baut seine Aktivitäten in Zentralasien aus. Sie investieren in KI und Energie. Ägypten baut seine Häfen aus. Das Land will ein wichtiger Ort für den Handel werden.",
+          "headline_en": "China and Russia Defend Burma's Junta at UN Amid Civilian Killings",
+          "headline_de": "China und Russland verteidigen Burmas Junta bei der UN angesichts von Zivilisten-Tötungen",
+          "headline_easy": "China und Russland helfen Myanmar, obwohl viele Leute sterben.",
+          "summary_en": "China and Russia have defended Burma's military junta at the UN following reports of significant civilian casualties, including children, killed in November. This international stance draws criticism for supporting an oppressive regime.",
+          "summary_de": "China und Russland haben die Militärjunta Burmas bei den Vereinten Nationen verteidigt, nachdem Berichte über erhebliche zivile Opfer, darunter Kinder, im November bekannt wurden. Diese internationale Haltung zieht Kritik auf sich, weil sie ein unterdrückerisches Regime unterstützt.",
+          "summary_easy": "China und Russland sagen vor den Vereinten Nationen, dass sie Myanmar helfen. Im November sind viele Menschen dort gestorben, auch Kinder. Diese Länder helfen der Regierung von Myanmar, die Leute unterdrückt.",
           "links": [
             {
-              "title": "China Expands Its AI and Energy Footprint Across Central Asia",
-              "url": "https://oilprice.com/Energy/Energy-General/China-Expands-Its-AI-and-Energy-Footprint-Across-Central-Asia.html"
+              "title": "China and Russia Defend Burma’s Junta at the UN After It Killed 150 Civilians in November, Including 31 Children",
+              "url": "https://www.thegatewaypundit.com/2026/12/china-russia-defend-burmas-junta-un-after-it/"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "US Trade Truce with China to Be Extended, According to Trump",
+          "headline_de": "US-Handelswaffenstillstand mit China wird verlängert, sagt Trump",
+          "headline_easy": "Trump sagt, die USA und China machen weiter Handel.",
+          "summary_en": "Former President Trump has stated that the trade truce between the United States and China will be extended. This announcement suggests a continuation of current trade relations and potential policy shifts.",
+          "summary_de": "Der ehemalige Präsident Trump hat erklärt, dass der Handelswaffenstillstand zwischen den Vereinigten Staaten und China verlängert wird. Diese Ankündigung deutet auf eine Fortsetzung der aktuellen Handelsbeziehungen und mögliche politische Änderungen hin.",
+          "summary_easy": "Donald Trump hat gesagt, dass die USA und China weiter gut Handel treiben werden. Es gibt einen 'Waffenstillstand' im Handel, und der wird verlängert. Das bedeutet, sie machen weiter Geschäfte.",
+          "links": [
+            {
+              "title": "US trade truce with China will be extended, says Trump",
+              "url": "https://punchng.com/us-trade-truce-with-china-will-be-extended-says-trump/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "2027 DSF Board Candidates Announced",
+          "headline_de": "Kandidaten für den DSF-Vorstand 2027 bekannt gegeben",
+          "headline_easy": "Neue Leute für den Vorstand von DSF sind da.",
+          "summary_en": "The candidates for the 2027 DSF Board have been announced, marking an important step in the organization's governance and future direction. This selection process will determine leadership for the upcoming term.",
+          "summary_de": "Die Kandidaten für den DSF-Vorstand 2027 wurden bekannt gegeben. Dies ist ein wichtiger Schritt für die Verwaltung und die zukünftige Ausrichtung der Organisation. Dieser Auswahlprozess wird die Führung für die kommende Amtszeit bestimmen.",
+          "summary_easy": "Die Namen der Leute, die im Jahr 2027 im Vorstand von DSF sein wollen, sind jetzt bekannt. Das ist wichtig für die Zukunft der Organisation. Man wird bald sehen, wer die neue Führung ist.",
+          "links": [
+            {
+              "title": "2027 DSF Board Candidates",
+              "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Paytm Block Deal Worth Rs 2,000 Crore; Crustaceans Offer Clues to Ancient Continents",
-          "headline_de": "Paytm Block Deal im Wert von 2.000 Crore Rupien; Krebstiere geben Hinweise auf alte Kontinente",
-          "headline_easy": "Großer Handel bei Paytm. Kleine Tiere geben Hinweise zur Erdgeschichte.",
-          "summary_en": "A significant block deal involving Paytm shares worth Rs 2,000 crore has taken place, with major investors selling and Morgan Stanley among the top buyers. In scientific news, tiny underground crustaceans are providing insights into Earth's ancient continents.",
-          "summary_de": "Ein bedeutender Blockdeal über Paytm-Aktien im Wert von 2.000 Crore Rupien hat stattgefunden, bei dem große Investoren verkauften und Morgan Stanley zu den Top-Käufern gehörte. In wissenschaftlichen Nachrichten liefern winzige unterirdische Krebstiere Einblicke in die alten Kontinente der Erde.",
-          "summary_easy": "Viele Aktien von Paytm wurden gehandelt. Große Firmen haben verkauft, andere haben gekauft. Kleine Tiere im Boden geben neue Informationen über die Erde.",
+          "headline_en": "Dow Drops 1,000 Points as Inflation Remains High",
+          "headline_de": "Dow fällt um 1.000 Punkte, da die Inflation hoch bleibt",
+          "headline_easy": "Die Börse ist stark gefallen, weil die Preise hoch sind.",
+          "summary_en": "The Dow Jones Industrial Average experienced a significant drop of 1,000 points, a sharp decline attributed to persistent high inflation. This market downturn signals investor concern over the economic outlook.",
+          "summary_de": "Der Dow Jones Industrial Average verzeichnete einen erheblichen Rückgang von 1.000 Punkten, ein starker Rückgang, der auf die anhaltend hohe Inflation zurückzuführen ist. Dieser Marktabschwung signalisiert Besorgnis der Anleger über die wirtschaftlichen Aussichten.",
+          "summary_easy": "Die Börse in Amerika ist stark gefallen. Der Dow Jones hat 1.000 Punkte verloren. Das passiert, weil die Preise immer noch sehr hoch sind. Anleger sind besorgt.",
           "links": [
             {
-              "title": "Tiny underground crustaceans carry clues to Earth’s ancient continents",
-              "url": "https://timesofindia.indiatimes.com/city/bengaluru/tiny-underground-crustaceans-carry-clues-to-earths-ancient-continents/articleshow/136599542.cms"
+              "title": "Dow drops 1,000 points following the latest reminder that inflation remains too high",
+              "url": "https://www.local10.com/business/2026/12/10/the-sp-500-sinks-29-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/"
             },
             {
-              "title": "Rs 2,000 crore Paytm block deal: SAIF Partners, Elevation Capital sell shares; Morgan Stanley among top buyers",
-              "url": "https://m.economictimes.com/markets/stocks/news/rs-2000-crore-paytm-block-deal-saif-partners-elevation-capital-sell-shares-morgan-stanley-among-top-buyers/articleshow/136598821.cms"
+              "title": "Nvidia’s Accounting Contains Flashing-Red Warnings",
+              "url": "https://prospect.org/2026/12/10/nvidias-accounting-contains-flashing-red-warnings/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Baba Vanga's Prophecies Resurface as 2026 Ends",
+          "headline_de": "Baba Wangas Prophezeiungen tauchen wieder auf, als 2026 zu Ende geht",
+          "headline_easy": "Alte Vorhersagen von Baba Vanga sind wieder da.",
+          "summary_en": "As 2026 draws to a close, three chilling prophecies attributed to the blind mystic Baba Vanga have resurfaced. These predictions, covering topics like Russia, aliens, and war, are gaining attention in the final weeks of the year.",
+          "summary_de": "Während 2026 zu Ende geht, sind drei beunruhigende Prophezeiungen, die der blinden Mystikerin Baba Vanga zugeschrieben werden, wieder aufgetaucht. Diese Vorhersagen, die Themen wie Russland, Aliens und Krieg abdecken, gewinnen in den letzten Wochen des Jahres an Aufmerksamkeit.",
+          "summary_easy": "Das Jahr 2026 geht bald zu Ende. Alte Vorhersagen von einer blinden Frau namens Baba Vanga sind wieder aktuell. Sie sprechen über Russland, Außerirdische und Krieg. Die Leute reden wieder darüber.",
+          "links": [
+            {
+              "title": "Blind 'psychic' Baba Vanga's three chilling prophecies resurface as 2026 enters its final weeks",
+              "url": "https://www.dailymail.com/sciencetech/article-16360841/baba-vanga-psychic-prophecies-russia-aliens-war.html"
+            },
+            {
+              "title": "Birkenstock CEO Warns Against Relying too Much on the Brand’s Hit Boston Clog",
+              "url": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-boston-clog-demand-strategy-1239489845/"
             }
           ]
         }
@@ -236,88 +368,84 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Federal Reserve Rate Hike; Princess Diana's Dress Sells for $7.2M",
-          "headline_de": "US-Notenbank-Zinserhöhung; Prinzessin Dianas Kleid verkauft für 7,2 Mio. $",
-          "headline_easy": "Zentralbank erhöht Zinsen. Kleid von Prinzessin Diana für viel Geld verkauft.",
-          "summary_en": "The Federal Reserve has raised interest rates to a two-year high, a decision that has drawn criticism. In a cultural news item, Princess Diana's iconic 'revenge dress' sold for $7.2 million at auction.",
-          "summary_de": "Die Federal Reserve hat die Zinssätze auf ein Zweijahreshoch angehoben, eine Entscheidung, die Kritik hervorrief. In kulturellen Nachrichten wurde das ikonische 'Rachekleid' von Prinzessin Diana für 7,2 Millionen Dollar versteigert.",
-          "summary_easy": "Die US-Zentralbank hat die Zinsen erhöht. Das ist eine wichtige Entscheidung. Ein Kleid von Prinzessin Diana wurde für viel Geld verkauft. Es war ein berühmtes Kleid.",
+          "headline_en": "Star Wars: Knights of the Old Republic Remake Trailer Leaks",
+          "headline_de": "Star Wars: Knights of the Old Republic Remake Trailer ist geleakt",
+          "headline_easy": "Ein Trailer für ein altes Star Wars Spiel ist neu.",
+          "summary_en": "A leaked trailer for the Star Wars: Knights of the Old Republic remake has reignited excitement for the legendary RPG. Fans are eagerly anticipating more information and official reveals about the project.",
+          "summary_de": "Ein geleakter Trailer für das Remake von Star Wars: Knights of the Old Republic hat die Aufregung für das legendäre RPG neu entfacht. Fans erwarten gespannt weitere Informationen und offizielle Enthüllungen über das Projekt.",
+          "summary_easy": "Ein neues Video für das alte Spiel 'Star Wars: Knights of the Old Republic' ist im Internet aufgetaucht. Das macht viele Leute wieder sehr aufgeregt. Fans warten auf mehr Infos.",
           "links": [
             {
-              "title": "RICHARD KAY: What Diana told me about her state of mind before wearing her iconic revenge dress on the night her husband admitted adultery - as it sells for $7.2million in New York",
-              "url": "https://www.dailymail.com/news/royals/article-16357763/RICHARD-KAY-Diana-told-state-mind-wearing-iconic-revenge-dress.html"
+              "title": "STAR WARS: KNIGHTS OF THE OLD REPUBLIC Remake Trailer Leaks and Reignites Our Excitement for the Legendary RPG",
+              "url": "https://geektyrant.com/news/star-wars-knights-of-the-old-republic-remake-trailer-leaks-and-reignites-our-excitement-for-the-legendary-rpg"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "DP World Tour Strength Highlighted; Golf in India Needs Watershed Moments",
-          "headline_de": "Stärke der DP World Tour hervorgehoben; Golf in Indien braucht Wendepunkte",
-          "headline_easy": "DP World Tour ist stark. Golf in Indien braucht wichtige Momente.",
-          "summary_en": "Bubba Watson commented on the strength of the DP World Tour, especially following the collapse of LIV. Meanwhile, Shubhankar Sharma believes golf in India needs significant moments similar to the 1983 World Cup triumph.",
-          "summary_de": "Bubba Watson hob die Stärke der DP World Tour hervor, insbesondere nach dem Zusammenbruch von LIV. Unterdessen glaubt Shubhankar Sharma, dass der Golfsport in Indien bedeutende Momente wie den Triumph bei der Weltmeisterschaft 1983 benötigt.",
-          "summary_easy": "Ein Golfer sagt, dass die DP World Tour gut ist. Golf in Indien muss wichtige Erfolge haben. Ähnlich wie beim Cricket vor langer Zeit.",
+          "headline_en": "Meta's IRL App Bets on Real-World Events Amid Tech Trends",
+          "headline_de": "Metas IRL-App setzt auf reale Ereignisse inmitten von Technologietrends",
+          "headline_easy": "Meta macht eine App für echte Treffen.",
+          "summary_en": "Meta's new IRL app is entering the market, focusing on real-world events as part of a broader tech trend. The app aims to connect users through physical gatherings and experiences, reflecting a shift in digital engagement.",
+          "summary_de": "Metas neue IRL-App kommt auf den Markt und konzentriert sich auf reale Veranstaltungen als Teil eines breiteren Technologietrends. Die App zielt darauf ab, Benutzer durch physische Zusammenkünfte und Erlebnisse zu verbinden und spiegelt eine Veränderung im digitalen Engagement wider.",
+          "summary_easy": "Die neue App von Meta heißt IRL. Sie ist für Treffen in der echten Welt. Das ist ein neuer Trend in der Technik. Die App soll Leute über Treffen und Erlebnisse verbinden.",
           "links": [
             {
-              "title": "Bubba Watson Highlights DP World Tour Strength After LIV Collapse",
-              "url": "https://golferinsight.com/bubba-watson-highlights-dp-world-tour-strength-after-liv-collapse/"
-            },
-            {
-              "title": "Golf in India needs watershed moments like 1983 World Cup triumph, says Shubhankar Sharma",
-              "url": "https://timesofindia.indiatimes.com/city/jaipur/golf-in-india-needs-watershed-moments-like-1983-world-cup-triumph-says-shubhankar-sharma/articleshow/136604037.cms"
+              "title": "Meta’s IRL App Joins Tech’s Bet on Real-World Events",
+              "url": "https://biztoc.com/x/a956e12a59e65fb8"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "Saudi Soccer League Expands Foreign Player Limit; DP World Tour Strength",
-          "headline_de": "Saudi-Fußballliga erweitert Ausländerregel; Stärke der DP World Tour",
-          "headline_easy": "Saudi-Arabien erlaubt mehr ausländische Spieler. DP World Tour ist stark.",
-          "summary_en": "The Saudi soccer league is planning to expand the limit on foreign players per club to 16. In golf news, Bubba Watson has highlighted the strength of the DP World Tour following the collapse of LIV.",
-          "summary_de": "Die saudische Fußballliga plant, die Obergrenze für ausländische Spieler pro Verein auf 16 zu erhöhen. Im Golfsport hob Bubba Watson die Stärke der DP World Tour nach dem Zusammenbruch von LIV hervor.",
-          "summary_easy": "Fußball in Saudi-Arabien erlaubt mehr ausländische Spieler. Ein Sportler sagt, dass die DP World Tour eine gute Liga ist.",
+          "headline_en": "Magic Johnson Named 2027 Met Gala Co-Chair",
+          "headline_de": "Magic Johnson zum Co-Vorsitzenden der Met Gala 2027 ernannt",
+          "headline_easy": "Magic Johnson hilft bei der Met Gala.",
+          "summary_en": "Basketball legend Magic Johnson has been named a co-chair for the 2027 Met Gala, a prestigious fashion event. His selection has reportedly led to a surge of interest and calls, indicating his high profile status.",
+          "summary_de": "Die Basketballlegende Magic Johnson wurde zum Co-Vorsitzenden der Met Gala 2027 ernannt, einem angesehenen Modeereignis. Seine Ernennung hat Berichten zufolge zu einem Anstieg des Interesses und der Anrufe geführt, was seinen hohen Bekanntheitsgrad zeigt.",
+          "summary_easy": "Magic Johnson, ein berühmter Basketballspieler, wird bei der Met Gala im Jahr 2027 mithelfen. Er ist einer der Chefs für das Event. Seitdem bekommt er viele Anrufe, weil die Leute interessiert sind.",
           "links": [
             {
-              "title": "Saudi soccer league to expand limit on foreign players to 16 per club",
-              "url": "https://sports.yahoo.com/soccer/articles/saudi-soccer-league-expand-limit-191428078.html"
+              "title": "Magic Johnson’s phone ‘ringing off the hook’ amid Met Gala news; reveals special call",
+              "url": "https://nypost.com/2026/12/10/sports/magic-johnson-reacts-named-2027-met-gala-co-chair/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "US Interest Rates Rise; Democrats on Cusp of Generational Change",
-          "headline_de": "US-Zinsen steigen; Demokraten am Rande eines Generationenwechsels",
-          "headline_easy": "Zinsen steigen in den USA. Politiker wechseln ihre Führung.",
-          "summary_en": "The US Federal Reserve has raised interest rates to a two-year high, a move that has drawn criticism. In political news, Democrats are reportedly on the cusp of generational change as leaders like Schumer and Pelosi prepare to make way for new figures.",
-          "summary_de": "Die US-Notenbank hat die Zinssätze auf ein Zweijahreshoch angehoben, eine Entscheidung, die Kritik hervorrief. In politischen Nachrichten stehen die Demokraten angeblich am Rande eines Generationenwechsels, da Führungspersönlichkeiten wie Schumer und Pelosi Platz für neue Figuren machen.",
-          "summary_easy": "Die US-Zentralbank hat die Zinsen erhöht. Das ist eine wichtige Nachricht. Es gibt auch Nachrichten über die Politik. Wichtige Politiker der Demokraten treten ab.",
+          "headline_en": "Art Basel Miami Beach Sales Signal Top-Heavy Art Market",
+          "headline_de": "Art Basel Miami Beach Verkäufe signalisieren einen überlasteten Kunstmarkt",
+          "headline_easy": "Kunstmarkt ist nur für wenige Leute wichtig.",
+          "summary_en": "Sales figures from Art Basel Miami Beach suggest a market that is heavily concentrated at the top, with fewer high-value sales indicating a potentially top-heavy art market. This trend may affect overall market dynamics and accessibility.",
+          "summary_de": "Die Verkaufszahlen von Art Basel Miami Beach deuten auf einen Markt hin, der stark auf die Spitze konzentriert ist, wobei weniger hochwertige Verkäufe auf einen potenziell überlasteten Kunstmarkt hindeuten. Dieser Trend könnte die Gesamtdynamik und Zugänglichkeit des Marktes beeinflussen.",
+          "summary_easy": "Die Verkäufe auf der Kunstmesse Art Basel in Miami sind nicht gut für alle. Es gibt wenige große Verkäufe. Das bedeutet, der Kunstmarkt ist stark für wenige Leute. Das könnte das Geschäft verändern.",
           "links": [
             {
-              "title": "Democrats are on the cusp of generational change as Schumer, Pelosi make way for new leaders",
-              "url": "https://abcnews.com/US/wireStory/democrats-cusp-generational-change-schumer-pelosi-make-new-138793464"
+              "title": "Art Basel Miami Beach sales signal a top-heavy art market",
+              "url": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html"
+            },
+            {
+              "title": "\"Polymarket Challenges Utah Gambling Restrictions (as they Apply to Prediction Markets) on First Amendment Grounds\"",
+              "url": "https://reason.com/volokh/2026/12/10/polymarket-challenges-utah-gambling-restrictions-as-they-apply-to-prediction-markets-on-first-amendment-grounds/"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "Apple TV's Neuromancer Footage Revealed; Nipah Virus Update",
-          "headline_de": "Apple TV's Neuromancer-Aufnahmen enthüllt; Nipah-Virus-Update",
-          "headline_easy": "Neues Material von 'Neuromancer' gezeigt. Infos zum Nipah-Virus.",
-          "summary_en": "New footage from Apple TV's upcoming sci-fi series 'Neuromancer' has been revealed, showcasing the next masterpiece from the streaming platform. In health news, updates are provided on the Nipah virus outbreak in Telangana.",
-          "summary_de": "Neues Filmmaterial aus der kommenden Sci-Fi-Serie 'Neuromancer' von Apple TV wurde enthüllt und präsentiert das nächste Meisterwerk der Streaming-Plattform. In Gesundheitsnachrichten werden Updates zum Nipah-Virus-Ausbruch in Telangana bereitgestellt.",
-          "summary_easy": "Es gibt neue Bilder von einer neuen Serie namens 'Neuromancer'. Die Serie ist von Apple TV. Es gibt auch neue Informationen über das Nipah-Virus in Indien.",
+          "headline_en": "The Rise of 'Dumb' Appliances Over Smart Machines",
+          "headline_de": "Der Aufstieg von 'dummen' Geräten gegenüber intelligenten Maschinen",
+          "headline_easy": "Leute kaufen wieder einfache Geräte.",
+          "summary_en": "An increasing number of consumers are opting for 'dumb' appliances over 'smart' machines, signaling a shift in preference towards simpler, more reliable technology. This trend challenges the dominance of connected devices.",
+          "summary_de": "Immer mehr Verbraucher entscheiden sich für 'dumme' Geräte anstelle von 'intelligenten' Maschinen. Dies signalisiert eine Veränderung der Präferenz hin zu einfacherer, zuverlässigerer Technologie. Dieser Trend fordert die Dominanz vernetzter Geräte heraus.",
+          "summary_easy": "Mehr Leute wollen keine schlauen Geräte mehr. Sie kaufen lieber einfache Geräte, die 'dumm' sind. Das zeigt, dass die Leute lieber einfache Technik haben wollen. Sie wollen keine Geräte, die mit dem Internet verbunden sind.",
           "links": [
             {
-              "title": "Apple TV’s Next Sci-Fi Masterpiece Revealed in New Neuromancer Footage – WATCH",
-              "url": "https://comicbook.com/tv-shows/news/apple-tvs-next-sci-fi-masterpiece-revealed-in-new-neuromancer-footage-watch/"
-            },
-            {
-              "title": "Nipah virus in Telangana: what we know so far",
-              "url": "https://crisptimes.com/health/nipah-virus-in-telangana-what-we-know-about-the-deaths-the-contacts-and-the-toddy-link"
+              "title": "Why more people are moving away from smart machines and reaching for ‘dumb’ appliances",
+              "url": "https://www.nbcnews.com/select/shopping/what-is-a-dumb-appliance-rcna613941"
             }
           ]
         }
@@ -326,29 +454,29 @@
   ],
   "bundestag": {
     "wahlperiode": 21,
-    "sitzung": 114,
-    "url": "https://dserver.bundestag.de/btp/21/21114.pdf",
-    "summary_en": "The 114th session of the 21st legislative period of the German Bundestag convened on Wednesday, December 9, 2026. The session began with the expansion and adoption of the agenda, and the subsequent removal of several agenda items (8c, 28b, 14, and 24). A subsequent committee referral was also noted. The main focus of the session was the questioning of the Federal Government. Chancellor Friedrich Merz (CDU/CSU) engaged in exchanges with various MPs, including Martin Hess (AfD) on unspecified matters, and later with Siemtje Möller (SPD). Dr. Bernd Baumann (AfD) also addressed the Chancellor, as did Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN). Frauke Heiligenstadt (SPD) and Katharina Dröge (BÜNDNIS 90/DIE GRÜNEN) also questioned the Chancellor, as did Florian Oest (CDU/CSU) and Luigi Pantisano (Die Linke). Further inquiries were made by Tilman Kuban (CDU/CSU), Ines Schwerdtner (Die Linke), and Dr. Paul Schmidt (AfD). The session also included a question hour. Sören Bartol, Parliamentary State Secretary at the Federal Ministry for Economic Affairs and Climate Action (BMWSB), responded to several oral questions concerning housing. Dr. Ingo Hahn (AfD) raised concerns about the consequences of immigration on housing needs, soil sealing, and urban climate, to which Bartol responded. Hahn also questioned planned government measures against the housing shortage, with Bartol providing an answer. Hanna Steinmüller (BÜNDNIS 90/DIE GRÜNEN) inquired about the ownership and administration of the federal housing company, with Bartol responding. The questioning of the government also involved additional questions from MPs like Stephan Brandner (AfD), Caren Lay (Die Linke), Dr. Rainer Kraft (AfD), Hanna Steinmüller (BÜNDNIS 90/DIE GRÜNEN), and Luke Hoß (Die Linke).)",
-    "summary_de": "Die 114. Sitzung der 21. Wahlperiode des Deutschen Bundestages fand am Mittwoch, dem 9. Dezember 2026, statt. Die Sitzung begann mit der Erweiterung und Verabschiedung der Tagesordnung sowie der Absetzung mehrerer Tagesordnungspunkte (8c, 28b, 14 und 24). Eine nachträgliche Ausschussüberweisung wurde ebenfalls vermerkt. Der Schwerpunkt der Sitzung lag auf der Befragung der Bundesregierung. Bundeskanzler Friedrich Merz (CDU/CSU) trat in den Austausch mit verschiedenen Abgeordneten, darunter Martin Hess (AfD) zu nicht spezifizierten Themen, und später mit Siemtje Möller (SPD). Auch Dr. Bernd Baumann (AfD) wandte sich an den Bundeskanzler, ebenso wie Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN). Frauke Heiligenstadt (SPD) und Katharina Dröge (BÜNDNIS 90/DIE GRÜNEN) befragten den Kanzler ebenfalls, ebenso wie Florian Oest (CDU/CSU) und Luigi Pantisano (Die Linke). Weitere Anfragen kamen von Tilman Kuban (CDU/CSU), Ines Schwerdtner (Die Linke) und Dr. Paul Schmidt (AfD). Die Sitzung beinhaltete auch eine Fragestunde. Sören Bartol, Parlamentarischer Staatssekretär im Bundesministerium für Wirtschaft und Klimaschutz (BMWSB), beantwortete mehrere mündliche Fragen zum Thema Wohnraum. Dr. Ingo Hahn (AfD) äußerte Bedenken hinsichtlich der Folgen der Zuwanderung auf Wohnraumbedarf, Bodenversiegelung und Stadtklima, worauf Bartol antwortete. Hahn befragte auch geplante Maßnahmen der Regierung gegen die Wohnungsnot, wozu Bartol eine Antwort gab. Hanna Steinmüller (BÜNDNIS 90/DIE GRÜNEN) erkundigte sich nach der Eigentümerschaft und Verwaltung der geplanten bundeseigenen Wohnungsbaugesellschaft, was Bartol beantwortete. Die Befragung der Regierung umfasste auch Zusatzfragen von Abgeordneten wie Stephan Brandner (AfD), Caren Lay (Die Linke), Dr. Rainer Kraft (AfD), Hanna Steinmüller (BÜNDNIS 90/DIE GRÜNEN) und Luke Hoß (Die Linke).",
-    "summary_easy": "Am Mittwoch, dem 9. Dezember 2026, fand eine Sitzung des Bundestages statt. Zuerst wurde die Tagesordnung besprochen. Einige Punkte wurden von der Tagesordnung gestrichen. Dann durfte die Regierung Fragen beantworten. Bundeskanzler Friedrich Merz sprach mit vielen Abgeordneten. Abgeordnete sprachen über die Wohnungsnot. Sören Bartol, ein Staatssekretär, gab Antworten. Er sprach über Zuwanderung und Wohnraum. Er sprach auch über neue Wohnungen. Eine Abgeordnete fragte nach einer neuen Wohnungsfirma des Bundes. Es gab viele Fragen und Antworten dazu. Andere Abgeordnete stellten auch Fragen.",
+    "sitzung": 115,
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf",
+    "summary_en": "The 115th session of the German Bundestag on December 10, 2026, began with birthday greetings for several Members of Parliament. The agenda was then expanded and organized.\n\nAgenda item 7 focused on urban development and housing policy. This included the second and third readings of a government bill to modernize urban development and spatial planning law. Several committee reports and motions were also discussed. Motions from BÜNDNIS 90/DIE GRÜNEN and Die Linke addressed issues like tackling 'Schrottimmobilien' (dilapidated properties), promoting affordable housing, converting empty offices into residential units, securing housing, and strengthening cooperative urban development. A motion from Die Linke also called for municipalization to protect tenants and businesses. The AfD proposed creating a nationwide overview of problem properties.\n\nSpeeches were delivered by various MPs, including Dr. Philipp Rottwilm (SPD), Clara Bünger (Die Linke), Misbah Khan (BÜNDNIS 90/DIE GRÜNEN), Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN), Tijen Ataoğlu (CDU/CSU), Arne Raue (AfD), Sebastian Fiedler (SPD), Marc Bernhard (AfD), Janina Böttger (Die Linke), Dr. Jan-Marco Luczak (CDU/CSU), Kassem Taher Saleh (BÜNDNIS 90/DIE GRÜNEN), Katalin Gennburg (Die Linke), Hendrik Bollmann (SPD), Olaf Hilmer (AfD), Michael Kießling (CDU/CSU), Sylvia Rietenberg (BÜNDNIS 90/DIE GRÜNEN), Verena Hubertz (Federal Minister BMWSB), Volker Scheurell (AfD), Lars Rohwer (CDU/CSU), Esra Limbacher (SPD), Otto Strauß (AfD), and Stephan Stracke (CDU/CSU).\n\nAgenda item 8 saw motions debated concerning defending democracy against right-wing extremism, with motions from Die Linke and BÜNDNIS 90/DIE GRÜNEN. Speakers included Dr. Ralf Stegner (SPD), Carmen Wegge (SPD), Ferat Koçak (Die Linke), Siegfried Walch (CDU/CSU), Lars Haise (AfD), Lorenz Gösta Beutin (Die Linke), and Fabian Jacobi (AfD).\n\nThere were no specific voting results or exact numbers mentioned in this excerpt.",
+    "summary_de": "Die 115. Sitzung des Deutschen Bundestages am 10. Dezember 2026 begann mit Geburtstagsglückwünschen für mehrere Abgeordnete. Anschließend wurde die Tagesordnung erweitert und strukturiert.\n\nTagesordnungspunkt 7 befasste sich mit Stadtentwicklungs- und Wohnungspolitik. Dies beinhaltete die zweite und dritte Beratung eines Gesetzesentwurfs der Bundesregierung zur Modernisierung des Städtebau- und Raumordnungsrechts. Diskutiert wurden zudem verschiedene Ausschussempfehlungen und Anträge. Anträge von BÜNDNIS 90/DIE GRÜNEN und der Linken thematisierten den Kampf gegen 'Schrottimmobilien', die Förderung bezahlbaren Wohnraums, die Umwandlung leerer Büros in Wohnungen, die Sicherung von Wohnraum und die Stärkung kooperativer Stadtentwicklung. Ein Antrag der Linken forderte Rekommunalisierung zum Schutz von Mietern und Gewerbe. Die AfD schlug die Schaffung eines bundesweiten Lagebildes zu Problemimmobilien vor.\n\nReden wurden von verschiedenen Abgeordneten gehalten, darunter Dr. Philipp Rottwilm (SPD), Clara Bünger (Die Linke), Misbah Khan (BÜNDNIS 90/DIE GRÜNEN), Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN), Tijen Ataoğlu (CDU/CSU), Arne Raue (AfD), Sebastian Fiedler (SPD), Marc Bernhard (AfD), Janina Böttger (Die Linke), Dr. Jan-Marco Luczak (CDU/CSU), Kassem Taher Saleh (BÜNDNIS 90/DIE GRÜNEN), Katalin Gennburg (Die Linke), Hendrik Bollmann (SPD), Olaf Hilmer (AfD), Michael Kießling (CDU/CSU), Sylvia Rietenberg (BÜNDNIS 90/DIE GRÜNEN), Verena Hubertz (Bundesministerin BMWSB), Volker Scheurell (AfD), Lars Rohwer (CDU/CSU), Esra Limbacher (SPD), Otto Strauß (AfD) und Stephan Stracke (CDU/CSU).\n\nTagesordnungspunkt 8 behandelte Anträge zur Verteidigung der Demokratie gegen Rechtsextremismus, eingereicht von der Linken und BÜNDNIS 90/DIE GRÜNEN. Hier sprachen unter anderem Dr. Ralf Stegner (SPD), Carmen Wegge (SPD), Ferat Koçak (Die Linke), Siegfried Walch (CDU/CSU), Lars Haise (AfD), Lorenz Gösta Beutin (Die Linke) und Fabian Jacobi (AfD).\n\nEs wurden keine spezifischen Abstimmungsergebnisse oder genauen Zahlen in diesem Auszug genannt.",
+    "summary_easy": "Der Bundestag hatte am 10. Dezember 2026 seine 115. Sitzung. Zuerst gratulierten sich die Abgeordneten zum Geburtstag. Dann wurde über wichtige Themen gesprochen. Ein großes Thema war Wohnen und Stadtplanung. Es ging um ein neues Gesetz für Städte. Mehrere Anträge von Grünen und Linken wurden besprochen. Sie wollen gegen schlechte Häuser kämpfen. Sie wollen auch günstigen Wohnraum schaffen. Leere Büros sollen zu Wohnungen werden. Die AfD wollte Informationen über Problemhäuser. Es gab auch eine Debatte über Rechtsextremismus. Abgeordnete von verschiedenen Parteien haben dazu gesprochen. Es gab keine Abstimmungen mit genauen Zahlen.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "The iconic Little Black Dress, often credited to Coco Chanel, actually has roots in the early 20th century. While Chanel popularized it and made it a symbol of chic sophistication, earlier forms of simple, dark dresses were already being worn as mourning attire or by working-class women.",
-      "fact_de": "Das ikonische Kleine Schwarze Kleid, das oft Coco Chanel zugeschrieben wird, hat tatsächlich Wurzeln im frühen 20. Jahrhundert. Während Chanel es populär machte und zu einem Symbol für schicke Raffinesse machte, wurden frühere Formen von einfachen, dunklen Kleidern bereits als Trauerkleidung oder von Frauen der Arbeiterklasse getragen.",
-      "fact_easy": "Das Kleine Schwarze Kleid ist sehr berühmt. Coco Chanel hat es populär gemacht. Aber ähnliche Kleider gab es schon früher.",
+      "fact_en": "In ancient Rome, purple dye was so expensive and difficult to produce (it came from a specific sea snail) that only the elite could afford it. Wearing Tyrian purple was a status symbol and sometimes even legally restricted to emperors and senators, signifying immense power and wealth.",
+      "fact_de": "Im antiken Rom war der Purpurfarbstoff so teuer und schwierig herzustellen (er stammte von einer bestimmten Seeschnecke), dass ihn nur die Elite bezahlen konnte. Das Tragen von Purpur aus Tyros war ein Statussymbol und manchmal sogar gesetzlich für Kaiser und Senatoren verboten, was immense Macht und Reichtum signalisierte.",
+      "fact_easy": "In Rom war lila Farbe sehr teuer. Nur reiche Leute konnten sie kaufen. Kaiser und Senatoren trugen lila Kleidung.",
       "category": "Fashion",
-      "source_title": "The Little Black Dress: A History",
-      "source_url": "https://www.vam.ac.uk/articles/the-little-black-dress-a-history"
+      "source_title": "Tyrian purple",
+      "source_url": "https://en.wikipedia.org/wiki/Tyrian_purple"
     },
     {
-      "fact_en": "During the Cold War, the United States government secretly used jazz musicians as cultural diplomats to promote American ideals. Artists like Louis Armstrong and Dizzy Gillespie toured extensively, their music seen as a symbol of freedom and creativity, helping to counter Soviet propaganda.",
-      "fact_de": "Während des Kalten Krieges nutzte die US-Regierung heimlich Jazzmusiker als Kulturdiplomaten, um amerikanische Ideale zu fördern. Künstler wie Louis Armstrong und Dizzy Gillespie tourten ausgiebig, ihre Musik galt als Symbol für Freiheit und Kreativität und half, die sowjetische Propaganda zu kontern.",
-      "fact_easy": "Während des Kalten Krieges gab es einen Konflikt zwischen Amerika und der Sowjetunion. Amerika schickte Jazzmusiker in andere Länder. Ihre Musik zeigte die Freiheit Amerikas.",
-      "category": "Politics",
-      "source_title": "Jazz, Diplomacy, and the Cold War",
-      "source_url": "https://www.smithsonianmag.com/history/jazz-diplomacy-cold-war-180959222/"
+      "fact_en": "The tradition of the 'Mayan New Year' celebration, observed on July 26th, is not tied to the astronomical start of a solar year. Instead, it's linked to the opening of the underworld and the deity Ixchel, the goddess of the moon, weaving, medicine, and childbirth.",
+      "fact_de": "Die Tradition der 'Maya-Neujahrs'-Feier, die am 26. Juli begangen wird, ist nicht mit dem astronomischen Beginn eines Sonnenjahres verbunden. Stattdessen ist sie mit der Öffnung der Unterwelt und der Göttin Ixchel, der Göttin des Mondes, des Webens, der Medizin und der Geburt, verbunden.",
+      "fact_easy": "Maya feiern ihr neues Jahr am 26. Juli. Das Datum hat mit der Göttin Ixchel zu tun. Sie ist die Göttin des Mondes und der Geburt.",
+      "category": "Traditions",
+      "source_title": "Ixchel",
+      "source_url": "https://en.wikipedia.org/wiki/Ixchel"
     }
   ],
   "frankfurt": {
@@ -356,80 +484,76 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Feldberg Cable Car Plans Halted, Frankfurt (Oder) Prepares for Kleist Anniversary",
-        "headline_de": "Seilbahnpläne am Feldberg gestoppt, Frankfurt (Oder) plant Kleist-Jubiläum",
-        "headline_easy": "Die Seilbahn am Feldberg wird nicht gebaut. Frankfurt (Oder) feiert den Dichter Kleist.",
-        "summary_en": "Plans for a tourist cable car on the Großer Feldberg in the Taunus have been stopped due to nature conservation and financial concerns. Meanwhile, Frankfurt (Oder) is gearing up to celebrate the 250th birthday of poet Heinrich von Kleist with a program unveiled at the Potsdam state parliament.",
-        "summary_de": "Pläne für eine touristische Seilbahn auf den Großen Feldberg im Taunus sind wegen Naturschutz und Finanzen gestoppt worden. Parallel bereitet sich Frankfurt (Oder) auf das 250. Jubiläum des Dichters Heinrich von Kleist vor, mit einem Programm, das im Potsdamer Landtag vorgestellt wurde.",
-        "summary_easy": "Eine Seilbahn am Feldberg wird es nicht geben. Das liegt am Naturschutz und am Geld. In Frankfurt (Oder) gibt es ein Fest für den Dichter Kleist. Er wird 250 Jahre alt.",
+        "headline_en": "Filmmuseum Frankfurt Showcases \"Shadows\": From Traditional Shadow Play to Expressionist Film",
+        "headline_de": "Filmmuseum Frankfurt zeigt Ausstellung „Schatten“: Vom Schattentheater zum expressionistischen Film",
+        "headline_easy": "Das Filmmuseum in Frankfurt zeigt die Ausstellung „Schatten“. Sie geht vom alten Schattentheater bis zu Filmen aus der Zeit des Expressionismus.",
+        "summary_en": "The German Film Institute and Film Museum in Frankfurt is presenting an exhibition titled \"Shadows.\" This exhibition explores the evolution of shadow imagery, from traditional shadow theater to the more avant-garde expressions found in film.",
+        "summary_de": "Das Deutsche Filminstitut und Filmmuseum in Frankfurt präsentiert die Ausstellung „Schatten“. Diese Ausstellung beleuchtet die Entwicklung von Schattenbildern, vom traditionellen Schattentheater bis zu avantgardistischen Ausdrucksformen im Film.",
+        "summary_easy": "Das Filmmuseum in Frankfurt hat eine neue Ausstellung. Sie heißt „Schatten“. Die Ausstellung zeigt alte und neue Kunst mit Schatten.",
         "links": [
           {
-            "title": "Kreis stoppt Planung: Keine Seilbahn auf den Feldberg",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/seilbahn-im-taunus-scheitert-an-naturschutz-und-finanzen-201759278.html"
-          },
-          {
-            "title": "„Er ist unser aller Kleist“: Was Frankfurt (Oder) zum 250. Geburtstag des Dichters plant",
-            "url": "https://www.tagesspiegel.de/potsdam/brandenburg/er-ist-unser-aller-kleist-was-frankfurt-oder-zum-250-geburtstag-des-dichters-plant-16389744.html"
+            "title": "„Die Silhouette sagt sehr viel“: Vom traditionellen Schattentheater zu den Exzessen im expressionistischen Film: Das Deutsche Filminstitut und Filmmuseum in Frankfurt zeigt die Ausstellung „Schatten“. ",
+            "url": "https://www.faz.net/aktuell/rhein-main/kultur/frankfurt-deutsches-filmmuseum-dff-zeigt-schatten-201752767.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Feldberg Cable Car Canceled, Night Flight Violations to Be Punished More Severely",
-        "headline_de": "Seilbahn am Feldberg abgesagt, Nachtflugverstöße werden härter geahndet",
-        "headline_easy": "Die Seilbahn am Feldberg kommt nicht. Verstöße gegen das Nachtflugverbot werden teurer.",
-        "summary_en": "The planned tourist cable car on the Großer Feldberg in the Taunus has been halted due to nature conservation and financial issues. In other news, violations of night flight bans are set to be punished more strictly, and a planned data center will not be built.",
-        "summary_de": "Die geplante touristische Seilbahn auf den Großen Feldberg im Taunus wurde aufgrund von Naturschutz und finanziellen Gründen gestoppt. Zudem sollen Verstöße gegen Nachtflugverbote härter bestraft werden und ein geplantes Rechenzentrum wird doch nicht gebaut.",
-        "summary_easy": "Die Seilbahn am Feldberg ist abgesagt. Grund sind Natur und Geld. Nachtflüge, die zu laut sind, werden jetzt mehr bestraft. Ein Rechenzentrum wird auch nicht gebaut.",
+        "headline_en": "Football Regionalliga Reform Breakthrough: All Champions to be Promoted",
+        "headline_de": "Durchbruch bei Fußball-Regionalliga-Reform: Alle Meister steigen auf",
+        "headline_easy": "Die Fußball-Regionalligen werden reformiert. Alle Meister steigen künftig auf. Das ist eine wichtige Einigung.",
+        "summary_en": "A significant breakthrough has been achieved in the long-standing dispute over the reform of Germany's regional football leagues (Regionalligen). Under the new agreement, all league champions will now be promoted, resolving a key point of contention.",
+        "summary_de": "Es wurde ein wichtiger Durchbruch im Streit um die Reform der Fußball-Regionalligen erzielt. Gemäß der neuen Einigung werden künftig alle Meister aufsteigen, was einen zentralen Streitpunkt löst.",
+        "summary_easy": "Die Fußball-Regionalligen werden reformiert. Das ist eine gute Nachricht. Alle Meister dürfen künftig aufsteigen.",
         "links": [
           {
-            "title": "Kreis stoppt Planung: Keine Seilbahn auf den Feldberg",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/seilbahn-im-taunus-scheitert-an-naturschutz-und-finanzen-201759278.html"
+            "title": "Durchbruch im Dauerstreit über die Reform der Fußball-Regionalligen: Eine Einigung über die Reform der Regionalligen ist dank einer angepassten Version des Kompassmodells gelungen. Alle Meister steigen künftig auf. „Der deutsche Fußball hat sich in einer schwierigen Frage als handlungs- und reformfähig erwiesen“, sagt DFB-Präs…",
+            "url": "https://www.welt.de/sport/fussball/article6b1adb8fcb5b5040a94f4a96/kompassmodell-durchbruch-im-dauerstreit-ueber-die-reform-der-fussball-regionalligen.html"
           },
           {
-            "title": "Heute in Rhein-Main: Ein Fohlen, kein Rechenzentrum",
-            "url": "https://www.faz.net/aktuell/rhein-main/newsletter-hauptwache/heute-in-rhein-main-hoehere-strafen-fuer-verstoesse-gegen-nachtflugverbot-201761000.html"
+            "title": "Einigung auf Reform der Fußball-Regionalligen: Das Kompassmodell soll kommen: Seit Jahren fordern viele Vereine und Fans eine Reform der Regionalligen. Kurz vor seinem Bundestag vermeldet der DFB einen Durchbruch in der Debatte rund um die Aufstiegsfrage.",
+            "url": "https://www.tagesspiegel.de/sport/dpa-das-kompassmodell-soll-kommen-16393700.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Feldberg Cable Car Scrapped, Stricter Penalties for Night Flight Violations",
-        "headline_de": "Seilbahn am Feldberg gestrichen, strengere Strafen für Nachtflugverstöße",
-        "headline_easy": "Die Seilbahn am Feldberg ist nicht mehr geplant. Strafen für Nachtflüge werden strenger.",
-        "summary_en": "Plans for a tourist cable car on the Großer Feldberg have been canceled due to environmental and financial reasons. Separately, a report notes that violations of night flight bans will be punished more severely, and a data center project has been halted.",
-        "summary_de": "Die Pläne für eine touristische Seilbahn auf den Großen Feldberg wurden aus ökologischen und finanziellen Gründen eingestellt. Des Weiteren wird berichtet, dass Verstöße gegen Nachtflugverbote strenger geahndet werden und ein Rechenzentrumsprojekt gestoppt wurde.",
-        "summary_easy": "Die Seilbahn am Feldberg wird nicht gebaut. Das liegt am Naturschutz und am Geld. Nachtflüge, die verboten sind, werden jetzt teurer. Auch ein Rechenzentrum kommt nicht.",
+        "headline_en": "Football Regionalliga Reform Breakthrough: All Champions to be Promoted",
+        "headline_de": "Durchbruch bei Fußball-Regionalliga-Reform: Alle Meister steigen auf",
+        "headline_easy": "Die Fußball-Regionalligen werden reformiert. Alle Meister steigen künftig auf. Das ist eine wichtige Einigung.",
+        "summary_en": "A significant breakthrough has been achieved in the long-standing dispute over the reform of Germany's regional football leagues (Regionalligen). Under the new agreement, all league champions will now be promoted, resolving a key point of contention.",
+        "summary_de": "Es wurde ein wichtiger Durchbruch im Streit um die Reform der Fußball-Regionalligen erzielt. Gemäß der neuen Einigung werden künftig alle Meister aufsteigen, was einen zentralen Streitpunkt löst.",
+        "summary_easy": "Die Fußball-Regionalligen werden reformiert. Das ist eine gute Nachricht. Alle Meister dürfen künftig aufsteigen.",
         "links": [
           {
-            "title": "Kreis stoppt Planung: Keine Seilbahn auf den Feldberg",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/seilbahn-im-taunus-scheitert-an-naturschutz-und-finanzen-201759278.html"
+            "title": "Durchbruch im Dauerstreit über die Reform der Fußball-Regionalligen: Eine Einigung über die Reform der Regionalligen ist dank einer angepassten Version des Kompassmodells gelungen. Alle Meister steigen künftig auf. „Der deutsche Fußball hat sich in einer schwierigen Frage als handlungs- und reformfähig erwiesen“, sagt DFB-Präs…",
+            "url": "https://www.welt.de/sport/fussball/article6b1adb8fcb5b5040a94f4a96/kompassmodell-durchbruch-im-dauerstreit-ueber-die-reform-der-fussball-regionalligen.html"
           },
           {
-            "title": "Heute in Rhein-Main: Ein Fohlen, kein Rechenzentrum",
-            "url": "https://www.faz.net/aktuell/rhein-main/newsletter-hauptwache/heute-in-rhein-main-hoehere-strafen-fuer-verstoesse-gegen-nachtflugverbot-201761000.html"
+            "title": "Einigung auf Reform der Fußball-Regionalligen: Das Kompassmodell soll kommen: Seit Jahren fordern viele Vereine und Fans eine Reform der Regionalligen. Kurz vor seinem Bundestag vermeldet der DFB einen Durchbruch in der Debatte rund um die Aufstiegsfrage.",
+            "url": "https://www.tagesspiegel.de/sport/dpa-das-kompassmodell-soll-kommen-16393700.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Feldberg Cable Car Plans Canceled, Night Flight Violations to Face Harsher Penalties",
-        "headline_de": "Seilbahnpläne am Feldberg eingestellt, Nachtflugverstöße werden härter bestraft",
-        "headline_easy": "Die Seilbahn am Feldberg wird nicht gebaut. Strafen für Lärm in der Nacht werden höher.",
-        "summary_en": "The construction of a tourist cable car on the Großer Feldberg has been stopped due to concerns over nature conservation and finances. Additionally, violations of night flight bans are slated for stricter enforcement, and a planned data center will not proceed.",
-        "summary_de": "Der Bau einer touristischen Seilbahn auf den Großen Feldberg wurde aufgrund von Bedenken hinsichtlich Naturschutz und Finanzen gestoppt. Darüber hinaus sollen Verstöße gegen Nachtflugverbote strenger geahndet werden und ein geplantes Rechenzentrum wird nicht realisiert.",
-        "summary_easy": "Eine Seilbahn am Feldberg wird es nicht geben. Das liegt am Naturschutz und am Geld. Nachtflüge werden ab sofort strenger bestraft. Ein Rechenzentrum wird auch nicht gebaut.",
+        "headline_en": "Football Regionalliga Reform Breakthrough: All Champions to be Promoted",
+        "headline_de": "Durchbruch bei Fußball-Regionalliga-Reform: Alle Meister steigen auf",
+        "headline_easy": "Die Fußball-Regionalligen werden reformiert. Alle Meister steigen künftig auf. Das ist eine wichtige Einigung.",
+        "summary_en": "A significant breakthrough has been achieved in the long-standing dispute over the reform of Germany's regional football leagues (Regionalligen). Under the new agreement, all league champions will now be promoted, resolving a key point of contention.",
+        "summary_de": "Es wurde ein wichtiger Durchbruch im Streit um die Reform der Fußball-Regionalligen erzielt. Gemäß der neuen Einigung werden künftig alle Meister aufsteigen, was einen zentralen Streitpunkt löst.",
+        "summary_easy": "Die Fußball-Regionalligen werden reformiert. Das ist eine gute Nachricht. Alle Meister dürfen künftig aufsteigen.",
         "links": [
           {
-            "title": "Kreis stoppt Planung: Keine Seilbahn auf den Feldberg",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/seilbahn-im-taunus-scheitert-an-naturschutz-und-finanzen-201759278.html"
+            "title": "Durchbruch im Dauerstreit über die Reform der Fußball-Regionalligen: Eine Einigung über die Reform der Regionalligen ist dank einer angepassten Version des Kompassmodells gelungen. Alle Meister steigen künftig auf. „Der deutsche Fußball hat sich in einer schwierigen Frage als handlungs- und reformfähig erwiesen“, sagt DFB-Präs…",
+            "url": "https://www.welt.de/sport/fussball/article6b1adb8fcb5b5040a94f4a96/kompassmodell-durchbruch-im-dauerstreit-ueber-die-reform-der-fussball-regionalligen.html"
           },
           {
-            "title": "Heute in Rhein-Main: Ein Fohlen, kein Rechenzentrum",
-            "url": "https://www.faz.net/aktuell/rhein-main/newsletter-hauptwache/heute-in-rhein-main-hoehere-strafen-fuer-verstoesse-gegen-nachtflugverbot-201761000.html"
+            "title": "Einigung auf Reform der Fußball-Regionalligen: Das Kompassmodell soll kommen: Seit Jahren fordern viele Vereine und Fans eine Reform der Regionalligen. Kurz vor seinem Bundestag vermeldet der DFB einen Durchbruch in der Debatte rund um die Aufstiegsfrage.",
+            "url": "https://www.tagesspiegel.de/sport/dpa-das-kompassmodell-soll-kommen-16393700.html"
           }
         ]
       }
