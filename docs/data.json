@@ -1,5 +1,5 @@
 {
-  "date": "Sunday, December 13 2026",
+  "date": "Monday, December 14 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,56 +8,40 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "'The Lives of Others' Achieved Oscar Gold, Redmond Leaves IFA for Fifa, Israeli Ambassador to US Named",
-          "headline_de": "„Das Leben der Anderen“ holte Oscar-Gold, Redmond verlässt IFA für Fifa, israelischer Botschafter für die USA ernannt",
-          "headline_easy": "Film „Das Leben der Anderen“ gewann einen Oscar. Ein Sportchef wechselt den Job. Ein neuer Botschafter für die USA ist da.",
-          "summary_en": "This section covers the Oscar success of the German film 'The Lives of Others.' It also reports on a significant personnel change within the IFA, with Redmond moving to a role at Fifa. Finally, it announces the appointment of Ron Prosor as Israel's next ambassador to the US.",
-          "summary_de": "Diese Sektion behandelt den Oscar-Erfolg des deutschen Films „Das Leben der Anderen“. Sie berichtet auch über einen wichtigen Personalwechsel bei der IFA, da Redmond zu einer Position bei der Fifa wechselt. Schließlich kündigt sie die Ernennung von Ron Prosor zum nächsten Botschafter Israels in den USA an.",
-          "summary_easy": "Der Film „Das Leben der Anderen“ hat einen Oscar gewonnen. Ein wichtiger Mann verlässt die IFA und geht zur Fifa. Israel hat einen neuen Botschafter für die USA.",
+          "headline_en": "Canadian Ski Jumper Wins Bronze in Germany; Flashlight Reviews Published",
+          "headline_de": "Kanadische Skispringerin gewinnt Bronze in Deutschland; Taschenlampen-Tests veröffentlicht",
+          "headline_easy": "Eine Sportlerin aus Kanada gewinnt eine Medaille. Auch gibt es Berichte über Lampen.",
+          "summary_en": "Canadian ski jumper Abi Strate secured a World Cup bronze medal in Germany. In technology news, reviews of ArkTac Ultra and ArkPro Ultra flashlights were published, with the ArkPro still holding its own.",
+          "summary_de": "Die kanadische Skispringerin Abi Strate hat bei einem Weltcup in Deutschland die Bronzemedaille gewonnen. Im Technologiebereich wurden Tests der Taschenlampen ArkTac Ultra und ArkPro Ultra veröffentlicht, wobei die ArkPro ihren Platz behauptet.",
+          "summary_easy": "Eine Sportlerin aus Kanada hat eine Bronzemedaille in Deutschland gewonnen. Es gibt auch Tests von Lampen, die gut sind.",
           "links": [
             {
-              "title": "How ‘The Lives of Others’ Achieved Oscar Gold",
-              "url": "https://www.hollywoodreporter.com/movies/movie-features/how-the-lives-of-others-oscars-gold-1236769981/"
+              "title": "Canadian ski jumper Abi Strate earns World Cup bronze in Germany",
+              "url": "https://www.cbc.ca/sports/olympics/winter/ski-jumping/abi-strate-world-cup-bronze-9.7460023"
             },
             {
-              "title": "Redmond leaves IFA after 18 years for role with Fifa",
-              "url": "https://www.bbc.com/sport/football/articles/cm1wr15nq08no"
+              "title": "ArkTac Ultra vs. ArkPro Ultra flashlight review: The ArkPro still has its place",
+              "url": "https://www.notebookcheck.net/ArkTac-Ultra-vs-ArkPro-Ultra-flashlight-review-The-ArkPro-still-has-its-place.1477585.0.html"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "New Grocery Software, Post-Consumerist Economy Predictions, and 2028 Presidential Race Outlook",
-          "headline_de": "Neue Lebensmittel-Software, Prognosen zur Post-Konsumgesellschaft und Ausblick auf die Präsidentschaftswahl 2028",
-          "headline_easy": "Neue Software für Essen. Über das Einkaufen nachdenken. Wer wird Präsident in 2028?",
-          "summary_en": "This section highlights developments relevant to the economic landscape, including the release of 'azlabs-groceries' on PyPI, suggesting innovation in the food tech sector. An article discusses the potential shift towards a post-consumerist economy, a significant trend for market analysis. Additionally, insights into the upcoming 2028 US presidential race are provided, which can impact market sentiment and policy.",
-          "summary_de": "Diese Sektion beleuchtet Entwicklungen, die für die Wirtschaftslandschaft relevant sind, einschließlich der Veröffentlichung von „azlabs-groceries“ auf PyPI, was auf Innovationen im Food-Tech-Sektor hindeutet. Ein Artikel diskutiert den möglichen Übergang zu einer Post-Konsumgesellschaft, ein wichtiger Trend für die Marktanalyse. Darüber hinaus werden Einblicke in das kommende US-Präsidentschaftsrennen 2028 gegeben, das die Marktstimmung und die Politik beeinflussen kann.",
-          "summary_easy": "Es gibt neue Software für Lebensmittel. Das ist gut für die Wirtschaft. Man spricht über eine neue Art zu kaufen. Man blickt auch auf die Wahl in Amerika.",
+          "headline_en": "German Markets Ignore International News, Focus on US Politics and Tech",
+          "headline_de": "Deutsche Märkte ignorieren internationale Nachrichten, Fokus auf US-Politik und Technik",
+          "headline_easy": "In Deutschland geht es um die Politik in den USA und um Technik.",
+          "summary_en": "German stock markets appear to be referencing US political transcripts and tech news from platforms like Asciiverse, with little direct relation to international business or market updates for Germany itself.",
+          "summary_de": "Die deutschen Aktienmärkte scheinen sich auf US-Politik-Transkripte und Techniknachrichten von Plattformen wie Asciiverse zu beziehen, mit wenig direktem Bezug auf internationale Wirtschafts- oder Marktaktualisierungen für Deutschland selbst.",
+          "summary_easy": "Die Märkte in Deutschland schauen auf die USA und neue Technik. Andere Nachrichten sind nicht so wichtig.",
           "links": [
             {
-              "title": "azlabs-groceries added to PyPI",
-              "url": "https://pypi.org/project/azlabs-groceries/"
+              "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+              "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-13-2026/"
             },
             {
-              "title": "Prepare for the Post-Consumerist Economy",
-              "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/?utm_source=feed"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "Tech and Sports News Mix with Cultural Highlight",
-          "headline_de": "Technologie- und Sportnachrichten gemischt mit kulturellem Highlight",
-          "headline_easy": "Fußballspiel. Ein Film mit Oscar. Ein Sportchef wechselt den Job.",
-          "summary_en": "This collection includes a sports report on Liverpool's scoring concerns, a cultural piece on the Oscar success of 'The Lives of Others,' and a business-focused announcement about Redmond's move to Fifa. While not exclusively technology-focused, the inclusion of a film's Oscar win can relate to the technology behind filmmaking and distribution.",
-          "summary_de": "Diese Sammlung enthält einen Sportbericht über die Torerzielungssorgen von Liverpool, einen kulturellen Beitrag über den Oscar-Erfolg von „Das Leben der Anderen“ und eine geschäftsorientierte Ankündigung über Redmonds Wechsel zur Fifa. Obwohl nicht ausschließlich technologieorientiert, kann die Aufnahme eines Oscar-Gewinns eines Films mit der Technologie hinter der Filmerstellung und -verbreitung zusammenhängen.",
-          "summary_easy": "Es gibt Nachrichten über Fußball. Auch über den Film „Das Leben der Anderen“. Ein Sportmanager wechselt den Job. Das ist interessant für Technik und Sport.",
-          "links": [
-            {
-              "title": "Liverpool’s goalscoring concerns grow as Leeds battle for point at Anfield",
-              "url": "https://www.the42.ie/liverpool-v-leeds-7256505-Dec2026/"
+              "title": "Show HN: Asciiverse, a home for terminal games old and new",
+              "url": "https://asciiverse.sh/"
             }
           ]
         }
@@ -70,36 +54,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Actor's Name Journey, Teenage Love Film Awarded, and Cultural Exchange",
-          "headline_de": "Namensgeschichte eines Schauspielers, preisgekrönter Film über jugendliche Liebe und kultureller Austausch",
-          "headline_easy": "Ein Schauspieler spricht über seinen Namen. Ein Film über junge Leute gewinnt einen Preis. Das ist interessant für die Kultur.",
-          "summary_en": "This section highlights a personal story about actor Sebastian Stan's experience with his name in the US, reflecting cultural adaptation. It also celebrates an award-winning Kiwi film depicting teenage love, showcasing international cinematic achievements. These stories offer a glimpse into different aspects of culture and artistic expression.",
-          "summary_de": "Diese Sektion beleuchtet eine persönliche Geschichte über die Erfahrungen des Schauspielers Sebastian Stan mit seinem Namen in den USA, was kulturelle Anpassung widerspiegelt. Sie feiert auch einen preisgekrönten Kiwi-Film, der jugendliche Liebe darstellt, und zeigt internationale filmische Errungenschaften. Diese Geschichten geben Einblick in verschiedene Aspekte von Kultur und künstlerischem Ausdruck.",
-          "summary_easy": "Ein Schauspieler spricht darüber, wie er seinen Namen fand. Ein Film aus Neuseeland über junge Leute hat einen Preis gewonnen. Das zeigt uns interessante Kultur.",
+          "headline_en": "European Culture News: Friendship Apps, British Energy, and a Witness to an Assassination Attempt",
+          "headline_de": "Europäische Kultur-Nachrichten: Freundschafts-Apps, britische Energie und Zeuge eines Attentatsversuchs",
+          "headline_easy": "In Europa gibt es neue Apps für Freunde. Großbritannien braucht Energie. Jemand hat etwas Gefährliches gesehen.",
+          "summary_en": "European culture news highlights the launch of apps designed to help people make new friends, concerns over Britain's energy storage reliance on China, and a report from an executive who witnessed an assassination attempt in the US.",
+          "summary_de": "Die europäischen Kultur-Nachrichten beleuchten die Einführung von Apps zur Freundschaftsbildung, Bedenken hinsichtlich der Abhängigkeit der britischen Energiespeicherung von China und einen Bericht eines Managers, der einen Attentatsversuch in den USA miterlebte.",
+          "summary_easy": "Es gibt neue Apps, die Leuten helfen, Freunde zu finden. Ein Land ist abhängig von einem anderen Land für Energie. Jemand hat in den USA etwas Schlimmes gesehen.",
           "links": [
             {
-              "title": "Sebastian Stan Wanted to Be Called ‘Chris’ and ‘Americanize’ Himself ‘As Much as Possible’ After Moving to the U.S. as a Child: My Name ‘Felt Weird and Different’",
-              "url": "https://www.variety.com/2026/film/news/sebastian-stan-name-chris-americanize-moving-us-1236973132/"
+              "title": "The best apps to make new friends right now",
+              "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
             },
             {
-              "title": "This award-winning Kiwi film gets the messiness of teenage love",
-              "url": "https://www.abc.net.au/news/2026-12-13/big-girls-dont-cry-film/107488234"
+              "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+              "url": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "European War News: Witness to US Event and Television Schedule",
+          "headline_de": "Europäische Kriegs-Nachrichten: Zeuge eines US-Ereignisses und Fernsehprogramm",
+          "headline_easy": "Jemand hat in Amerika etwas Wichtiges gesehen. Es gibt Informationen über eine Fernsehserie.",
+          "summary_en": "European war-related news includes a witness account of a notable event in the US and information regarding the release time of the television series 'The Gilded Age'.",
+          "summary_de": "Die europäischen kriegsbezogenen Nachrichten enthalten eine Zeugenaussage über ein bemerkenswertes Ereignis in den USA und Informationen zur Sendezeit der Fernsehserie 'The Gilded Age'.",
+          "summary_easy": "Ein Mann hat in Amerika etwas gesehen. Man kann auch erfahren, wann eine Serie im Fernsehen kommt.",
+          "links": [
+            {
+              "title": "What time does ‘The Gilded Age’ come out?",
+              "url": "https://decider.com/2026/12/13/what-time-does-the-gilded-age-come-out/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Economic Shifts, Political Commentary, and Global Market Insights",
-          "headline_de": "Wirtschaftliche Veränderungen, politische Kommentare und globale Markteinblicke",
-          "headline_easy": "Über Geld und Wirtschaft reden. Briefe von Lesern. Links über die Welt.",
-          "summary_en": "This section offers a diverse range of economic and opinion-based content. It includes commentary on economic trends such as the 'Post-Consumerist Economy,' which directly impacts markets. Additionally, 'Letters to the Editor' and 'Links' often provide diverse perspectives on financial news and global economic events, crucial for market analysis.",
-          "summary_de": "Diese Sektion bietet eine breite Palette von wirtschaftlichen und meinungsbasierten Inhalten. Sie enthält Kommentare zu wirtschaftlichen Trends wie der „Post-Consumerist Economy“, die Märkte direkt beeinflusst. Darüber hinaus bieten „Letters to the Editor“ und „Links“ oft unterschiedliche Perspektiven auf Finanznachrichten und globale Wirtschaftsereignisse, die für die Marktanalyse entscheidend sind.",
-          "summary_easy": "Man redet über Kaufen und Geld. Es gibt Meinungen von Leuten. Links zeigen wichtige Infos über die Welt und das Geld. Das ist gut für die Börse.",
+          "headline_en": "European Stocks Eye Rebound Amidst Global Market Shifts",
+          "headline_de": "Europäische Aktien erhoffen sich Erholung inmitten globaler Marktbewegungen",
+          "headline_easy": "Es gibt neue Möglichkeiten für Aktien in Europa. Auch Indien und Israel werden erwähnt.",
+          "summary_en": "European stock markets are being watched for a potential rebound, with analysts suggesting ETFs that could benefit. News also touches on Israeli policy and India's stock market performance relative to China.",
+          "summary_de": "Europäische Aktienmärkte werden auf eine mögliche Erholung hin beobachtet, wobei Analysten ETFs vorschlagen, die davon profitieren könnten. Nachrichten berühren auch die Politik Israels und die Aktienmarktentwicklung Indiens im Verhältnis zu China.",
+          "summary_easy": "Es gibt gute Nachrichten für Aktien in Europa. Man kann über Indien und Israel lesen.",
           "links": [
             {
-              "title": "Zohran Mamdani’s entitlement and more: Letters to the Editor — Dec. 13, 2026",
-              "url": "https://nypost.com/2026/12/12/opinion/zohran-mamdanis-entitlement-and-more-letters/"
+              "title": "Israel's new PM offers little change on Gaza, Palestine or Iran policy",
+              "url": "https://www.business-standard.com/opinion/editorial/israel-s-new-pm-offers-little-change-on-gaza-palestine-or-iran-policy-126121300905_1.html"
+            },
+            {
+              "title": "Looking Beyond Wall Street: 3 ETFs for a Potential European Stock Rebound",
+              "url": "https://biztoc.com/x/4337e7cde01fc3da"
             }
           ]
         }
@@ -112,52 +116,68 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Cybersecurity Breach in Morocco, Diplomatic Stance on Ukraine, and US Funding Bill",
-          "headline_de": "Cybersecurity-Verstoß in Marokko, diplomatische Haltung zur Ukraine und US-Haushaltsgesetz",
-          "headline_easy": "Ein Hacker-Angriff. Was die USA über die Ukraine sagen. Ein neues Gesetz in den USA.",
-          "summary_en": "This section presents a mix of international and domestic news. The 'KAZU Ransomware Suspect Arrested' highlights a cybercrime incident with international implications. Zelensky's statements and Trump's actions on funding bills are significant political and cultural events impacting US policy and international relations.",
-          "summary_de": "Diese Sektion präsentiert eine Mischung aus internationalen und inländischen Nachrichten. Die Festnahme des KAZU-Ransomware-Verdächtigen beleuchtet einen Cyberkriminalitätsvorfall mit internationalen Auswirkungen. Selenskyjs Äußerungen und Trumps Handlungen bei Haushaltsgesetzen sind wichtige politische und kulturelle Ereignisse, die die US-Politik und die internationalen Beziehungen beeinflussen.",
-          "summary_easy": "Es gab einen Hacker-Angriff in Marokko. Die USA reden über die Ukraine. Ein neues Gesetz wurde in den USA gemacht. Das ist wichtig für das Land.",
+          "headline_en": "US Culture News: Political Jabs and Witness Accounts of Major Events",
+          "headline_de": "US-Kultur-Nachrichten: Politische Sticheleien und Zeugenaussagen über Großereignisse",
+          "headline_easy": "Ein Politiker sagt etwas Krittisches. Jemand hat in Amerika etwas Gefährliches gesehen.",
+          "summary_en": "US culture news features a politician's sharp critique of a project and a report from an Iraqi executive who witnessed an assassination attempt on Donald Trump in Pennsylvania.",
+          "summary_de": "Die US-Kultur-Nachrichten beinhalten die scharfe Kritik eines Politikers an einem Projekt und einen Bericht eines irakischen Managers, der einen Attentatsversuch auf Donald Trump in Pennsylvania miterlebte.",
+          "summary_easy": "Ein Politiker spricht schlecht über ein Bauprojekt. Ein Mann aus einem anderen Land hat etwas Gefährliches gesehen.",
           "links": [
             {
-              "title": "KAZU Ransomware Suspect Arrested in Morocco Over ManageMyHealth Breach",
-              "url": "https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/"
+              "title": "Jamie Raskin Calls Trump’s Pet Project ‘The Strait of Warm Ooze’ When Vowing To Thwart Prez’s Building Plans",
+              "url": "https://www.mediaite.com/media/news/jamie-raskin-calls-trumps-pet-project-the-strait-of-warm-ooze-when-vowing-to-thwart-prezs-building-plans/"
             },
             {
-              "title": "Zelensky Rebuts Rubio’s ‘Ungrateful’ Claim, Warns Trump on Putin Before G20",
-              "url": "https://biztoc.com/x/3af9995c7b766883"
+              "title": "Exclusive — ‘It Was Crazy’: Iraqi News Executive Whose Brother Was Slain by ISIS Recounts Witnessing Donald Trump Assassination Attempt in Butler, Pennsylvania",
+              "url": "https://www.breitbart.com/politics/2026/12/13/exclusive-it-was-crazy-iraqi-news-executive-whose-brother-was-slain-by-isis-recounts-witnessing-donald-trump-assassination-attempt-in-butler-pennsylvania/"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "Sports Team Performance, Cybersecurity Arrest, and Diplomatic Warnings",
-          "headline_de": "Leistung von Sportteams, Festnahme wegen Cybersicherheit und diplomatische Warnungen",
-          "headline_easy": "Eine Sportmannschaft. Ein Hacker-Angriff. Was die USA über die Ukraine sagen.",
-          "summary_en": "The success of the Illinois freshmen team is a sports highlight. The arrest in Morocco over a ransomware attack touches on cybersecurity which can be linked to national security. Zelensky's warning to Trump regarding Putin before the G20 summit directly addresses international conflict and geopolitical strategy.",
-          "summary_de": "Der Erfolg des Illinois-Frischling-Teams ist ein sportlicher Höhepunkt. Die Festnahme in Marokko wegen eines Ransomware-Angriffs berührt die Cybersicherheit, die mit der nationalen Sicherheit verbunden sein kann. Selenskyjs Warnung an Trump bezüglich Putin vor dem G20-Gipfel befasst sich direkt mit internationalen Konflikten und geopolitischer Strategie.",
-          "summary_easy": "Eine Sportmannschaft ist gut. Ein Hacker wurde gefasst. Der Präsident der Ukraine warnt den US-Präsidenten wegen eines Mannes aus Russland. Das ist wichtig wegen Krieg.",
+          "headline_en": "US War News: Museum Reopening and Political Discourse",
+          "headline_de": "US-Kriegs-Nachrichten: Museumswiedereröffnung und politischer Diskurs",
+          "headline_easy": "Ein Museum hat wieder geöffnet. Ein Politiker spricht über Bauprojekte.",
+          "summary_en": "US war-related news includes the reopening of a museum in Baghdad with returned artifacts and political commentary from Jamie Raskin regarding a controversial building project.",
+          "summary_de": "Die US-Kriegs-Nachrichten umfassen die Wiedereröffnung eines Museums in Bagdad mit zurückgegebenen Artefakten und politische Kommentare von Jamie Raskin bezüglich eines umstrittenen Bauprojekts.",
+          "summary_easy": "Ein Museum in Bagdad ist wieder offen. Ein Politiker redet über ein Bauprojekt.",
           "links": [
             {
-              "title": "Illinois thriving with multiple freshmen in key roles",
-              "url": "https://www.news-gazette.com/sports/illinois-thriving-with-multiple-freshmen-in-key-roles/article_39bd0d34-7ad0-4b82-9c5c-6451b1cda9c9.html"
+              "title": "Museum Reopening: Baghdad opens 24 galleries; 10,000 artefacts include returned Gilgamesh tablet",
+              "url": "https://timesofindia.indiatimes.com/science/archaeology/a-3500-year-old-clay-tablet-bought-by-hobby-lobby-in-2014-was-seized-by-us-authorities-and-returned-to-iraq-in-2021-it-is-now-on-display-as-baghdads-national-museum-reopens-with-10000-artefacts/articleshow/136675265.cms"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Sports Success, Trade Deal Anticipation, and G20 Summit Discussions",
-          "headline_de": "Sportlicher Erfolg, Erwartungen an ein Handelsabkommen und Diskussionen auf dem G20-Gipfel",
-          "headline_easy": "Eine Sportmannschaft. Ein Handelsabkommen. Treffen der Präsidenten.",
-          "summary_en": "The success of the Illinois freshmen team is noted. The anticipation of a trade deal with Vietnam and discussions surrounding the G20 summit, including the expected dinner between Trump and Xi, are highly relevant to stocks and markets due to their potential impact on international trade and economic relations.",
-          "summary_de": "Der Erfolg des Illinois-Frischling-Teams wird erwähnt. Die Erwartung eines Handelsabkommens mit Vietnam und die Diskussionen rund um den G20-Gipfel, einschließlich des erwarteten Abendessens zwischen Trump und Xi, sind für Aktien und Märkte von hoher Relevanz, da sie sich potenziell auf den internationalen Handel und die Wirtschaftsbeziehungen auswirken können.",
-          "summary_easy": "Eine Sportmannschaft ist gut. Amerika und Vietnam wollen mehr Handel machen. Der US-Präsident trifft andere Chefs. Das ist wichtig für das Geld und die Börse.",
+          "headline_en": "US Markets Focus on Political Transcripts and Equine Industry Bills",
+          "headline_de": "US-Märkte konzentrieren sich auf politische Transkripte und Gesetzesentwürfe für die Pferdewirtschaft",
+          "headline_easy": "Es gibt politische Gespräche aus Amerika. Es gibt auch Nachrichten über Pferde.",
+          "summary_en": "The US stock market news includes a transcript of 'Face the Nation,' Indian stock market comparisons, and details on a revised bill concerning the equine industry's protection and preservation.",
+          "summary_de": "Die US-Aktienmarkt-Nachrichten umfassen ein Transkript von 'Face the Nation', Vergleiche der indischen Aktienmärkte und Details zu einem überarbeiteten Gesetzesentwurf zum Schutz und zur Erhaltung der Pferdewirtschaft.",
+          "summary_easy": "Man kann ein Gespräch aus Amerika lesen. Es gibt auch Informationen über Pferde.",
           "links": [
             {
-              "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
-              "url": "https://m.economictimes.com/news/international/world-news/trump-to-sign-us-vietnam-trade-deal-at-g20-summit-as-india-pact-nears-completion/articleshow/136687681.cms"
+              "title": "Revised Horse Protection Bill Aims To Protect & Preserve the Equine Industry",
+              "url": "http://www.equinechronicle.com/revised-horse-protection-bill-aims-to-protect-preserve-the-equine-industry/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "US Tech News: Celebrity Social Life, Museum Artifacts, and Political Commentary",
+          "headline_de": "US-Tech-Nachrichten: Prominente Sozialleben, Museumsartefakte und politischer Kommentar",
+          "headline_easy": "Es gibt Nachrichten über das Leben von bekannten Leuten. Ein Museum hat alte Dinge. Ein Politiker sagt etwas Krittisches.",
+          "summary_en": "US technology news covers social events involving public figures, the display of returned artifacts at a Baghdad museum, and political commentary on construction projects.",
+          "summary_de": "US-Technologie-Nachrichten umfassen gesellschaftliche Ereignisse mit öffentlichen Personen, die Ausstellung zurückgegebener Artefakte in einem Bagdader Museum und politische Kommentare zu Bauprojekten.",
+          "summary_easy": "Man kann über das Leben von berühmten Leuten lesen. Alte Dinge sind in einem Museum. Ein Politiker redet über Bauarbeiten.",
+          "links": [
+            {
+              "title": "Jordon Hudson’s new dating life takes an unexpected turn as she joins Bill Belichick at Army Navy Gala",
+              "url": "https://timesofindia.indiatimes.com/sports/international-sports/jordon-hudsons-new-dating-life-takes-an-unexpected-turn-as-she-joins-bill-belichick-at-army-navy-gala/articleshow/136709786.cms"
             }
           ]
         }
@@ -170,36 +190,40 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Theme Park Update, Football Final Broadcast, and Vietnam Trade Deal",
-          "headline_de": "Themenpark-Update, Übertragung des Fußballfinales und Handelsabkommen mit Vietnam",
-          "headline_easy": "Nachricht von einem Freizeitpark. Ein Fußballspiel. Ein Abkommen mit Vietnam.",
-          "summary_en": "This section offers a diverse set of news items. 'Walk Time: It's Doomsday at Disneyland' provides an update on a cultural attraction. The Chivas v Cruz Azul football match relates to sports culture and its global broadcasting. The trade deal with Vietnam has cultural implications through international exchange.",
-          "summary_de": "Diese Sektion bietet eine vielfältige Auswahl an Nachrichten. „Walk Time: Es ist Weltuntergang im Disneyland“ gibt ein Update zu einer kulturellen Attraktion. Das Fußballspiel Chivas gegen Cruz Azul bezieht sich auf Sportkultur und deren globale Übertragung. Das Handelsabkommen mit Vietnam hat kulturelle Auswirkungen durch internationalen Austausch.",
-          "summary_easy": "Es gibt eine Nachricht über Disneyland. Man kann ein Fußballspiel sehen. Amerika und Vietnam machen einen neuen Handel. Das ist wichtig für die Kultur.",
+          "headline_en": "Asian Culture News: AI Safety, UFC in Japan, and Data Breaches",
+          "headline_de": "Asiatische Kultur-Nachrichten: KI-Sicherheit, UFC in Japan und Datenpannen",
+          "headline_easy": "In Asien gibt es eine große Veranstaltung für Kampfsport. Auch Hacker haben Daten gestohlen. Leute wollen sichere KI.",
+          "summary_en": "Asian culture news includes preparations for a UFC event in Japan, a report on users prioritizing AI safety, and an arrest related to a health data breach in Morocco.",
+          "summary_de": "Die asiatischen Kultur-Nachrichten umfassen die Vorbereitungen für eine UFC-Veranstaltung in Japan, einen Bericht über Nutzer, die KI-Sicherheit priorisieren, und eine Festnahme im Zusammenhang mit einem Gesundheitsdatenleck in Marokko.",
+          "summary_easy": "Ein Kampfsport-Event findet in Japan statt. Viele Leute wollen, dass künstliche Intelligenz sicher ist. Hacker haben Daten gestohlen und die Polizei hat jemanden gefasst.",
           "links": [
             {
-              "title": "Walk Time: It's Doomsday at Disneyland",
-              "url": "https://www.themeparkinsider.com/flume/202612/12815/"
+              "title": "Claude users’ biggest request is AI safety | TechCrunch",
+              "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
             },
             {
-              "title": "Click here to watch Chivas v Cruz Azul live in the second leg of the final!",
-              "url": "https://onefootball.com/en/news/click-here-to-watch-chivas-v-cruz-azul-live-in-the-second-leg-of-the-final-43949742"
+              "title": "UFC sets first Japan event since 2017 & revamps Road to UFC for Nagoya",
+              "url": "https://www.sherdog.com/news/news/UFC-sets-first-Japan-event-since-2017-revamps-Road-to-UFC-for-Nagoya-203978"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "G20 Summit Focus: US-Vietnam Trade Deal and Leader Meetings",
-          "headline_de": "Fokus auf den G20-Gipfel: US-Vietnam-Handelsabkommen und Treffen der Staats- und Regierungschefs",
-          "headline_easy": "Treffen der Präsidenten. Ein Abkommen mit Vietnam. Die Börse wartet.",
-          "summary_en": "The primary focus here is on the G20 summit, with a significant emphasis on the US signing a trade deal with Vietnam. This event, along with the planned meetings between leaders like Trump, Xi, and Erdogan, are critical for global stocks and markets due to their implications for international trade policy and economic relations.",
-          "summary_de": "Der Schwerpunkt liegt hier auf dem G20-Gipfel, mit besonderem Schwerpunkt auf der Unterzeichnung eines Handelsabkommens zwischen den USA und Vietnam. Dieses Ereignis, zusammen mit den geplanten Treffen zwischen Führern wie Trump, Xi und Erdogan, ist für globale Aktien und Märkte von entscheidender Bedeutung, da es Auswirkungen auf die internationale Handelspolitik und die Wirtschaftsbeziehungen hat.",
-          "summary_easy": "Amerika und Vietnam wollen mehr Handel machen. Das ist gut für die Börse. Der US-Präsident trifft andere Chefs. Das ist wichtig für das Geld in der Welt.",
+          "headline_en": "Asian Markets React to Global Trends, AI Demand, and Geopolitical Issues",
+          "headline_de": "Asiatische Märkte reagieren auf globale Trends, KI-Nachfrage und geopolitische Probleme",
+          "headline_easy": "Die Märkte in Asien schauen auf die Welt. KI ist wichtig. Es gibt Probleme mit Schiffen und Gold.",
+          "summary_en": "Asian markets are influenced by global trade chasing AI demand through Suez, volatility in gold and silver prices ahead of US inflation data, and geopolitical shifts in the Middle East.",
+          "summary_de": "Asiatische Märkte werden von globalem Handel beeinflusst, der KI-Nachfrage über Suez nachjagt, Volatilität bei Gold- und Silberpreisen vor US-Inflationsdaten und geopolitischen Veränderungen im Nahen Osten.",
+          "summary_easy": "Die Märkte in Asien beachten, was in der Welt passiert. Künstliche Intelligenz ist gefragt. Gold und Silber sind nicht stabil.",
           "links": [
             {
-              "title": "Trump to host Xi, Erdogan and other leaders at G20 summit in Miami",
-              "url": "https://www.business-standard.com/world-news/trump-to-host-xi-erdogan-and-other-leaders-at-g20-summit-in-miami-126121201064_1.html"
+              "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
+              "url": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/"
+            },
+            {
+              "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+              "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html"
             }
           ]
         }
@@ -212,76 +236,72 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Airport Expansion Delays, Philosophical Musings, and Theme Park News",
-          "headline_de": "Verzögerungen bei der Flughafenerweiterung, philosophische Überlegungen und Nachrichten aus dem Freizeitpark",
-          "headline_easy": "Ein Flughafen wird später gebaut. Über Gott und Menschen nachdenken. Nachricht von einem Freizeitpark.",
-          "summary_en": "This diverse collection includes a news item about the delay of Heathrow's third runway, reflecting infrastructure and societal development. '100% God, 100% Human, 200% Confused' suggests philosophical or theological exploration. The Disneyland update offers a glimpse into popular culture and entertainment.",
-          "summary_de": "Diese vielfältige Sammlung enthält eine Nachricht über die Verzögerung der dritten Start- und Landebahn von Heathrow, die Infrastruktur und gesellschaftliche Entwicklung widerspiegelt. „100% Gott, 100% Mensch, 200% verwirrt“ deutet auf philosophische oder theologische Erkundungen hin. Das Disneyland-Update gibt Einblick in die Popkultur und Unterhaltung.",
-          "summary_easy": "Ein Flughafen wird später gebaut. Das ist eine Nachricht über Infrastruktur. Ein Text denkt über Gott und Menschen nach. Das ist interessant. Es gibt auch eine Nachricht über Disneyland.",
+          "headline_en": "Global Culture: Sports News, Celebrity Deaths, and Athletic Struggles",
+          "headline_de": "Weltkultur: Sportnachrichten, Prominenten-Todesfälle und sportliche Kämpfe",
+          "headline_easy": "Es gibt Nachrichten über Sport. Ein bekannter Musiker ist gestorben. Eine Sportlerin hat Probleme.",
+          "summary_en": "World culture news features updates on soccer coaching changes, the passing of Journey drummer Deen Castronovo, and an athlete's struggles with eligibility and thoughts of quitting.",
+          "summary_de": "Die Weltkultur-Nachrichten berichten über Änderungen im Fußball-Trainerwesen, den Tod des Journey-Schlagzeugers Deen Castronovo und die kämpfe einer Athletin mit ihrer Startberechtigung und Gedanken ans Aufhören.",
+          "summary_easy": "Es gibt neue Trainer im Fußball. Ein Musiker ist gestorben. Eine Sportlerin kämpft und denkt ans Aufgeben.",
           "links": [
             {
-              "title": "Heathrow preparing to delay third runway until 2042 after Burnham refuses to publicly support expansion",
-              "url": "https://www.dailymail.com/news/article-16364777/Heathrow-delay-runway-2042-Burnham-support-expansion.html"
+              "title": "‘Things didn't end well’ - Under-pressure Napoli boss Massimiliano Allegri opens up on AC Milan sacking and breaks silence on Kevin De Bruyne's January exit links",
+              "url": "https://www.goal.com/en-us/news/massimiliano-allegri-napoli-milan-sacking-kevin-de-bruyne/bltb33858ebea62b1fb"
             },
             {
-              "title": "100% God, 100% Human, 200% Confused",
-              "url": "https://www.homebrewedchristianty.com/2026/12/12/100-god-100-human-200-confused/"
+              "title": "Deen Castronovo, Longtime Journey Drummer, Dead at 62 Following 'Medical Emergency' on Stage",
+              "url": "https://www.breitbart.com/entertainment/2026/12/13/deen-castronovo-longtime-journey-drummer-dead-at-62-following-medical-emergency-on-stage/"
             }
           ]
         },
         {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Airport Expansion Hurdles, Sports Commentary, and Global Infrastructure News",
-          "headline_de": "Hindernisse bei der Flughafenerweiterung, Sportkommentare und Nachrichten zur globalen Infrastruktur",
-          "headline_easy": "Ein Flughafen wird später gebaut. Ein Sportchef ist unter Druck. Nachrichten über Geld und Geschäfte.",
-          "summary_en": "The Heathrow runway delay is a significant infrastructure business story. The repeated reporting on pressure on 'O'Neil after a loss indicates the volatile nature of sports management as a business. These stories, along with general business news, paint a picture of challenges and developments in global commerce and infrastructure.",
-          "summary_de": "Die Verzögerung der Heathrow-Start- und Landebahn ist eine bedeutende infrastrukturelle Geschäftsgeschichte. Die wiederholte Berichterstattung über den Druck auf „O'Neil nach einer Niederlage“ deutet auf die volatile Natur des Sportmanagements als Geschäft hin. Diese Geschichten, zusammen mit allgemeinen Wirtschaftsnachrichten, zeichnen ein Bild von Herausforderungen und Entwicklungen im globalen Handel und in der Infrastruktur.",
-          "summary_easy": "Ein Flughafen wird später gebaut. Das ist ein großes Geschäft. Ein Sportmanager steht unter Druck. Das ist auch ein Geschäft. Es gibt Nachrichten über Geld und Handel.",
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Global War News: Athlete Eligibility and Sports Updates",
+          "headline_de": "Welt-Kriegs-Nachrichten: Athleten-Startberechtigung und Sport-Updates",
+          "headline_easy": "Eine Sportlerin hat Probleme mit Regeln. Es gibt Nachrichten über Sport.",
+          "summary_en": "World war-related news features an athlete's concerns about Olympic eligibility and quitting, alongside other sports updates like coaching changes and athletic performance discussions.",
+          "summary_de": "Die kriegsbezogenen Weltnachrichten beleuchten die Bedenken einer Athletin hinsichtlich der olympischen Startberechtigung und des Aufgebens, neben anderen Sportaktualisierungen wie Trainerwechseln und Diskussionen über sportliche Leistungen.",
+          "summary_easy": "Eine Sportlerin hat Probleme mit Regeln für die Olympischen Spiele. Sie denkt darüber nach aufzuhören. Es gibt auch andere Sport-Nachrichten.",
           "links": [
             {
-              "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
-              "url": "https://www.bbc.com/sport/football/articles/cx7v2g0p706zo"
-            },
-            {
-              "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
-              "url": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo"
+              "title": "‘I can’t fight a whole world’: Imane Khelif opens up on Olympic eligibility row and quitting thoughts",
+              "url": "https://timesofindia.indiatimes.com/sports/international-sports/i-cant-fight-a-whole-world-imane-khelif-opens-up-on-olympic-eligibility-row-and-quitting-thoughts/articleshow/136709794.cms"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "G20 Summit Focus: Leader Meetings and Global Economic Discourse",
-          "headline_de": "Fokus auf den G20-Gipfel: Treffen der Staats- und Regierungschefs und globaler Wirtschaftsdiskurs",
-          "headline_easy": "Treffen der Präsidenten. Über Geld und die Welt reden. Ein Buch über Bewusstsein.",
-          "summary_en": "The G20 summit is a central event for global markets, with planned meetings between leaders like Trump, Xi, and Erdogan. These discussions directly impact international trade policy and economic relations, thus influencing stocks and markets worldwide. The inclusion of Maurice Bucke's work on 'Cosmic Consciousness' adds an intellectual dimension to broader discussions on human potential and societal evolution.",
-          "summary_de": "Der G20-Gipfel ist ein zentrales Ereignis für die globalen Märkte, mit geplanten Treffen zwischen Führern wie Trump, Xi und Erdogan. Diese Diskussionen beeinflussen direkt die internationale Handelspolitik und die Wirtschaftsbeziehungen und wirken sich somit weltweit auf Aktien und Märkte aus. Die Einbeziehung von Maurice Buckes Werk über „Kosmisches Bewusstsein“ verleiht breiteren Diskussionen über menschliches Potenzial und gesellschaftliche Entwicklung eine intellektuelle Dimension.",
-          "summary_easy": "Der US-Präsident trifft andere Chefs. Das ist wichtig für das Geld in der Welt. Man spricht über die Börse. Ein Buch redet über tiefes Wissen. Das ist auch interessant für die Welt.",
+          "headline_en": "Global Markets: AI's Impact, US Economic Data, and Weekend News Roundups",
+          "headline_de": "Weltmärkte: KI-Auswirkungen, US-Wirtschaftsdaten und Wochenend-Nachrichtenübersichten",
+          "headline_easy": "KI ist sehr wichtig. Die Märkte in den USA sind wichtig. Es gibt eine Zusammenfassung von Nachrichten.",
+          "summary_en": "Global stock markets are reacting to the immense output of AI, with the public internet being generated rapidly, alongside updates on US economic data and weekend news roundups.",
+          "summary_de": "Die globalen Aktienmärkte reagieren auf die immensen Ausgaben der KI, wobei das öffentliche Internet rasant generiert wird, zusammen mit Aktualisierungen zu US-Wirtschaftsdaten und Zusammenfassungen von Wochenendnachrichten.",
+          "summary_easy": "Künstliche Intelligenz schreibt viele Texte. Man kann auch Nachrichten aus den USA lesen. Es gibt eine Zusammenfassung von dem, was am Wochenende passiert ist.",
           "links": [
             {
-              "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
-              "url": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/"
+              "title": "AI is writing the equivalent of the public internet every 15 days",
+              "url": "https://www.sid.ai/research/llm-output-vs-human-text"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "Entertainment News, Sports Updates, and Global Tech Trends",
-          "headline_de": "Unterhaltungsnachrichten, Sport-Updates und globale Technologietrends",
-          "headline_easy": "Ein Film-Trailer. Ein Boxkampf. Ein Fußballspiel.",
-          "summary_en": "This section offers a variety of contemporary news. 'Wishful Thinking’s first trailer' relates to the technology of film distribution and promotion. The boxing and football updates cover major sporting events, which increasingly rely on digital platforms for engagement and broadcast. These are indicative of current technological trends in media and entertainment.",
-          "summary_de": "Diese Sektion bietet eine Vielzahl von aktuellen Nachrichten. „Der erste Trailer von Wishful Thinking“ bezieht sich auf die Technologie der Filmverteilung und -werbung. Die Box- und Fußball-Updates decken wichtige Sportereignisse ab, die zunehmend auf digitale Plattformen für Engagement und Übertragung angewiesen sind. Diese deuten auf aktuelle Technologietrends in Medien und Unterhaltung hin.",
-          "summary_easy": "Es gibt einen neuen Trailer für einen Film. Das ist Technik für Filme. Es gibt Nachrichten über Boxen und Fußball. Das sind Sportarten, die man digital sehen kann. Das zeigt neue Technik.",
+          "headline_en": "World Tech: AI Progress, Game Development, and Philosophical Arguments",
+          "headline_de": "Weltweite Technik: KI-Fortschritte, Spieleentwicklung und philosophische Argumente",
+          "headline_easy": "KI wird immer besser. Es gibt neue Spiele. Eine Idee über Philosophie wird erklärt.",
+          "summary_en": "World technology news covers significant advancements in AI, discussions on game development strategies, and a formal verification of a philosophical argument using Lean 4.",
+          "summary_de": "Weltweite Technologie-Nachrichten umfassen bedeutende Fortschritte in der KI, Diskussionen über Strategien zur Spieleentwicklung und eine formale Verifizierung eines philosophischen Arguments mithilfe von Lean 4.",
+          "summary_easy": "Künstliche Intelligenz entwickelt sich schnell. Man kann etwas über Spiele lernen. Eine alte Idee wird erklärt.",
           "links": [
             {
-              "title": "Wishful Thinking’s first trailer makes the universe a third wheel · Digg",
-              "url": "https://digg.com/entertainment/clqefqe9"
+              "title": "Show HN: Nietzsche's eternal recurrence argument, checked in Lean 4",
+              "url": "https://markus-learning.github.io/eternal-recurrence/"
             },
             {
-              "title": "Joshua, Fury ponder future after 'Battle of Britain' falls flat",
-              "url": "https://sports.yahoo.com/boxing/articles/joshua-fury-ponder-future-battle-185257138.html"
+              "title": "KPop Demon Hunters' Original Plan Would've Killed Netflix's Franchise Before It Started",
+              "url": "https://screenrant.com/kpop-demon-hunters-movie-franchise-original-plan/"
             }
           ]
         }
@@ -290,29 +310,28 @@
   ],
   "bundestag": {
     "wahlperiode": 21,
-    "sitzung": 115,
-    "url": "https://dserver.bundestag.de/btp/21/21115.pdf",
-    "summary_en": "The 115th session of the German Bundestag on December 10, 2026, began with birthday congratulations for several MPs. The agenda was expanded and subsequently dealt with. A central topic was the second and third reading of the \"Law to Modernize Urban Development and Spatial Planning Law\" (Drucksachen 21/6588, 21/7735, 21/9695), with a report from the Budget Committee (Drucksache 21/9701). The Committee for Housing, Urban Development, Building and Municipal Affairs presented recommendations on various motions. These included motions from BÜNDNIS 90/DIE GRÜNEN concerning \"Effective Instruments Against Substandard Properties\" (Drucksachen 21/3614, 21/6340, 21/9695), \"Priority for Affordable Housing and Sustainable Urban Development\" (Drucksachen 21/3614, 21/6340, 21/9695), and converting \"Vacant Offices into Apartments\" (Drucksachen 21/6341, 21/8636). Die Linke submitted motions on \"Securing Housing, Utilizing Real Estate – Stop So-Called Substandard Properties\" (Drucksachen 21/3615, 21/8444) and \"Shaping Cities Together and Strengthening Democratic Participation – Incorporating Cooperative Urban Development into the Building Code\" (Drucksachen 21/6643, 21/8442). Die Linke also proposed \"Re-municipalization Instead of Sell-Off – For a Pre-emptive Right That Protects Tenants and Businesses\" (Drucksachen 21/5327, 21/6531). The AfD proposed creating a \"Nationwide Overview of Problem Properties and Municipal Hotspot Structures\" (Drucksache 21/9621), with Dr. Philipp Rottwilm (SPD) speaking on this. Two further motions addressed democracy defense and protection. Motions from Die Linke on \"Defending Democracy – Resolutely Countering Right-Wing Extremist Politics\" (Drucksache 21/9623) and from BÜNDNIS 90/DIE GRÜNEN on \"Protecting People, Defending Freedom and Democracy in Saxony-Anhalt\" (Drucksache 21/9624) were discussed. Several MPs from various parties, including Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN), Tijen Ataoğlu (CDU/CSU), Arne Raue (AfD), Sebastian Fiedler (SPD), and others, contributed to the debates. Bundesministerin Verena Hubertz (BMWSB) was also present.",
-    "summary_de": "Die 115. Sitzung des Deutschen Bundestages am 10. Dezember 2026 begann mit Geburtstagsglückwünschen für mehrere Abgeordnete. Die Tagesordnung wurde erweitert und anschließend abgearbeitet. Ein zentraler Punkt war die zweite und dritte Beratung des Entwurfs eines Gesetzes zur Modernisierung des Städtebau- und Raumordnungsrechts (Drucksachen 21/6588, 21/7735, 21/9695), inklusive eines Berichts des Haushaltsausschusses (Drucksache 21/9701). Der Ausschuss für Wohnen, Stadtentwicklung, Bauwesen und Kommunen legte Beschlussempfehlungen zu verschiedenen Anträgen vor. Dazu gehörten Anträge von BÜNDNIS 90/DIE GRÜNEN zu,\"Wirksame Instrumente gegen Schrottimmobilien\" (Drucksachen 21/3614, 21/6340, 21/9695), \"Vorfahrt für bezahlbaren Wohnraum und nachhaltige Stadtentwicklung\" (Drucksachen 21/3614, 21/6340, 21/9695) und \"Leere Büros zu Wohnungen umwandeln\" (Drucksachen 21/6341, 21/8636). Die Linke brachte Anträge zu \"Wohnraum sichern, Immobilien nutzbar machen – Stopp von sogenannten Schrottimmobilien\" (Drucksachen 21/3615, 21/8444) und \"Stadt gemeinsam gestalten und demokratische Beteiligung stärken – Kooperative Stadtentwicklung in das Baugesetzbuch aufnehmen\" (Drucksachen 21/6643, 21/8442) ein. Ebenso die \"Rekommunalisierung statt Ausverkauf – Für ein Vorkaufsrecht, das Mieterinnen und Mieter sowie Gewerbe schützt\" (Drucksachen 21/5327, 21/6531). Die AfD forderte die Schaffung eines \"Bundesweiten Lagebilds zu Problemimmobilien und kommunalen Brennpunktstrukturen\" (Drucksache 21/9621), worzu Dr. Philipp Rottwilm (SPD) sprach. Zwei weitere Anträge befassten sich mit der Verteidigung der Demokratie. Anträge der Linken zu \"Demokratie verteidigen – Rechtsextremer Politik entschieden entgegentreten\" (Drucksache 21/9623) und von BÜNDNIS 90/DIE GRÜNEN zu \"Menschen schützen, Freiheit und Demokratie in Sachsen-Anhalt verteidigen\" (Drucksache 21/9624) wurden beraten. Mehrere Abgeordnete verschiedener Fraktionen, darunter Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN), Tijen Ataoğlu (CDU/CSU), Arne Raue (AfD) und Sebastian Fiedler (SPD), trugen zu den Debatten bei. Bundesministerin Verena Hubertz (BMWSB) war ebenfalls anwesend.",
-    "summary_easy": "Der Bundestag hatte am 10. Dezember 2026 seine 115. Sitzung. Zuerst gratulierten die Abgeordneten Geburtstagskindern. Dann berieten sie über viele Themen. Ein wichtiges Thema war ein neues Gesetz für Städtebau. Viele Anträge handelten von Wohnraum. Die Grünen und Die Linke wollten mehr bezahlbare Wohnungen. Sie schlugen vor, leere Büros in Wohnungen umzubauen. Sie sprachen sich gegen \"Schrott-Immobilien\" aus. Die AfD wollte Informationen über Problem-Gebäude. Es gab auch Anträge, die Demokratie zu schützen. Rechte Gewalt war ein Thema. Abgeordnete sprachen über diese wichtigen Dinge.",
+    "sitzung": 116,
+    "url": "https://dserver.bundestag.de/btp/21/21116.pdf",
+    "summary_en": "On Friday, December 11, 2026, the German Bundestag convened for its 116th session of the 21st legislative period. The session began with birthday congratulations for Member of Parliament Johannes Volkmann. The agenda was expanded to include two main topics. Firstly, the Bundestag held the second and third readings of the \"Gesetz zur Neuordnung der Pflegeversicherung\" (Nursing Care Reorganization Act), introduced by the Federal Government. Reports from the Budget Committee and the Committee on Health were presented. Several motions were discussed in relation to this law, including proposals from Die Linke advocating for a solidarity-based and needs-oriented nursing care insurance, introducing nursing wages, preserving and strengthening care for relatives, and maintaining daily assistance instead of cutting benefits. The AfD presented motions for structural reform of nursing care insurance, focusing on financing and preventing family burdens, and for securing the soundness of nursing care insurance by combating criminal networks and fraud. BÜNDNIS 90/DIE GRÜNEN proposed making social nursing care insurance future-proof and strengthening crisis resilience in care. Notable speakers on this topic included Simone Borchardt (CDU/CSU), Nicole Hess (AfD), Dagmar Schmidt (SPD), Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN), Luigi Pantisano (Die Linke), and Federal Minister for Health Dr. Carsten Linnemann. The session also addressed the failure of international climate agreements, with the AfD proposing to end climate policy based on exaggerated climate scenarios and to avoid state burdens stemming from them. Speakers for this debate included Dr. Ingo Hahn (AfD), Marcel Bauer (Die Linke), Anna Aeikens (CDU/CSU), and Dr. Jan-Niclas Gesenhues (BÜNDNIS 90/DIE GRÜNEN). Finally, there was a debate on market-driven fuel pricing at gas stations, with the AfD proposing to restore it and eliminate the \"12 o'clock gas rule.\"",
+    "summary_de": "Am Freitag, dem 11. Dezember 2026, trat der Deutsche Bundestag zu seiner 116. Sitzung der 21. Wahlperiode zusammen. Die Sitzung begann mit Geburtstagsglückwünschen für den Abgeordneten Johannes Volkmann. Die Tagesordnung wurde erweitert und umfasste zwei Hauptpunkte. Erstens fanden die zweite und dritte Beratung des von der Bundesregierung eingebrachten Gesetzes zur Neuordnung der Pflegeversicherung statt. Berichte des Haushaltsausschusses und des Ausschusses für Gesundheit wurden vorgelegt. Im Zusammenhang damit wurden mehrere Anträge diskutiert, darunter von der Fraktion Die Linke, die sich für eine solidarische und bedarfsgerechte Pflegeversicherung, die Einführung eines Pflegelohns sowie die Stärkung und den Erhalt der Verhinderungspflege und der Alltagshilfen aussprachen. Die AfD stellte Anträge zur strukturellen Reform der Pflegeversicherung mit Fokus auf die Finanzierung und Entlastung von Familien sowie zur Stärkung der Solidität durch Bekämpfung krimineller Netzwerke und Pflegebetrug. BÜNDNIS 90/DIE GRÜNEN schlugen eine zukunftsfeste soziale Pflegeversicherung und die Stärkung der Krisenresilienz vor. Bedeutende Redner zu diesem Thema waren Simone Borchardt (CDU/CSU), Nicole Hess (AfD), Dagmar Schmidt (SPD), Britta Haßelmann (BÜNDNIS 90/DIE GRÜNEN), Luigi Pantisano (Die Linke) und Bundesgesundheitsminister Dr. Carsten Linnemann. Des Weiteren wurde das Scheitern internationaler Klimavereinbarungen thematisiert, wobei die AfD forderte, die Klimapolitik zu beenden und staatliche Belastungen aufgrund überhöhter Klimaszenarien zu vermeiden. Redner hierzu waren unter anderem Dr. Ingo Hahn (AfD), Marcel Bauer (Die Linke), Anna Aeikens (CDU/CSU) und Dr. Jan-Niclas Gesenhues (BÜNDNIS 90/DIE GRÜNEN). Abschließend wurde die Wiederherstellung der marktwirtschaftlichen Preisfindung an Tankstellen und die Abschaffung der 12-Uhr-Tankregel diskutiert.",
+    "summary_easy": "Am Freitag, dem 11. Dezember 2026, war der Bundestag im Einsatz. Zuerst gratulierten die Abgeordneten Johannes Volkmann zum Geburtstag. Dann sprachen sie über neue Regeln für die Pflegeversicherung. Die Regierung hat einen Gesetzentwurf vorgelegt. Die Linke möchte, dass alle gleich viel für Pflege zahlen. Sie wollen auch Pflegelohn einführen. Die AfD will die Pflegeversicherung besser machen. Sie wollen Kriminalität bekämpfen. Bündnis 90/Die Grünen wollen die Pflegeversicherung fit für die Zukunft machen. Sie sprechen auch über Krisen in der Pflege. Weiterhin wurde über das Klima gesprochen. Die AfD sagt, Klimapolitik ist falsch. Sie wollen keine neuen Kosten für Klimaprognosen. Auch über Spritpreise wurde geredet. Die AfD will den Preis wieder frei machen.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the French Revolution, fashion became a political statement. Sans-culottes, meaning 'without breeches,' wore long trousers instead of the knee-length breeches favored by the aristocracy, symbolizing their rejection of the old regime and their allegiance to the common people.",
-      "fact_de": "Während der Französischen Revolution wurde Mode zu einer politischen Aussage. Die Sansculotten, was 'ohne Kniebundhosen' bedeutet, trugen lange Hosen anstelle der von der Aristokratie bevorzugten knielangen Hosen, was ihre Ablehnung des alten Regimes und ihre Loyalität zum einfachen Volk symbolisierte.",
-      "fact_easy": "Mode war wichtig in der Französischen Revolution. Leute, die keine Kniebundhosen trugen, nannten sich Sansculotten. Das zeigte, dass sie gegen die Reichen waren.",
+      "fact_en": "During the French Revolution, the color purple became associated with aristocracy and was largely boycotted by revolutionaries who favored plainer colors. This was a stark contrast to earlier times when purple dye, derived from rare sea snails, was incredibly expensive and thus reserved for royalty and the highest echelons of society.",
+      "fact_de": "Während der Französischen Revolution wurde die Farbe Lila mit dem Adel assoziiert und von Revolutionären, die schlichtere Farben bevorzugten, weitgehend boykottiert. Dies stand im krassen Gegensatz zu früheren Zeiten, als lila Farbe, gewonnen aus seltenen Meeresschnecken, extrem teuer war und somit dem Königshaus und den höchsten Gesellschaftsschichten vorbehalten war.",
+      "fact_easy": "Zur Zeit der Französischen Revolution war die Farbe Lila ein Zeichen für Könige. Revolutionäre mochten Lila nicht und trugen andere Farben. Lila war sehr teuer, weil man es aus Schnecken machte.",
       "category": "Fashion",
-      "source_title": "The French Revolution and the Sans-culottes",
-      "source_url": "https://www.britannica.com/event/French-Revolution"
+      "source_title": "The Surprising History of Purple",
+      "source_url": "https://www.smithsonianmag.com/science-nature/the-surprising-history-of-purple-75530477/"
     },
     {
-      "fact_en": "In ancient Rome, purple dye was so rare and expensive, derived from thousands of sea snails, that only the elite and emperors could afford it. Wearing the color purple became a symbol of imperial power and wealth, leading to laws restricting its use to royalty.",
-      "fact_de": "Im antiken Rom war lila Farbe so selten und teuer, dass sie aus Tausenden von Meeresschnecken gewonnen wurde, dass sie nur die Elite und Kaiser sich leisten konnten. Das Tragen der Farbe Lila wurde zu einem Symbol kaiserlicher Macht und Reichtum, was zu Gesetzen führte, die ihre Verwendung auf den Adel beschränkten.",
-      "fact_easy": "Lila Farbe war in alten Rom sehr teuer. Sie kam von Schnecken. Nur Kaiser und reiche Leute durften Lila tragen. Es zeigte Macht.",
-      "category": "Fashion",
-      "source_title": "Tyrian purple",
-      "source_url": "https://www.metmuseum.org/art/collection/search/436702"
+      "fact_en": "The ancient Greek city of Elis, home to the original Olympic Games, had a unique religious law that forbade women from attending the games. However, an exception was made for the Priestess of Demeter, who was allowed to sit in a place of honor, making her the only woman permitted to witness the ancient athletic contests.",
+      "fact_de": "Die antike griechische Stadt Elis, Austragungsort der ursprünglichen Olympischen Spiele, hatte ein einzigartiges religiöses Gesetz, das Frauen den Besuch der Spiele verbot. Eine Ausnahme bildete die Priesterin der Demeter, die an einem Ehrenplatz sitzen durfte, was sie zur einzigen Frau machte, der es gestattet war, die antiken athletischen Wettkämpfe zu beobachten.",
+      "category": "Religion",
+      "source_title": "Women in Ancient Greece",
+      "source_url": "https://www.worldhistory.org/Women_in_Ancient_Greece/"
     }
   ],
   "frankfurt": {
@@ -320,84 +339,133 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Eintracht Frankfurt Secures Draw Against Gladbach",
-        "headline_de": "Eintracht Frankfurt sichert Unentschieden gegen Gladbach",
-        "headline_easy": "Frankfurt spielt unentschieden gegen Gladbach",
-        "summary_en": "Eintracht Frankfurt managed to secure a draw against Borussia Mönchengladbach, who are struggling in the relegation battle. Despite Gladbach taking an early lead, Frankfurt fought back to equalize.",
-        "summary_de": "Eintracht Frankfurt hat ein Unentschieden gegen Borussia Mönchengladbach erreicht, die im Abstiegskampf kämpfen. Trotz einer frühen Gladbacher Führung kämpfte sich Frankfurt zurück und glich aus.",
-        "summary_easy": "Frankfurt spielte gegen Gladbach. Gladbach war zuerst vorne. Aber Frankfurt hat ein Tor gemacht und es ist jetzt unentschieden.",
+        "headline_en": "Alba Berlin Advances to Pokal Final Four, to Face Skyliners Frankfurt",
+        "headline_de": "Alba Berlin erreicht Pokal-Final-Four und trifft auf Skyliners Frankfurt",
+        "headline_easy": "Alba Berlin ist im Pokal-Halbfinale. Sie spielen gegen Skyliners Frankfurt.",
+        "summary_en": "Alba Berlin has secured a spot in the Pokal Final Four after a high-scoring victory against Phoenix Hagen. They will now face local rivals Skyliners Frankfurt in the semi-finals, continuing their pursuit of a twelfth cup title.",
+        "summary_de": "Alba Berlin hat sich durch einen Offensivspektakel gegen Phoenix Hagen für das Pokal-Final-Four qualifiziert. Die Berliner treffen nun im Halbfinale auf die Skyliners Frankfurt und träumen weiter vom zwölften Pokalsieg.",
+        "summary_easy": "Alba Berlin hat gewonnen. Sie sind im Halbfinale vom Pokal. Dort spielen sie gegen Skyliners Frankfurt.",
         "links": [
           {
-            "title": "Ecke rutscht durch – Ebnoutalib trifft zum Frankfurter Ausgleich in Gladbach",
-            "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-ecke-rutscht-durch-ebnoutalib-trifft-zum-ausgleich.html"
+            "title": "Basketball: Alba Berlin erreicht gegen Hagen das Pokal-Final-Four",
+            "url": "https://www.tagesspiegel.de/berlin/dpa-basketball-alba-berlin-erreicht-gegen-hagen-das-pokal-final-four-16403355.html"
           },
           {
-            "title": "Befreiungsschlag verpasst – Schlusslicht Gladbach verspielt zwei Führungen",
-            "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-kein-befreiungsschlag-schlusslicht-verspielt-zwei-fuehrungen.html"
+            "title": "BBL-Pokal: Alba Berlin und Chemnitz komplettieren Final Four",
+            "url": "https://www.morgenpost.de/sport/alba/article413938285/bbl-pokal-alba-berlin-und-chemnitz-komplettieren-final-four.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "No Major Crime Incidents Reported in Frankfurt Context This Round",
-        "headline_de": "Keine größeren Verbrechen im Frankfurter Kontext in dieser Runde gemeldet",
-        "headline_easy": "Keine Verbrechen in Frankfurt gemeldet",
-        "summary_en": "The provided news snippets focus entirely on football match results between Eintracht Frankfurt and Borussia Mönchengladbach. No crime-related information concerning Frankfurt is present in this selection.",
-        "summary_de": "Die vorliegenden Nachrichtenmeldungen konzentrieren sich ausschließlich auf die Ergebnisse des Fußballspiels zwischen Eintracht Frankfurt und Borussia Mönchengladbach. Es sind keine verbrechensbezogenen Informationen bezüglich Frankfurt in dieser Auswahl enthalten.",
-        "summary_easy": "Die Nachrichten sind nur über Fußball. Es gibt keine Nachrichten über Verbrechen in Frankfurt.",
+        "headline_en": "Frankfurt Eliminates Kita Fees, Offering Refunds to Thousands of Families",
+        "headline_de": "Frankfurt schafft Kita-Gebühren ab und zahlt Tausenden Familien Geld zurück",
+        "headline_easy": "Frankfurt macht Kinderbetreuung kostenlos. Familien bekommen Geld zurück.",
+        "summary_en": "Frankfurt is eliminating childcare fees, with thousands of families set to benefit and receive reimbursements. This move significantly impacts the cost of childcare for residents in the German metropolis.",
+        "summary_de": "Tausende Familien in Frankfurt dürfen sich über den Wegfall der Kinderbetreuungsgebühren freuen, die Stadt zahlt sogar Geld zurück. Dies ist eine bedeutende finanzielle Entlastung für Eltern in der Mainmetropole.",
+        "summary_easy": "Frankfurt ist eine große Stadt. Die Stadt hat neue Regeln. Es gibt keine Gebühren mehr für Kindergärten. Viele Familien bekommen Geld zurück.",
         "links": [
           {
-            "title": "Ecke rutscht durch – Ebnoutalib trifft zum Frankfurter Ausgleich in Gladbach",
-            "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-ecke-rutscht-durch-ebnoutalib-trifft-zum-ausgleich.html"
-          },
-          {
-            "title": "Schwere Aufgabe gegen Frankfurt – Gladbach sucht einen Strohhalm im Abstiegskampf",
-            "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-schlusslicht-sucht-strohhalm-im-abstiegskampf.html"
+            "title": "Deutsche Großstadt streicht Kita-Gebühren: Für Eltern gibt es sogar Geld zurück",
+            "url": "https://www.chip.de/news/geld-finanzen-recht/deutsche-grossstadt-streicht-kita-gebuehren-fuer-eltern-gibt-es-sogar-geld-zurueck_5140ce05-5507-4f78-9704-d200bb825d60.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "No Sales or Offers Featured in Current Frankfurt News",
-        "headline_de": "Keine Angebote oder Verkäufe in aktuellen Frankfurter Nachrichten",
-        "headline_easy": "Keine Angebote in Frankfurt",
-        "summary_en": "The provided news articles exclusively cover the Bundesliga football match between Borussia Mönchengladbach and Eintracht Frankfurt. There is no information regarding sales, special offers, or shopping opportunities in Frankfurt.",
-        "summary_de": "Die vorliegenden Artikel berichten ausschließlich über das Bundesliga-Fußballspiel zwischen Borussia Mönchengladbach und Eintracht Frankfurt. Es gibt keine Informationen zu Verkäufen, Sonderangeboten oder Einkaufsmöglichkeiten in Frankfurt.",
-        "summary_easy": "Die Nachrichten sind nur über Fußball. Es gibt keine Angebote für Frankfurt.",
+        "headline_en": "Frankfurt Eliminates Kita Fees, Offering Refunds to Thousands of Families",
+        "headline_de": "Frankfurt schafft Kita-Gebühren ab und zahlt Tausenden Familien Geld zurück",
+        "headline_easy": "Frankfurt macht Kinderbetreuung kostenlos. Familien bekommen Geld zurück.",
+        "summary_en": "Frankfurt is eliminating childcare fees, with thousands of families set to benefit and receive reimbursements. This move significantly impacts the cost of childcare for residents in the German metropolis.",
+        "summary_de": "Tausende Familien in Frankfurt dürfen sich über den Wegfall der Kinderbetreuungsgebühren freuen, die Stadt zahlt sogar Geld zurück. Dies ist eine bedeutende finanzielle Entlastung für Eltern in der Mainmetropole.",
+        "summary_easy": "Frankfurt ist eine große Stadt. Die Stadt hat neue Regeln. Es gibt keine Gebühren mehr für Kindergärten. Viele Familien bekommen Geld zurück.",
         "links": [
           {
-            "title": "Ecke rutscht durch – Ebnoutalib trifft zum Frankfurter Ausgleich in Gladbach",
-            "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-ecke-rutscht-durch-ebnoutalib-trifft-zum-ausgleich.html"
-          },
-          {
-            "title": "Befreiungsschlag verpasst – Schlusslicht Gladbach verspielt zwei Führungen",
-            "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-kein-befreiungsschlag-schlusslicht-verspielt-zwei-fuehrungen.html"
+            "title": "Deutsche Großstadt streicht Kita-Gebühren: Für Eltern gibt es sogar Geld zurück",
+            "url": "https://www.chip.de/news/geld-finanzen-recht/deutsche-grossstadt-streicht-kita-gebuehren-fuer-eltern-gibt-es-sogar-geld-zurueck_5140ce05-5507-4f78-9704-d200bb825d60.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Eintracht Frankfurt Draws with Gladbach Amidst Relegation Battle",
-        "headline_de": "Eintracht Frankfurt spielt unentschieden gegen Gladbach im Abstiegskampf",
-        "headline_easy": "Frankfurt spielt unentschieden gegen Gladbach",
-        "summary_en": "Eintracht Frankfurt secured a draw in their match against Borussia Mönchengladbach, who are currently at the bottom of the Bundesliga standings. The game saw Gladbach take an early lead, but Frankfurt managed to fight back for a point.",
-        "summary_de": "Eintracht Frankfurt hat in ihrem Spiel gegen Borussia Mönchengladbach, die derzeit am Tabellenende der Bundesliga stehen, ein Unentschieden erreicht. Gladbach ging früh in Führung, aber Frankfurt kämpfte sich zurück und holte einen Punkt.",
-        "summary_easy": "Frankfurt spielte gegen Gladbach. Gladbach ist ganz unten in der Tabelle. Gladbach war zuerst vorne. Aber Frankfurt hat es geschafft, ein Unentschieden zu spielen.",
+        "headline_en": "Hesse Introduces New Radio Regulations for UKW and DAB+",
+        "headline_de": "Hessen führt neue Regeln für UKW und DAB+ ein",
+        "headline_easy": "In Hessen gibt es neue Regeln für Radio.",
+        "summary_en": "The state of Hesse has enacted a comprehensive amendment to its media law, introducing new regulations for both UKW and DAB+ radio broadcasts. These changes aim to update the broadcasting landscape within the region.",
+        "summary_de": "In Hessen tritt eine umfassende Novelle des Mediengesetzes in Kraft, die neue Regeln für UKW und DAB+ Radio vorsieht. Diese Änderungen gestalten die Rundfunklandschaft in der Region neu.",
+        "summary_easy": "Hessen ist ein Bundesland in Deutschland. Dort gibt es jetzt neue Regeln für Radio. Die Regeln sind für UKW und DAB+.",
         "links": [
           {
-            "title": "Ecke rutscht durch – Ebnoutalib trifft zum Frankfurter Ausgleich in Gladbach",
-            "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-ecke-rutscht-durch-ebnoutalib-trifft-zum-ausgleich.html"
-          },
-          {
-            "title": "Schwere Aufgabe gegen Frankfurt – Gladbach sucht einen Strohhalm im Abstiegskampf",
-            "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-schlusslicht-sucht-strohhalm-im-abstiegskampf.html"
+            "title": "Radio in Hessen: Diese Regeln sind neu bei UKW und DAB+",
+            "url": "https://www.teltarif.de/radio-dabplus-ukw-hessen-gesetz-novelle/news/108513.html"
           }
         ]
       }
     ]
   },
-  "dresden": []
+  "dresden": [
+    {
+      "price": "380 €",
+      "address": "Breitscheidstraße 68, 01157 Dresden",
+      "district": "Lindenau",
+      "size": "45 m²",
+      "rooms": "2",
+      "title": "2-Zimmer-Wohnung mit Balkon in ruhiger Lage",
+      "url": "https://www.immobilienscout24.de/expose/147761001?referrer=search-result&articleId=147761001",
+      "source": "Immoscout24.de"
+    },
+    {
+      "price": "410 €",
+      "address": "Augustusweg 11, 01169 Dresden",
+      "district": "Gompitz",
+      "size": "42 m²",
+      "rooms": "1.5",
+      "title": "Helle 1,5-Zimmer-Wohnung in Dresden-Gompitz",
+      "url": "https://www.immowelt.de/expose/260533071",
+      "source": "Immowelt.de"
+    },
+    {
+      "price": "420 €",
+      "address": "Am Königsbrücker Park 4, 01109 Dresden",
+      "district": "Klotzsche",
+      "size": "40 m²",
+      "rooms": "1",
+      "title": "Gemütliche 1-Zimmer-Wohnung in Klotzsche",
+      "url": "https://www.vonovia.de/wohnen/wohnung-finden/sachsen/dresden/klotzsche/am-koenigsbruecker-park-4-01109-dresden#/detail/1014330614",
+      "source": "Vonovia.de"
+    },
+    {
+      "price": "430 €",
+      "address": "Friedrichstraße 18, 01067 Dresden",
+      "district": "Seevorstadt",
+      "size": "38 m²",
+      "rooms": "1",
+      "title": "Stadtwohnung Nähe Zentrum",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/1-raum-wohnung-dresden-friedrichstr-nahe-zentrum-kaltmiete-430e/2700172481-204-1713",
+      "source": "Kleinanzeigen.de"
+    },
+    {
+      "price": "440 €",
+      "address": "Schillingstraße 5, 01157 Dresden",
+      "district": "Lindenau",
+      "size": "48 m²",
+      "rooms": "2",
+      "title": "Sonnige 2-Zimmer-Wohnung mit Balkon",
+      "url": "https://www.wohnungsboerse.net/wohnung-dresden/schillingstrasse-5-verfuegbar-ab-sofort/187032",
+      "source": "Wohnungsboerse.net"
+    },
+    {
+      "price": "445 €",
+      "address": "Königsbrücker Landstraße 118, 01109 Dresden",
+      "district": "Klotzsche",
+      "size": "41 m²",
+      "rooms": "1.5",
+      "title": "Schöne 1,5 Zimmer Wohnung in Klotzsche",
+      "url": "https://www.immowelt.de/expose/260532950",
+      "source": "Immowelt.de"
+    }
+  ]
 }
