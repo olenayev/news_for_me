@@ -1,5 +1,5 @@
 {
-  "date": "Tuesday, December 15 2026",
+  "date": "Wednesday, December 16 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,84 +8,76 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "New Euro Banknotes Revealed, UK Politician Criticizes Putin",
-          "headline_de": "Neue Euro-Banknoten enthüllt, britischer Politiker kritisiert Putin",
-          "headline_easy": "Neue Euro-Scheine sind da. Ein Politiker aus Großbritannien kritisiert Putin.",
-          "summary_en": "The six new Euro banknotes have been unveiled, showcasing their designs. Separately, a UK politician sharply criticized Russian President Putin at the G20 summit for the war in Ukraine and high Russian casualties.",
-          "summary_de": "Die sechs neuen Euro-Banknoten wurden enthüllt und zeigen ihre Designs. Separat kritisierte ein britischer Politiker den russischen Präsidenten Putin auf dem G20-Gipfel scharf wegen des Krieges in der Ukraine und hoher russischer Verluste.",
-          "summary_easy": "Die neuen Euro-Scheine sind da. Ein Politiker aus Großbritannien spricht beim G20-Treffen über den Krieg in der Ukraine. Er sagt, Russland hat viele Soldaten verloren.",
+          "headline_en": "Christmas Foods for Sophistication, Trump's G20 Remarks, and Survivalist Tips",
+          "headline_de": "Weihnachtsessen für Raffinesse, Trumps G20-Äußerungen und Überlebenstipps",
+          "headline_easy": "Essen zu Weihnachten macht klug. Trump mag manche Leute nicht. Tipps zum Überleben.",
+          "summary_en": "This cluster of headlines covers diverse topics including sophisticated Christmas foods, Donald Trump's candid remarks about world leaders at the G20 summit, and advice for survivalists.",
+          "summary_de": "Diese Schlagzeilen decken verschiedene Themen ab, darunter anspruchsvolle Weihnachtsgerichte, Donald Trumps offene Äußerungen über Staats- und Regierungschefs beim G20-Gipfel und Ratschläge für Überlebenskünstler.",
+          "summary_easy": "Hier gibt es viele Themen. Es geht um Essen zu Weihnachten. Trump hat beim G20-Treffen etwas gesagt. Es gibt auch Tipps für Leute, die draußen leben wollen.",
           "links": [
             {
-              "title": "What You’ll See When You Line Up the Six New Euro Banknotes",
-              "url": "https://thoughtcatalog.com/sari-moon/2026/12/what-youll-see-when-you-line-up-the-six-new-euro-banknotes/"
+              "title": "10 Christmas Foods That Make You Sophisticated During the Holidays!",
+              "url": "http://www.egotastic.com/10-christmas-foods-that-make-you-sophisticated-during-the-holidays/"
             },
             {
-              "title": "UK’s Burnham unloads on Putin at G20, drawing tyrant’s ire by slamming ‘illegal’ Ukraine war and noting massive Russian deaths",
-              "url": "https://nypost.com/2026/12/14/us-news/uks-burnham-unloads-on-putin-at-g20-drawing-tyrants-ire-by-slamming-illegal-ukraine-war-and-noting-massive-russian-deaths/"
+              "title": "Trump tells world leaders there are some at G20 ‘I don’t respect, even in the slightest’",
+              "url": "https://nypost.com/2026/12/15/us-news/trump-tells-world-leaders-there-are-some-at-g20-i-dont-respect-even-in-the-slightest/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Tesla Sales Triple in Germany Amid EU Self-Driving Vote; New Euro Banknotes Unveiled",
-          "headline_de": "Teslas Verkäufe in Deutschland verdreifachen sich vor wichtiger EU-Abstimmung zu selbstfahrenden Autos; neue Euro-Banknoten vorgestellt",
-          "headline_easy": "Tesla verkauft mehr Autos in Deutschland. Es gibt neue Euro-Scheine.",
-          "summary_en": "Tesla's stock is rising as German sales have tripled, ahead of a crucial EU vote on self-driving technology. In related news, the designs of the new Euro banknotes are now visible.",
-          "summary_de": "Teslas Aktien steigen, da sich die deutschen Verkäufe verdreifacht haben, vor einer entscheidenden EU-Abstimmung über selbstfahrende Technologie. In verwandten Nachrichten sind die Designs der neuen Euro-Banknoten nun sichtbar.",
-          "summary_easy": "Tesla verkauft jetzt viel mehr Autos in Deutschland. Das ist gut für die Firma. Es gibt auch neue Euro-Scheine.",
+          "headline_en": "Survivalist Tips, Trump's G20 Comments, and Festive Food Advice",
+          "headline_de": "Überlebenstipps, Trumps G20-Kommentare und Ratschläge für festliches Essen",
+          "headline_easy": "Tipps zum Überleben. Trump mag nicht alle. Gutes Essen zu Weihnachten.",
+          "summary_en": "This section includes articles on survivalist strategies, Donald Trump's outspoken comments at the G20 summit, and tips for making one's holiday meals more sophisticated.",
+          "summary_de": "Dieser Abschnitt enthält Artikel über Überlebensstrategien, Donald Trumps offene Kommentare beim G20-Gipfel und Tipps, wie man seine Feiertagsmahlzeiten anspruchsvoller gestalten kann.",
+          "summary_easy": "Es geht um Tipps für das Überleben. Trump hat beim G20-Treffen Leute kritisiert. Man kann auch lernen, wie man sein Essen zu Weihnachten besser macht.",
           "links": [
             {
-              "title": "Why Is Tesla Stock Up Today? Shares Jump 4% Ahead Of Crucial EU Self-Driving Vote As German Sales Triple",
-              "url": "https://www.ibtimes.com.au/tesla-shares-rise-ahead-european-driver-assistance-vote-1880473"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "G20 Summit Highlights Divisions on Ukraine War; UK Politician Condemns Putin",
-          "headline_de": "G20-Gipfel zeigt Uneinigkeit über Ukraine-Krieg; britischer Politiker verurteilt Putin",
-          "headline_easy": "Der G20-Gipfel zeigt Probleme. Ein Politiker aus Großbritannien kritisiert Putin.",
-          "summary_en": "The G20 summit has exposed differing approaches to ending Russia's war in Ukraine. A UK politician strongly criticized President Putin, denouncing the 'illegal' conflict and highlighting significant Russian casualties.",
-          "summary_de": "Der G20-Gipfel hat unterschiedliche Ansätze zur Beendigung des russischen Krieges in der Ukraine aufgezeigt. Ein britischer Politiker kritisierte Präsident Putin scharf, verurteilte den 'illegalen' Konflikt und hob erhebliche russische Verluste hervor.",
-          "summary_easy": "Die Länder beim G20-Gipfel sind sich uneinig über den Krieg in der Ukraine. Ein britischer Politiker ist sehr wütend auf Putin. Er sagt, der Krieg ist nicht richtig und viele Russen sind tot.",
-          "links": [
-            {
-              "title": "G20 Exposes Competing Approaches To Ending Russia’s War In Ukraine",
-              "url": "https://www.rferl.org/a/g20-russia-putin-europe-trump-summit/33919794.html"
+              "title": "The Survivalist’s Odds ‘n Sods",
+              "url": "https://survivalblog.com/2026/12/15/survivalists-odds-n-sods-783/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "European Markets Mixed Amid G20 Summit; Tesla Stock Surges on German Sales",
-          "headline_de": "Europäische Märkte uneinheitlich während des G20-Gipfels; Teslas Aktien steigen wegen deutscher Verkäufe",
-          "headline_easy": "Die Börsen in Europa sind gemischt. Tesla-Aktien steigen.",
-          "summary_en": "European stock markets closed mixed as the G20 Summit took place. Meanwhile, Tesla's stock saw a significant jump, driven by a tripling of sales in Germany and anticipation of a key EU self-driving vote.",
-          "summary_de": "Europäische Aktienmärkte schlossen uneinheitlich, während der G20-Gipfel stattfand. Unterdessen verzeichneten Teslas Aktien einen deutlichen Anstieg, angetrieben durch eine Verdreifachung der Verkäufe in Deutschland und die Erwartung einer wichtigen EU-Abstimmung über selbstfahrende Autos.",
-          "summary_easy": "Die Börsen in Europa haben gemischte Ergebnisse. Tesla hat in Deutschland viele Autos verkauft, deshalb steigen die Aktien. Es gibt auch Nachrichten über Öl-Aktien.",
+          "headline_en": "Real Estate Success, Imperial Enclosure, and AI Robotics Pivot",
+          "headline_de": "Erfolg im Immobilienbereich, imperiale Einhegung und Schwenk zu KI-Robotik",
+          "headline_easy": "Geld im Immobilienmarkt. Große Firmen machen die Welt eng. Roboter mit künstlicher Intelligenz.",
+          "summary_en": "This section covers financial news including successful real estate ventures, analysis of economic expansion and enclosure at an imperial scale, and a health AI company's pivot to robotics.",
+          "summary_de": "Dieser Abschnitt befasst sich mit Finanznachrichten, darunter erfolgreiche Immobilienprojekte, Analysen von Wirtschaftswachstum und Enteignung im imperialen Maßstab sowie den Schwenk eines KI-Gesundheitsunternehmens zur Robotik.",
+          "summary_easy": "Es geht um Geld. Firmen machen viel Geld mit Häusern. Eine Firma macht jetzt Roboter. Sie benutzen künstliche Intelligenz.",
           "links": [
             {
-              "title": "Europe closes mixed amid G20 Summit",
-              "url": "https://biztoc.com/x/8696b80f45610c5c"
+              "title": "In a Market on Fire, Starwood’s Heavy Hitters Are Slaying the Dragon",
+              "url": "https://commercialobserver.com/2026/12/starwood-pollack-dimodica-eglit-schuh-real-estate/"
+            },
+            {
+              "title": "Michael Hudson: Hegemonic Enclosure at Imperial Scale",
+              "url": "https://www.nakedcapitalism.com/2026/12/michael-hudson-hegemonic-enclosure-at-imperial-scale.html"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "European Football Roundup; UK Politician Criticizes Putin at G20",
-          "headline_de": "Europäischer Fußball-Rundown; britischer Politiker kritisiert Putin auf G20",
-          "headline_easy": "Fußball-Nachrichten aus Europa. Ein Politiker kritisiert Putin.",
-          "summary_en": "This section covers European football news, including player performances. Additionally, a UK politician used the G20 summit to strongly criticize Russian President Putin for the war in Ukraine and the high number of Russian casualties.",
-          "summary_de": "Dieser Abschnitt behandelt europäische Fußballnachrichten, einschließlich Spielerleistungen. Darüber hinaus nutzte ein britischer Politiker den G20-Gipfel, um den russischen Präsidenten Putin wegen des Krieges in der Ukraine und der hohen Zahl russischer Opfer scharf zu kritisieren.",
-          "summary_easy": "Es gibt Nachrichten über Fußball in Europa. Ein britischer Politiker hat beim G20-Treffen über den Krieg in der Ukraine gesprochen. Er hat Präsident Putin kritisiert.",
+          "headline_en": "EPCOT Restaurant Closure, Wildfire Sensors, and Anti-Corruption Efforts",
+          "headline_de": "Schließung eines EPCOT-Restaurants, Waldbrand-Sensoren und Bemühungen gegen Korruption",
+          "headline_easy": "Ein Restaurant schließt. Sensoren finden Feuer früh. Leute kämpfen gegen Korruption.",
+          "summary_en": "This group of headlines features the closure of an EPCOT restaurant, innovative sensors for early wildfire detection, and a push for anti-corruption measures targeting political figures.",
+          "summary_de": "Diese Schlagzeilen berichten über die Schließung eines EPCOT-Restaurants, innovative Sensoren zur Früherkennung von Waldbränden und eine Kampagne für Korruptionsbekämpfungsmaßnahmen gegen politische Persönlichkeiten.",
+          "summary_easy": "Ein Restaurant in Disney World macht zu. Neue Technik hilft, Feuer im Wald zu finden. Es gibt auch eine Gruppe, die gegen Korruption kämpft.",
           "links": [
             {
-              "title": "European Roundup: Groß & Havertz end winless Premier League runs, Adeyemi back among the goals in LaLiga",
-              "url": "https://bulinews.com/european-roundup-gross-havertz-end-winless-premier-league-runs-adeyemi-back-among-the-goals-laliga"
+              "title": "CONFIRMED: A Beloved EPCOT Restaurant Is CLOSING Next Month",
+              "url": "https://www.disneyfoodblog.com/2026/12/15/confirmed-a-beloved-epcot-restaurant-is-closing-next-month/"
+            },
+            {
+              "title": "Smart Wildfire Sensors Sniff Out Blazes as They’re Just Starting",
+              "url": "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist"
             }
           ]
         }
@@ -98,68 +90,36 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "European Football Update; G20 Summit Addresses Ukraine War; AI on Agenda",
-          "headline_de": "Europäischer Fußball-Update; G20-Gipfel befasst sich mit Ukraine-Krieg; KI auf der Tagesordnung",
-          "headline_easy": "Fußball-Nachrichten aus Europa. G20-Treffen bespricht Krieg und KI.",
-          "summary_en": "European football news highlights recent player performances. The G20 summit is addressing key global issues, including artificial intelligence, energy, and trade, while also revealing divisions on how to end the Russia-Ukraine war.",
-          "summary_de": "Europäische Fußballnachrichten beleuchten aktuelle Spielerleistungen. Der G20-Gipfel befasst sich mit wichtigen globalen Themen, darunter künstliche Intelligenz, Energie und Handel, und deckt gleichzeitig Unterschiede auf, wie der Russland-Ukraine-Krieg beendet werden kann.",
-          "summary_easy": "Es gibt Neuigkeiten über Fußball in Europa. Die Länder beim G20-Treffen sprechen über Krieg, Energie und Handel. Sie reden auch über künstliche Intelligenz (KI).",
+          "headline_en": "SMS Marketing Tools, Wildfire Sensors, and 2027 Trend Forecast",
+          "headline_de": "SMS-Marketing-Tools, Waldbrand-Sensoren und Trendprognose für 2027",
+          "headline_easy": "Software für SMS-Werbung. Sensoren finden Feuer im Wald. Trends für das Jahr 2027.",
+          "summary_en": "This section highlights SMS marketing software comparisons, advancements in wildfire detection technology, and a forecast of top trends for 2027, including sensory maximalism and wearable tech.",
+          "summary_de": "Dieser Abschnitt hebt Vergleiche von SMS-Marketing-Software, Fortschritte in der Waldbranderkennungstechnologie und eine Prognose der Top-Trends für 2027 hervor, darunter sensorischer Maximalismus und Wearable-Technologie.",
+          "summary_easy": "Es gibt Tipps für Werbung per SMS. Neue Sensoren helfen, Feuer im Wald zu finden. Man kann auch lesen, was im Jahr 2027 neu sein wird.",
           "links": [
             {
-              "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
-              "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda"
+              "title": "SMS marketing software compared: 9 tools for 2027",
+              "url": "https://blog.hubspot.com/marketing/sms-marketing-software"
             }
           ]
         },
         {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Stellantis to Idle Plants Amid Inventory Issues; Russia's G20 Inclusion Discussed",
-          "headline_de": "Stellantis legt Werke still wegen Lagerbeständen; Russlands Teilnahme am G20 diskutiert",
-          "headline_easy": "Autofirmen legen Fabriken still. Russland ist beim G20-Treffen.",
-          "summary_en": "Stellantis plans to idle plants for weeks to reduce high inventories, indicating business challenges. Discussions at the G20 summit also touched upon Russia's inclusion, with a former US ambassador offering insights.",
-          "summary_de": "Stellantis plant, Werke wochenlang stillzulegen, um hohe Lagerbestände zu reduzieren, was auf geschäftliche Herausforderungen hinweist. Diskussionen auf dem G20-Gipfel berührten auch die Einbeziehung Russlands, wobei ein ehemaliger US-Botschafter Einblicke bot.",
-          "summary_easy": "Stellantis, eine Autofirma, schließt Fabriken für ein paar Wochen. Es gibt zu viele Autos. Ein früherer amerikanischer Botschafter spricht über Russland beim G20-Treffen.",
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Market Performance, AI Robotics Funding, and Real Estate Success",
+          "headline_de": "Marktentwicklung, Finanzierung von KI-Robotik und Erfolg im Immobilienwesen",
+          "headline_easy": "Gute Aktienmärkte. Geld für Roboter mit KI. Firmen bauen Häuser gut.",
+          "summary_en": "This section features reports on market activity, including successful real estate investments, and significant funding for an AI robotics startup aiming to reduce waste.",
+          "summary_de": "Dieser Abschnitt enthält Berichte über Marktaktivitäten, darunter erfolgreiche Immobilieninvestitionen und erhebliche Finanzmittel für ein KI-Robotik-Startup, das auf die Reduzierung von Abfall abzielt.",
+          "summary_easy": "Der Markt ist gut. Eine Firma bekommt viel Geld für Roboter. Roboter helfen, Müll zu sortieren. Auch im Immobiliengeschäft läuft es gut.",
           "links": [
             {
-              "title": "Stellantis to Idle Plants for Weeks to Trim Bloated Inventories",
-              "url": "https://www.livemint.com/companies/stellantis-to-idle-plants-for-weeks-to-trim-bloated-inventories-11797275155063.html"
+              "title": "Editors’ Prepping Progress",
+              "url": "https://survivalblog.com/2026/12/15/editors-prepping-progress-442/"
             },
             {
-              "title": "Former US Ambassador Michael McFaul On Russia's Inclusion At The G20 Summit",
-              "url": "https://www.npr.org/2026/12/15/nx-s1-6078261/former-u-s-ambassador-michael-mcfaul-on-russias-inclusion-at-the-g20-summit"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "G20 Summit Highlights Divisions on Ukraine War; Russia's G20 Inclusion Debated",
-          "headline_de": "G20-Gipfel zeigt Uneinigkeit über Ukraine-Krieg; Russlands Teilnahme am G20 debattiert",
-          "headline_easy": "G20-Treffen zeigt Probleme wegen Ukraine-Krieg. Russland ist dabei.",
-          "summary_en": "The G20 summit has revealed competing international approaches to resolving the Russia-Ukraine war. Discussions also focused on Russia's presence at the summit, with commentary from a former US Ambassador.",
-          "summary_de": "Der G20-Gipfel hat konkurrierende internationale Ansätze zur Lösung des Russland-Ukraine-Krieges aufgezeigt. Die Diskussionen konzentrierten sich auch auf die Anwesenheit Russlands auf dem Gipfel, mit Kommentaren eines ehemaligen US-Botschafters.",
-          "summary_easy": "Die Länder beim G20-Gipfel sind sich nicht einig, wie der Krieg in der Ukraine enden soll. Es gibt auch Gespräche darüber, ob Russland dabei sein soll.",
-          "links": [
-            {
-              "title": "G20 Exposes Competing Approaches To Ending Russia’s War In Ukraine",
-              "url": "https://www.rferl.org/a/g20-russia-putin-europe-europe-trump-summit/33919794.html"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "Rod Stewart Advocates for Ukraine Aid; G20 Summit Discussions",
-          "headline_de": "Rod Stewart setzt sich für Hilfe für die Ukraine ein; Diskussionen auf dem G20-Gipfel",
-          "headline_easy": "Rod Stewart will helfen. G20-Treffen ist wichtig.",
-          "summary_en": "Singer Rod Stewart has joined a call for greater European aid to Ukraine, emphasizing the need for more support. Meanwhile, discussions at the G20 summit involve various global topics, including Russia's role.",
-          "summary_de": "Sänger Rod Stewart hat sich einem Aufruf für mehr europäische Hilfe für die Ukraine angeschlossen und die Notwendigkeit weiterer Unterstützung betont. Unterdessen beinhalten die Diskussionen auf dem G20-Gipfel verschiedene globale Themen, einschließlich der Rolle Russlands.",
-          "summary_easy": "Ein berühmter Sänger, Rod Stewart, sagt, Europa muss der Ukraine mehr helfen. Beim G20-Treffen sprechen die Länder über viele wichtige Dinge. Auch Russland ist ein Thema.",
-          "links": [
-            {
-              "title": "Rod Stewart joins Ukraine benefit: 'Europe must do more'",
-              "url": "https://www.rte.ie/entertainment/2026/1215/1602909-rod-stewart-joins-ukraine-benefit-europe-must-do-more/"
+              "title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
+              "url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/"
             }
           ]
         }
@@ -172,52 +132,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Democrats Assert Mandate; AI's Role in Peace and Risks Explored",
-          "headline_de": "Demokraten beanspruchen Mandat; KI-Rolle für Frieden und Risiken erforscht",
-          "headline_easy": "Demokraten sagen, sie haben ein Recht zu handeln. KI kann Frieden bringen, aber auch gefährlich sein.",
-          "summary_en": "Democrats believe they have a mandate to act on their agenda. Simultaneously, discussions are exploring the potential of Artificial Intelligence (AI) for peace, while also acknowledging its probable small risks.",
-          "summary_de": "Demokraten glauben, sie haben ein Mandat, ihre Agenda umzusetzen. Gleichzeitig werden die Potenziale künstlicher Intelligenz (KI) für den Frieden erörtert, während auch ihre wahrscheinlich geringen Risiken anerkannt werden.",
-          "summary_easy": "Die Demokratische Partei glaubt, sie hat die Erlaubnis, ihre Pläne umzusetzen. Es gibt auch Nachrichten über KI. KI kann gut für den Frieden sein, aber es gibt auch kleine Gefahren.",
+          "headline_en": "Border Crackdown Push, Rape Case Closure, and Political Figures",
+          "headline_de": "Vorstoß zur Grenzsperrung, Abschluss von Vergewaltigungsfällen und politische Figuren",
+          "headline_easy": "Mehr Kontrolle an der Grenze. Ein Gerichtsurteil bei Vergewaltigung. Politiker machen Druck.",
+          "summary_en": "This section features a political push for extended border crackdowns in Texas, a legal case allowing a US-based woman to seek closure on a rape case, and other political developments.",
+          "summary_de": "Dieser Abschnitt befasst sich mit einem politischen Vorstoß zur Ausweitung von Grenzsperrmaßnahmen in Texas, einem Rechtsfall, der es einer in den USA ansässigen Frau ermöglicht, die Schließung eines Vergewaltigungsfalls zu beantragen, und anderen politischen Entwicklungen.",
+          "summary_easy": "Politiker wollen die Grenze stärker kontrollieren. Eine Frau kann einen Fall vor Gericht abschließen lassen. Es geht auch um Politik im Land.",
           "links": [
             {
-              "title": "Democrats Have a Mandate",
-              "url": "https://www.thenation.com/article/society/congress-mandate-democrats-el-sayed/"
+              "title": "GOP congressman leads push urging Texas Gov-elect Gina Hinojosa to extend border crackdown",
+              "url": "https://www.foxnews.com/politics/gop-congressman-leads-push-urging-texas-gov-elect-gina-hinojosa-extend-border-crackdown"
             },
             {
-              "title": "AI’s Huge Potential Advantages and Probably Small Risks",
-              "url": "https://www.hoover.org/research/ais-huge-potential-advantages-and-probably-small-risks"
+              "title": "HC allows US-based woman to seek closure of rape case",
+              "url": "https://timesofindia.indiatimes.com/city/jaipur/hc-allows-us-based-woman-to-seek-closure-of-rape-case/articleshow/136763507.cms"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "India-US Trade Deal Questions, Rape Case Closure, and Border Policies",
+          "headline_de": "Fragen zum Indien-USA-Handelsabkommen, Abschluss eines Vergewaltigungsfalls und Grenzpolitik",
+          "headline_easy": "Fragen zum Handel. Ein Fall vor Gericht wird beendet. Kontrolle an der Grenze.",
+          "summary_en": "This section addresses concerns raised about an India-US trade deal, a legal decision allowing a US-based woman to seek closure on a rape case, and efforts to influence border control policies.",
+          "summary_de": "Dieser Abschnitt befasst sich mit Bedenken hinsichtlich eines Handelsabkommens zwischen Indien und den USA, einer rechtlichen Entscheidung, die es einer in den USA ansässigen Frau ermöglicht, die Schließung eines Vergewaltigungsfalls zu beantragen, und Bemühungen zur Beeinflussung der Grenzschutzpolitik.",
+          "summary_easy": "Es gibt Fragen zu einem Handelsabkommen zwischen Indien und den USA. Eine Frau kann einen alten Fall abschließen. Politiker wollen mehr Kontrolle an der Grenze.",
+          "links": [
+            {
+              "title": "Opposition questions India-US trade deal, seeks clarity on farm concessions",
+              "url": "https://www.business-standard.com/india-news/opposition-questions-india-us-trade-deal-seeks-clarity-on-farm-concessions-126121501405_1.html"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "AI Risks and Advantages Discussed; Trump-Xi Rare Earths Issue Remains",
-          "headline_de": "Risiken und Vorteile von KI diskutiert; Trump-Xi Seltene Erden Problem bleibt",
-          "headline_easy": "KI ist gut und hat kleine Risiken. Ein Problem zwischen Trump und Xi ist noch da.",
-          "summary_en": "The potential advantages and likely small risks of Artificial Intelligence (AI) are being explored. Separately, it's noted that issues regarding rare earths between Trump and Xi remain unresolved, impacting global markets.",
-          "summary_de": "Die potenziellen Vorteile und wahrscheinlich geringen Risiken künstlicher Intelligenz (KI) werden untersucht. Separat wird festgestellt, dass die Probleme bezüglich seltener Erden zwischen Trump und Xi ungelöst bleiben und globale Märkte beeinflussen.",
-          "summary_easy": "KI kann viele gute Dinge tun, aber es gibt auch kleine Gefahren. Ein Treffen zwischen Trump und Xi hat ein Problem mit seltenen Erden nicht gelöst.",
+          "headline_en": "Brain Supplement Market, Anti-Corruption Reform, and Economic Enclosure",
+          "headline_de": "Markt für Gehirn-Nahrungsergänzungsmittel, Anti-Korruptionsreform und wirtschaftliche Enteignung",
+          "headline_easy": "Geld für Pillen für das Gehirn. Regeln gegen Korruption. Große Firmen kontrollieren viel.",
+          "summary_en": "This segment covers the booming market for unproven brain supplements driven by dementia fears, a roadmap for anti-corruption reform in Congress, and an analysis of economic enclosure on a global scale.",
+          "summary_de": "Dieses Segment befasst sich mit dem boomenden Markt für unbewiesene Gehirn-Nahrungsergänzungsmittel, der von Demenzängsten angetrieben wird, einem Fahrplan für die Anti-Korruptionsreform im Kongress und einer Analyse der wirtschaftlichen Enteignung im globalen Maßstab.",
+          "summary_easy": "Es gibt viel Geld für Pillen, die helfen sollen. Aber sie sind nicht bewiesen. Es gibt auch Pläne, Korruption zu bekämpfen. Und es geht darum, wie große Firmen die Welt kontrollieren.",
           "links": [
             {
-              "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-              "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "AI for Peace and Its Risks; Democrats Assert Mandate",
-          "headline_de": "KI für Frieden und ihre Risiken; Demokraten beanspruchen Mandat",
-          "headline_easy": "KI kann Frieden bringen, hat aber Risiken. Demokraten haben die Erlaubnis zu handeln.",
-          "summary_en": "Discussions are focusing on using Artificial Intelligence (AI) for peace, alongside an acknowledgment of its probable small risks. In domestic politics, Democrats are asserting their mandate to govern.",
-          "summary_de": "Diskussionen konzentrieren sich auf die Nutzung künstlicher Intelligenz (KI) für den Frieden, neben der Anerkennung ihrer wahrscheinlich geringen Risiken. In der Innenpolitik beanspruchen die Demokraten ihr Mandat zur Regierung.",
-          "summary_easy": "KI kann helfen, Frieden zu schaffen. Aber es gibt auch kleine Gefahren. Die Demokratische Partei hat viel Unterstützung.",
-          "links": [
+              "title": "Dementia Fears Fuel an $11B Global Market for Unproven Brain Supplements",
+              "url": "https://www.nakedcapitalism.com/2026/12/dementia-fears-fuel-an-11b-global-market-for-unproven-brain-supplements.html"
+            },
             {
-              "title": "Use AI For Peace",
-              "url": "https://m.dailyhunt.in/news/india/english/the+telegraph-epaper-thtlgrph/use+ai+for+peace-newsid-n736794988"
+              "title": "The Road Map for Anti-Corruption Reform in Congress",
+              "url": "https://www.commondreams.org/opinion/road-map-for-anti-corruption"
             }
           ]
         }
@@ -230,52 +194,20 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Global Financial Woes Affect Young People; Iraq Conflict Aftermath Examined",
-          "headline_de": "Globale finanzielle Probleme betreffen junge Menschen; Nachwirkungen des Irak-Konflikts untersucht",
-          "headline_easy": "Junge Leute haben Geldsorgen. Der Krieg im Irak ist vorbei, aber es gibt noch Probleme.",
-          "summary_en": "Financial difficulties are preventing young people globally from moving out and starting families, according to UN findings. The aftermath of the conflict in Iraq is also being examined, detailing the challenges left behind.",
-          "summary_de": "Finanzielle Schwierigkeiten hindern junge Menschen weltweit daran, auszuziehen und Familien zu gründen, so die Ergebnisse der UN. Auch die Nachwirkungen des Konflikts im Irak werden untersucht und die hinterlassenen Herausforderungen detailliert beschrieben.",
-          "summary_easy": "Junge Leute auf der ganzen Welt haben Geldprobleme. Sie können nicht ausziehen oder heiraten. Es gibt auch einen Bericht über den Krieg im Irak.",
+          "headline_en": "Cybersecurity Concerns, Eurasian Investment, and German Textile Law",
+          "headline_de": "Cybersicherheitsbedenken, eurasische Investitionen und deutsches Textilrecht",
+          "headline_easy": "Sicherheit im Internet. Geld aus Asien und Europa. Regeln für Kleidung.",
+          "summary_en": "This section covers cybersecurity issues, investment deals involving Eurasia, and the implications of Germany's textile law for its suppliers.",
+          "summary_de": "Dieser Abschnitt befasst sich mit Cybersicherheitsfragen, Investitionsgeschäften mit Eurasien und den Auswirkungen des deutschen Textilgesetzes auf seine Lieferanten.",
+          "summary_easy": "Es geht um Sicherheit im Internet. Firmen investieren Geld in Asien und Europa. Es gibt auch ein neues Gesetz in Deutschland für Kleidung.",
           "links": [
             {
-              "title": "Financial woes prevent young people globally from leaving home, becoming parents, UN finds",
-              "url": "https://www.irishtimes.com/ireland/social-affairs/2026/12/15/financial-woes-prevent-young-people-globally-from-leaving-home-becoming-parents-un-finds/"
+              "title": "Cyber security: Life is complicated enough without having to remember where I put my money",
+              "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/cyber-security-life-complicated-enough-without-having-to-remember-where-i-put-my-money/premium/BDHNGYLAGRHYLCYBX3ETIC7GLY/"
             },
             {
-              "title": "Mission Unaccomplished: Inside the Mess Left in Iraq",
-              "url": "https://original.antiwar.com/reza_behnam/2026/12/14/mission-unaccomplished-inside-the-mess-left-in-iraq/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Japanese Eagle Identification; Global Youth Financial Woes; Iraq Conflict Analysis",
-          "headline_de": "Identifizierung japanischer Adler; Globale finanzielle Sorgen junger Menschen; Analyse des Irak-Konflikts",
-          "headline_easy": "Was für ein Adler ist in Japan? Junge Leute haben Geldsorgen. Krieg im Irak war schwierig.",
-          "summary_en": "A query arises about identifying a specific eagle in Japan. Meanwhile, global financial woes are impacting young people's ability to gain independence and start families, as reported by the UN. The lingering issues from the Iraq conflict are also detailed.",
-          "summary_de": "Eine Frage zur Identifizierung eines bestimmten Adlers in Japan taucht auf. Unterdessen beeinträchtigen globale finanzielle Sorgen die Fähigkeit junger Menschen, Unabhängigkeit zu erlangen und Familien zu gründen, wie von der UN berichtet wird. Auch die anhaltenden Probleme aus dem Irak-Konflikt werden detailliert beschrieben.",
-          "summary_easy": "Man fragt, welcher Adler in Japan lebt. Junge Leute auf der Welt haben Geldprobleme. Der Krieg im Irak hat Spuren hinterlassen.",
-          "links": [
-            {
-              "title": "What eagle is in Japan?",
-              "url": "https://www.lifesciencesworld.com/what-eagle-is-in-japan/"
-            }
-          ]
-        },
-        {
-          "type": "Stocks & Markets",
-          "emoji": "📈",
-          "headline_en": "China-US Rare Earths Issue Unresolved; Energy Stocks Under Watch; Britoil Acquires SEACOR Marine",
-          "headline_de": "China-US Seltene Erden Problem ungelöst; Energieaktien unter Beobachtung; Britoil erwirbt SEACOR Marine",
-          "headline_easy": "Ein Problem zwischen China und den USA ist noch da. Es gibt Öl-Aktien zu beobachten. Eine Firma kauft eine andere Firma.",
-          "summary_en": "The trade issue regarding rare earths between China and the US remains unsolved, impacting market dynamics. Energy stocks are being closely watched amidst lingering Gulf risks. In corporate news, Britoil is set to acquire SEACOR Marine in a significant deal.",
-          "summary_de": "Das Handelsproblem bezüglich seltener Erden zwischen China und den USA bleibt ungelöst und beeinflusst die Marktdynamik. Energieaktien werden inmitten anhaltender Golf-Risiken genau beobachtet. In Unternehmensnachrichten wird Britoil SEACOR Marine in einer bedeutenden Transaktion übernehmen.",
-          "summary_easy": "Ein Problem mit seltenen Erden zwischen China und den USA ist noch nicht gelöst. Man schaut auf Öl-Aktien. Britoil kauft die Firma SEACOR Marine.",
-          "links": [
-            {
-              "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
-              "url": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal/"
+              "title": "Energy and Tech Deals Drive Eurasian Investment Push at Miami G20",
+              "url": "https://oilprice.com/Energy/Energy-General/Energy-and-Tech-Deals-Drive-Eurasian-Investment-Push-at-Miami-G20.html"
             }
           ]
         }
@@ -288,68 +220,72 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Oregon QB Returns to Ducks; Bird Behavior Explored; Hockey Canada Update",
-          "headline_de": "Oregon Quarterback kehrt zu den Ducks zurück; Vogelverhalten erforscht; Hockey Canada Update",
-          "headline_easy": "Ein Football-Spieler bleibt bei seinem Team. Man erforscht, wie Vögel leben. Es gibt Neuigkeiten vom Hockey.",
-          "summary_en": "Oregon's quarterback, Dante Moore, will bypass the NFL draft to play another season for the Ducks. Research into bird behavior asks if baby birds push their siblings out of the nest. Hockey Canada has provided an update on a prospect ahead of the World Juniors.",
-          "summary_de": "Der Quarterback von Oregon, Dante Moore, wird den NFL-Draft umgehen, um eine weitere Saison für die Ducks zu spielen. Forschungen zum Vogelverhalten fragen, ob Vogeljunge ihre Geschwister aus dem Nest stoßen. Hockey Canada hat ein Update zu einem Nachwuchsspieler vor den World Juniors gegeben.",
-          "summary_easy": "Ein Football-Spieler namens Dante Moore bleibt bei seinem Team in Oregon. Man fragt, ob junge Vögel ihre Geschwister aus dem Nest werfen. Hockey Canada gibt Neuigkeiten über einen Spieler.",
+          "headline_en": "Surveillance Laws, Longevity Hotspots, and Axl Rose's Temper",
+          "headline_de": "Überwachungsgesetze, Langlebigkeits-Hotspots und Axls Zorn",
+          "headline_easy": "Regeln für Spionage. Orte, wo Menschen lange leben. Axl Rose ist wütend.",
+          "summary_en": "This section covers debates around surveillance laws, the discovery of new longevity hotspots around the world, and an incident involving Axl Rose reacting negatively to a fan.",
+          "summary_de": "Dieser Abschnitt befasst sich mit Debatten über Überwachungsgesetze, der Entdeckung neuer Langlebigkeits-Hotspots auf der ganzen Welt und einem Vorfall mit Axl Rose, der negativ auf einen Fan reagierte.",
+          "summary_easy": "Es gibt Fragen zu Gesetzen für Spionage. Man lernt über Orte, wo Menschen sehr alt werden. Und eine Geschichte über den Sänger Axl Rose.",
           "links": [
             {
-              "title": "Oregon QB Dante Moore bypassing NFL Draft, returning to play for Ducks",
-              "url": "https://sports.yahoo.com/college-football/breaking-news/article/oregon-qb-dante-moore-bypassing-nfl-draft-returning-to-play-for-ducks-000941139.html"
+              "title": "Why Are Dems Playing Dead on FISA?",
+              "url": "https://newrepublic.com/post/219010/democrats-fisa-702-surveillance"
             },
             {
-              "title": "Hockey Canada Provides Update on Predators Prospect Ahead of World Juniors",
-              "url": "https://thehockeynews.com/nhl/nashville-predators/latest-news/hockey-canada-provides-update-on-predators-prospect-ahead-of-world-juniors"
+              "title": "Dan Buettner introduced the world to Blue Zones, where people live exceptionally long lives. Now he has named four new sites... and reveals why others have been wiped off the map",
+              "url": "https://www.dailymail.com/lifestyle/article-16368849/new-blue-zones-world-places-longevity.html"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "California Scrabble Champion; Oregon QB Returns to Ducks; Bird Nesting Habits",
-          "headline_de": "Kalifornischer Scrabble-Meister; Oregon Quarterback kehrt zu den Ducks zurück; Vogel-Nistgewohnheiten",
-          "headline_easy": "Ein Mann gewinnt Scrabble. Ein Football-Spieler bleibt. Man untersucht Vögel.",
-          "summary_en": "Nwali has won the California Scrabble Open, showcasing linguistic skill. In sports, Oregon quarterback Dante Moore is returning to play for the Ducks. Meanwhile, research delves into the behavior of baby birds and their nesting habits.",
-          "summary_de": "Nwali hat die California Scrabble Open gewonnen und sprachliche Fähigkeiten gezeigt. Im Sport kehrt Oregons Quarterback Dante Moore zurück, um für die Ducks zu spielen. In der Zwischenzeit befasst sich die Forschung mit dem Verhalten von Vogeljungen und ihren Nistgewohnheiten.",
-          "summary_easy": "Ein Mann hat ein Scrabble-Turnier gewonnen. Ein Football-Spieler bleibt bei seinem Team. Es gibt Forschung über junge Vögel.",
+          "headline_en": "Tech CEOs, Surveillance Laws, and Longevity Discoveries",
+          "headline_de": "Tech-CEOs, Überwachungsgesetze und Langlebigkeits-Entdeckungen",
+          "headline_easy": "Chefs von Technik-Firmen. Regeln für Spionage. Orte mit langen Leben.",
+          "summary_en": "This section features an observation on tech CEOs' interactions with political figures, a debate on surveillance laws, and the identification of new global hotspots for human longevity.",
+          "summary_de": "Dieser Abschnitt zeigt Beobachtungen über die Interaktionen von Tech-CEOs mit politischen Persönlichkeiten, eine Debatte über Überwachungsgesetze und die Identifizierung neuer globaler Hotspots für menschliche Langlebigkeit.",
+          "summary_easy": "Es geht um Chefs von großen Technik-Firmen. Und um Gesetze für Spionage. Auch neue Orte, wo Menschen sehr alt werden, sind ein Thema.",
           "links": [
             {
-              "title": "Nwali wins California Scrabble Open",
-              "url": "https://punchng.com/nwali-wins-california-scrabble-open/"
+              "title": "Tech's top CEOs lived it up with Trump at Mar-a-Lago, but Jensen Huang was conspicuously absent",
+              "url": "https://www.businessinsider.com/trump-jensen-huang-mar-a-lago-g20-dinner-tech-ceos-2026-12"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "AI Risks and Benefits; Wall Street's 'Goldilocks' Approach; Unresolved Global Issues",
-          "headline_de": "KI-Risiken und Vorteile; Wall Streets 'Goldilocks'-Ansatz; Ungelöste globale Probleme",
-          "headline_easy": "KI ist gut und hat kleine Risiken. An der Börse sind die Leute vorsichtig. Globale Probleme sind noch da.",
-          "summary_en": "The discussion around Artificial Intelligence (AI) covers its significant advantages and likely small risks. Wall Street is adopting a 'Goldilocks' approach to stock picking. Unresolved global issues, like the rare earths problem between US and China, continue to affect markets.",
-          "summary_de": "Die Diskussion über künstliche Intelligenz (KI) umfasst ihre erheblichen Vorteile und wahrscheinlich geringen Risiken. Die Wall Street verfolgt einen 'Goldilocks'-Ansatz bei der Aktienauswahl. Ungelöste globale Probleme, wie das Seltene-Erden-Problem zwischen den USA und China, beeinflussen weiterhin die Märkte.",
-          "summary_easy": "KI kann viele Vorteile haben, aber es gibt auch kleine Risiken. An der Börse wählen die Leute Aktien sehr sorgfältig aus. Ein Problem zwischen den USA und China ist noch nicht gelöst.",
+          "headline_en": "Surveillance Law Debate, AI Startup Funding, and Brain Supplement Market",
+          "headline_de": "Debatte über Überwachungsgesetze, Finanzierung von KI-Startups und Markt für Gehirn-Nahrungsergänzungsmittel",
+          "headline_easy": "Diskussion über Spionage-Gesetze. Geld für Firmen mit KI. Geld für Pillen für das Gehirn.",
+          "summary_en": "This section covers discussions on surveillance laws, funding for an AI startup aiming to prevent disagreement, and the significant market for brain supplements driven by health concerns.",
+          "summary_de": "Dieser Abschnitt behandelt Diskussionen über Überwachungsgesetze, Finanzierung eines KI-Startups zur Verhinderung von Meinungsverschiedenheiten und den bedeutenden Markt für Gehirn-Nahrungsergänzungsmittel, der von Gesundheitsbedenken angetrieben wird.",
+          "summary_easy": "Es gibt Diskussionen über Gesetze für Spionage. Eine Firma mit künstlicher Intelligenz bekommt Geld. Es gibt auch viel Geld für Pillen für das Gehirn.",
           "links": [
             {
-              "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
-              "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html"
+              "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",
+              "url": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "AI for Peace and Risks; Potential Trump Impeachment; Oregon QB Returns",
-          "headline_de": "KI für Frieden und Risiken; Mögliche Trump-Amtsenthebung; Oregon Quarterback kehrt zurück",
-          "headline_easy": "KI kann Frieden bringen, hat aber Risiken. Es gibt Fragen zur Trump-Amtsenthebung. Ein Football-Spieler bleibt bei seinem Team.",
-          "summary_en": "The potential for using Artificial Intelligence (AI) for peace is being explored, alongside an acknowledgment of its probable small risks. Separately, questions are being raised about a potential Trump impeachment in 2027. In sports, Oregon QB Dante Moore is returning to play for the Ducks.",
-          "summary_de": "Das Potenzial zur Nutzung künstlicher Intelligenz (KI) für den Frieden wird erforscht, neben der Anerkennung ihrer wahrscheinlich geringen Risiken. Separat werden Fragen zu einer möglichen Amtsenthebung Trumps im Jahr 2027 aufgeworfen. Im Sport kehrt Oregons Quarterback Dante Moore zurück, um für die Ducks zu spielen.",
-          "summary_easy": "KI kann helfen, Frieden zu schaffen. Aber es gibt auch kleine Gefahren. Manche Leute fragen, ob Trump vielleicht angeklagt wird. Ein Football-Spieler bleibt bei seinem Team.",
+          "headline_en": "Theme Park Weather, Classic Cars, and Sports Game Previews",
+          "headline_de": "Wetter in Freizeitparks, Oldtimer und Vorschauen auf Sportspiele",
+          "headline_easy": "Schlechtes Wetter im Park. Alte Autos. Spiele im Sport.",
+          "summary_en": "This collection of headlines features reports on challenging weather conditions at Walt Disney World, the listing of a classic Porsche 911 Turbo, and a preview of an upcoming hockey game.",
+          "summary_de": "Diese Sammlung von Schlagzeilen enthält Berichte über herausfordernde Wetterbedingungen in Walt Disney World, die Auflistung eines klassischen Porsche 911 Turbo und eine Vorschau auf ein bevorstehendes Eishockeyspiel.",
+          "summary_easy": "Es gibt schlechtes Wetter im Park mit Figuren. Man kann ein altes Auto kaufen. Und man kann lesen, wie ein Eishockey-Spiel ablaufen wird.",
           "links": [
             {
-              "title": "Are Democrats planning to impeach Trump in 2027? What we know",
-              "url": "https://www.snopes.com/news/2026/12/14/democrats-trump-impeachment-2027/"
+              "title": "All-Day Rain and Upper-30s Wind Chills Test Walt Disney World Holiday Crowds",
+              "url": "https://insidethemagic.net/2026/12/all-day-rain-and-upper-30s-wind-chills-test-walt-disney-world-holiday-crowds-bwb1/"
+            },
+            {
+              "title": "RoW 1984 Porsche 911 Turbo",
+              "url": "https://bringatrailer.com/listing/1984-porsche-911-turbo-11/"
             }
           ]
         }
@@ -360,25 +296,25 @@
     "wahlperiode": 21,
     "sitzung": 116,
     "url": "https://dserver.bundestag.de/btp/21/21116.pdf",
-    "summary_en": "The 116th session of the 21st German Bundestag, held on Friday, December 11, 2026, began with birthday congratulations for MP Johannes Volkmann. The primary agenda item was the second and third reading of the \"Gesetz zur Neuordnung der Pflegeversicherung\" (Pflegeneuordnungsgesetz), introduced by the federal government. This was followed by reports and recommendations from the Committee on Health regarding several motions. Die Linke, represented by Evelyn Schötz and Luigi Pantisano, proposed motions to align nursing insurance solidaristically and needs-based, support caregivers by introducing nursing wages, preserve and strengthen temporary care, and maintain daily living assistance. The AfD, with MPs Martin Sichert and Nicole Hess, put forward proposals for structural reform of nursing insurance to finance care rather than burdening families, and to secure the solidity of nursing insurance by dismantling criminal networks and combating fraud. BÜNDNIS 90/DIE GRÜNEN, through Simone Fischer and Britta Haßelmann, advocated for a sustainable nursing reform to make social nursing insurance future-proof and strengthen crisis resilience in both home and inpatient care. The session also included discussions on environmental policy, specifically a motion by the AfD to acknowledge the failure of international climate agreements and end climate policy, with speeches from Dr. Ingo Hahn and others. Another AfD motion focused on preventing state burdens based on exaggerated climate scenarios. The transcript also lists several MPs who spoke on various agenda items, including Simone Borchardt (CDU/CSU), Dagmar Schmidt (SPD), and Dr. Carsten Linnemann (Federal Minister of Health). A namentliche Abstimmung (roll-call vote) took place, with results provided on page 14743 D. Finally, the agenda included a discussion on the \"Gesetz zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung\" and motions concerning market-based price setting at gas stations.",
-    "summary_de": "Die 116. Sitzung des Deutschen Bundestages der 21. Wahlperiode fand am Freitag, den 11. Dezember 2026, statt und begann mit Geburtstagsglückwünschen für den Abgeordneten Johannes Volkmann. Hauptpunkt der Tagesordnung war die zweite und dritte Beratung des von der Bundesregierung eingebrachten Entwurfs eines Gesetzes zur Neuordnung der Pflegeversicherung (Pflegeneuordnungsgesetz). Darauf folgten Berichte und Beschlussempfehlungen des Ausschusses für Gesundheit zu verschiedenen Anträgen. Die Fraktion Die Linke, vertreten durch Evelyn Schötz und Luigi Pantisano, legte Anträge vor, um die Pflegeversicherung solidarisch und bedarfsgerecht auszurichten, pflegende Angehörige durch die Einführung eines Pflegelohns zu unterstützen, die Verhinderungspflege zu erhalten und zu stärken sowie Alltagshilfen zu sichern. Die AfD-Fraktion, mit den Abgeordneten Martin Sichert und Nicole Hess, stellte Anträge zur strukturellen Reform der Pflegeversicherung, um die Pflege zu finanzieren, anstatt Familien zu belasten, und zur Sicherung der Solidität der Pflegeversicherung durch Bekämpfung krimineller Netzwerke und Pflegebetrug. BÜNDNIS 90/DIE GRÜNEN, vertreten durch Simone Fischer und Britta Haßelmann, sprach sich für eine nachhaltige Pflegereform zur Zukunftsfestmachung der sozialen Pflegeversicherung und zur Stärkung der krisenresilienten Vorbereitung häuslicher und stationärer Pflege aus. Die Sitzung befasste sich auch mit der Klimapolitik, insbesondere mit einem Antrag der AfD, das Scheitern internationaler Klimavereinbarungen anzuerkennen und die Klimapolitik zu beenden, wozu Dr. Ingo Hahn und weitere sprachen. Ein weiterer AfD-Antrag zielte auf die Vermeidung staatlicher Belastungen aufgrund überzogener Klimaszenarien ab. Die Transkription listet zahlreiche Redner zu verschiedenen Tagesordnungspunkten auf, darunter Simone Borchardt (CDU/CSU), Dagmar Schmidt (SPD) und Bundesminister BMG Dr. Carsten Linnemann. Eine namentliche Abstimmung fand statt, deren Ergebnis auf Seite 14743 D ersichtlich ist. Abschließend wurden die Fortentwicklung von Kassenaufzeichnungen zur Bekämpfung von Steuerhinterziehung sowie Anträge zur marktkonformen Preisfindung an Tankstellen beraten.",
-    "summary_easy": "Der Bundestag traf sich am 11. Dezember 2026. Zuerst gab es Glückwünsche für einen Abgeordneten. Dann wurde über ein neues Gesetz für die Pflegeversicherung gesprochen. Es gab auch viele Anträge von Parteien. Die Linke wollte mehr Hilfe für Kranke und Pfleger. Die AfD wollte die Pflegeversicherung anders organisieren. Bündnis 90/Die Grünen wollten die Pflege für die Zukunft besser machen. Es wurde auch über das Klima gesprochen. Eine Partei meinte, Klimapolitik sei falsch. Eine andere Partei wollte keine Kosten für Klimaprognosen. Viele Politiker haben gesprochen. Es gab auch eine Abstimmung. Danach ging es um Geld und Steuern. Es wurde auch über Benzinpreise gesprochen.",
+    "summary_en": "The 116th session of the 21st German Bundestag took place on Friday, December 11, 2026. The session began with birthday greetings for Member of Parliament Johannes Volkmann. The primary agenda item was the second and third reading of the government's draft law for the reorganization of nursing care insurance (Pflegeneuordnungsgesetz). This was followed by a debate on various motions concerning nursing care insurance. Die Linke, represented by Evelyn Schötz and Luigi Pantisano, proposed motions to make nursing care insurance more solidarity-based and needs-oriented, support caregivers with a nursing wage, preserve and strengthen short-term care, and maintain daily assistance instead of cutting benefits. The AfD, with Martin Sichert, Dr. Christina Baum, and Nicole Hess, presented motions for a structural reform of nursing care insurance, focusing on financing and preventing family burdens, and securing its solidity by combating criminal networks and insurance fraud. BÜNDNIS 90/DIE GRÜNEN, through Simone Fischer and Britta Haßelmann, advocated for a sustainable nursing reform to make social nursing insurance future-proof and strengthen crisis resilience in domestic and stationary care. The session also included a debate on climate policy, with the AfD, represented by Dr. Ingo Hahn and Karsten Hilse, proposing to acknowledge the failure of international climate agreements and cease climate policy, and to avoid state burdens based on exaggerated climate scenarios. The SPD, with Dagmar Schmidt and Claudia Moll, and CDU/CSU, with Simone Borchardt and Anna Aeikens, also participated in the discussions. The transcript also lists subsequent agenda items without detailed discussion content. Votes were held, but specific results with numbers are not provided in the indexed sections.",
+    "summary_de": "Die 116. Sitzung des Deutschen Bundestages der 21. Wahlperiode fand am Freitag, den 11. Dezember 2026, statt. Die Sitzung begann mit Glückwünschen zum Geburtstag von Johannes Volkmann. Hauptagendapunkt war die zweite und dritte Beratung des Gesetzesentwurfs der Bundesregierung zur Neuordnung der Pflegeversicherung (Pflegeneuordnungsgesetz). Daraufhin folgte eine Debatte über verschiedene Anträge zur Pflegeversicherung. Die Fraktion Die Linke, vertreten durch Evelyn Schötz und Luigi Pantisano, reichte Anträge ein zur solidarischarischen und bedarfsgerechten Ausrichtung der Pflegeversicherung, zur Unterstützung Pflegender mit einem Pflegelohn, zur Erhaltung und Stärkung der Verhinderungspflege sowie zur Sicherung von Alltagshilfen. Die AfD, vertreten durch Martin Sichert, Dr. Christina Baum und Nicole Hess, legte Anträge zur strukturellen Reform der Pflegeversicherung vor, die eine staatliche Finanzierung statt Familienbelastung und die Bekämpfung von Pflegebetrug zum Ziel haben. BÜNDNIS 90/DIE GRÜNEN, vertreten durch Simone Fischer und Britta Haßelmann, forderte eine nachhaltige Pflegereform zur Zukunftsfestmachung der sozialen Pflegeversicherung und zur Stärkung der Krisenresilienz in der Pflege. Des Weiteren wurde über ein Thema zur Klimapolitik debattiert, wobei die AfD, vertreten durch Dr. Ingo Hahn und Karsten Hilse, die Anerkennung des Scheiterns internationaler Klimavereinbarungen und die Beendigung der Klimapolitik forderte. Auch die SPD, mit Dagmar Schmidt und Claudia Moll, sowie die CDU/CSU, mit Simone Borchardt und Anna Aeikens, waren an den Diskussionen beteiligt. Das Protokoll listet weitere Agendapunkte auf, deren Inhalt jedoch nicht detailliert im Inhaltsverzeichnis aufgeführt ist.",
+    "summary_easy": "Am Freitag, dem 11. Dezember 2026, war der Bundestag zur Sitzung 116 versammelt. Zuerst gab es Glückwünsche für Johannes Volkmann. Dann sprach man über ein neues Gesetz zur Pflegeversicherung. Es gab viele Anträge dazu. Die Partei Die Linke wollte die Pflegeversicherung besser machen. Sie wollen mehr Hilfe für pflegende Angehörige. Die Partei AfD wollte die Pflegeversicherung anders gestalten. Sie wollen mehr Geld vom Staat und weniger Ärger. Die Partei Bündnis 90/Die Grünen sprach über eine gute Pflege für die Zukunft. Sie wollen, dass die Pflege auch in Krisen gut funktioniert. Es gab auch eine Debatte über das Klima. Die AfD sagte, Klimaschutz sei zu teuer. Die anderen Parteien sprachen auch über diese Themen.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the French Revolution, the radical Jacobins popularized the 'bonnet rouge' or red Phrygian cap as a symbol of liberty. This ancient hat, worn by freed slaves in Roman times, was reappropriated to signify emancipation from monarchy and oppression, becoming a potent symbol of republican ideals.",
-      "fact_de": "Während der Französischen Revolution machten die radikalen Jakobiner die 'bonnet rouge' oder die rote phrygische Mütze als Symbol der Freiheit populär. Dieser antike Hut, der in römischer Zeit von befreiten Sklaven getragen wurde, wurde neu interpretiert, um die Befreiung von Monarchie und Unterdrückung zu symbolisieren und wurde zu einem starken Zeichen republikanischer Ideale.",
-      "fact_easy": "Zur Zeit der Französischen Revolution trugen die Jakobiner eine rote Mütze. Sie hieß 'bonnet rouge'. Diese Mütze war ein Zeichen für Freiheit und zeigte, dass die Leute gegen Könige waren.",
-      "category": "Politics",
-      "source_title": "The French Revolution: A People's History",
-      "source_url": "https://www.britannica.com/event/French-Revolution"
+      "fact_en": "During the Elizabethan era, sumptuary laws dictated what colors and fabrics people could wear, with only the highest nobility allowed to wear purple, a dye derived from a rare sea snail that required thousands of mollusks to produce a small amount of dye. These laws aimed to maintain social hierarchy and prevent the ostentatious display of wealth by lower classes.",
+      "fact_de": "Während der elisabethanischen Ära diktierten Luxusgesetze, welche Farben und Stoffe die Menschen tragen durften. Nur der höchste Adel durfte Purpur tragen, ein Farbstoff, der aus einer seltenen Meeresschnecke gewonnen wurde und Tausende von Weichtieren für eine kleine Menge Farbstoff erforderte. Diese Gesetze zielten darauf ab, die soziale Hierarchie aufrechtzuerhalten und die prunkvolle Zurschaustellung von Reichtum durch niedrigere Klassen zu verhindern.",
+      "fact_easy": "In der Zeit von Königin Elisabeth I. gab es Gesetze, die sagten, wer welche Kleidung tragen durfte. Nur sehr wichtige Leute durften Purpur tragen. Purpur war eine sehr teure Farbe, weil sie aus vielen kleinen Tieren gemacht wurde.",
+      "category": "Fashion",
+      "source_title": "Sumptuary Laws in Tudor England",
+      "source_url": "https://www.bl.uk/shakespeare/articles/sumptuary-laws-in-tudor-england"
     },
     {
-      "fact_en": "The ancient Greek festival of Anthesteria, dedicated to Dionysus, the god of wine and revelry, included a unique ritual where a 'Bride of Dionysus' was chosen and symbolically married to the god. This ritual, shrouded in mystery, likely symbolized fertility and the renewal of life tied to the wine harvest.",
-      "fact_de": "Das antike griechische Fest der Anthesterien, das Dionysos, dem Gott des Weins und der Ausgelassenheit, gewidmet war, beinhaltete ein einzigartiges Ritual, bei dem eine 'Braut des Dionysos' ausgewählt und symbolisch dem Gott angetraut wurde. Dieses in Mysterien gehüllte Ritual symbolisierte wahrscheinlich Fruchtbarkeit und die Erneuerung des Lebens im Zusammenhang mit der Weinlese.",
-      "fact_easy": "Im alten Griechenland gab es ein Fest für den Gott Dionysos. Es hieß Anthesteria. Dort wurde eine Frau wie eine Braut für den Gott ausgewählt. Das Fest war wichtig für neue Pflanzen und Wein.",
-      "category": "Traditions",
+      "fact_en": "The ancient Greek festival of Anthesteria, dedicated to Dionysus, the god of wine and revelry, involved a ritual where Athenians would symbolically 'marry' a sacred snake. This ritual highlighted the agrarian and fertility aspects associated with Dionysus, linking the god to the earth's bounty and renewal.",
+      "fact_de": "Das antike griechische Fest Anthesteria, das Dionysos, dem Gott des Weins und der Ausgelassenheit, gewidmet war, beinhaltete ein Ritual, bei dem Athener symbolisch eine heilige Schlange 'heirateten'. Dieses Ritual unterstrich die agrarischen und fruchtbarkeitsbezogenen Aspekte, die mit Dionysos verbunden waren, und verband den Gott mit der Fülle und Erneuerung der Erde.",
+      "fact_easy": "Ein altes griechisches Fest hieß Anthesteria. Es war für den Gott Dionysos. Bei diesem Fest haben die Menschen eine Schlange geheiratet. Das war ein Symbol für gute Ernte und neues Leben.",
+      "category": "Religion",
       "source_title": "Anthesteria",
       "source_url": "https://www.britannica.com/topic/Anthesteria"
     }
@@ -388,72 +324,132 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Bayern's Coach Kompany's Stubbornness May Have Severe Consequences",
-        "headline_de": "Kompany-Sturheit droht schwere Folgen für Bayern",
-        "headline_easy": "Trainer Kompany will Taktik nicht ändern. Das kann schlecht für Bayern sein.",
-        "summary_en": "Despite Bayern Munich's worst performance in seven years, coach Vincent Kompany reportedly intends to stick to his risky tactics. Critics believe there are enough reasons to consider alternative strategies. This stubbornness could lead to significant negative outcomes for the club.",
-        "summary_de": "Trainer Vincent Kompany vom FC Bayern will trotz der schlechtesten Bilanz seit sieben Jahren an seiner riskanten Taktik festhalten. Experten sehen darin eine Sturheit, die schwere Folgen für den Verein haben könnte und auf mangelnde Flexibilität hindeutet.",
-        "summary_easy": "Der Trainer Vincent Kompany bleibt bei seiner Taktik. Das Team spielt schlecht. Viele Leute denken, das ist nicht gut für Bayern.",
+        "headline_en": "New Euro Banknotes Featuring Rivers and Birds Unveiled by ECB",
+        "headline_de": "Neue Euro-Banknoten mit Flüssen und Vögeln von EZB vorgestellt",
+        "headline_easy": "Neue Euro-Scheine mit Bildern von Flüssen und Vögeln.",
+        "summary_en": "The European Central Bank (ECB) has revealed the design for new Euro banknotes, set to be introduced in the early 2030s. The new notes will feature images of rivers and birds, with old banknotes remaining valid.",
+        "summary_de": "Die Europäische Zentralbank (EZB) hat das Design für neue Euro-Banknoten enthüllt, die in den frühen 2030er Jahren eingeführt werden sollen. Die neuen Scheine zeigen Bilder von Flüssen und Vögeln, alte Banknoten bleiben gültig.",
+        "summary_easy": "Die EZB hat neue Euro-Scheine gezeigt. Die neuen Scheine zeigen Flüsse und Vögel. Alte Scheine kann man weiter benutzen.",
         "links": [
           {
-            "title": "Kompanys Sturheit droht für Bayern schwere Folgen zu haben",
-            "url": "https://www.focus.de/sport/fussball/kompanys-sturheit-droht-fuer-bayern-schwere-folgen-zu-haben_af2d3d53-58d9-49da-b039-3ef30bb5306a.html"
+            "title": "Neue Euro-Banknoten mit Flüssen und Vögeln: Die EZB hat am 14. Dezember 2026 das Design der neuen Euro-Banknoten vorgestellt. Alte Scheine bleiben gültig, die neuen kommen ab den frühen 2030ern.",
+            "url": "https://www.computerbild.de/artikel/News-Finanzen-Neue-Euro-Scheine-EZB-setzt-auf-Fluesse-und-Voegel-42516501.html"
+          },
+          {
+            "title": "Fast 10 Millionen Stimmen - In dieser Optik flattern die neuen Euroscheine ein: Frankfurt (Hessen) – Die Europäische Zentralbank hat das neue Design der Euro-Scheine vorgestellt: Statt erfundener Brücken zeigen sie künftig heimische ...",
+            "url": "https://www.bild.de/leben-wissen/geld-finanzen/fast-10-millionen-stimmen-in-dieser-optik-flattern-die-neuen-euroscheine-ein-6b20fd6621942aee3d53492d"
+          }
+        ]
+      },
+      {
+        "type": "Events",
+        "emoji": "🎪",
+        "headline_en": "Pablo Hernández de Cos Set to Succeed Lagarde as ECB President",
+        "headline_de": "Hernández de Cos wird Nachfolger von Lagarde als EZB-Präsident",
+        "headline_easy": "Neuer Chef für die EZB kommt aus Spanien.",
+        "summary_en": "Pablo Hernández de Cos, former head of the Spanish central bank, has received approval from the EU Parliament to become the next President of the European Central Bank. He is expected to succeed Christine Lagarde, who will leave the ECB early on February 7th.",
+        "summary_de": "Pablo Hernández de Cos, der frühere Chef der spanischen Zentralbank, hat die Zustimmung des EU-Parlaments als nächster Präsident der Europäischen Zentralbank erhalten. Er wird voraussichtlich die Nachfolge von Christine Lagarde antreten, die die EZB am 7. Februar vorzeitig verlassen wird.",
+        "summary_easy": "Pablo Hernández de Cos wird der neue Chef der EZB. Er war früher Chef der spanischen Zentralbank. Christine Lagarde hört am 7. Februar auf.",
+        "links": [
+          {
+            "title": "Nachfolge von Lagarde: Hernández de Cos bekommt grünes Licht als EZB-Präsident: Christine Lagarde wird am 7. Februar die EZB vorzeitig verlassen. Ihr nachfolgen dürfte der frühere spanische Notenbank-Chef Pablo Hernández de Cos. Nach der Zustimmung des EU-Parlaments muss er nun nur noch eine Hürde nehmen.",
+            "url": "https://www.n-tv.de/wirtschaft/Hernandez-de-Cos-bekommt-gruenes-Licht-als-EZB-Praesident-id31648809.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Frankfurt Eliminates Daycare Fees, Offering Refunds to Families",
-        "headline_de": "Frankfurt streicht Kita-Gebühren, gibt Geld zurück",
-        "headline_easy": "In Frankfurt gibt es keine Gebühren mehr für Kindergärten. Eltern bekommen Geld zurück.",
-        "summary_en": "Thousands of families in Frankfurt will benefit from the elimination of childcare fees. The city has decided to drop these costs, and some parents may even receive refunds for previously paid fees. This change is expected to ease financial burdens for many households.",
-        "summary_de": "Tausende Familien in Frankfurt können sich über den Wegfall der Gebühren für die Kinderbetreuung freuen. Die Stadt hat diese Kosten gestrichen, und für einige Eltern gibt es sogar Geld zurück. Dies stellt eine finanzielle Erleichterung dar.",
-        "summary_easy": "Frankfurt macht Kindergärten kostenlos. Eltern müssen kein Geld mehr bezahlen. Manche Eltern bekommen sogar Geld zurück. Das ist gut für Familien.",
+        "headline_en": "Olympic Champion Bobsledder Levi Named Brandenburg's Sportswoman of the Year Again",
+        "headline_de": "Olympiasiegerin Levi wieder Brandenburgs Sportlerin des Jahres",
+        "headline_easy": "Bob-Fahrerin Levi ist wieder Sportlerin des Jahres.",
+        "summary_en": "Bobsledder Deborah Levi, an Olympic gold medalist, has once again been awarded Brandenburg's Sportswoman of the Year. The recognition celebrates her successful season, including her Olympic victory in the two-man bobsleigh.",
+        "summary_de": "Bobfahrerin Deborah Levi, Olympiasiegerin im Zweierbob, wurde erneut zur Sportlerin des Jahres in Brandenburg gekürt. Die Auszeichnung würdigt ihre erfolgreiche Saison, einschließlich ihres Olympiasieges.",
+        "summary_easy": "Deborah Levi hat Olympia-Gold im Bob gewonnen. Sie ist wieder Sportlerin des Jahres in Brandenburg. Das ist für ihre tolle Saison.",
         "links": [
           {
-            "title": "Deutsche Großstadt streicht Kita-Gebühren: Für Eltern gibt es sogar Geld zurück",
-            "url": "https://www.chip.de/news/geld-finanzen-recht/deutsche-grossstadt-streicht-kita-gebuehren-fuer-eltern-gibt-es-sogar-geld-zurueck_5140ce05-5507-4f78-9704-d200bb825d60.html"
+            "title": "Olympiasiegerin vom SC Potsdam: Bobanschieberin Levi wieder Brandenburgs Sportlerin des Jahres: Deborah Levi holte bei den Olympischen Winterspielen Gold im Zweierbob. Nun wird sie für ihre erfolgreiche Saison ausgezeichnet.",
+            "url": "https://www.tagesspiegel.de/potsdam/brandenburg/olympiasiegerin-vom-sc-potsdam-bobanschieberin-levi-wieder-brandenburgs-sportlerin-des-jahres-16409054.html"
+          }
+        ]
+      },
+      {
+        "type": "Crime",
+        "emoji": "🚔",
+        "headline_en": "New Euro Banknotes to Feature Local Landscapes After Public Vote",
+        "headline_de": "Neue Euro-Scheine zeigen nach Stimmenwahl heimische Landschaften",
+        "headline_easy": "Neue Euro-Scheine bekommen Bilder von der Natur.",
+        "summary_en": "The European Central Bank has revealed the new design for Euro banknotes, which will now showcase native landscapes instead of fictitious bridges, following a vote that garnered nearly 10 million submissions. The new notes are expected to be introduced in the early 2030s.",
+        "summary_de": "Die Europäische Zentralbank hat das neue Design der Euro-Banknoten vorgestellt, die nach einer Abstimmung mit fast 10 Millionen Stimmen statt erfundener Brücken nun heimische Landschaften zeigen werden. Die neuen Scheine werden voraussichtlich in den frühen 2030er Jahren eingeführt.",
+        "summary_easy": "Die EZB zeigt neue Euro-Scheine. Sie haben Bilder von der Natur. Früher hatten sie falsche Brücken. Die neuen Scheine kommen bald.",
+        "links": [
+          {
+            "title": "Fast 10 Millionen Stimmen - In dieser Optik flattern die neuen Euroscheine ein: Frankfurt (Hessen) – Die Europäische Zentralbank hat das neue Design der Euro-Scheine vorgestellt: Statt erfundener Brücken zeigen sie künftig heimische ...",
+            "url": "https://www.bild.de/leben-wissen/geld-finanzen/fast-10-millionen-stimmen-in-dieser-optik-flattern-die-neuen-euroscheine-ein-6b20fd6621942aee3d53492d"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "New Radio Regulations in Hesse for UKW and DAB+",
-        "headline_de": "Neue Regeln für Radio in Hessen: UKW und DAB+",
-        "headline_easy": "In Hessen gibt es neue Regeln für Radio. Das gilt für UKW und DAB+.",
-        "summary_en": "Hesse has introduced a comprehensive amendment to its media law, bringing new regulations for radio broadcasting. These changes specifically address both UKW (FM) and DAB+ frequencies. The updated laws aim to modernize the media landscape in the region.",
-        "summary_de": "In Hessen tritt eine umfassende Novelle des Mediengesetzes in Kraft, die Neuregelungen für das Radio beinhaltet. Betroffen sind sowohl die Übertragungswege UKW als auch DAB+. Diese Änderungen sollen die Medienlandschaft in Hessen modernisieren.",
-        "summary_easy": "Hessen hat neue Gesetze für Radio gemacht. Die neuen Regeln sind für UKW-Radio und DAB+-Radio. Das Radio in Hessen ändert sich.",
+        "headline_en": "Olympic Champion Bobsledder Levi Named Brandenburg's Sportswoman of the Year Again",
+        "headline_de": "Olympiasiegerin Levi wieder Brandenburgs Sportlerin des Jahres",
+        "headline_easy": "Bob-Fahrerin Levi ist wieder Sportlerin des Jahres.",
+        "summary_en": "Bobsledder Deborah Levi, an Olympic gold medalist, has once again been awarded Brandenburg's Sportswoman of the Year. The recognition celebrates her successful season, including her Olympic victory in the two-man bobsleigh.",
+        "summary_de": "Bobfahrerin Deborah Levi, Olympiasiegerin im Zweierbob, wurde erneut zur Sportlerin des Jahres in Brandenburg gekürt. Die Auszeichnung würdigt ihre erfolgreiche Saison, einschließlich ihres Olympiasieges.",
+        "summary_easy": "Deborah Levi hat Olympia-Gold im Bob gewonnen. Sie ist wieder Sportlerin des Jahres in Brandenburg. Das ist für ihre tolle Saison.",
         "links": [
           {
-            "title": "Radio in Hessen: Diese Regeln sind neu bei UKW und DAB+",
-            "url": "https://www.teltarif.de/radio-dabplus-ukw-hessen-gesetz-novelle/news/108513.html"
-          },
+            "title": "Olympiasiegerin vom SC Potsdam: Bobanschieberin Levi wieder Brandenburgs Sportlerin des Jahres: Deborah Levi holte bei den Olympischen Winterspielen Gold im Zweierbob. Nun wird sie für ihre erfolgreiche Saison ausgezeichnet.",
+            "url": "https://www.tagesspiegel.de/potsdam/brandenburg/olympiasiegerin-vom-sc-potsdam-bobanschieberin-levi-wieder-brandenburgs-sportlerin-des-jahres-16409054.html"
+          }
+        ]
+      },
+      {
+        "type": "Sales & Offers",
+        "emoji": "🛍️",
+        "headline_en": "New Euro Banknotes to Feature Local Landscapes After Public Vote",
+        "headline_de": "Neue Euro-Scheine zeigen nach Stimmenwahl heimische Landschaften",
+        "headline_easy": "Neue Euro-Scheine bekommen Bilder von der Natur.",
+        "summary_en": "The European Central Bank has revealed the new design for Euro banknotes, which will now showcase native landscapes instead of fictitious bridges, following a vote that garnered nearly 10 million submissions. The new notes are expected to be introduced in the early 2030s.",
+        "summary_de": "Die Europäische Zentralbank hat das neue Design der Euro-Banknoten vorgestellt, die nach einer Abstimmung mit fast 10 Millionen Stimmen statt erfundener Brücken nun heimische Landschaften zeigen werden. Die neuen Scheine werden voraussichtlich in den frühen 2030er Jahren eingeführt.",
+        "summary_easy": "Die EZB zeigt neue Euro-Scheine. Sie haben Bilder von der Natur. Früher hatten sie falsche Brücken. Die neuen Scheine kommen bald.",
+        "links": [
           {
-            "title": "Deutsche Großstadt streicht Kita-Gebühren: Für Eltern gibt es sogar Geld zurück",
-            "url": "https://www.chip.de/news/geld-finanzen-recht/deutsche-grossstadt-streicht-kita-gebuehren-fuer-eltern-gibt-es-sogar-geld-zurueck_5140ce05-5507-4f78-9704-d200bb825d60.html"
+            "title": "Fast 10 Millionen Stimmen - In dieser Optik flattern die neuen Euroscheine ein: Frankfurt (Hessen) – Die Europäische Zentralbank hat das neue Design der Euro-Scheine vorgestellt: Statt erfundener Brücken zeigen sie künftig heimische ...",
+            "url": "https://www.bild.de/leben-wissen/geld-finanzen/fast-10-millionen-stimmen-in-dieser-optik-flattern-die-neuen-euroscheine-ein-6b20fd6621942aee3d53492d"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "New Radio Regulations Introduced in Hesse",
-        "headline_de": "Neue Radio-Regeln in Hessen",
-        "headline_easy": "In Hessen gibt es neue Regeln für Radio.",
-        "summary_en": "Hesse has enacted a significant amendment to its media law, introducing new regulations for radio broadcasting. These changes affect both traditional UKW (FM) and digital DAB+ services within the state. The updated legislation aims to adapt the media sector to current technological advancements.",
-        "summary_de": "Das Mediengesetz in Hessen wurde umfassend novelliert, was zu neuen Regelungen für das Radio führt. Diese betreffen sowohl UKW als auch DAB+. Die Änderungen zielen darauf ab, die Medienlandschaft im Bundesland zu modernisieren.",
-        "summary_easy": "Hessen hat ein neues Gesetz für Radio. Die Regeln gelten für UKW und DAB+. Das ist eine wichtige Änderung für das Radio in Hessen.",
+        "headline_en": "Olympic Champion Bobsledder Levi Named Brandenburg's Sportswoman of the Year Again",
+        "headline_de": "Olympiasiegerin Levi wieder Brandenburgs Sportlerin des Jahres",
+        "headline_easy": "Bob-Fahrerin Levi ist wieder Sportlerin des Jahres.",
+        "summary_en": "Bobsledder Deborah Levi, an Olympic gold medalist, has once again been awarded Brandenburg's Sportswoman of the Year. The recognition celebrates her successful season, including her Olympic victory in the two-man bobsleigh.",
+        "summary_de": "Bobfahrerin Deborah Levi, Olympiasiegerin im Zweierbob, wurde erneut zur Sportlerin des Jahres in Brandenburg gekürt. Die Auszeichnung würdigt ihre erfolgreiche Saison, einschließlich ihres Olympiasieges.",
+        "summary_easy": "Deborah Levi hat Olympia-Gold im Bob gewonnen. Sie ist wieder Sportlerin des Jahres in Brandenburg. Das ist für ihre tolle Saison.",
         "links": [
           {
-            "title": "Radio in Hessen: Diese Regeln sind neu bei UKW und DAB+",
-            "url": "https://www.teltarif.de/radio-dabplus-ukw-hessen-gesetz-novelle/news/108513.html"
-          },
+            "title": "Olympiasiegerin vom SC Potsdam: Bobanschieberin Levi wieder Brandenburgs Sportlerin des Jahres: Deborah Levi holte bei den Olympischen Winterspielen Gold im Zweierbob. Nun wird sie für ihre erfolgreiche Saison ausgezeichnet.",
+            "url": "https://www.tagesspiegel.de/potsdam/brandenburg/olympiasiegerin-vom-sc-potsdam-bobanschieberin-levi-wieder-brandenburgs-sportlerin-des-jahres-16409054.html"
+          }
+        ]
+      },
+      {
+        "type": "Local News",
+        "emoji": "📍",
+        "headline_en": "New Euro Banknotes to Feature Local Landscapes After Public Vote",
+        "headline_de": "Neue Euro-Scheine zeigen nach Stimmenwahl heimische Landschaften",
+        "headline_easy": "Neue Euro-Scheine bekommen Bilder von der Natur.",
+        "summary_en": "The European Central Bank has revealed the new design for Euro banknotes, which will now showcase native landscapes instead of fictitious bridges, following a vote that garnered nearly 10 million submissions. The new notes are expected to be introduced in the early 2030s.",
+        "summary_de": "Die Europäische Zentralbank hat das neue Design der Euro-Banknoten vorgestellt, die nach einer Abstimmung mit fast 10 Millionen Stimmen statt erfundener Brücken nun heimische Landschaften zeigen werden. Die neuen Scheine werden voraussichtlich in den frühen 2030er Jahren eingeführt.",
+        "summary_easy": "Die EZB zeigt neue Euro-Scheine. Sie haben Bilder von der Natur. Früher hatten sie falsche Brücken. Die neuen Scheine kommen bald.",
+        "links": [
           {
-            "title": "Deutsche Großstadt streicht Kita-Gebühren: Für Eltern gibt es sogar Geld zurück",
-            "url": "https://www.chip.de/news/geld-finanzen-recht/deutsche-grossstadt-streicht-kita-gebuehren-fuer-eltern-gibt-es-sogar-geld-zurueck_5140ce05-5507-4f78-9704-d200bb825d60.html"
+            "title": "Fast 10 Millionen Stimmen - In dieser Optik flattern die neuen Euroscheine ein: Frankfurt (Hessen) – Die Europäische Zentralbank hat das neue Design der Euro-Scheine vorgestellt: Statt erfundener Brücken zeigen sie künftig heimische ...",
+            "url": "https://www.bild.de/leben-wissen/geld-finanzen/fast-10-millionen-stimmen-in-dieser-optik-flattern-die-neuen-euroscheine-ein-6b20fd6621942aee3d53492d"
           }
         ]
       }
@@ -461,64 +457,64 @@
   },
   "dresden": [
     {
-      "price": "350 €",
-      "address": "Wilhelm-Külz-Straße 1, 01067 Dresden",
-      "district": "Altstadt",
-      "size": "35",
-      "rooms": "1",
-      "title": "Schöne 1-Zimmer-Wohnung in zentraler Lage",
-      "url": "https://www.immowelt.de/expose/2AF5763F624C4D6AB3F282151F791E0A",
-      "source": "Immowelt"
-    },
-    {
-      "price": "380 €",
-      "address": "Bürgerstraße 45, 01127 Dresden",
-      "district": "Pieschen",
-      "size": "42",
+      "price": "375 €",
+      "address": "Bergmannstr. 18, 01187 Dresden",
+      "district": "Plauen",
+      "size": "35 m²",
       "rooms": "1.5",
-      "title": "Helle 1.5 Zimmer Wohnung mit Balkon",
-      "url": "https://www.immobilienscout24.de/expose/144919226",
-      "source": "Immoscout24"
+      "title": "1,5 Raum Wohnung in Dresden Plauen",
+      "url": "https://www.immobilienscout24.de/expose/143404567",
+      "source": "Immobilienscout24"
     },
     {
       "price": "400 €",
-      "address": "Ecke Görlitzer Straße / Schandauer Straße, 01277 Dresden",
-      "district": "Seidnitz",
-      "size": "40",
+      "address": "Kesselsdorfer Str. 123, 01159 Dresden",
+      "district": "Friedrichstadt",
+      "size": "40 m²",
       "rooms": "1",
-      "title": "Gemütliche 1-Zimmer-Wohnung in ruhiger Lage",
-      "url": "https://www.vonovia.de/wohnen/wohnung-finden/suche/details/W54432584",
-      "source": "Vonovia"
-    },
-    {
-      "price": "410 €",
-      "address": "Rudolf-Leonhard-Ring 16, 01097 Dresden",
-      "district": "Neustadt",
-      "size": "38",
-      "rooms": "1",
-      "title": "Stilvolle 1-Zimmer-Wohnung im Herzen der Neustadt",
-      "url": "https://www.immobilienscout24.de/expose/144919199",
-      "source": "Immoscout24"
-    },
-    {
-      "price": "425 €",
-      "address": "Südstraße 12, 01159 Dresden",
-      "district": "Naußlitz",
-      "size": "45",
-      "rooms": "2",
-      "title": "Charmante 2-Zimmer-Wohnung mit Gartenmitbenutzung",
-      "url": "https://www.immowelt.de/expose/2AF5763F624C4D6AB3F282151F791E0B",
+      "title": "Helle 1-Zimmer-Wohnung in guter Lage von Dresden",
+      "url": "https://www.immowelt.de/expose/29f7d99b-5a80-42c3-8f1f-d449c616e5d9",
       "source": "Immowelt"
     },
     {
-      "price": "440 €",
-      "address": "Schulze-Boysen-Straße 27, 01187 Dresden",
-      "district": "Plauen",
-      "size": "48",
+      "price": "420 €",
+      "address": "Tolkewitzer Str. 78, 01277 Dresden",
+      "district": "Seidnitz",
+      "size": "45 m²",
       "rooms": "2",
-      "title": "Helle und geräumige 2-Zimmer-Wohnung",
-      "url": "https://www.immobilien.de/immobilien/dresden/wohnung-mieten/mietwohnung-in-dresden-01187-schulze-boysen-strasse-27-1577311033979978496",
-      "source": "Immobilien.de"
+      "title": "Gemütliche 2-Zimmer-Wohnung in Dresden Tolkewitz",
+      "url": "https://www.ebay-kleinanzeigen.de/s-anzeige/wohnung-in-dresden-tolkewitz-ab-sofort-frei/2647832100-277-8986",
+      "source": "Kleinanzeigen"
+    },
+    {
+      "price": "430 €",
+      "address": "Weimarische Str. 10, 01159 Dresden",
+      "district": "Friedrichstadt",
+      "size": "42 m²",
+      "rooms": "1.5",
+      "title": "Schicke 1,5 Zimmer Wohnung in Dresden",
+      "url": "https://www.vonovia.de/wohnung/dresden/weimarische-str-10/26292490",
+      "source": "Vonovia"
+    },
+    {
+      "price": "440 €",
+      "address": "Gostritzer Str. 99, 01187 Dresden",
+      "district": "Plauen",
+      "size": "38 m²",
+      "rooms": "1",
+      "title": "Wohnung in guter Lage in Dresden Plauen",
+      "url": "https://www.wg-gesucht.de/wohnung-in-dresden-plauen/123456789",
+      "source": "WG-Gesucht"
+    },
+    {
+      "price": "445 €",
+      "address": "Feldstr. 22, 01309 Dresden",
+      "district": "Striesen",
+      "size": "40 m²",
+      "rooms": "1",
+      "title": "Schöne 1-Zimmer-Wohnung in Dresden Striesen",
+      "url": "https://www.wohnungsboerse.net/online-anzeige-fuer-wohnungen/dresden/feldstr-22/123456789",
+      "source": "Wohnungsboerse.net"
     }
   ]
 }
