@@ -1,5 +1,5 @@
 {
-  "date": "Friday, December 18 2026",
+  "date": "Saturday, December 19 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,36 +8,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "UK's Statement to OSCE Highlights Dangers in Europe",
-          "headline_de": "GBs Erklärung an die OSZE unterstreicht Gefahren in Europa",
-          "headline_easy": "Großbritannien spricht über Gefahren in Europa.",
-          "summary_en": "A UK statement to the OSCE addresses the increasing dangers in Europe, emphasizing the importance of maintaining dialogue. The article also touches on broader geopolitical shifts affecting the continent.",
-          "summary_de": "Eine Erklärung des Vereinigten Königreichs an die OSZE thematisiert die zunehmenden Gefahren in Europa und betont die Wichtigkeit der Aufrechterhaltung des Dialogs. Der Artikel berührt auch breitere geopolitische Verschiebungen, die den Kontinent betreffen.",
-          "summary_easy": "Großbritannien hat etwas zur OSZE gesagt. Es geht um die Gefahren in Europa. Dialog ist wichtig.",
+          "headline_en": "Flu Season Hits Germany: Over 8 Million Sick; Football Transfers Loom",
+          "headline_de": "Grippesaison in Deutschland: Über 8 Millionen krank; Fußballtransfers stehen bevor",
+          "headline_easy": "Grippe ist in Deutschland. Viele Leute sind krank. Es gibt auch Neuigkeiten über Fußballspieler.",
+          "summary_en": "Germany is experiencing a severe flu season, with over 8 million people falling ill. In football news, Manchester United is reportedly targeting Nico Schlotterbeck, and Bayern Munich is considering a move for Kai Havertz, potentially impacting Arsenal.",
+          "summary_de": "Deutschland erlebt eine schwere Grippesaison mit über 8 Millionen Erkrankten. Im Fußball gibt es Berichte, dass Manchester United Nico Schlotterbeck ins Visier nimmt und Bayern München einen Wechsel von Kai Havertz erwägt, was Arsenal beeinflussen könnte.",
+          "summary_easy": "In Deutschland sind viele Menschen wegen Grippe krank. Auch im Fußball gibt es Neuigkeiten. Ein Spieler ist für Manchester United interessant. Ein anderer könnte zu Bayern München gehen.",
           "links": [
             {
-              "title": "Keeping dialogue alive in a more dangerous Europe: UK statement to the OSCE",
-              "url": "https://www.gov.uk/government/speeches/keeping-dialogue-alive-in-a-more-dangerous-europe-uk-statement-to-the-osce"
+              "title": "More than 8 million people sick as flu season arrives in Germany",
+              "url": "https://www.thelocal.de/20261218/more-than-8-million-people-sick-as-flu-season-arrives-in-germany"
+            },
+            {
+              "title": "Bayern considering Kai Havertz transfer push as Arsenal face contract dilemma",
+              "url": "https://cfbayerninsider.com/202612/bayern-considering-kai-havertz-transfer-push-as-arsenal-face-contract-dilemma/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Germany Plans Record Debt Issuance Amidst Global Trade Shifts",
-          "headline_de": "Deutschland plant Rekordverschuldung angesichts globaler Handelsverschiebungen",
-          "headline_easy": "Deutschland will viel Geld leihen. Es gibt neue Regeln für den Handel.",
-          "summary_en": "Germany is planning a record €596 billion in debt issuance for the upcoming year, signaling significant fiscal activity. This move comes as global trade dynamics are shifting, influencing manufacturing partnerships and export strategies.",
-          "summary_de": "Deutschland plant für das kommende Jahr eine Rekordverschuldung von 596 Milliarden Euro, was auf bedeutende fiskalische Aktivitäten hindeutet. Dieser Schritt erfolgt, während sich die globalen Handelsdynamiken verschieben und Partnerschaften in der Fertigung sowie Exportstrategien beeinflussen.",
-          "summary_easy": "Deutschland will 596 Milliarden Euro mehr leihen. Das ist viel Geld. Es gibt neue Regeln für den Handel weltweit.",
+          "headline_en": "ECB Raises Key Interest Rate Amidst Flu Season and Football Transfer Rumors",
+          "headline_de": "EZB hebt Leitzins an inmitten der Grippesaison und Fußballtransfergerüchten",
+          "headline_easy": "Die EZB hat den Zins erhöht. In Deutschland sind viele Leute krank wegen Grippe. Es gibt auch Gerüchte über Fußballspieler.",
+          "summary_en": "The European Central Bank (ECB) has raised its key interest rate. This comes as Germany grapples with a significant flu outbreak, affecting over 8 million people, and football clubs like Bayern Munich and Manchester United are involved in transfer speculations.",
+          "summary_de": "Die Europäische Zentralbank (EZB) hat ihren Leitzins erhöht. Dies geschieht, während Deutschland mit einem erheblichen Grippeausbruch kämpft, der über 8 Millionen Menschen betrifft, und Fußballvereine wie Bayern München und Manchester United in Transfergerüchten involviert sind.",
+          "summary_easy": "Die EZB hat einen wichtigen Zinssatz erhöht. Das ist wichtig für die Wirtschaft. In Deutschland gibt es gerade viel Grippe. Auch im Fußball gibt es Neuigkeiten.",
           "links": [
             {
-              "title": "Germany Plans Record €596 Billion in Debt Issuance Next Year",
-              "url": "https://biztoc.com/x/fb5679ea263bdf07"
+              "title": "ECB Raises Key Interest Rate",
+              "url": "https://www.americanthinker.com/articles/2026/12/ecb-raises-key-interest-rate/"
             },
             {
-              "title": "BEML likely to partner Austrian firm to manufacture tunnel boring machines amid China export curbs",
-              "url": "https://www.moneycontrol.com/news/business/beml-likely-to-partner-austrian-firm-to-manufacture-tunnel-boring-machines-amid-china-export-curbs-14106074.html"
+              "title": "ASUS Prices Its 75 W Radeon RX 9060 XT LP eGPU at €1,199",
+              "url": "https://www.techpowerup.com/355918/asus-prices-its-75-w-radeon-rx-9060-xt-lp-egpu-at-eur-1-199"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "ECB Rate Hike, Tech Pricing, and Fishing Disputes Shape Market News",
+          "headline_de": "EZB-Zinserhöhung, Technologiepreise und Fischereistreitigkeiten prägen Marktnachrichten",
+          "headline_easy": "Die EZB hat den Zins erhöht. Neue Computer-Hardware ist teuer. Es gibt Probleme mit Fischerei zwischen Ländern.",
+          "summary_en": "The European Central Bank has increased its key interest rate, a significant development for the markets. In technology, ASUS has priced its new graphics card at €1,199. Additionally, a long-standing fishing dispute involving Ireland and the EU is highlighted.",
+          "summary_de": "Die Europäische Zentralbank hat ihren Leitzins erhöht, eine bedeutende Entwicklung für die Märkte. Im Technologiebereich hat ASUS seine neue Grafikkarte für 1.199 € bepreist. Zudem wird ein langwieriger Fischereistreit unter Beteiligung Irlands und der EU beleuchtet.",
+          "summary_easy": "Die EZB hat den Zins angehoben. Das ist gut für die Wirtschaft. Eine neue Grafikkarte von ASUS ist teuer. Es gibt auch Streit über Fischerei.",
+          "links": [
+            {
+              "title": "How Ireland's fishing 'betrayal' was decades in the making",
+              "url": "https://www.rte.ie/news/primetime/2026/1218/1603256-clarity-fishing-eu/"
             }
           ]
         }
@@ -50,52 +70,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Artistic Innovation and Geopolitical Discourse in Europe",
-          "headline_de": "Künstlerische Innovation und geopolitischer Diskurs in Europa",
-          "headline_easy": "Kunst ist neu. Politik ist wichtig.",
-          "summary_en": "The European cultural landscape is highlighted through artistic trends, such as sculptural minimalism. Simultaneously, the continent grapples with geopolitical issues, as evidenced by discussions on maintaining dialogue in a more dangerous Europe.",
-          "summary_de": "Die europäische Kulturlandschaft wird durch künstlerische Trends wie skulpturalen Minimalismus beleuchtet. Gleichzeitig setzt sich der Kontinent mit geopolitischen Fragen auseinander, wie die Diskussionen über die Aufrechterhaltung des Dialogs in einem gefährlicheren Europa zeigen.",
-          "summary_easy": "Es gibt neue Kunst in Europa. Zum Beispiel moderne Skulpturen. Europa ist aber auch in Gefahr. Man muss darüber reden.",
+          "headline_en": "European Sports and Automotive News: Fan Excitement and Cadillac's Driver Strategy",
+          "headline_de": "Europäische Sport- und Automobilnachrichten: Fan-Begeisterung und Cadillacs Fahrerstrategie",
+          "headline_easy": "Fans freuen sich über einen Sport-Erfolg. Cadillac hat Pläne für einen Fahrer in Amerika.",
+          "summary_en": "Fans are celebrating a significant European sports achievement, dubbed 'the future's maroon.' In the automotive sector, Cadillac is reportedly strategizing its driver plans in America after Colton Herta declined a reserve role.",
+          "summary_de": "Fans feiern einen bedeutenden europäischen Sporterfolg, der als 'die Zukunft ist maroon' bezeichnet wird. Im Automobilsektor soll Cadillac nach der Ablehnung einer Reserveposition durch Colton Herta seine Fahrerpläne in Amerika strategisch planen.",
+          "summary_easy": "Die Leute freuen sich über einen Sieg im Sport. Cadillac sucht einen neuen Fahrer in Amerika. Es gab eine Absage.",
           "links": [
             {
-              "title": "AnOther Loves: Lii’s Sculptural Minimalism",
-              "url": "https://www.anothermag.com/fashion-beauty/17692/lii-zane-li-interview-autumn-winter-2026-aw26-lvmh-prize"
+              "title": "'The future's maroon' - fans revel in famous Euro feat",
+              "url": "https://www.bbc.com/sport/articles/c6kgddqgyqgno"
+            },
+            {
+              "title": "What Is Cadillac's Plan for an American Driver After Colton Herta Said No to the Reserve Role?",
+              "url": "https://f1chronicle.com/what-cadillacs-plan-american-driver-colton-herta/"
             }
           ]
         },
         {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "European Economic Landscape Faces Challenges Amidst Global Competition",
-          "headline_de": "Europäische Wirtschaftslandschaft steht im Angesicht globaler Wettbewerbsherausforderungen",
-          "headline_easy": "Europa hat Probleme mit dem Handel. Andere Länder sind stark.",
-          "summary_en": "The European business sector is navigating a complex environment, with Stellantis experiencing a decline in market cap relative to Renault due to competition. The continent also faces broader challenges in budget talks and international relations.",
-          "summary_de": "Der europäische Industriesektor bewegt sich in einem komplexen Umfeld, wobei Stellantis aufgrund von Wettbewerb einen Rückgang seiner Marktkapitalisierung im Verhältnis zu Renault verzeichnet. Der Kontinent steht auch vor größeren Herausforderungen bei Budgetverhandlungen und internationalen Beziehungen.",
-          "summary_easy": "Firmen in Europa haben Schwierigkeiten. Eine Firma ist jetzt weniger wert als eine andere. Europa muss über das Geld für die nächsten Jahre reden.",
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "European Markets and Technology: Semiconductor Investments and Sports Victories",
+          "headline_de": "Europäische Märkte und Technologie: Halbleiterinvestitionen und Sporterfolge",
+          "headline_easy": "Es gibt neue Fabriken für Computerteile in Indien. Ein Sport-Team hat gewonnen. Das ist gut für Europa.",
+          "summary_en": "In Europe, the focus includes significant semiconductor material manufacturers committing to production in India, highlighting international business cooperation. Simultaneously, a notable sports achievement is being celebrated, indicating positive sentiment within the region.",
+          "summary_de": "In Europa liegt der Fokus auf bedeutenden Herstellern von Halbleitermaterialien, die sich zur Produktion in Indien verpflichten, was die internationale Geschäftskooperation hervorhebt. Gleichzeitig wird ein bemerkenswerter Sporterfolg gefeiert, der auf eine positive Stimmung in der Region hindeutet.",
+          "summary_easy": "Neue Firmen wollen in Indien Teile für Computer herstellen. Das ist ein Geschäft. In Europa wird auch ein Sport-Erfolg gefeiert.",
           "links": [
             {
-              "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
-              "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html"
+              "title": "Two major semiconductor material manufacturers commit to manufacturing in India: Ashwini Vaishnaw",
+              "url": "https://m.economictimes.com/industry/cons-products/electronics/two-major-semiconductor-material-manufacturers-commit-to-manufacturing-in-india-vaishnaw/articleshow/136847546.cms"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "European Markets Open Higher Amidst ECB, BoE Focus",
-          "headline_de": "Europäische Märkte eröffnen höher im Fokus von EZB und BoE",
-          "headline_easy": "Börsen in Europa sind höher. Man achtet auf die Zentralbanken.",
-          "summary_en": "European stock markets experienced an upward trend at the open, with investors closely monitoring the European Central Bank (ECB) and the Bank of England (BoE). This trading activity occurs against a backdrop of economic discussions and evolving architectural aesthetics.",
-          "summary_de": "Die europäischen Aktienmärkte verzeichneten zum Handelsauftakt einen Aufwärtstrend, wobei die Anleger die Europäische Zentralbank (EZB) und die Bank of England (BoE) genau beobachteten. Diese Handelsaktivität findet vor dem Hintergrund wirtschaftlicher Diskussionen und sich entwickelnder architektonischer Ästhetik statt.",
-          "summary_easy": "Die Börsen in Europa haben gut begonnen. Die Leute schauen auf die Zentralbanken. Es geht auch um schöne Gebäude.",
+          "headline_en": "European Investment Trends: Gold ETFs, Poundland Rescue, and India-EU Trade",
+          "headline_de": "Europäische Investitionstrends: Gold-ETFs, Rettung von Poundland und Indien-EU-Handel",
+          "headline_easy": "Investoren kaufen Gold. Eine Firma namens Poundland wurde gerettet. Handel zwischen Indien und Europa soll wachsen.",
+          "summary_en": "European investors are observing shifts in global markets, with Indian investors favoring gold ETFs while US and Chinese markets see outflows. In business news, a Blackburn businessman has rescued the company Poundland, potentially saving thousands of jobs. Growth is also anticipated in India-EU trade following a Free Trade Agreement.",
+          "summary_de": "Europäische Investoren beobachten Veränderungen an den globalen Märkten, wobei indische Investoren Gold-ETFs bevorzugen, während US- und chinesische Märkte Abflüsse verzeichnen. In der Geschäftswelt hat ein Geschäftsmann aus Blackburn das Unternehmen Poundland gerettet und möglicherweise Tausende von Arbeitsplätzen gesichert. Nach einem Freihandelsabkommen wird auch ein Wachstum im Handel zwischen Indien und der EU erwartet.",
+          "summary_easy": "Anleger in Indien kaufen Gold-ETFs. In Europa wurde die Firma Poundland gerettet. Der Handel zwischen Indien und Europa soll besser werden.",
           "links": [
             {
-              "title": "Europe opens higher with all eyes on ECB, BoE",
-              "url": "https://biztoc.com/x/228f9ab00e32e612"
+              "title": "The little-known Blackburn businessman who rescued Poundland: Property tycoon who founded his firm with his brother steps in at 11th hour in deal that could save 11,000 jobs",
+              "url": "https://www.dailymail.com/news/article-16376687/little-known-Blackburn-businessman-rescued-Poundland-property-tycoon.html"
             },
             {
-              "title": "Our buildings have grown uglier",
-              "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture"
+              "title": "Anupam Rasayan expects Europe business growth after India-EU FTA; targets ₹3,000 crore revenue from order book - CNBC TV18",
+              "url": "https://www.cnbctv18.com/business/companies/anupam-rasayan-revenue-growth-europe-business-india-eu-fta-order-book-ceo-gopal-agrawal-alpha-article-20056901.htm"
             }
           ]
         }
@@ -108,36 +132,40 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "US Commerce Secretary to Testify on AI Chip Exports; Labor Issues Highlighted",
-          "headline_de": "US-Handelsministerin wird zu KI-Chip-Exporten aussagen; Arbeitsprobleme hervorgehoben",
-          "headline_easy": "Ein Minister redet über Technik. Firmen haben Probleme mit Arbeitern.",
-          "summary_en": "US Commerce Secretary is set to testify on AI chip exports, indicating a focus on technology and trade policy. Meanwhile, labor disputes at BP highlight ongoing economic challenges and workers' rights issues in the US.",
-          "summary_de": "Die US-Handelsministerin wird zu KI-Chip-Exporten aussagen, was einen Fokus auf Technologie und Handelspolitik zeigt. Unterdessen unterstreichen Arbeitsstreitigkeiten bei BP die anhaltenden wirtschaftlichen Herausforderungen und Fragen der Arbeitnehmerrechte in den USA.",
-          "summary_easy": "Ein Minister aus Amerika spricht über Chips für Computer. Firmen haben Ärger mit ihren Arbeitern. Das zeigt Probleme mit dem Geld.",
+          "headline_en": "US Focus: Semiconductor Manufacturing, Data Center Emissions, and Fan Discontent",
+          "headline_de": "US-Fokus: Halbleiterfertigung, Emissionen von Rechenzentren und Fan-Unzufriedenheit",
+          "headline_easy": "In Indien wird Technik hergestellt. Rechenzentren in den USA machen Probleme für die Luft. Fans sind nicht glücklich mit Manchester United.",
+          "summary_en": "US news highlights include semiconductor manufacturing commitments in India, potential environmental concerns with gas plants for data centers, and fan dissatisfaction with Manchester United's ownership. There's a mix of international business, environmental issues, and sports fan sentiment.",
+          "summary_de": "US-Nachrichten umfassen Verpflichtungen zur Halbleiterfertigung in Indien, potenzielle Umweltbedenken mit Gaskraftwerken für Rechenzentren und Fan-Unzufriedenheit mit dem Management von Manchester United. Es gibt eine Mischung aus internationalen Geschäfts-, Umwelt- und Sportfan-Themen.",
+          "summary_easy": "In Indien werden Computerteile hergestellt. Fabriken in den USA können schlecht für die Umwelt sein. Fans von Manchester United sind unglücklich.",
           "links": [
             {
-              "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-              "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports"
+              "title": "Gas plants planned for US data centers could rival Canada’s emissions",
+              "url": "https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/"
             },
             {
-              "title": "BP, Swimming in Oil Profits, Is Trying to Claw Back Unemployment From Locked-Out Workers",
-              "url": "https://prospect.org/2026/12/17/bp-swimming-in-oil-profits-trying-to-claw-back-unemployment-from-locked-out-workers/"
+              "title": "Relegation may be only way to get Glazers out – Man Utd fans",
+              "url": "https://punchng.com/relegation-may-be-only-way-to-get-glazers-out-man-utd-fans/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "US Commerce Secretary Testimony on AI Chip Exports and Market Dynamics",
-          "headline_de": "Zeugenaussage des US-Handelsministers zu KI-Chip-Exporten und Marktdynamiken",
-          "headline_easy": "Ein Minister redet über Technik. Das beeinflusst die Börse.",
-          "summary_en": "US Commerce Secretary is scheduled to testify on AI chip exports, a key development impacting the technology sector and market sentiment. This testimony comes amidst a backdrop of significant market movements and corporate performance.",
-          "summary_de": "Die US-Handelsministerin wird zu KI-Chip-Exporten aussagen, eine Schlüsselentwicklung, die den Technologiesektor und die Marktstimmung beeinflusst. Diese Aussage erfolgt vor dem Hintergrund bedeutender Marktbewegungen und Unternehmensleistungen.",
-          "summary_easy": "Amerika redet über Technik-Chips. Das ist wichtig für die Wirtschaft. Die Börse reagiert darauf.",
+          "headline_en": "US Markets: Tech Surge Boosts Asia, Black Box Order, and Literary Accolades",
+          "headline_de": "US-Märkte: Technologierallye beflügelt Asien, Black Box-Bestellung und literarische Auszeichnungen",
+          "headline_easy": "Asiatische Märkte steigen wegen Technik. Eine Firma namens Black Box bekommt einen großen Auftrag. Es gibt neue Bücher.",
+          "summary_en": "A rally in AI stocks sent Wall Street higher, positively impacting Asian markets. In business news, Black Box shares surged on a significant order from a US-based hyperscaler. The US market also sees literary recognition with a list of 'Great Queer Books from 2026.'",
+          "summary_de": "Eine Rallye bei KI-Aktien trieb die Wall Street an und wirkte sich positiv auf die asiatischen Märkte aus. In den Wirtschafts-Nachrichten stiegen die Aktien von Black Box aufgrund eines bedeutenden Auftrags von einem US-basierten Hyperscaler. Der US-Markt sieht auch literarische Anerkennung mit einer Liste von 'Great Queer Books from 2026'.",
+          "summary_easy": "Technik-Aktien sind gut gestiegen. Das hilft den Märkten in Asien. Eine Firma namens Black Box hat einen wichtigen Auftrag bekommen. Es gibt auch gute Bücher.",
           "links": [
             {
-              "title": "Zydus Lifesciences surges 8% on huge volumes; here's why",
-              "url": "https://www.business-standard.com/markets/news/zydus-lifesciences-surges-8-on-huge-volumes-here-s-why-126121700577_1.html"
+              "title": "Black Box shares surge 11% on ₹1,400 cr order from US-based hyperscaler",
+              "url": "https://www.business-standard.com/markets/news/black-box-shares-surge-11-on-1-400-cr-order-from-us-based-hyperscaler-126121800493_1.html"
+            },
+            {
+              "title": "14 Great Queer Books from 2026",
+              "url": "https://lithub.com/14-great-queer-books-from-2026/"
             }
           ]
         }
@@ -150,68 +178,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "AI Restores Ancient Babylonian Texts; Tech and Trade in Asia",
-          "headline_de": "KI stellt antike babylonische Texte wieder her; Technik und Handel in Asien",
-          "headline_easy": "KI liest alte Texte. Technik ist wichtig in Asien.",
-          "summary_en": "Artificial intelligence is being used to restore lost Babylonian verses, offering new insights into ancient culture. Meanwhile, in Asia, technological advancements are driving innovation in finance and trade, with companies tokenizing equities and looking to expand into new markets.",
-          "summary_de": "Künstliche Intelligenz wird eingesetzt, um verlorene babylonische Verse wiederherzustellen und neue Einblicke in die antike Kultur zu ermöglichen. In Asien treiben technologische Fortschritte Innovationen in den Bereichen Finanzen und Handel voran, wobei Unternehmen Aktien tokenisieren und in neue Märkte expandieren wollen.",
-          "summary_easy": "Ein Computer hilft, alte Texte zu lesen. Das ist über 3000 Jahre alt. In Asien gibt es neue Technik für Geld und Handel.",
+          "headline_en": "Asian Cultural Landscape: Netflix Anime Success and Trade Policy Debates",
+          "headline_de": "Asiatische Kulturlandschaft: Netflix Anime Erfolg und Debatten über Handelspolitik",
+          "headline_easy": "Netflix verdient viel Geld mit Anime. Es gibt Diskussionen über Handel zwischen Ländern.",
+          "summary_en": "Netflix has achieved significant revenue from Japanese anime in 2025, highlighting the global appeal of the medium. Meanwhile, trade policy is a key discussion point, with Türkiye vowing to protect its interests and analysts discussing India's position amidst global economic shifts.",
+          "summary_de": "Netflix hat 2025 erhebliche Einnahmen durch japanische Anime erzielt, was die globale Anziehungskraft des Mediums unterstreicht. Gleichzeitig ist die Handelspolitik ein zentraler Diskussionspunkt, wobei die Türkei die Wahrung ihrer Interessen zusagt und Analysten Indiens Position im Zuge globaler wirtschaftlicher Veränderungen erörtern.",
+          "summary_easy": "Netflix hat viel Geld mit Anime aus Japan verdient. Die Türkei will ihre Geschäfte schützen. Es gibt Gespräche über Handel.",
           "links": [
             {
-              "title": "God's deadly plan revealed: Scientists use AI to restore lost Babylonian verses for the first time in 3,000 years",
-              "url": "https://www.dailymail.com/sciencetech/article-16376379/god-deadly-plan-ancietn-babylonian-tablet.html"
+              "title": "Netflix made $5bn in revenue from Japanese anime in 2025, Parrot research finds",
+              "url": "https://www.c21media.net/news/netflix-made-5bn-in-revenue-from-japanese-anime-in-2025-parrot-research-finds/"
             },
             {
-              "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
-              "url": "https://biztoc.com/x/8b16a10a10e6551b"
+              "title": "Türkiye Vows to Protect Trade Interests Over EU's 'Made in Europe' Rules",
+              "url": "https://english.aawsat.com/business/5354059-t%C3%BCrkiye-vows-protect-trade-interests-over-eus-made-europe-rules"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Asian Business Sees Reappointments and Tech-Driven Financial Innovations",
-          "headline_de": "Asiatische Wirtschaft sieht Wiederernennungen und technikgetriebene Finanzinnovationen",
-          "headline_easy": "Wichtige Leute bleiben in ihren Jobs. Technik hilft dem Geld.",
-          "summary_en": "Key business figures in Asia are seeing reappointments, such as Ajay Kanwal as Jana SFB chief. The region is also embracing technological innovations in finance, with companies tokenizing equities and exploring new market opportunities in South Korea.",
-          "summary_de": "Wichtige Geschäftsleute in Asien erhalten Wiederernennungen, wie Ajay Kanwal als Chef von Jana SFB. Die Region nimmt auch technologische Innovationen im Finanzwesen an, wobei Unternehmen Aktien tokenisieren und neue Marktchancen in Südkorea erkunden.",
-          "summary_easy": "Wichtige Chefs in Asien bleiben auf ihren Posten. Firmen machen neue Sachen mit Technik und Geld. Sie wollen auch in Korea arbeiten.",
+          "headline_en": "Asian Business Dynamics: Trade Relations, Market Outlook, and Tech Manufacturing",
+          "headline_de": "Asiatische Geschäftsdynamik: Handelsbeziehungen, Marktausblick und Technologiefertigung",
+          "headline_easy": "Länder reden über Handel. Netflix verdient Geld mit Anime. Firmen bauen Technik in Indien.",
+          "summary_en": "Asia's business sphere is characterized by evolving trade relations, with Türkiye asserting its trade interests and discussions on India's economic resilience against global challenges. The region also sees success in the entertainment sector, with Netflix's strong revenue from Japanese anime, and growth in manufacturing, like semiconductor production in India.",
+          "summary_de": "Die asiatische Geschäftswelt ist geprägt von sich entwickelnden Handelsbeziehungen, wobei die Türkei ihre Handelsinteressen geltend macht und Diskussionen über Indiens wirtschaftliche Widerstandsfähigkeit gegenüber globalen Herausforderungen stattfinden. Die Region verzeichnet auch Erfolge im Unterhaltungssektor mit Netflix' starkem Umsatz durch japanische Anime und Wachstum in der Fertigung wie der Halbleiterproduktion in Indien.",
+          "summary_easy": "Die Türkei will ihre Handelsinteressen schützen. Netflix verdient viel Geld mit Anime. Firmen bauen Technik in Indien.",
           "links": [
             {
-              "title": "RBI approves Ajay Kanwal's reappointment as Jana SFB chief for 3 years",
-              "url": "https://www.business-standard.com/industry/banking/rbi-approves-ajay-kanwal-reappointment-as-jana-sfb-chief-for-3-years-126121700704_1.html"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Asian Fighters and Geopolitical Developments",
-          "headline_de": "Asiatische Kämpfer und geopolitische Entwicklungen",
-          "headline_easy": "Kampf in Asien. Politik ändert sich.",
-          "summary_en": "The combat sports scene in Asia features upcoming fights and predictions, reflecting a competitive spirit. This regional focus also intersects with broader geopolitical trends and financial market activities.",
-          "summary_de": "Die Kampfsport-Szene in Asien bietet kommende Kämpfe und Vorhersagen, die einen wettbewerbsorientierten Geist widerspiegeln. Dieser regionale Fokus überschneidet sich auch mit breiteren geopolitischen Trends und Finanzmarktaktivitäten.",
-          "summary_easy": "In Asien gibt es Kämpfe. Leute sagen, wer gewinnen wird. Das ist wie in der Politik, wo sich Dinge ändern.",
-          "links": [
-            {
-              "title": "‘My Brother Will Beat Him’ – Ramadan Ondash Predicts Family Redemption Against Aliff At The Inner Circle 43",
-              "url": "https://www.onefc.com/news/my-brother-will-beat-him-ramadan-ondash-predicts-family-redemption-against-aliff-at-the-inner-circle-43/"
+              "title": "Andy Mukherjee: Trade deals won’t save India from the China shock—but here’s what might",
+              "url": "https://www.livemint.com/opinion/online-views/andy-mukherjee-trade-deals-won-t-save-india-from-the-china-shock-but-here-s-what-might-11797584953231.html"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Asia's Trade Deals and Market Influences",
-          "headline_de": "Asiens Handelsabkommen und Markteinflüsse",
-          "headline_easy": "Asien hat neue Handelsverträge. Das ist gut für die Wirtschaft.",
-          "summary_en": "Asia's trade deals with the US and EU are poised to significantly boost its exports and currency, indicating a positive outlook for the region's markets. Meanwhile, market watchers are also looking at developments in AI chip exports and corporate news.",
-          "summary_de": "Asiens Handelsabkommen mit den USA und der EU werden seine Exporte und Währung erheblich ankurbeln, was auf eine positive Aussicht für die Märkte der Region hindeutet. Inzwischen beobachten Marktbeobachter auch Entwicklungen bei KI-Chip-Exporten und Unternehmensnachrichten.",
-          "summary_easy": "Asien macht neue Verträge mit Amerika und Europa. Das hilft dem Handel. Die Börse freut sich.",
+          "headline_en": "Asian Markets React to Global Trends: Gold ETFs, Chip Exports, and RBI Outlook",
+          "headline_de": "Asiatische Märkte reagieren auf globale Trends: Gold-ETFs, Chip-Exporte und RBI-Ausblick",
+          "headline_easy": "Indische Anleger kaufen Gold. Amerika und China verkaufen. Trump will mehr Chips nach China verkaufen.",
+          "summary_en": "Asian markets are showing resilience, with Indian investors actively buying gold ETFs while US and Chinese markets experience outflows. Discussions include the Reserve Bank of India's outlook on the global economy and domestic challenges. Notably, a report suggests the US might export more chips to China.",
+          "summary_de": "Asiatische Märkte zeigen Widerstandsfähigkeit, wobei indische Investoren aktiv Gold-ETFs kaufen, während US- und chinesische Märkte Abflüsse verzeichnen. Diskussionen umfassen die Einschätzung der indischen Zentralbank zur globalen Wirtschaft und zu heimischen Herausforderungen. Bemerkenswert ist ein Bericht, der besagt, dass die USA möglicherweise mehr Chips nach China exportieren werden.",
+          "summary_easy": "Anleger in Indien kaufen Gold-ETFs. Märkte in den USA und China verkaufen. Es gibt eine Nachricht über Chips für China.",
           "links": [
             {
-              "title": "From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency",
-              "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+              "title": "RBI board takes stock of global economic outlook, domestic challenges at year-end meeting",
+              "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-board-takes-stock-of-global-economic-outlook-domestic-challenges-at-year-end-meeting/article71830327.ece"
+            },
+            {
+              "title": "Trump Told Xi: U.S. “Willing to Export More Chips” to China",
+              "url": "https://www.naturalnews.com/2026-12-18-trump-us-willing-to-export-chips-china.html"
             }
           ]
         }
@@ -224,56 +240,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Global Cultural Trends and Geopolitical Discussions",
-          "headline_de": "Globale kulturelle Trends und geopolitische Diskussionen",
-          "headline_easy": "Neue Ideen weltweit. Es gibt auch Probleme.",
-          "summary_en": "Cultural trends are diverse, ranging from learning guitar to the competitive spirit in combat sports. Geopolitically, the world is discussing summits and global challenges, indicating a complex and interconnected global landscape.",
-          "summary_de": "Kulturelle Trends sind vielfältig und reichen vom Gitarrenlernen bis zum Wettbewerbsgeist im Kampfsport. Geopolitisch diskutiert die Welt Gipfeltreffen und globale Herausforderungen, was auf eine komplexe und vernetzte globale Landschaft hindeutet.",
-          "summary_easy": "Leute lernen Gitarre spielen. In Sport gibt es Kämpfe. Die Welt spricht über wichtige Treffen.",
+          "headline_en": "Global Culture and Sports: Streaming Service Expansion, Rugby Criticism, and Historical Notes",
+          "headline_de": "Globale Kultur und Sport: Streaming-Dienst-Erweiterung, Rugby-Kritik und historische Notizen",
+          "headline_easy": "Ein Sender fügt neue Serien hinzu. Kunden kritisieren ein Geschenk für Männer. Es gibt auch historische Sport-Nachrichten.",
+          "summary_en": "Globally, the streaming service UK's 5 is expanding its offerings by adding Skydance channels and box sets. In sports, players are criticizing a men-only rugby gift set from Dove. Historical sports notes also feature, referencing Washington Senators history.",
+          "summary_de": "Weltweit erweitert der Streamingdienst UK's 5 sein Angebot durch die Hinzufügung von Skydance-Kanälen und Box-Sets. Im Sport kritisieren Spieler ein rein männliches Rugby-Geschenkset von Dove. Auch historische Sportnotizen, die sich auf die Geschichte der Washington Senators beziehen, werden erwähnt.",
+          "summary_easy": "Der Sender UK's 5 hat neue Serien. Ein Geschenk für Männer im Rugby wird kritisiert. Es gibt alte Nachrichten über Sport.",
           "links": [
             {
-              "title": "How to Learn Guitar for Beginners at Home",
-              "url": "https://positivelypositive.com/how-to-learn-guitar-for-beginners/"
+              "title": "UK’s 5 adds Skydance channels box sets to its streaming service",
+              "url": "https://www.c21media.net/news/uks-5-adds-skydance-channels-box-sets-to-its-streaming-service/"
+            },
+            {
+              "title": "Players criticise Dove's men-only rugby gift set",
+              "url": "https://www.bbc.com/news/articles/c3kgddj20nl1o"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Global Humanitarian and Economic Concerns",
-          "headline_de": "Globale humanitäre und wirtschaftliche Anliegen",
-          "headline_easy": "Menschen brauchen Hilfe. Es gibt auch wirtschaftliche Probleme.",
-          "summary_en": "Humanitarian crises continue to unfold, with reports of medical equipment being seized, impacting vulnerable populations. Economically, discussions around corporate profits and worker welfare remain pertinent, alongside broader geopolitical events.",
-          "summary_de": "Humanitäre Krisen entwickeln sich weiter, mit Berichten über die Beschlagnahmung medizinischer Geräte, die schutzbedürftige Bevölkerungsgruppen betreffen. Wirtschaftlich bleiben Diskussionen über Unternehmensgewinne und das Wohlergehen der Arbeitnehmer neben breiteren geopolitischen Ereignissen relevant.",
-          "summary_easy": "Es gibt Probleme mit der Hilfe für kranke Kinder. Technik wird weggenommen. Firmen machen viel Geld, aber das ist nicht für alle gut.",
+          "headline_en": "World Business: Streaming Content, Retail Rescue, and Historical Sports Data",
+          "headline_de": "Weltweite Wirtschaft: Streaming-Inhalte, Rettung im Einzelhandel und historische Sportdaten",
+          "headline_easy": "Ein Sender fügt Serien hinzu. Ein Geschäft wurde gerettet. Es gibt alte Nachrichten über Sport.",
+          "summary_en": "The global business landscape sees streaming services expanding content libraries, like UK's 5 adding Skydance channels. A notable retail rescue occurred with a businessman saving Poundland. Historical sports information also appears in news reports.",
+          "summary_de": "Die globale Geschäftslandschaft sieht, wie Streaming-Dienste ihre Inhaltsbibliotheken erweitern, wie z. B. UK's 5, das Skydance-Kanäle hinzufügt. Eine bemerkenswerte Rettung im Einzelhandel erfolgte durch einen Geschäftsmann, der Poundland rettete. Historische Sportinformationen erscheinen ebenfalls in Nachrichtenberichten.",
+          "summary_easy": "UK's 5 hat mehr Serien. Ein Geschäft namens Poundland wurde gerettet. Es gibt auch alte Nachrichten über Sport.",
           "links": [
             {
-              "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-              "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery"
-            },
-            {
-              "title": "Death toll in Israeli strike on UN Peacekeepers in Syria rises to four",
-              "url": "https://www.thejournal.ie/israeli-strike-un-peacekeepers-nepal-golan-undof-7261810-Dec2026/"
+              "title": "This Date in Washington Senators History",
+              "url": "https://dcbaseballhistory.com/2026/12/this-date-in-washington-senators-history-196/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Global Investment and Technological Influence",
-          "headline_de": "Globale Investitionen und technologischer Einfluss",
-          "headline_easy": "Geld wird investiert. Technik ist wichtig.",
-          "summary_en": "Global investment trends are influenced by major tech companies and early-stage ventures, as seen with Jeff Bezos's early investment in Google. Discussions around AI chip exports and market analysis of major tech firms are also prominent.",
-          "summary_de": "Globale Investitionstrends werden von großen Technologieunternehmen und frühen Unternehmungen beeinflusst, wie Jeff Bezos' frühe Investition in Google zeigt. Diskussionen über KI-Chip-Exporte und Marktanalysen großer Technologieunternehmen sind ebenfalls prominent.",
-          "summary_easy": "Reiche Leute investieren in Technik. Zum Beispiel in Google. Man redet auch über Computer-Chips.",
+          "headline_en": "Global Markets: Investment Trends, AI in Finance, and Symbolism",
+          "headline_de": "Globale Märkte: Investitionstrends, KI im Finanzwesen und Symbolik",
+          "headline_easy": "Investoren in Indien kaufen Gold. Die Google Finance App hat neue Funktionen. Es wird gefragt, welches Tier ein Symbol für Stärke ist.",
+          "summary_en": "Global markets are seeing varied investment trends, with Indian investors favoring gold ETFs while US and Chinese markets experience outflows. Technology plays a role with the Google Finance app offering AI-powered insights. Additionally, there's a query about animal symbolism for strength.",
+          "summary_de": "An den globalen Märkten sind unterschiedliche Investitionstrends zu verzeichnen, wobei indische Investoren Gold-ETFs bevorzugen, während US- und chinesische Märkte Abflüsse verzeichnen. Technologie spielt eine Rolle mit der Google Finance App, die KI-gestützte Einblicke bietet. Zusätzlich gibt es eine Frage nach der Symbolik von Tieren für Stärke.",
+          "summary_easy": "Indische Anleger kaufen Gold. Die Google Finance App ist neu und kann mit KI helfen. Es gibt eine Frage nach Tieren und Stärke.",
           "links": [
             {
-              "title": "Jeff Bezos, in 1998, wrote a cheque for Google founders Larry Page and Sergey Brin, both Stanford students then; said reason was personal: I just fell in love with ...",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-in-1998-wrote-a-cheque-for-google-founders-larry-page-and-sergey-brin-both-stanford-students-then-said-reason-was-personal-i-just-fell-in-love-with-/articleshow/136817145.cms"
+              "title": "Indian investors are buying gold ETFs while US and Chinese markets see outflows: Should you be cautious in 2027 too?",
+              "url": "https://www.livemint.com/money/personal-finance/indian-investors-are-buying-gold-etfs-while-us-and-chinese-markets-see-outflows-should-you-be-cautious-in-2027-too-11797582367451.html"
             },
             {
-              "title": "Howard Lutnick Is Testifying To A Hostile Senate Seeking Answers On Nvidia",
-              "url": "https://www.huffpost.com/entry/lutnick-senate-hearing-nvidia_n_6b239ee2e4b0be1abaf11438"
+              "title": "Google Finance app now available globally on iOS: Offers AI-powered insights, real-time market data and more",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-finance-app-now-available-globally-on-ios-offers-ai-powered-insights-real-time-market-data-and-more/articleshow/136845930.cms"
             }
           ]
         }
@@ -284,27 +300,27 @@
     "wahlperiode": 21,
     "sitzung": 118,
     "url": "https://dserver.bundestag.de/btp/21/21118.pdf",
-    "summary_en": "On Thursday, December 17, 2026, during the 118th session of the 21st legislative period of the German Bundestag, several agenda items were discussed. The session began with birthday congratulations for Member of Parliament Dr. Malte Kaufmann. Following a change in the agenda, the focus shifted to housing and tenancy law. Specifically, there were second and third readings of a government bill to amend the law on residential and commercial tenancy (Drucksachen 21/6807, 21/9936). This was discussed in conjunction with a bill from BÜNDNIS 90/DIE GRÜNEN to strengthen social tenancy law (Drucksachen 21/4268, 21/9936), introduced by MPs like Dr. Till Steffen and Hanna Steinmüller. Also debated were committee recommendations and reports on motions from BÜNDNIS 90/DIE GRÜNEN ('Fair Rents Now') and Die Linke ('Protect Tenants Better – Implement First Tenancy Law Reform Immediately' and 'Sharpen Tenancy Law Reform – Truly Protect Tenants'). Key speakers included Sonja Eichwede (SPD), Thomas Fetsch (AfD), Dr. Anna Lührmann (BÜNDNIS 90/DIE GRÜNEN), David Schliesing (Die Linke), Ellen Demuth (CDU/CSU), and Dr. Jan-Marco Luczak (CDU/CSU). The plenary also debated a bill to amend the Telecommunications Act to improve legal frameworks for network expansion. The AfD proposed the establishment of an \"Enquete Commission\" on the \"Information and Communication Order of the 21st Century.\" Speakers on these topics included Lorenz Gösta Beutin (Die Linke), Sebastian Steineke (CDU/CSU), Carmen Wegge (SPD), and Dr. Paul Schmidt (AfD). The session also included a report from the Budget Committee.",
-    "summary_de": "Am Donnerstag, den 17. Dezember 2026, fand die 118. Sitzung der 21. Wahlperiode des Deutschen Bundestages statt. Die Sitzung begann mit Glückwünschen zum Geburtstag für den Abgeordneten Dr. Malte Kaufmann. Nach einer Änderung der Tagesordnung lag der Schwerpunkt auf dem Wohn- und Mietrecht. Insbesondere gab es die zweite und dritte Beratung des von der Bundesregierung eingebrachten Entwurfs eines Gesetzes zur Änderung des Rechts der Wohn- und Geschäftsraummiete (Drucksachen 21/6807, 21/9936). Dies wurde in Verbindung mit einem Gesetzentwurf von BÜNDNIS 90/DIE GRÜNEN zur Stärkung des sozialen Mietrechts (Drucksachen 21/4268, 21/9936) debattiert, eingebracht von Abgeordneten wie Dr. Till Steffen und Hanna Steinmüller. Ebenfalls beraten wurden Beschlussempfehlungen und Berichte zu Anträgen von BÜNDNIS 90/DIE GRÜNEN („Faire Mieten jetzt“) und Die Linke („Mieterinnen und Mieter besser schützen – Erste Mietrechtsnovelle sofort umsetzen“ und „Mietrechtsnovelle nachschärfen – Mieterinnen und Mieter wirklich schützen“). Bedeutende Redner waren Sonja Eichwede (SPD), Thomas Fetsch (AfD), Dr. Anna Lührmann (BÜNDNIS 90/DIE GRÜNEN), David Schliesing (Die Linke), Ellen Demuth (CDU/CSU) und Dr. Jan-Marco Luczak (CDU/CSU). Des Weiteren wurde ein Gesetzentwurf zur Änderung des Telekommunikationsgesetzes zur Verbesserung der rechtlichen Rahmenbedingungen für den Ausbau von Telekommunikationsnetzen beraten. Die AfD beantragte die Einsetzung einer Enquete-Kommission zur „Informations- und Kommunikationsordnung des 21. Jahrhunderts“. Redner hierzu waren unter anderem Lorenz Gösta Beutin (Die Linke), Sebastian Steineke (CDU/CSU), Carmen Wegge (SPD) und Dr. Paul Schmidt (AfD). Ein Bericht des Haushaltsausschusses wurde ebenfalls vorgelegt.",
-    "summary_easy": "Am Donnerstag, dem 17. Dezember 2026, gab es eine Sitzung im Bundestag. Zuerst gratulierte man Herrn Dr. Malte Kaufmann zum Geburtstag. Dann wurde über das Mietrecht gesprochen. Es ging um Gesetze für Wohnungen und Geschäfte. Ein Gesetz ist von der Regierung. Ein anderes kommt von den Grünen. Die Grünen wollen gute Mieten für alle. Die Linke hat auch Ideen für Mieter. Sie wollen Mieter besser schützen. Viele Abgeordnete haben darüber gesprochen. Sie kamen von SPD, AfD, Grünen, Linke und CDU/CSU. Auch ein Gesetz für das Internet und Telefon wurde besprochen. Die AfD wollte eine Expertenkommission gründen. Diese Kommission soll über das Internet der Zukunft sprechen.",
+    "summary_en": "On Thursday, December 17, 2026, the German Bundestag convened for its 118th session of the 21st legislative period. The session began with birthday congratulations for Member of Parliament Dr. Malte Kaufmann. Following a brief change to the agenda, the Bundestag engaged in a significant debate on housing policy, focusing on several related legislative proposals.  Zusatzpunkt 4 involved the second and third readings of a government bill to amend the law on residential and commercial leases. This was discussed in conjunction with Zusatzpunkt 5, a bill introduced by BÜNDNIS 90/DIE GRÜNEN to strengthen social tenancy law, and Zusatzpunkt 7, a committee recommendation on a motion by BÜNDNIS 90/DIE GRÜNEN titled 'Fair Rents Now – Protection and Information for Tenants'.  Additionally, Zusatzpunkt 6 addressed a bill to amend the German Civil Code concerning the return and further development of the right to terminate leases for personal use.  Further discussions included a committee report on a motion by Die Linke ('Tenants Better Protected – First Tenancy Law Amendment Implemented Immediately') and another motion by Die Linke ('Sharpen Tenancy Law Amendment – Truly Protect Tenants').  Members of parliament from SPD, AfD, BÜNDNIS 90/DIE GRÜNEN, Die Linke, and CDU/CSU contributed to these debates, presenting diverse perspectives on tenancy law. Notably, Minister of Justice Dr. Stefanie Hubig (BMJV) also participated in the discussions.  The session also included a debate on amending the Telecommunications Act (Tagesordnungspunkt 7) and the establishment of an Enquete-Kommission on the 'Information and Communication Order of the 21st Century' as proposed by the AfD (Zusatzpunkt 10).",
+    "summary_de": "Am Donnerstag, den 17. Dezember 2026, trat der Deutsche Bundestag zu seiner 118. Sitzung der 21. Wahlperiode zusammen. Die Sitzung begann mit Geburtstagsglückwünschen für den Abgeordneten Dr. Malte Kaufmann. Nach einer kurzfristigen Änderung der Tagesordnung befasste sich der Bundestag intensiv mit der Wohnungspolitik, wobei mehrere verwandte Gesetzesentwürfe diskutiert wurden. Zusatzpunkt 4 beinhaltete die zweite und dritte Beratung eines Gesetzesentwurfs der Bundesregierung zur Änderung des Rechts der Wohn- und Geschäftsraummiete. Dieser wurde in Verbindung mit Zusatzpunkt 5, einem Gesetzentwurf von BÜNDNIS 90/DIE GRÜNEN zur Stärkung des sozialen Mietrechts, und Zusatzpunkt 7, der Beschlussempfehlung des Rechtsausschusses zu einem Antrag von BÜNDNIS 90/DIE GRÜNEN mit dem Titel „Faire Mieten jetzt – Schutz und Aufklärung für Mieterinnen und Mieter“, behandelt. Des Weiteren wurde in Zusatzpunkt 6 ein Entwurf zur Änderung des Bürgerlichen Gesetzbuches bezüglich der Rückführung und Weiterentwicklung des Rechts der Eigenbedarfskündigung erörtert. Weitere Debatten umfassten den Bericht des Rechtsausschusses zu einem Antrag der Linken („Mieterinnen und Mieter besser schützen – Erste Mietrechtsnovelle sofort umsetzen“) und einem weiteren Antrag der Linken („Mietrechtsnovelle nachschärfen – Mieterinnen und Mieter wirklich schützen“). Abgeordnete von SPD, AfD, BÜNDNIS 90/DIE GRÜNEN, Die Linke und CDU/CSU brachten unterschiedliche Standpunkte zum Mietrecht ein. Auch Bundesministerin der Justiz Dr. Stefanie Hubig (BMJV) beteiligte sich an den Beratungen. Des Weiteren standen eine Debatte zur Änderung des Telekommunikationsgesetzes (Tagesordnungspunkt 7) und die Einsetzung einer Enquete-Kommission zur „Informations- und Kommunikationsordnung des 21. Jahrhunderts“ auf Antrag der AfD (Zusatzpunkt 10) auf der Tagesordnung.",
+    "summary_easy": "Der Bundestag traf sich am 17. Dezember 2026. Zuerst gab es Glückwünsche zum Geburtstag. Dann wurde die Tagesordnung geändert.  Die Abgeordneten sprachen viel über Mietrecht. Es gab neue Gesetze. Die Regierung wollte das Mietrecht ändern. Die Grünen hatten auch Vorschläge. Sie wollen Mieter besser schützen. Es ging um Kündigungen. Auch um faire Mieten. Die Linke wollte Mieter stärker schützen. Es gab Anträge. Die SPD und die Grünen sprachen für Mieter. Die AfD und CDU/CSU hatten andere Meinungen. Es wurde auch über das Internet gesprochen. Ein Thema war das neue Telekommunikationsgesetz.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the Victorian era, a fascination with Ancient Egypt led to the popularization of scarab beetle motifs in jewelry. These scarab amulets were believed to possess protective powers and symbolized rebirth, reflecting a broader cultural interest in the exotic and the afterlife.",
-      "fact_de": "Während des viktorianischen Zeitalters führte die Faszination für das alte Ägypten zur Popularisierung von Skarabäuskäfer-Motiven in Schmuck. Diese Skarabäus-Amulette galten als schützend und symbolisierten Wiedergeburt, was ein breiteres kulturelles Interesse am Exotischen und am Jenseits widerspiegelte.",
-      "fact_easy": "Im viktorianischen Zeitalter liebten die Menschen Schmuck mit Skarabäuskäfern. Die Käfer hatten schützende Kräfte und standen für ein neues Leben. Das zeigte ein Interesse an fernen Ländern und dem Leben nach dem Tod.",
+      "fact_en": "During the Edo period in Japan, sumptuary laws dictated who could wear what colors and fabrics.  While the common people were restricted to muted tones like indigo and brown, the elite enjoyed vibrant silks.  However, clever merchants often found loopholes, like using specific dyeing techniques or wearing hidden linings of luxurious fabrics to display their wealth discreetly.",
+      "fact_de": "Während der Edo-Zeit in Japan schrieben Kleiderordnungen vor, wer welche Farben und Stoffe tragen durfte. Während die einfachen Leute auf gedeckte Töne wie Indigo und Braun beschränkt waren, genossen die Eliten leuchtende Seidenstoffe. Kluge Händler fanden jedoch oft Schlupflöcher, z. B. durch die Verwendung spezifischer Färbetechniken oder das Tragen verborgener Futter aus luxuriösen Stoffen, um ihren Reichtum diskret zu zeigen.",
+      "fact_easy": "In Japan gab es Regeln für Kleidung. Nur reiche Leute durften bunte Kleider tragen. Kluge Menschen fanden Wege, trotzdem schöne Stoffe zu zeigen.",
       "category": "Fashion",
-      "source_title": "Metropolitan Museum of Art - Scarab",
-      "source_url": "https://www.metmuseum.org/art/collection/search/558070"
+      "source_title": "Sumptuary Laws in Japan",
+      "source_url": "https://www.metmuseum.org/toah/hd/eien/hd_eien.htm"
     },
     {
-      "fact_en": "The 'Great Emu War' of 1932 in Australia was a military operation where soldiers, armed with machine guns, were deployed to combat a large population of emus destroying crops. The operation was largely unsuccessful, with the emus proving surprisingly difficult targets, leading to a humorous and somewhat embarrassing defeat for the Australian military.",
-      "fact_de": "Der 'Große Emu-Krieg' von 1932 in Australien war eine Militäroperation, bei der Soldaten mit Maschinengewehren eingesetzt wurden, um eine große Population von Emus zu bekämpfen, die Ernten zerstörten. Die Operation war weitgehend erfolglos, da die Emus sich als überraschend schwierige Ziele erwiesen, was zu einer humorvollen und etwas peinlichen Niederlage für das australische Militär führte.",
-      "fact_easy": "In Australien gab es 1932 einen 'Emu-Krieg'. Soldaten mit Waffen versuchten, viele Emus zu stoppen, die Felder zerstörten. Die Emus waren aber zu schnell. Das Militär war nicht erfolgreich und es war ein bisschen lustig.",
-      "category": "Politics",
-      "source_title": "Australian Geographic - The Great Emu War",
-      "source_url": "https://www.australiangeographic.com.au/history/the-great-emu-war/"
+      "fact_en": "The 'Cena' or 'Last Supper' by Leonardo da Vinci was painted using experimental techniques that, unfortunately, proved unstable. Instead of traditional fresco, he used tempera on dry plaster, which began to deteriorate within decades. This led to numerous restorations and a fragile artwork that has captivated viewers for centuries despite its poor condition.",
+      "fact_de": "Das 'Abendmahl' von Leonardo da Vinci wurde mit experimentellen Techniken gemalt, die sich leider als instabil erwiesen. Anstelle von traditionellem Fresko verwendete er Tempera auf trockenem Putz, das sich innerhalb weniger Jahrzehnte zu zersetzen begann. Dies führte zu zahlreichen Restaurierungen und einem fragilen Kunstwerk, das trotz seines schlechten Zustands seit Jahrhunderten die Betrachter fesselt.",
+      "fact_easy": "Das berühmte Gemälde 'Das letzte Abendmahl' von Leonardo da Vinci wurde nicht gut gemalt. Es zerfiel schnell. Viele Leute haben es repariert.",
+      "category": "Traditions",
+      "source_title": "The Last Supper by Leonardo da Vinci",
+      "source_url": "https://www.artic.edu/exhibitions/9239/leonardo-da-vinci-s-the-last-supper"
     }
   ],
   "frankfurt": {
@@ -312,141 +328,84 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "German Federal Government Plans Record Debt for 2027 Investments",
-        "headline_de": "Bundesregierung plant Rekordschulden für Investitionen 2027",
-        "headline_easy": "Deutschland will 2027 viel Geld ausleihen.",
-        "summary_en": "Germany's federal government plans to borrow a record sum from investors in 2027 to finance its planned expenditures. This anticipated debt level is expected to surpass previous highs reached during the COVID-19 pandemic and the war in Ukraine.",
-        "summary_de": "Die Bundesregierung plant, im Jahr 2027 eine Rekordsumme von Investoren aufzunehmen, um ihre geplanten Ausgaben zu finanzieren. Diese erwartete Schuldenhöhe wird frühere Höchststände aus der Corona-Pandemie und dem Ukraine-Krieg voraussichtlich übertreffen.",
-        "summary_easy": "Deutschland hat einen großen Haushalt für das Jahr 2027 geplant. Dafür muss sich der Staat viel Geld von anderen leihen. Das ist mehr Geld als in den letzten Jahren.",
+        "headline_en": "Fernandes Loses to Ulmen in Court; Judges Note Potential Manipulation",
+        "headline_de": "Fernandes verliert gegen Ulmen – Richter sehen Anzeichen für Instrumentalisierung",
+        "headline_easy": "Richter sagen: Fernandes darf nicht schlecht über Ulmen reden. Die Richter finden das unfair.",
+        "summary_en": "Collien Fernandes has been ordered to refrain from certain statements about Christian Ulmen by a court. The judges, while ruling against Fernandes, also criticized her actions, suggesting potential manipulation.",
+        "summary_de": "Collien Fernandes darf bestimmte Äußerungen über Christian Ulmen nicht mehr tätigen. Die Richter kritisierten ihr Vorgehen und sehen Anzeichen für eine Instrumentalisierung der Gerichtsentscheidung.",
+        "summary_easy": "Collien Fernandes darf nicht mehr schlecht über Christian Ulmen reden. Die Richter sagen, das ist nicht in Ordnung. Sie finden, Fernandes hat versucht, die Sache zu ihren Gunsten zu nutzen.",
         "links": [
           {
-            "title": "Schulden: Bund will 2027 Rekordsumme bei Investoren einsammeln",
-            "url": "https://www.tagesspiegel.de/wirtschaft/dpa-schulden-bund-will-2027-rekordsumme-bei-investoren-einsammeln-16420954.html"
+            "title": "Collien Fernandes verliert gegen Christian Ulmen – doch Richter sehen Anzeichen für Instrumentalisierung",
+            "url": "https://www.welt.de/vermischtes/article6b24df0ec696b5361dcb356c/collien-fernandes-verliert-gegen-christian-ulmen-doch-richter-sehen-anzeichen-fuer-instrumentalisierung.html"
+          }
+        ]
+      },
+      {
+        "type": "Events",
+        "emoji": "🎪",
+        "headline_en": "Coca-Cola Christmas Tour 2026 Dates Announced",
+        "headline_de": "Coca-Cola-Weihnachtstour 2026: Termine stehen fest",
+        "headline_easy": "Coca-Cola fährt 2026 wieder mit dem Weihnachtstruck. Hier sind die Daten.",
+        "summary_en": "Coca-Cola has announced the dates for its 2026 Christmas tour, featuring the iconic Coca-Cola truck. The tour will visit various cities across Germany, with a special surprise planned for this year's event.",
+        "summary_de": "Die Coca-Cola-Weihnachtstour 2026 mit dem bekannten Coca-Cola-Truck wird wieder durch Deutschland fahren. Die Termine für das kommende Jahr wurden nun bekannt gegeben und beinhalten eine besondere Überraschung.",
+        "summary_easy": "Der Weihnachtstruck von Coca-Cola kommt 2026 wieder. Es gibt neue Daten für die Tour. Die Tour ist in Deutschland. Es gibt eine Überraschung.",
+        "links": [
+          {
+            "title": "Coca-Cola-Weihnachtstour 2026: Hier kannst du den Truck noch sehen",
+            "url": "https://www.giga.de/tech/coca-cola-weihnachtstour-2026-hier-kannst-du-den-truck-noch-sehen--01M61FWHHZHYBT031J50FBN8VG"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Controversy Surrounds Regionalliga Reform: Traditional Clubs Feel Betrayed",
-        "headline_de": "Kontroverse um Regionalliga-Reform: Traditionsklubs fühlen sich verraten",
-        "headline_easy": "Fußball-Vereine sind sauer wegen einer neuen Regel.",
-        "summary_en": "A proposed reform of the Regionalliga, aiming to allow every league champion to be promoted to the 3. Liga, is facing strong criticism. Several traditional clubs feel betrayed by the sports associations, despite years of debate over such a change.",
-        "summary_de": "Eine geplante Reform der Regionalliga, die jedem Meister den Aufstieg in die 3. Liga ermöglichen soll, stößt auf heftige Kritik. Mehrere Traditionsklubs fühlen sich von den Verbänden verraten, obwohl jahrelang über eine solche Änderung gestritten wurde.",
-        "summary_easy": "Es gibt Streit im Fußball. Ein neuer Plan soll dafür sorgen, dass jeder Meister aus der Regionalliga aufsteigen kann. Aber einige alte Vereine sind damit nicht einverstanden. Sie sagen, sie wurden verraten.",
+        "headline_en": "Weapons Cache Found in Garage, 'Reichsbürger' Suspect Sentenced to Prison",
+        "headline_de": "Waffenlager in Garage: Haft für mutmaßlichen Reichsbürger",
+        "headline_easy": "Mann hatte viele Waffen und Munition. Er muss ins Gefängnis.",
+        "summary_en": "A man from Central Hesse has been sentenced to three years and four months in prison for possessing an illegal weapons cache, including assault rifles, submachine guns, and ammunition for up to 14,000 rounds. Investigators believe he is associated with the 'Reichsbürger' movement.",
+        "summary_de": "Ein Mann aus Mittelhessen wurde wegen eines großen Waffenfundes in einer Garage zu über drei Jahren Haft verurteilt. Bei ihm wurden Sturmgewehre, Maschinenpistolen und Munition gefunden. Die Ermittler ordnen ihn der Reichsbürgerszene zu.",
+        "summary_easy": "Die Polizei fand viele Waffen und Munition in einer Garage. Ein Mann muss jetzt ins Gefängnis. Er bekommt drei Jahre und vier Monate Haft. Die Polizei sagt, er gehört zu einer Gruppe, die Deutschland nicht anerkennt.",
         "links": [
           {
-            "title": "Heftige Kritik am Kompass-Modell - Traditions-Klubs fühlen sich verraten",
-            "url": "https://www.bild.de/sport/regionalsport/kompass-modell-traditions-klubs-fuehlen-sich-von-verbaenden-verraten-6b225ad30a225cf940a83eda"
-          },
-          {
-            "title": "DFB-Bundestag entscheidet: Nach 14 Jahren Streit: Regionalliga-Problem vor Lösung",
-            "url": "https://www.tagesspiegel.de/sport/dpa-dfb-bundestag-entscheidet-nach-14-jahren-streit-regionalliga-problem-vor-losung-16415059.html"
+            "title": "Waffenlager in Garage: Haft für mutmaßlichen Reichsbürger",
+            "url": "https://www.tagesschau.de/inland/regional/hessen/hr-marburg-haftstrafe-fuer-reichsbuerger-wegen-illegaler-waffen-100.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Regionalliga Reform Sparks Outrage Among Traditional Clubs",
-        "headline_de": "Regionalliga-Reform sorgt für Empörung bei Traditionsklubs",
-        "headline_easy": "Fußball-Vereine sind sauer wegen einer neuen Regel.",
-        "summary_en": "A long-standing dispute over a Regionalliga reform is nearing a potential solution, with plans for every league champion to be promoted to the 3. Liga. However, the 'Kompass-Modell' has drawn heavy criticism, leaving some traditional clubs feeling betrayed by sports associations.",
-        "summary_de": "Ein langjähriger Streit um eine Reform der Regionalliga steht vor einer möglichen Lösung, mit Plänen, jedem Meister den Aufstieg in die 3. Liga zu ermöglichen. Das 'Kompass-Modell' hat jedoch heftige Kritik hervorgerufen, und einige Traditionsklubs fühlen sich von den Verbänden verraten.",
-        "summary_easy": "Es gibt Streit im Fußball. Ein neuer Plan soll dafür sorgen, dass jeder Meister aus der Regionalliga aufsteigen kann. Aber einige alte Vereine sind damit nicht einverstanden. Sie sagen, sie wurden verraten.",
+        "headline_en": "Weapons Cache Found in Garage, 'Reichsbürger' Suspect Sentenced to Prison",
+        "headline_de": "Waffenlager in Garage: Haft für mutmaßlichen Reichsbürger",
+        "headline_easy": "Mann hatte viele Waffen und Munition. Er muss ins Gefängnis.",
+        "summary_en": "A man from Central Hesse has been sentenced to three years and four months in prison for possessing an illegal weapons cache, including assault rifles, submachine guns, and ammunition for up to 14,000 rounds. Investigators believe he is associated with the 'Reichsbürger' movement.",
+        "summary_de": "Ein Mann aus Mittelhessen wurde wegen eines großen Waffenfundes in einer Garage zu über drei Jahren Haft verurteilt. Bei ihm wurden Sturmgewehre, Maschinenpistolen und Munition gefunden. Die Ermittler ordnen ihn der Reichsbürgerszene zu.",
+        "summary_easy": "Die Polizei fand viele Waffen und Munition in einer Garage. Ein Mann muss jetzt ins Gefängnis. Er bekommt drei Jahre und vier Monate Haft. Die Polizei sagt, er gehört zu einer Gruppe, die Deutschland nicht anerkennt.",
         "links": [
           {
-            "title": "Heftige Kritik am Kompass-Modell - Traditions-Klubs fühlen sich verraten",
-            "url": "https://www.bild.de/sport/regionalsport/kompass-modell-traditions-klubs-fuehlen-sich-von-verbaenden-verraten-6b225ad30a225cf940a83eda"
-          },
-          {
-            "title": "DFB-Bundestag entscheidet: Nach 14 Jahren Streit: Regionalliga-Problem vor Lösung",
-            "url": "https://www.tagesspiegel.de/sport/dpa-dfb-bundestag-entscheidet-nach-14-jahren-streit-regionalliga-problem-vor-losung-16415059.html"
+            "title": "Waffenlager in Garage: Haft für mutmaßlichen Reichsbürger",
+            "url": "https://www.tagesschau.de/inland/regional/hessen/hr-marburg-haftstrafe-fuer-reichsbuerger-wegen-illegaler-waffen-100.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Regionalliga Reform Divides Football Community, Traditional Clubs Feel Undermined",
-        "headline_de": "Regionalliga-Reform spaltet Fußballgemeinschaft, Traditionsklubs fühlen sich untergraben",
-        "headline_easy": "Fußball-Vereine sind sauer wegen einer neuen Regel.",
-        "summary_en": "After 14 years of debate, a reform of the Regionalliga is on the horizon, aiming to ensure that each league champion can be promoted to the 3. Liga. However, the proposed 'Kompass-Modell' has ignited fierce criticism, with many traditional clubs feeling betrayed by the sports governing bodies.",
-        "summary_de": "Nach 14 Jahren Streit steht eine Reform der Regionalliga bevor, die sicherstellen soll, dass jeder Meister in die 3. Liga aufsteigen kann. Das vorgeschlagene 'Kompass-Modell' hat jedoch heftige Kritik ausgelöst, und viele Traditionsklubs fühlen sich von den Sportverbänden verraten.",
-        "summary_easy": "Es gibt Streit im Fußball. Ein neuer Plan soll dafür sorgen, dass jeder Meister aus der Regionalliga aufsteigen kann. Aber einige alte Vereine sind damit nicht einverstanden. Sie sagen, sie wurden verraten.",
+        "headline_en": "Weapons Cache Found in Garage, 'Reichsbürger' Suspect Sentenced to Prison",
+        "headline_de": "Waffenlager in Garage: Haft für mutmaßlichen Reichsbürger",
+        "headline_easy": "Mann hatte viele Waffen und Munition. Er muss ins Gefängnis.",
+        "summary_en": "A man from Central Hesse has been sentenced to three years and four months in prison for possessing an illegal weapons cache, including assault rifles, submachine guns, and ammunition for up to 14,000 rounds. Investigators believe he is associated with the 'Reichsbürger' movement.",
+        "summary_de": "Ein Mann aus Mittelhessen wurde wegen eines großen Waffenfundes in einer Garage zu über drei Jahren Haft verurteilt. Bei ihm wurden Sturmgewehre, Maschinenpistolen und Munition gefunden. Die Ermittler ordnen ihn der Reichsbürgerszene zu.",
+        "summary_easy": "Die Polizei fand viele Waffen und Munition in einer Garage. Ein Mann muss jetzt ins Gefängnis. Er bekommt drei Jahre und vier Monate Haft. Die Polizei sagt, er gehört zu einer Gruppe, die Deutschland nicht anerkennt.",
         "links": [
           {
-            "title": "Heftige Kritik am Kompass-Modell - Traditions-Klubs fühlen sich verraten",
-            "url": "https://www.bild.de/sport/regionalsport/kompass-modell-traditions-klubs-fuehlen-sich-von-verbaenden-verraten-6b225ad30a225cf940a83eda"
-          },
-          {
-            "title": "DFB-Bundestag entscheidet: Nach 14 Jahren Streit: Regionalliga-Problem vor Lösung",
-            "url": "https://www.tagesspiegel.de/sport/dpa-dfb-bundestag-entscheidet-nach-14-jahren-streit-regionalliga-problem-vor-losung-16415059.html"
+            "title": "Waffenlager in Garage: Haft für mutmaßlichen Reichsbürger",
+            "url": "https://www.tagesschau.de/inland/regional/hessen/hr-marburg-haftstrafe-fuer-reichsbuerger-wegen-illegaler-waffen-100.html"
           }
         ]
       }
     ]
   },
-  "dresden": [
-    {
-      "price": "350 €",
-      "address": "Bergmannstraße 2, 01156 Dresden",
-      "district": "Cotta",
-      "size": "35",
-      "rooms": "1.5",
-      "title": "Helle 1.5 Zimmer Wohnung in Dresden Cotta",
-      "url": "https://www.immobilienscout24.de/expose/137872658",
-      "source": "Immoscout24.de"
-    },
-    {
-      "price": "380 €",
-      "address": "Bergmannstraße 2, 01156 Dresden",
-      "district": "Cotta",
-      "size": "38",
-      "rooms": "2",
-      "title": "Gemütliche 2 Zimmer Wohnung in ruhiger Lage",
-      "url": "https://www.immobilienscout24.de/expose/137872658",
-      "source": "Immoscout24.de"
-    },
-    {
-      "price": "390 €",
-      "address": "Schandauer Straße 23, 01277 Dresden",
-      "district": "Leubnitz-Neuostra",
-      "size": "40",
-      "rooms": "2",
-      "title": "2 Zimmer Wohnung mit Balkon in Dresden",
-      "url": "https://www.immowelt.de/liste/dresden/wohnungen/mieten?sort=DATE_DESC&rc=941&rentmax=450&rentsyst=1",
-      "source": "Immowelt.de"
-    },
-    {
-      "price": "410 €",
-      "address": "Schandauer Straße 23, 01277 Dresden",
-      "district": "Leubnitz-Neuostra",
-      "size": "42",
-      "rooms": "2",
-      "title": "Schöne 2-Zimmer Wohnung in Dresden mit guter Anbindung",
-      "url": "https://www.immowelt.de/liste/dresden/wohnungen/mieten?sort=DATE_DESC&rc=941&rentmax=450&rentsyst=1",
-      "source": "Immowelt.de"
-    },
-    {
-      "price": "420 €",
-      "address": "Pirnaer Landstraße 54, 01217 Dresden",
-      "district": "Seidnitz",
-      "size": "45",
-      "rooms": "2",
-      "title": "Helle 2-Zimmer-Wohnung in ruhiger Lage von Dresden",
-      "url": "https://www.immowelt.de/liste/dresden/wohnungen/mieten?sort=DATE_DESC&rc=941&rentmax=450&rentsyst=1",
-      "source": "Immowelt.de"
-    },
-    {
-      "price": "435 €",
-      "address": "Nöthnitzer Straße 46, 01187 Dresden",
-      "district": "Plauen",
-      "size": "39",
-      "rooms": "1.5",
-      "title": "Moderne 1.5-Zimmer-Wohnung in Dresden Plauen",
-      "url": "https://www.immobilienscout24.de/expose/137872658",
-      "source": "Immoscout24.de"
-    }
-  ]
+  "dresden": []
 }
