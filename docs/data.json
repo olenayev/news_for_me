@@ -1,5 +1,5 @@
 {
-  "date": "Wednesday, December 23 2026",
+  "date": "Friday, December 25 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,64 +8,68 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Tooze's 2026 Insights: Economics, Iran War, US and Nvidia",
-          "headline_de": "Tooze's Einblicke 2026: Wirtschaft, Iran-Krieg, USA und Nvidia",
-          "headline_easy": "Adam Tooze spricht über Wirtschaft und Krieg.",
-          "summary_en": "Adam Tooze's top podcast episodes of 2026 cover key global topics including economics, the Iran War, and the influence of the US and Nvidia. These discussions highlight significant events and trends shaping the world.",
-          "summary_de": "Adam Tooze's Top-Podcast-Episoden des Jahres 2026 behandeln wichtige globale Themen wie Wirtschaft, den Iran-Krieg sowie den Einfluss der USA und von Nvidia. Diese Diskussionen beleuchten bedeutende Ereignisse und Trends, die die Welt prägen.",
-          "summary_easy": "Adam Tooze hat über wichtige Themen im Jahr 2026 gesprochen. Dazu gehören die Wirtschaft, der Krieg im Iran und die USA. Er sprach auch über die Firma Nvidia.",
+          "headline_en": "Christmas Decorations Evolved Over Time",
+          "headline_de": "Weihnachtsdekoration hat sich im Laufe der Zeit verändert",
+          "headline_easy": "Wie Weihnachtsschmuck anders wurde",
+          "summary_en": "This article explores the historical evolution of Christmas decorations, tracing how traditions and styles have changed from early forms to modern fairy lights. It highlights the cultural shifts reflected in seasonal ornamentation.",
+          "summary_de": "Dieser Artikel untersucht die historische Entwicklung von Weihnachtsdekorationen und zeigt auf, wie sich Traditionen und Stile von frühen Formen bis zu modernen Lichterketten verändert haben. Er beleuchtet die kulturellen Veränderungen, die sich in der saisonalen Verzierung widerspiegeln.",
+          "summary_easy": "Der Artikel zeigt, wie sich Weihnachtsdeko geändert hat. Früher und heute ist anders. Wie sich Schmuck entwickelte, steht hier.",
           "links": [
             {
-              "title": "5 Times Tooze in 2026",
-              "url": "https://foreignpolicy.com/2026/12/22/tooze-top-podcast-episodes-economics-iran-war-us-nvidia-2026/"
+              "title": "From Holly To Fairy Lights: How Christmas Decorations Changed",
+              "url": "https://www.thepinknews.com/2026/12/24/history-christmas-tree-decorations/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "European Gas Prices Fall Amidst US LNG Influx",
-          "headline_de": "Europäische Gaspreise sinken angesichts US-LNG-Zustroms",
-          "headline_easy": "Gaspreise in Europa sind niedrig.",
-          "summary_en": "European natural gas prices have dropped to their lowest in four months, largely due to a significant increase in liquefied natural gas (LNG) imports from the United States. This influx is impacting energy markets across the continent.",
-          "summary_de": "Die europäischen Erdgaspreise sind auf den niedrigsten Stand seit vier Monaten gefallen, hauptsächlich aufgrund eines erheblichen Anstiegs der Importe von verflüssigtem Erdgas (LNG) aus den Vereinigten Staaten. Dieser Zustrom beeinflusst die Energiemärkte auf dem gesamten Kontinent.",
-          "summary_easy": "Die Preise für Gas in Europa sind seit vier Monaten nicht mehr so niedrig gewesen. Das liegt an viel Gas aus den USA. Dieses Gas kommt als Flüssiggas (LNG).",
+          "headline_en": "Experts Warn Against Tax Hike Crusade That Could Harm NYC Economy",
+          "headline_de": "Experten warnen vor Steuererhöhungsfeldzug, der die Wirtschaft von NYC schädigen könnte",
+          "headline_easy": "Experten sagen: Steuererhöhung ist schlecht für New Yorks Wirtschaft",
+          "summary_en": "Experts are cautioning against a proposed tax hike crusade, warning that it could have a detrimental effect on New York City's economy. The proposed measures are likened to a 'Grinch' move that might negatively impact economic growth.",
+          "summary_de": "Experten warnen vor einem vorgeschlagenen Steuererhöhungsfeldzug und weisen darauf hin, dass dieser nachteilige Auswirkungen auf die Wirtschaft von New York City haben könnte. Die vorgeschlagenen Maßnahmen werden mit einer 'Grinch'-Aktion verglichen, die das Wirtschaftswachstum negativ beeinflussen könnte.",
+          "summary_easy": "Experten sagen, höhere Steuern sind nicht gut. Das könnte die Wirtschaft von New York City kaputt machen. Man nennt es 'Grinch'-Aktion.",
           "links": [
             {
-              "title": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
-              "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-US-LNG-Floods-In.html"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "The Prolonged Wait of Russia's Exiled Opposition",
-          "headline_de": "Das lange Warten der im Exil lebenden russischen Opposition",
-          "headline_easy": "Oppositionelle aus Russland warten lange.",
-          "summary_en": "Russia's exiled opposition faces a prolonged period of waiting, with their political efforts and hopes for change seemingly stalled. This situation reflects the ongoing challenges and uncertainties for those opposing the current regime from abroad.",
-          "summary_de": "Die im Exil lebende russische Opposition sieht sich mit einer langen Wartezeit konfrontiert, während ihre politischen Bemühungen und Hoffnungen auf Veränderung ins Stocken geraten scheinen. Diese Situation spiegelt die anhaltenden Herausforderungen und Unsicherheiten für diejenigen wider, die sich von außerhalb gegen das derzeitige Regime stellen.",
-          "summary_easy": "Menschen, die gegen die Regierung in Russland sind, leben im Ausland. Sie müssen lange warten. Ihre Arbeit für Veränderungen ist schwierig. Sie hoffen auf bessere Zeiten.",
-          "links": [
-            {
-              "title": "The Long Wait of Russia’s Exiled Opposition",
-              "url": "https://www.newyorker.com/news/the-lede/the-long-wait-of-russias-exiled-opposition"
+              "title": "Experts warn Mamdani not to be ‘Grinch’ as tax hike crusade could tank NYC economy",
+              "url": "https://nypost.com/2026/12/24/us-news/experts-warn-mamdani-not-to-be-grinch-as-tax-hike-crusade-could-tank-nyc-economy/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Mercedes-Benz India CEO: Sole Brand with Zero Dealer Stock",
-          "headline_de": "Mercedes-Benz India CEO: Einzige Marke mit null Händlerbestand",
-          "headline_easy": "Mercedes in Indien hat keine Autos auf Lager.",
-          "summary_en": "The CEO of Mercedes-Benz India has stated that the company is the only automotive brand in India currently operating with zero stock at its dealerships. This situation highlights a unique market dynamic for the luxury car manufacturer.",
-          "summary_de": "Der CEO von Mercedes-Benz Indien hat erklärt, dass das Unternehmen derzeit die einzige Automobilmarke in Indien ist, die ohne Lagerbestand bei ihren Händlern operiert. Diese Situation unterstreicht eine einzigartige Marktdynamik für den Luxusautomobilhersteller.",
-          "summary_easy": "Der Chef von Mercedes-Benz in Indien sagt etwas Besonderes. Seine Firma ist die einzige in Indien, die keine Autos bei den Händlern hat. Die Händler haben keine Autos zum Verkauf auf Lager.",
+          "headline_en": "Consumerist Pleasures and Christmas Gifts",
+          "headline_de": "Konsumfreuden und Weihnachtsgeschenke",
+          "headline_easy": "Einkaufen und Geschenke zu Weihnachten",
+          "summary_en": "This article discusses the desire for personal enjoyment through consumerist pleasures, particularly around the Christmas season. It mentions a specific instance of a celebrity purchasing a faux fur bucket hat as a personal Christmas gift.",
+          "summary_de": "Dieser Artikel thematisiert den Wunsch nach persönlichem Genuss durch konsumorientierte Freuden, insbesondere zur Weihnachtszeit. Er erwähnt den Fall einer Berühmtheit, die einen Kunstpelz-Bucket-Hat als persönliches Weihnachtsgeschenk erworben hat.",
+          "summary_easy": "Der Artikel spricht über Freude am Einkaufen. Besonders an Weihnachten. Eine Berühmtheit kaufte sich einen Hut als Geschenk.",
           "links": [
             {
-              "title": "We are the only brand in India, with zero stock at dealers: Mercedes-Benz India CEO",
-              "url": "https://www.thehindubusinessline.com/companies/we-are-the-only-brand-in-india-with-zero-stock-at-dealers-mercedes-benz-indiaceo/article68859798.ece"
+              "title": "Finn McRedmond: Please just let me enjoy my consumerist pleasures in peace",
+              "url": "https://www.irishtimes.com/opinion/2026/12/24/please-just-let-me-enjoy-my-consumerist-pleasures-in-peace/"
+            },
+            {
+              "title": "Lana Del Rey’s $10 Faux Fur Bucket Hat From TJ Maxx Is My Christmas Gift to Myself",
+              "url": "https://www.cosmopolitan.com/style-beauty/fashion/a74785000/lana-del-rey-outfit-christmas/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "AI Tools Dominate New Web Visits, ChatGPT Leads",
+          "headline_de": "KI-Tools dominieren neue Webseitenbesuche, ChatGPT führt",
+          "headline_easy": "KI-Programme sind beliebt im Internet",
+          "summary_en": "A recent analysis reveals that AI tools, particularly ChatGPT, Gemini, and Claude, accounted for a significant majority of new AI tool web visits. This indicates a strong user interest and adoption of these advanced artificial intelligence technologies.",
+          "summary_de": "Eine aktuelle Analyse zeigt, dass KI-Tools, insbesondere ChatGPT, Gemini und Claude, einen erheblichen Anteil der neuen Besuche auf Webseiten für KI-Tools ausmachten. Dies deutet auf ein starkes Nutzerinteresse und die Akzeptanz dieser fortschrittlichen künstlichen Intelligenztechnologien hin.",
+          "summary_easy": "Neue Internetseiten für KI-Programme sind oft von ChatGPT, Gemini und Claude. Die Leute benutzen diese Programme gern.",
+          "links": [
+            {
+              "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
+              "url": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/"
             }
           ]
         }
@@ -78,64 +82,68 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Charity Raises £13m to Save Historic Estate Amid 'Extraordinary Response'",
-          "headline_de": "Wohltätigkeitsorganisation sammelt 13 Mio. Pfund zur Rettung eines historischen Anwesens nach 'außergewöhnlicher Reaktion'",
-          "headline_easy": "Viel Geld wird gesammelt, um ein altes Haus zu retten.",
-          "summary_en": "A charity has successfully raised £13 million in response to an 'extraordinary' public appeal, securing the future of a historic estate. The campaign highlights significant public support for heritage preservation.",
-          "summary_de": "Eine Wohltätigkeitsorganisation hat erfolgreich 13 Millionen Pfund im Rahmen eines 'außergewöhnlichen' öffentlichen Aufrufs gesammelt und damit die Zukunft eines historischen Anwesens gesichert. Die Kampagne unterstreicht die bedeutende öffentliche Unterstützung für den Erhalt von Kulturerbe.",
-          "summary_easy": "Eine Organisation hat viel Geld gesammelt. Sie sammelte 13 Millionen Pfund. Das Geld soll ein altes Haus retten. Viele Menschen haben geholfen. Das zeigt, dass den Menschen alte Häuser wichtig sind.",
+          "headline_en": "Spanish Official Calls for Better Future After Migrant Influx",
+          "headline_de": "Spanischer Beamter fordert bessere Zukunft nach Migrantenansturm",
+          "headline_easy": "Spanischer Chef will besseres Jahr nach vielen Migranten",
+          "summary_en": "The head of the Ceuta government has appealed for a more positive outlook in 2027, following a challenging period marked by a significant influx of migrants. The city is described as having been 'wounded' by the event, prompting a call for improvement.",
+          "summary_de": "Der Leiter der Regierung von Ceuta hat nach einer herausfordernden Zeit, die von einem erheblichen Zustrom von Migranten geprägt war, zu einer positiveren Aussicht für das Jahr 2027 aufgerufen. Die Stadt wird als 'verwundet' von dem Ereignis beschrieben, was zu einem Aufruf zur Verbesserung führt.",
+          "summary_easy": "Der Chef von Ceuta in Spanien ist traurig. Viele Migranten kamen. Er will, dass 2027 besser wird.",
           "links": [
             {
-              "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-              "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o"
+              "title": "Ceuta Govt. Head Calls for a Better 2027 After City Was 'Wounded' by Mass Migrant Invasion",
+              "url": "https://www.breitbart.com/europe/2026/12/24/ceuta-govt-head-calls-for-a-better-2027-after-city-was-wounded-by-mass-migrant-invasion/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Stellantis to Extend Stoppages at French Factories",
-          "headline_de": "Stellantis verlängert Stillstände in französischen Fabriken",
-          "headline_easy": "Autofabriken in Frankreich machen länger Pause.",
-          "summary_en": "Automaker Stellantis has announced it will extend production stoppages at its factories in France. This decision comes amidst ongoing challenges within the automotive sector.",
-          "summary_de": "Der Autohersteller Stellantis hat angekündigt, die Produktionsunterbrechungen in seinen französischen Fabriken zu verlängern. Diese Entscheidung erfolgt vor dem Hintergrund anhaltender Herausforderungen im Automobilsektor.",
-          "summary_easy": "Die Firma Stellantis baut Autos. Sie hat Fabriken in Frankreich. Die Fabriken werden länger keine Autos bauen. Das ist wegen Problemen in der Auto-Industrie.",
+          "headline_en": "Meta Ordered to Halt Smart Glasses Sales in Netherlands",
+          "headline_de": "Meta muss Verkauf von Smart Glasses in den Niederlanden einstellen",
+          "headline_easy": "Meta darf keine Brillen mehr in Holland verkaufen",
+          "summary_en": "Meta has been officially ordered to cease the sale of its smart glasses within the Netherlands. This regulatory action highlights potential issues with the company's wearable technology products in the European market.",
+          "summary_de": "Meta wurde offiziell angewiesen, den Verkauf seiner Smart Glasses in den Niederlanden einzustellen. Diese regulatorische Maßnahme wirft Licht auf potenzielle Probleme mit den tragbaren Technologieprodukten des Unternehmens auf dem europäischen Markt.",
+          "summary_easy": "Meta muss aufhören, seine Brillen in Holland zu verkaufen. Das ist ein neues Gesetz.",
           "links": [
             {
-              "title": "Stellantis to extend stoppages at French factories",
-              "url": "https://www.rte.ie/news/business/2026/1222/1603763-stellantis-to-extend-stoppages-at-french-factories/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Dutch Club Seeks Replacement for Barcelona Defensive Target",
-          "headline_de": "Niederländischer Verein sucht Ersatz für Barcelonas Verteidigungsziel",
-          "headline_easy": "Ein Fußballverein sucht einen neuen Spieler.",
-          "summary_en": "A Dutch football club is reportedly in the market for a replacement player as a key defensive target is being pursued by Barcelona. This move indicates potential shifts in team rosters and transfer strategies.",
-          "summary_de": "Ein niederländischer Fußballverein sucht Berichten zufolge nach einem Ersatzspieler, da ein wichtiger Verteidiger von Barcelona umworben wird. Dieser Schritt deutet auf mögliche Veränderungen in den Mannschaftskadern und Transferstrategien hin.",
-          "summary_easy": "Ein Fußballverein aus den Niederlanden sucht einen neuen Spieler. Ein wichtiger Spieler von diesem Verein ist ein Ziel für Barcelona. Barcelona möchte diesen Spieler kaufen.",
-          "links": [
-            {
-              "title": "Dutch club begin looking for replacement for key Barcelona defensive target – report",
-              "url": "https://barcauniversal.com/dutch-club-begin-looking-for-replacement-for-key-barcelona-defensive-target-report/"
+              "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+              "url": "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Italian Christmas Diet Secrets: Indulge While Staying Slim",
-          "headline_de": "Italienische Weihnachtsdiät-Geheimnisse: Genießen und trotzdem schlank bleiben",
-          "headline_easy": "Italiener bleiben im Winter schlank.",
-          "summary_en": "A Sardinian nutritionist shares the secrets behind the Italian approach to holiday eating, emphasizing daily walks, moderate wine consumption, and plenty of pasta to enjoy Christmas indulgences while maintaining a slim physique.",
-          "summary_de": "Eine sardische Ernährungsberaterin teilt die Geheimnisse hinter dem italienischen Ansatz zum Feiertagsessen und betont tägliche Spaziergänge, moderaten Weinkonsum und viel Pasta, um Weihnachtsgenüsse zu genießen und gleichzeitig eine schlanke Figur zu erhalten.",
-          "summary_easy": "Eine Expertin aus Sardinien erklärt, wie Italiener Weihnachten feiern. Sie essen viel und bleiben trotzdem schlank. Sie gehen jeden Tag spazieren. Sie trinken Wein. Sie essen Pasta. Das sind ihre Geheimnisse.",
+          "headline_en": "OYO Shares Surge Amid Strong Growth and Positive Market Sentiment",
+          "headline_de": "OYO-Aktien steigen inmitten starken Wachstums und positiver Marktstimmung",
+          "headline_easy": "OYO-Aktien steigen stark",
+          "summary_en": "OYO's shares experienced a significant surge, reaching new highs and outperforming their initial public offering price. The article examines the key growth drivers and risks associated with this stock performance, reflecting positive market interest.",
+          "summary_de": "Die Aktien von OYO verzeichneten einen erheblichen Anstieg und erreichten neue Höchststände, die über dem Preis ihres Börsengangs lagen. Der Artikel untersucht die wichtigsten Wachstumstreiber und Risiken im Zusammenhang mit dieser Aktienentwicklung und spiegelt das positive Marktinteresse wider.",
+          "summary_easy": "Die Aktien von OYO sind viel mehr wert geworden. Sie sind jetzt sehr hoch. Der Artikel spricht über Gründe dafür.",
           "links": [
             {
-              "title": "Daily walks, plenty of wine and copious amounts of pasta... A Sardinian nutritionist reveals the five rules Italians follow at Christmas to indulge while staying slim",
-              "url": "https://www.dailymail.com/lifestyle/food-drink/article-16385241/Daily-walks-plenty-wine-copious-amounts-pasta-Sardinian-nutritionist-reveals-five-rules-Italians-follow-Christmas-indulge-staying-slim.html"
+              "title": "OYO shares surge 16% to hit new high, gain 33% over IPOprice; a look at key growth drivers and risks",
+              "url": "https://m.economictimes.com/markets/stocks/news/oyo-shares-surge-16-to-hit-new-high-gain-33-over-ipoprice-a-look-at-key-growth-drivers-and-risks/articleshow/137011144.cms"
+            },
+            {
+              "title": "Volume shocker: OYO share price zooms 18%, up 37% against issue price",
+              "url": "https://www.business-standard.com/markets/news/volume-shocker-oyo-share-price-zooms-18-up-37-against-issue-price-126122400617_1.html"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Meta Faces Sales Ban on Smart Glasses in the Netherlands",
+          "headline_de": "Meta sieht sich einem Verkaufsverbot für Smart Glasses in den Niederlanden gegenüber",
+          "headline_easy": "Meta darf keine Brillen mehr in Holland verkaufen",
+          "summary_en": "Meta has been instructed to halt sales of its smart glasses in the Netherlands. This development is reported by multiple news outlets, indicating a significant regulatory challenge for the tech giant in the European market.",
+          "summary_de": "Meta wurde angewiesen, den Verkauf seiner Smart Glasses in den Niederlanden einzustellen. Diese Entwicklung wird von mehreren Nachrichtenagenturen berichtet und deutet auf eine bedeutende regulatorische Herausforderung für den Tech-Giganten auf dem europäischen Markt hin.",
+          "summary_easy": "Meta muss seine Brillen in Holland nicht mehr verkaufen. Das ist eine wichtige Nachricht.",
+          "links": [
+            {
+              "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+              "url": "https://www.channelnewsasia.com/business/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061"
             }
           ]
         }
@@ -148,80 +156,52 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "NFL Christmas Day Games: Who is Playing in 2026?",
-          "headline_de": "NFL-Weihnachtsspiele: Wer spielt 2026?",
-          "headline_easy": "Fußballspiele am Weihnachtstag.",
-          "summary_en": "This guide provides a comprehensive look at which NFL teams are scheduled to play on Christmas Day in 2026. Fans can find out the matchups, times, and broadcast information for the holiday football games.",
-          "summary_de": "Dieser Leitfaden bietet einen umfassenden Überblick darüber, welche NFL-Teams am Weihnachtstag 2026 spielen sollen. Fans können die Begegnungen, Zeiten und Sendeinformationen für die Feiertagsspiele erfahren.",
-          "summary_easy": "Dieser Text erklärt, welche Spiele im amerikanischen Fußball (NFL) am Weihnachtstag 2026 stattfinden. Fans können sehen, welche Teams spielen und wann die Spiele sind.",
+          "headline_en": "AI's Role in Education: Will it Replace Teachers?",
+          "headline_de": "Die Rolle von KI im Bildungswesen: Wird sie Lehrer ersetzen?",
+          "headline_easy": "Kann KI Lehrer ersetzen?",
+          "summary_en": "This article delves into the potential impact of Artificial Intelligence (AI) in the classroom, posing the question of whether AI technologies might eventually replace human teachers. It explores the implications for the future of education.",
+          "summary_de": "Dieser Artikel befasst sich mit den potenziellen Auswirkungen von künstlicher Intelligenz (KI) im Klassenzimmer und wirft die Frage auf, ob KI-Technologien menschliche Lehrer ersetzen könnten. Er untersucht die Auswirkungen auf die Zukunft des Bildungswesens.",
+          "summary_easy": "Dieser Artikel fragt: Kann KI Lehrer ersetzen? Was bedeutet das für Schulen? Es geht um die Zukunft des Lernens.",
           "links": [
             {
-              "title": "What NFL teams play on Christmas? Your guide to holiday football in 2026",
-              "url": "https://www.usatoday.com/story/sports/nfl/2026/12/22/christmas-nfl-games-who-plays-this-year-schedule-times/93338625007/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Viva Aerobus and Volaris Merger Approved, Reshaping Mexican Aviation",
-          "headline_de": "Fusion von Viva Aerobus und Volaris genehmigt, die den mexikanischen Luftverkehr neu gestalten",
-          "headline_easy": "Zwei Fluggesellschaften fusionieren.",
-          "summary_en": "The merger between Viva Aerobus and Volaris has received approval, which is expected to have significant implications for the Mexican aviation industry. This consolidation could lead to changes in air travel prices and services.",
-          "summary_de": "Die Fusion von Viva Aerobus und Volaris wurde genehmigt, was voraussichtlich erhebliche Auswirkungen auf die mexikanische Luftfahrtindustrie haben wird. Diese Konsolidierung könnte zu Änderungen bei Flugpreisen und Dienstleistungen führen.",
-          "summary_easy": "Zwei Fluggesellschaften in Mexiko heißen Viva Aerobus und Volaris. Sie dürfen jetzt zusammenarbeiten. Das ist wichtig für das Fliegen in Mexiko. Es kann ändern, wie viel Flüge kosten und welche Dienste es gibt.",
-          "links": [
-            {
-              "title": "Viva & Volaris Merger Approved, With Major Implications For Mexican Aviation",
-              "url": "https://onemileatatime.com/news/viva-volaris-merger/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Greenland Seeks Benefits from US and Danish Military Buildup",
-          "headline_de": "Grönland strebt Vorteile aus dem militärischen Aufbau der USA und Dänemarks an",
-          "headline_easy": "Grönland will Geld vom Militär.",
-          "summary_en": "Greenland is seeking a 'prosperity payoff' from the military buildup by the United States and Denmark in the region. This request highlights the economic interests of Greenland in the face of increased military presence.",
-          "summary_de": "Grönland strebt eine 'Wohlstandsentschädigung' aus dem militärischen Aufbau der Vereinigten Staaten und Dänemarks in der Region an. Diese Forderung unterstreicht die wirtschaftlichen Interessen Grönlands angesichts der verstärkten militärischen Präsenz.",
-          "summary_easy": "Grönland ist ein Land. USA und Dänemark bauen dort Militärsachen. Grönland möchte dafür Geld bekommen. Es ist ein Wunsch nach mehr Wohlstand.",
-          "links": [
-            {
-              "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
-              "url": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/"
+              "title": "AI in the Classroom: Will AI Replace Teachers?",
+              "url": "https://www.coolcatteacher.com/stoppretending/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Streamlit-Amcharts Added to PyPI",
-          "headline_de": "Streamlit-Amcharts zu PyPI hinzugefügt",
-          "headline_easy": "Neue Software für Programmierer.",
-          "summary_en": "The Streamlit-Amcharts library has been added to the Python Package Index (PyPI), making it available for developers to integrate advanced charting capabilities into their Streamlit applications.",
-          "summary_de": "Die Streamlit-Amcharts-Bibliothek wurde zum Python Package Index (PyPI) hinzugefügt und steht Entwicklern somit zur Verfügung, um erweiterte Diagrammfunktionen in ihre Streamlit-Anwendungen zu integrieren.",
-          "summary_easy": "Eine neue Software namens Streamlit-Amcharts ist jetzt verfügbar. Programmierer können sie für ihre Programme benutzen. Diese Software hilft, gute Grafiken zu machen.",
+          "headline_en": "US Futures Higher Ahead of Christmas Celebrations",
+          "headline_de": "US-Futures höher vor den Weihnachtsfeierlichkeiten",
+          "headline_easy": "Börsen in Amerika sind gut vor Weihnachten",
+          "summary_en": "US stock futures are showing an upward trend as the market anticipates the Christmas holiday. This suggests a positive sentiment among investors as the year draws to a close.",
+          "summary_de": "US-Aktien-Futures zeigen einen Aufwärtstrend, da der Markt die Weihnachtsfeiertage erwartet. Dies deutet auf eine positive Stimmung unter den Anlegern zum Jahresende hin.",
+          "summary_easy": "Die Börsen in Amerika steigen vor Weihnachten. Investoren sind zufrieden.",
           "links": [
             {
-              "title": "streamlit-amcharts added to PyPI",
-              "url": "https://pypi.org/project/streamlit-amcharts/"
+              "title": "US futures higher ahead of Christmas celebrations",
+              "url": "https://biztoc.com/x/e003ec0a8a12f16f"
+            },
+            {
+              "title": "Stock Market News for Dec 24, 2026",
+              "url": "https://biztoc.com/x/d2458ca39bc2686a"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "China Confirms Rare MERS Cases, One Death in Xinjiang; WHO Investigates",
-          "headline_de": "China bestätigt seltene MERS-Fälle, einen Todesfall in Xinjiang; WHO untersucht",
-          "headline_easy": "Krankheit in China, WHO sucht Ursache.",
-          "summary_en": "China has reported rare cases of Middle East Respiratory Syndrome (MERS) in Urumqi, including one death. The World Health Organization (WHO) is actively working to identify the source of the outbreak, noting no clear links to camels or travel.",
-          "summary_de": "China hat seltene Fälle des Middle East Respiratory Syndrome (MERS) in Urumqi gemeldet, darunter einen Todesfall. Die Weltgesundheitsorganisation (WHO) arbeitet aktiv daran, die Quelle des Ausbruchs zu identifizieren, und stellt fest, dass keine eindeutigen Verbindungen zu Kamelen oder Reisen bestehen.",
-          "summary_easy": "In China gibt es eine seltene Krankheit namens MERS. Es gibt Fälle in der Stadt Urumqi und ein Mensch ist gestorben. Die WHO, eine Organisation für Gesundheit, sucht nach der Ursache. Es gibt keine klare Verbindung zu Kamelen oder Reisen.",
+          "headline_en": "New US Chip Rules Foster International Cooperation",
+          "headline_de": "Neue US-Chipregeln fördern internationale Zusammenarbeit",
+          "headline_easy": "Neue Regeln für Computerchips bringen Länder zusammen",
+          "summary_en": "The United States has implemented new rules concerning semiconductor chips, which have surprisingly led to a collaborative stance among countries like China, Japan, and Europe. This shift suggests a new dynamic in global technology policy.",
+          "summary_de": "Die Vereinigten Staaten haben neue Regeln für Halbleiterchips eingeführt, die überraschenderweise zu einer kooperativen Haltung zwischen Ländern wie China, Japan und Europa geführt haben. Diese Verschiebung deutet auf eine neue Dynamik in der globalen Technologiepolitik hin.",
+          "summary_easy": "Amerika hat neue Regeln für Computerchips gemacht. China, Japan und Europa arbeiten jetzt zusammen. Das ist neu.",
           "links": [
             {
-              "title": "China Confirms Rare MERS Cases and One Death in Urumqi as WHO Hunts for Source With No Camel or Travel Link",
-              "url": "https://www.ibtimes.com.au/china-reports-mers-cases-xinjiang-one-death-1881537"
+              "title": "What are America’s new chip rules that have brought China, Japan and Europe together",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/what-are-americas-new-chip-rules-that-have-brought-china-japan-and-europe-together/articleshow/137012886.cms"
             }
           ]
         }
@@ -234,64 +214,64 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "The Makkah Alliance's First Test: Collective Self-defense Against Houthis",
-          "headline_de": "Der erste Test der Makkah-Allianz: Kollektive Selbstverteidigung gegen die Houthis",
-          "headline_easy": "Ein Bündnis verteidigt sich zusammen.",
-          "summary_en": "The Makkah Alliance faces its initial challenge with a test of collective self-defense against the Houthis. This situation marks a crucial moment for the alliance as it demonstrates its commitment to mutual security.",
-          "summary_de": "Die Makkah-Allianz steht vor ihrer ersten Herausforderung mit einem Test der kollektiven Selbstverteidigung gegen die Houthis. Diese Situation markiert einen entscheidenden Moment für die Allianz, da sie ihr Engagement für gegenseitige Sicherheit demonstriert.",
-          "summary_easy": "Eine Gruppe von Ländern namens Makkah Alliance muss sich verteidigen. Sie verteidigen sich zusammen gegen die Houthis. Das ist ihr erster wichtiger Test. Sie zeigen, dass sie sich gegenseitig helfen.",
+          "headline_en": "Airline Seeks Transatlantic Venture, Plans New Routes",
+          "headline_de": "Fluggesellschaft strebt transatlantische Partnerschaft an, plant neue Routen",
+          "headline_easy": "Flugzeugfirma will neue Flüge über den Atlantik machen",
+          "summary_en": "Alaska Airlines is seeking approval to join a transatlantic joint venture, with plans to launch new flight routes to Dublin and Madrid. This move aims to expand its international network and offerings for passengers.",
+          "summary_de": "Alaska Airlines strebt die Genehmigung für den Beitritt zu einem transatlantischen Joint Venture an und plant die Einführung neuer Flugrouten nach Dublin und Madrid. Dieser Schritt zielt darauf ab, ihr internationales Netzwerk und ihre Angebote für Passagiere zu erweitern.",
+          "summary_easy": "Alaska Airlines will mehr fliegen. Neue Flüge nach Dublin und Madrid sind geplant. Das ist für mehr Leute.",
           "links": [
             {
-              "title": "The Makkah Alliance’s First Test: Collective Self-defense Against the Houthis",
-              "url": "https://opiniojuris.org/2026/12/22/the-makkah-alliances-first-test-collective-self-defense-against-the-houthis/"
+              "title": "Alaska Applies To Join Oneworld Transatlantic Joint Venture, Plans Dublin & Madrid Flights",
+              "url": "https://onemileatatime.com/news/alaska-oneworld-transatlantic-joint-venture-dublin-madrid-flights/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "New LPG Connections Available with 10-kg Cylinders at Increased Cost",
-          "headline_de": "Neue LPG-Anschlüsse mit 10-kg-Zylindern zu erhöhten Kosten verfügbar",
-          "headline_easy": "Flüssiggas wird teurer.",
-          "summary_en": "New Liquefied Petroleum Gas (LPG) connections are resuming, now featuring 10-kg cylinders. However, consumers should be aware that these connections will come at a higher price.",
-          "summary_de": "Neue Flüssiggasanschlüsse (LPG) werden wieder eingeführt, jetzt mit 10-kg-Zylindern. Verbraucher sollten sich jedoch bewusst sein, dass diese Anschlüsse zu einem höheren Preis erhältlich sein werden.",
-          "summary_easy": "Man kann jetzt neue Anschlüsse für Flüssiggas (LPG) bekommen. Die Gasflaschen sind kleiner, nur 10 kg. Aber diese neuen Anschlüsse kosten mehr Geld.",
+          "headline_en": "Internet Rules and the Importance of Participation",
+          "headline_de": "Internetregeln und die Bedeutung der Teilnahme",
+          "headline_easy": "Wer das Internet macht, muss mitmachen",
+          "summary_en": "This article emphasizes that the rules governing the internet are shaped by those who actively participate. It encourages readers to engage and make their voices heard in the development of online policies and platforms.",
+          "summary_de": "Dieser Artikel betont, dass die Regeln für das Internet von denen gestaltet werden, die sich aktiv beteiligen. Er ermutigt die Leser, sich zu engagieren und ihre Stimme bei der Entwicklung von Online-Richtlinien und -Plattformen geltend zu machen.",
+          "summary_easy": "Der Artikel sagt: Wer Regeln macht, muss dabei sein. Man soll mitmachen, damit das Internet gut wird.",
           "links": [
             {
-              "title": "New LPG connections resume with 10-kg cylinders, but they will cost more",
-              "url": "https://www.business-standard.com/economy/news/new-lpg-connections-resume-10-kg-cylinders-they-cost-more-126122200565_1.html"
+              "title": "The rules of the internet are made by people who show up. You should show up",
+              "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Asian Shares Fall as US Approves Chip Export Curbs on China",
-          "headline_de": "Asiatische Aktien fallen, da die USA Exportbeschränkungen für Chips gegen China genehmigen",
-          "headline_easy": "Börsen in Asien fallen wegen China-Sanktionen.",
-          "summary_en": "Asian stock markets experienced a decline following the US approval of chip export controls targeting China. This move has sparked concerns about the impact on global technology trade and economic stability.",
-          "summary_de": "Die asiatischen Aktienmärkte verzeichneten einen Rückgang, nachdem die USA Exportkontrollen für Chips gegen China genehmigt hatten. Dieser Schritt hat Bedenken hinsichtlich der Auswirkungen auf den globalen Technologiehandel und die wirtschaftliche Stabilität ausgelöst.",
-          "summary_easy": "Die Aktienmärkte in Asien sind gefallen. Das liegt daran, dass die USA neue Regeln gemacht haben. Sie dürfen keine Chips mehr nach China verkaufen. Das macht den Handel mit Technik schwierig.",
+          "headline_en": "OYO Shares Soar, Showing Strong Market Performance",
+          "headline_de": "OYO-Aktien steigen stark und zeigen eine gute Marktperformance",
+          "headline_easy": "OYO-Aktien steigen und sind mehr wert",
+          "summary_en": "OYO's stock price has seen a significant increase, outperforming its issue price. This surge is attributed to strong volume and reflects a positive trend in the market for the company's shares.",
+          "summary_de": "Der Aktienkurs von OYO ist erheblich gestiegen und übertrifft seinen Ausgabepreis. Dieser Anstieg ist auf ein starkes Volumen zurückzuführen und spiegelt einen positiven Trend auf dem Markt für die Aktien des Unternehmens wider.",
+          "summary_easy": "Die Aktien von OYO sind viel wertvoller geworden. Der Preis ist hoch gestiegen. Viele Leute kaufen die Aktien.",
           "links": [
             {
-              "title": "Asian shares mostly fall after US approves chip exports controls on China",
-              "url": "https://www.dtnext.in/news/business/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china"
+              "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+              "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
             }
           ]
         },
         {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "Chconn Added to PyPI",
-          "headline_de": "Chconn zu PyPI hinzugefügt",
-          "headline_easy": "Neue Software für Programmierer.",
-          "summary_en": "The 'chconn' package has been added to the Python Package Index (PyPI), making it readily available for developers to use in their projects. This likely offers new functionalities for Python development.",
-          "summary_de": "Das Paket 'chconn' wurde zum Python Package Index (PyPI) hinzugefügt und steht Entwicklern nun zur Verfügung, um es in ihren Projekten zu verwenden. Dies bietet wahrscheinlich neue Funktionalitäten für die Python-Entwicklung.",
-          "summary_easy": "Eine neue Software namens chconn ist jetzt verfügbar. Programmierer können sie für ihre Programme benutzen. Das hilft ihnen bei der Arbeit mit der Programmiersprache Python.",
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Airline Expansion and Online Participation",
+          "headline_de": "Fluggesellschaftsexpansion und Online-Teilnahme",
+          "headline_easy": "Flugzeuge und Internet: Was man wissen muss",
+          "summary_en": "This section combines news on airline expansion plans, such as Alaska Airlines' proposed transatlantic venture, with discussions on active participation in shaping internet rules. It also touches on political developments within Malaysia.",
+          "summary_de": "Dieser Abschnitt kombiniert Nachrichten über Expansionspläne von Fluggesellschaften, wie das vorgeschlagene transatlantische Joint Venture von Alaska Airlines, mit Diskussionen über die aktive Beteiligung an der Gestaltung von Internetregeln. Er berührt auch politische Entwicklungen in Malaysia.",
+          "summary_easy": "Eine Flugfirma will neue Flüge. Man muss im Internet mitmachen. Ein Politiker in Malaysia spricht über eine wichtige Sitzung.",
           "links": [
             {
-              "title": "chconn added to PyPI",
-              "url": "https://pypi.org/project/chconn/"
+              "title": "Umno’s special meeting aimed at sparing Zahid the blushes, says Puad",
+              "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/umno-s-special-meeting-aimed-at-sparing-zahid-the-blushes-says-puad"
             }
           ]
         }
@@ -304,64 +284,72 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "AI's Cyber Crisis: Microsoft's Role and Satya Nadella's Views",
-          "headline_de": "KI-Cyberkrise: Microsofts Rolle und Satya Nadellas Ansichten",
-          "headline_easy": "KI und die Probleme mit Sicherheit.",
-          "summary_en": "Satya Nadella's perspective on AI's cybersecurity crisis is discussed, with the article suggesting that while his points are valid, he overlooks Microsoft's own contribution to the problem. This highlights the complex nature of AI development and security.",
-          "summary_de": "Satya Nadellas Perspektive auf die Cybersicherheitskrise der KI wird diskutiert. Der Artikel legt nahe, dass seine Punkte zwar stichhaltig sind, er aber die eigene Rolle von Microsoft bei der Entstehung des Problems außer Acht lässt. Dies unterstreicht die komplexe Natur der KI-Entwicklung und -Sicherheit.",
-          "summary_easy": "Satya Nadella spricht über Probleme mit der Sicherheit von Künstlicher Intelligenz (KI). Der Artikel sagt, dass Nadella Recht hat, aber er vergisst, dass Microsoft selbst Probleme macht. KI ist kompliziert und die Sicherheit ist wichtig.",
+          "headline_en": "Ranking 'Looksmaxxing' Hacks and WWE Star's AEW Move",
+          "headline_de": "Bewertung von 'Looksmaxxing'-Hacks und Wechsel eines WWE-Stars zu AEW",
+          "headline_easy": "Schöne Tipps und ein Wrestler wechselt die Firma",
+          "summary_en": "This section covers two distinct cultural topics: a ranking of 'looksmaxxing' (methods to improve physical appearance) based on their absurdity, and the news of a former WWE star joining AEW, indicating a shift in the professional wrestling landscape.",
+          "summary_de": "Dieser Abschnitt behandelt zwei unterschiedliche kulturelle Themen: eine Rangliste von 'Looksmaxxing'-Methoden (zur Verbesserung des Aussehens) nach ihrer Absurdität und die Nachricht, dass ein ehemaliger WWE-Star zu AEW wechselt, was auf eine Veränderung in der Landschaft des professionellen Wrestlings hindeutet.",
+          "summary_easy": "Der Artikel bewertet Tipps, wie man besser aussieht. Ein Wrestler ist nicht mehr bei WWE, sondern bei AEW.",
           "links": [
             {
-              "title": "Satya Nadella may be right about AI’s cyber crisis. He’s just leaving out Microsoft’s own role in creating the mess",
-              "url": "https://biztoc.com/x/2992baae2ca46533"
+              "title": "Rating looksmaxxing hacks by how ridiculous they are",
+              "url": "https://www.dazeddigital.com/beauty/article/71584/1/ranking-looksmaxxing-hacks-by-how-ridiculous-they-are-clavicular"
+            },
+            {
+              "title": "Another former WWE star has joined AEW",
+              "url": "https://clutchpoints.com/aew/aew-news-another-former-wwe-star-mustafa-ali-all-elite"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "AI Export Curbs Impact Global Chip Stocks, Prompting Diplomatic Pushback",
-          "headline_de": "KI-Exportbeschränkungen beeinträchtigen globale Chip-Aktien und führen zu diplomatischem Gegenwind",
-          "headline_easy": "Neue Regeln für Technik machen Aktien billiger.",
-          "summary_en": "Global chip stocks are being affected by AI export curbs, leading to diplomatic pushback from various nations. These restrictions are reshaping the semiconductor industry and international trade relations.",
-          "summary_de": "Globale Chip-Aktien werden durch KI-Exportbeschränkungen beeinträchtigt, was zu diplomatischem Gegenwind aus verschiedenen Ländern führt. Diese Beschränkungen gestalten die Halbleiterindustrie und die internationalen Handelsbeziehungen neu.",
-          "summary_easy": "Es gibt neue Regeln für den Verkauf von Technik mit KI. Das macht die Aktien von Chip-Firmen schlechter. Andere Länder sind nicht glücklich darüber und reden darüber. Das ändert, wie die Technik-Industrie arbeitet.",
+          "headline_en": "Holiday Hockey Tournament and Appearance Improvement Tips",
+          "headline_de": "Weihnachts-Eishockeyturnier und Tipps zur Verbesserung des Aussehens",
+          "headline_easy": "Eishockey-Turnier und wie man besser aussieht",
+          "summary_en": "This section highlights a holiday hockey face-off event and also includes discussions on 'looksmaxxing' hacks, which are methods aimed at improving physical appearance. It combines sports news with lifestyle and beauty trends.",
+          "summary_de": "Dieser Abschnitt beleuchtet ein Eishockey-Face-Off-Ereignis während der Feiertage und enthält auch Diskussionen über 'Looksmaxxing'-Hacks, Methoden zur Verbesserung des Aussehens. Er kombiniert Sportnachrichten mit Lifestyle- und Beauty-Trends.",
+          "summary_easy": "Es gibt ein Hockey-Turnier. Der Artikel spricht auch über Wege, besser auszusehen. Das ist für Sport und Aussehen.",
           "links": [
             {
-              "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
-              "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+              "title": "Kwik Trip Holiday Face-Off at Fiserv Forum | Schedule, tickets, TV, preview",
+              "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/24/wisconsin-umass-northern-michigan-arizona-state-college-hockey-at-fiserv-forum-preview/93335120007/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Unseen 'Avengers: Doomsday' Battle Details and Holiday Hockey Event",
+          "headline_de": "Nicht gesehene Details zur 'Avengers: Doomsday'-Schlacht und Weihnachts-Eishockey-Event",
+          "headline_easy": "Film-Details und Eishockey-Spiel",
+          "summary_en": "This segment reveals details about previously unseen storyboards from the epic final battle in 'Avengers: Doomsday,' offering fans a glimpse into alternate cinematic possibilities. It also mentions a holiday hockey event.",
+          "summary_de": "Dieses Segment enthüllt Details zu bisher nicht gesehenen Storyboards aus der epischen finalen Schlacht in 'Avengers: Doomsday' und bietet den Fans einen Einblick in alternative filmische Möglichkeiten. Es erwähnt auch ein Weihnachts-Eishockey-Event.",
+          "summary_easy": "Der Artikel zeigt Bilder von einem Film. Es geht um den Kampf. Es gibt auch ein Eishockey-Spiel.",
+          "links": [
+            {
+              "title": "Avengers: Doomsday Storyboards Reveal Part Of The Epic Final Battle We DIDN'T Get To See",
+              "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-storyboards-reveal-part-of-the-epic-final-battle-we-didnt-get-to-see-a231683"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "US-China Chip War in Dates: A Timeline of Trade Tensions",
-          "headline_de": "Der US-chinesische Chip-Krieg in Daten: Eine Zeitachse der Handelsspannungen",
-          "headline_easy": "Geschichte des Chip-Streits zwischen USA und China.",
-          "summary_en": "This article provides a timeline of key dates and events in the ongoing trade tensions between the United States and China, specifically focusing on the 'chip war.' It details the progression of export controls and their impact on the semiconductor industry.",
-          "summary_de": "Dieser Artikel bietet eine Zeitachse wichtiger Daten und Ereignisse in den anhaltenden Handelsspannungen zwischen den Vereinigten Staaten und China, die sich speziell auf den 'Chip-Krieg' konzentrieren. Er beschreibt den Verlauf von Exportkontrollen und deren Auswirkungen auf die Halbleiterindustrie.",
-          "summary_easy": "Dieser Text zeigt eine Liste von wichtigen Tagen. Es geht um den Streit zwischen den USA und China wegen Computerchips. Die USA und China machen sich gegenseitig das Verkaufen von Chips schwer. Das hat Folgen für die Technik-Welt.",
+          "headline_en": "Donald Trump's 2026 Reckoning and UPI MDR Delay Impact",
+          "headline_de": "Donald Trumps Abrechnung 2026 und die Auswirkungen der UPI MDR-Verzögerung",
+          "headline_easy": "Trump muss 2026 bezahlen und eine Verzögerung bei einer Zahlung",
+          "summary_en": "This news update discusses a hypothetical scenario of Donald Trump facing consequences in 2026, alongside expert analysis on the delay of UPI MDR (Merchant Discount Rate), focusing on its implications for technology and cybersecurity investments.",
+          "summary_de": "Dieses Nachrichtenupdate behandelt ein hypothetisches Szenario, in dem sich Donald Trump im Jahr 2026 Konsequenzen stellen muss, sowie eine Expertenanalyse zur Verzögerung der UPI MDR (Merchant Discount Rate), die sich auf die Auswirkungen auf Technologie- und Cybersicherheitsinvestitionen konzentriert.",
+          "summary_easy": "Ein Artikel sagt, Trump muss 2026 bezahlen. Ein anderer Artikel spricht über eine Zahlung, die später kommt. Das ist schlecht für Technik und Sicherheit.",
           "links": [
             {
-              "title": "The US-China chip war in dates",
-              "url": "https://www.digitaljournal.com/article/the-us-china-chip-war-in-dates-2/"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "The USAID Files: A Debacle for the Trump Administration",
-          "headline_de": "Die USAID-Akten: Ein Debakel für die Trump-Administration",
-          "headline_easy": "Probleme mit einer US-Behörde.",
-          "summary_en": "The article discusses 'The USAID Files' as a growing debacle for the Trump administration. This situation likely involves controversies or negative revelations related to the United States Agency for International Development's operations.",
-          "summary_de": "Der Artikel diskutiert 'The USAID Files' als eine wachsende Debatte für die Trump-Administration. Diese Situation beinhaltet wahrscheinlich Kontroversen oder negative Enthüllungen im Zusammenhang mit den Operationen der United States Agency for International Development.",
-          "summary_easy": "Es gibt Probleme mit einer US-Behörde namens USAID. Die Artikel sagen, dass das schlecht für die frühere Regierung von Trump ist. Es gibt wohl negative Nachrichten über die Arbeit der Behörde.",
-          "links": [
+              "title": "Donald Trump Finally Paid for His Sins in 2026",
+              "url": "https://nymag.com/intelligencer/article/donald-trump-finally-paid-for-his-sins-in-2026.html"
+            },
             {
-              "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
-              "url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/"
+              "title": "UPI MDR delay puts focus on technology and cyber security investment, say experts - CNBC TV18",
+              "url": "https://www.cnbctv18.com/business/finance/upi-mdr-rollout-delay-highlights-need-for-sustainable-upi-ecosystem-bank-cybersecurity-risks-digital-payments-abizer-diwanji-rohan-lakhaiyar-grant-thornton-bharat-neostrat-alpha-article-20060123.htm"
             }
           ]
         }
@@ -372,27 +360,27 @@
     "wahlperiode": 21,
     "sitzung": 119,
     "url": "https://dserver.bundestag.de/btp/21/21119.pdf",
-    "summary_en": "The 119th session of the 21st German Bundestag took place on Friday, December 18, 2026. The session focused on several key legislative items. A significant portion of the debate revolved around the second and third readings of a government bill for the introduction of IP address storage and further development of data collection powers in criminal proceedings. Speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Federal Minister Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Federal Minister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident, Hessen), and Thomas Fetsch (AfD). Another major agenda item involved committee recommendations on various motions from Die Linke concerning pension policy. These included proposals to prevent further increases in the standard retirement age, ensure penalty-free pensions for those with long insurance records, and allow early retirement in part-time schemes from age 55. Additionally, Die Linke proposed fully including Bundestag members in the statutory pension insurance. BÜNDNIS 90/DIE GRÜNEN also submitted a motion to integrate MPs into the statutory pension insurance. The session also included debates on strengthening medical registers and improving their data utilization, with contributions from Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (BÜNDNIS 90/DIE GRÜNEN), Stella Merendino (Die Linke), Pascal Meiser (Die Linke), Dr. Hendrik Streeck (CDU/CSU), and Dr. Michael Kaufmann (AfD). Finally, motions from BÜNDNIS 90/DIE GRÜNEN and Die Linke regarding fireworks regulations for New Year's Eve were discussed, with Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN) speaking.",
-    "summary_de": "Die 119. Sitzung des Deutschen Bundestages der 21. Wahlperiode fand am Freitag, den 18. Dezember 2026, statt. Die Sitzung konzentrierte sich auf mehrere zentrale Gesetzgebungsvorhaben. Ein wesentlicher Teil der Debatte galt der zweiten und dritten Beratung des von der Bundesregierung eingebrachten Entwurfs eines Gesetzes zur Einführung einer IP-Adressspeicherung und Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren. Hierzu sprachen Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident, Hessen) und Thomas Fetsch (AfD). Ein weiterer wichtiger Tagesordnungspunkt umfasste Beschlussempfehlungen von Ausschüssen zu verschiedenen Anträgen der Fraktion Die Linke bezüglich der Rentenpolitik. Dazu zählten Vorschläge zur Verhinderung einer weiteren Anhebung der Regelaltersgrenze, zur Gewährung abschlagsfreier Renten für besonders langjährig Versicherte und zur Ermöglichung von Altersteilzeit ab 55 Jahren im Blockmodell. Des Weiteren beantragte Die Linke die vollumfängliche Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung. Auch BÜNDNIS 90/DIE GRÜNEN legte einen Antrag zur Integration von Abgeordneten in die gesetzliche Rentenversicherung vor. Die Sitzung beinhaltete zudem Beratungen zur Stärkung von Medizinregistern und zur Verbesserung der Datennutzung, mit Beiträgen von Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (BÜNDNIS 90/DIE GRÜNEN), Stella Merendino (Die Linke), Pascal Meiser (Die Linke), Dr. Hendrik Streeck (CDU/CSU) und Dr. Michael Kaufmann (AfD). Abschließend wurden Anträge von BÜNDNIS 90/DIE GRÜNEN und Die Linke zur Feuerwerksregelung an Silvester debattiert, wobei Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN) sprach.",
-    "summary_easy": "Am 18. Dezember 2026 war der Bundestag zu seiner 119. Sitzung versammelt. Ein wichtiges Thema war ein neues Gesetz. Dieses Gesetz soll IP-Adressen speichern. Es soll auch mehr Daten sammeln dürfen. Viele Abgeordnete sprachen dazu. Die Parteien SPD, AfD, CDU/CSU, Grüne und Die Linke waren beteiligt. Es ging auch um die Rente. Die Linke wollte die Rente mit 67 nicht erhöhen. Sie wollten auch früher Rente ohne Abzüge. Die Grünen und die Linke wollten, dass Abgeordnete in die Rentenversicherung einzahlen. Es wurde auch über Medizin-Register gesprochen. Diese Register sollen besser werden. Zum Schluss ging es um Feuerwerk. Es gab Anträge für ein Verbot von Silvesterfeuerwerk. Mehrere Abgeordnete diskutierten darüber.",
+    "summary_en": "On Friday, December 18, 2026, the German Bundestag convened for its 119th session of the 21st legislative period. The session focused on several key agenda items.  A significant portion of the debate revolved around the second and third readings of a government bill concerning the introduction of IP address storage and the further development of data collection powers in criminal proceedings (Drucksachen 21/6581, 21/7154, 21/9929). Speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), and Federal Minister Dr. Stefanie Hubig (BMJV), who presented the government's perspective. Alexander Dobrindt (BMI) also contributed to the discussion.  Debates also touched upon reports from the Committee on Labour and Social Affairs regarding motions from Die Linke concerning the retirement age and specific pension schemes (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Furthermore, the committee's recommendations on integrating Bundestag members into the statutory pension insurance were discussed, with contributions from Die Linke (Sarah Vollath) and BÜNDNIS 90/DIE GRÜNEN (Helge Limburg) (Drucksachen 21/2708, 21/6852).  Another topic was the establishment of a national mortality register for research purposes and the disclosure of raw data from clinical drug trials, with motions from the AfD (Drucksachen 21/1749, 21/2229, 21/9932).  Finally, the Bundestag debated motions concerning fireworks, specifically a \"Böllerstopp\" (fireworks ban) proposed by BÜNDNIS 90/DIE GRÜNEN and local regulations for private fireworks from Die Linke (Drucksachen 21/9889, 21/2909, 21/3968).  Several MPs from all major parties, including SPD, AfD, CDU/CSU, BÜNDNIS 90/DIE GRÜNEN, and Die Linke, participated in these debates.",
+    "summary_de": "Am Freitag, dem 18. Dezember 2026, trat der Deutsche Bundestag zu seiner 119. Sitzung der 21. Wahlperiode zusammen. Die Sitzung konzentrierte sich auf mehrere zentrale Tagesordnungspunkte. Ein wesentlicher Teil der Debatten befasste sich mit der zweiten und dritten Beratung des von der Bundesregierung eingebrachten Entwurfs eines Gesetzes zur Einführung einer IP-Adressspeicherung und zur Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren (Drucksachen 21/6581, 21/7154, 21/9929). Redner waren unter anderem Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke) sowie Bundesministerin Dr. Stefanie Hubig (BMJV), die den Gesetzentwurf vorstellte. Auch Alexander Dobrindt (BMI) trug zur Diskussion bei. Weiterhin wurden Berichte des Ausschusses für Arbeit und Soziales zu Anträgen der Fraktion Die Linke bezüglich der Regelaltersgrenze und spezifischer Rentenmodelle erörtert (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Ebenso kamen Beschlussempfehlungen zur Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung zur Sprache, mit Beiträgen von Die Linke (Sarah Vollath) und BÜNDNIS 90/DIE GRÜNEN (Helge Limburg) (Drucksachen 21/2708, 21/6852). Ein weiterer Punkt betraf die Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke und die Offenlegung von Rohdaten klinischer Prüfungen von Arzneimitteln, mit Anträgen der AfD (Drucksachen 21/1749, 21/2229, 21/9932). Abschließend debattierte der Bundestag Anträge zum Thema Feuerwerk, insbesondere einen \"Böllerstopp jetzt\" von BÜNDNIS 90/DIE GRÜNEN und lokale Regeln für privates Feuerwerk von Die Linke (Drucksachen 21/9889, 21/2909, 21/3968). Zahlreiche Abgeordnete aller großen Fraktionen wirkten an diesen Debatten mit.",
+    "summary_easy": "Der Bundestag traf sich am 18. Dezember 2026. Es gab viele wichtige Themen. Ein Gesetz zur Datenspeicherung wurde besprochen. Politiker von SPD, AfD, CDU/CSU und Grünen sprachen darüber. Auch die Ministerin für Justiz war dabei. Ein anderes Thema waren Renten. Die Linke wollte die Altersgrenze nicht erhöhen. Sie sprachen auch über früheres Renteneintrittsalter. Abgeordnete sollen in die Rentenversicherung einzahlen. Dieses Thema wurde von der Linken und den Grünen angesprochen. Es ging auch um ein Register für Krankheiten. Die AfD wollte mehr Daten zu Medikamenten zeigen. Ein letztes Thema war Feuerwerk. Die Grünen forderten ein Verbot. Die Linke wollte lokale Regeln für Feuerwerk. Viele Politiker diskutierten diese wichtigen Themen.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the Renaissance, sumptuary laws dictated what clothing people could wear based on their social status. These laws were intended to prevent the lower classes from dressing above their station and to maintain social order. Violators could face fines, confiscation of clothing, or even public shaming.",
-      "fact_de": "Während der Renaissance schrieben Kleiderordnungen vor, welche Kleidung Menschen basierend auf ihrem sozialen Status tragen durften. Diese Gesetze sollten verhindern, dass die unteren Klassen sich über ihre Verhältnisse kleiden und die soziale Ordnung aufrechterhalten. Verstöße konnten mit Geldstrafen, Beschlagnahmung der Kleidung oder sogar öffentlicher Schande geahndet werden.",
-      "fact_easy": "In der Renaissance gab es Gesetze für Kleidung. Sie sagten, wer was tragen darf, je nach sozialem Rang. Das sollte helfen, die Gesellschaftsordnung zu wahren.",
+      "fact_en": "During the French Revolution, the sans-culottes, meaning 'without breeches,' became a symbol of the working class and revolutionaries. They deliberately wore long trousers instead of the knee-length breeches favored by the aristocracy, making a powerful political statement through their attire.",
+      "fact_de": "Während der Französischen Revolution wurden die Sansculotten, was 'ohne Kniebundhosen' bedeutet, zu einem Symbol der Arbeiterklasse und der Revolutionäre. Sie trugen bewusst lange Hosen anstelle der von der Aristokratie bevorzugten knielangen Hosen, was durch ihre Kleidung eine starke politische Aussage machte.",
+      "fact_easy": "In der Französischen Revolution waren die Sansculotten wichtig. Sie trugen lange Hosen. Das zeigte, dass sie keine Adligen waren, sondern Arbeiter.",
       "category": "Fashion",
-      "source_title": "Sumptuary Law - Wikipedia",
-      "source_url": "https://en.wikipedia.org/wiki/Sumptuary_law"
+      "source_title": "Sans-culottes - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Sans-culottes"
     },
     {
-      "fact_en": "The practice of bowing as a sign of respect has ancient roots in many cultures, but the specific ritual of the Japanese seiza, or formal kneeling, was strongly influenced by Zen Buddhism. It emphasizes mindfulness and humility, encouraging practitioners to be grounded and present. The posture is still widely used in formal settings and martial arts.",
-      "fact_de": "Die Praxis des Verbeugens als Zeichen des Respekts hat in vielen Kulturen alte Wurzeln, aber das spezifische Ritual des japanischen Seiza, des formellen Kniefalls, wurde stark vom Zen-Buddhismus beeinflusst. Es betont Achtsamkeit und Demut und ermutigt die Praktizierenden, geerdet und präsent zu sein. Die Haltung wird immer noch häufig in formellen Situationen und Kampfkünsten verwendet.",
-      "fact_easy": "Menschen verbeugen sich aus Respekt. Die japanische Seiza-Haltung, also knien, kommt vom Zen-Buddhismus. Sie zeigt Bescheidenheit und Konzentration. Man sieht sie heute noch oft.",
-      "category": "Traditions",
-      "source_title": "Seiza - Wikipedia",
-      "source_url": "https://en.wikipedia.org/wiki/Seiza"
+      "fact_en": "The tradition of lighting candles on a menorah for Hanukkah is based on a miracle where a small amount of oil miraculously burned for eight days. This signifies the perseverance of Jewish faith and the victory of light over darkness, a central theme of the holiday.",
+      "fact_de": "Die Tradition, an Chanukka Kerzen auf einem Menora anzuzünden, basiert auf einem Wunder, bei dem eine kleine Menge Öl auf wundersame Weise acht Tage lang brannte. Dies symbolisiert die Ausdauer des jüdischen Glaubens und den Sieg des Lichts über die Dunkelheit, ein zentrales Thema des Feiertags.",
+      "fact_easy": "Chanukka hat Kerzen. Man zündet sie auf einer Menora an. Das Licht brannte acht Tage lang. Das zeigt Hoffnung.",
+      "category": "Religion",
+      "source_title": "Hanukkah - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Hanukkah"
     }
   ],
   "frankfurt": {
@@ -400,80 +388,80 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "German Coach Christian Eichner Tipped for Basel Role; Historic Haus Wertheim Back on Market",
-        "headline_de": "Deutscher Trainer Christian Eichner im Visier des FC Basel; Historisches Haus Wertheim steht erneut zum Verkauf",
-        "headline_easy": "Ein Deutscher soll Trainer in Basel werden. Haus Wertheim in Frankfurt wird wieder verkauft.",
-        "summary_en": "Christian Eichner, former coach of Karlsruher SC, is reportedly set to become the new coach of struggling FC Basel. Meanwhile, the historic Haus Wertheim on Römerberg is once again for sale with a price tag of 3.25 million euros after the previous investor defaulted.",
-        "summary_de": "Christian Eichner, ehemaliger Trainer des Karlsruher SC, soll offenbar neuer Trainer des kriselnden FC Basel werden. Gleichzeitig steht das historische Haus Wertheim am Römerberg nach Zahlungsausfall des vorherigen Investors erneut für 3,25 Millionen Euro zum Verkauf.",
-        "summary_easy": "Christian Eichner soll neuer Trainer beim FC Basel werden. Das Haus Wertheim in Frankfurt wird wieder verkauft. Es kostet 3,25 Millionen Euro.",
+        "headline_en": "Celebrity Christmas Gatherings Amidst Breakups, Historic Frankfurt House on Sale",
+        "headline_de": "Promi-Weihnachten trotz Trennung, historisches Frankfurter Haus steht zum Verkauf",
+        "headline_easy": "Promis feiern Weihnachten zusammen, auch wenn sie getrennt sind. Ein altes Haus in Frankfurt wird verkauft.",
+        "summary_en": "This year's celebrity Christmas events focus on celebrating together despite past relationships ending, reflecting a year of ups and downs. Meanwhile, Frankfurt's historic 'Haus Wertheim' on Römerberg is back on the market for €3.25 million after a previous sale fell through. A sports news item also mentions a coach's dismissal on Christmas Eve.",
+        "summary_de": "Die diesjährigen Weihnachtsveranstaltungen für Prominente konzentrieren sich darauf, trotz vergangener Trennungen gemeinsam zu feiern, was ein Jahr mit Höhen und Tiefen widerspiegelt. Unterdessen steht das historische Frankfurter 'Haus Wertheim' am Römerberg nach einem geplatzten Verkauf wieder für 3,25 Millionen Euro zum Verkauf. Eine Sportmeldung berichtet zudem über die Entlassung eines Trainers am Weihnachtsabend.",
+        "summary_easy": "Prominente feiern Weihnachten zusammen. Das Haus Wertheim in Frankfurt wird verkauft. Ein Trainer wurde entlassen.",
         "links": [
           {
-            "title": "Deutscher soll neuer Basel-Trainer werden",
-            "url": "https://www.bild.de/sport/fussball/fussball-christian-eichner-soll-neuer-trainer-beim-fc-basel-werden-6b2a3850fdf90f269f74b949"
+            "title": "Promi-Weihnachten - Zusammen feiern, obwohl die Liebe vorbei ist: Was für ein Jahr!",
+            "url": "https://www.bild.de/unterhaltung/stars-und-leute/promi-weihnachten-zusammen-feiern-obwohl-die-liebe-vorbei-ist-6b167c2378b8fe1a6fcb241d"
           },
           {
             "title": "Haus Wertheim am Römerberg - Frankfurts Fachwerk-Juwel wird wieder verkauft",
-            "url": "https://www.bild.de/news/inland/haus-wertheim-in-frankfurt-steht-wieder-zum-verkauf-6b2a560ab3d7a2398e63fb63"
+            "url": "https://www.bild.de/news/inland/das-schoenste-haus-in-frankfurt-steht-zum-verkauf-6b2a560ab3d7a2398e63fb63"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Judge Sentenced for Sexual Harassment of Junior Judge; Eintracht Frankfurt Player Faces Loan",
-        "headline_de": "Richter wegen sexueller Belästigung einer Proberichterin verurteilt; Eintracht-Frankfurt-Spieler Leihkandidat",
-        "headline_easy": "Richter hat eine Frau sexuell belästigt. Er bekommt eine Strafe. Ein Spieler von Eintracht Frankfurt soll verliehen werden.",
-        "summary_en": "A judge in Hessen has been sentenced to ten months probation for sexually harassing a junior prosecutor over several months. The victim is still suffering the consequences. In a separate report, Eintracht Frankfurt player Ayoub Ammoun is reportedly being considered for a loan in the winter transfer window.",
-        "summary_de": "Ein Richter in Hessen wurde wegen sexueller Belästigung einer Proberichterin zu zehn Monaten Haft auf Bewährung verurteilt. Die Betroffene kämpft noch mit den Folgen. Separat wird berichtet, dass ein Spieler von Eintracht Frankfurt, Ayoub Ammoun, im Wintertransferfenster verliehen werden könnte.",
-        "summary_easy": "Ein Richter hat eine junge Richterin belästigt. Er muss ins Gefängnis, aber auf Bewährung. Ein Spieler von Eintracht Frankfurt soll ausgeliehen werden.",
+        "headline_en": "Darmstadt Captain Extends Contract, Comedy Duo Badesalz Releases Book",
+        "headline_de": "Darmstadts Kapitän verlängert Vertrag, Comedy-Duo Badesalz veröffentlicht Buch",
+        "headline_easy": "Der Kapitän von Darmstadt verlängert seinen Vertrag. Ein Comedy-Duo schreibt ein Buch.",
+        "summary_en": "In a sports transfer update, SV Darmstadt 98 has extended the contract of their captain, Marcel Schuhen, marking a positive development for the team. On a cultural note, comedian Henni Nachtsheim is planning to release a book about the comedy duo Badesalz in 2027, which will delve into his memories of his friend Gerd Knebel.",
+        "summary_de": "In einer Sporttransfermeldung hat der SV Darmstadt 98 den Vertrag mit seinem Kapitän Marcel Schuhen verlängert, was eine positive Entwicklung für das Team darstellt. Kulturell plant Comedian Henni Nachtsheim die Veröffentlichung eines Buches über das Comedy-Duo Badesalz im Jahr 2027, das tief in seine Erinnerungen an seinen Freund Gerd Knebel eintauchen wird.",
+        "summary_easy": "Fußballspieler Marcel Schuhen bleibt in Darmstadt. Henni Nachtsheim schreibt ein Buch über Badesalz. Er denkt an seinen Freund Gerd Knebel.",
         "links": [
           {
-            "title": "Juristin an Brust und Po gefasst: Richter wegen sexueller Belästigung verurteilt",
-            "url": "https://www.n-tv.de/panorama/Richter-wegen-sexueller-Belaestigung-verurteilt-id31669611.html"
+            "title": "Transfer-Ticker: Offiziell: Weihnachtsgeschenk für die Lilien – Darmstadt verlängert zum dritten Mal mit seinem Kapitän",
+            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-SV-Darmstadt-98-verlaengert-Vertrag-mit-Kapitaen-Marcel-Schuhen-id31677747.html"
           },
           {
-            "title": "Transfer-Ticker: Im Sommer fast WM-Held, jetzt Leihkandidat bei der Eintracht",
-            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-Eintracht-Frankfurt-koennte-Ayoube-Amaimouni-Echghouyab-im-Winter-verleihen-id31669691.html"
+            "title": "Hessisches Comedy-Duo: Emotionale Zeitreise: Nachtsheim schreibt Badesalz-Buch",
+            "url": "https://www.tagesspiegel.de/gesellschaft/dpa-hessisches-comedy-duo-emotionale-zeitreise-nachtsheim-schreibt-badesalz-buch-16450937.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Historic Haus Wertheim for Sale Again; Eintracht Frankfurt Player Transfer Rumors",
-        "headline_de": "Historisches Haus Wertheim wieder im Angebot; Wechselgerüchte um Eintracht-Frankfurt-Spieler",
-        "headline_easy": "Haus Wertheim wird wieder verkauft. Es kostet 3,25 Millionen Euro. Ein Spieler von Eintracht Frankfurt soll vielleicht ausgeliehen werden.",
-        "summary_en": "The historic Haus Wertheim on Frankfurt's Römerberg is once again up for sale at 3.25 million euros. Meanwhile, transfer news suggests that Eintracht Frankfurt player Ayoub Ammoun, who was a potential World Cup hero in the summer, might be loaned out in the winter.",
-        "summary_de": "Das historische Haus Wertheim am Frankfurter Römerberg steht erneut für 3,25 Millionen Euro zum Verkauf. Gleichzeitig gibt es Transfergerüchte um Eintracht-Frankfurt-Spieler Ayoub Ammoun, der im Winter ausgeliehen werden könnte.",
-        "summary_easy": "Das Haus Wertheim in Frankfurt kann wieder gekauft werden. Es ist sehr alt und kostet 3,25 Millionen Euro. Ein Spieler von Eintracht Frankfurt könnte ausgeliehen werden.",
+        "headline_en": "Darmstadt Captain Extends Contract, Badesalz Comedy Duo Announces Book",
+        "headline_de": "Darmstadts Kapitän verlängert Vertrag, Comedy-Duo Badesalz kündigt Buch an",
+        "headline_easy": "Kapitän von Darmstadt bleibt. Ein Buch über Badesalz kommt.",
+        "summary_en": "The football club SV Darmstadt 98 has announced a contract extension for their captain, Marcel Schuhen, presented as a Christmas gift to the team. Additionally, comedian Henni Nachtsheim is set to publish a book in 2027 reflecting on the comedy duo Badesalz and his past with friend Gerd Knebel.",
+        "summary_de": "Der Fußballverein SV Darmstadt 98 hat eine Vertragsverlängerung für seinen Kapitän Marcel Schuhen bekannt gegeben, die als Weihnachtsgeschenk für die Mannschaft präsentiert wird. Zudem wird Comedian Henni Nachtsheim 2027 ein Buch veröffentlichen, das sich mit dem Comedy-Duo Badesalz und seiner Vergangenheit mit Freund Gerd Knebel beschäftigt.",
+        "summary_easy": "Der Kapitän von Darmstadt hat einen neuen Vertrag. Er bleibt beim Verein. Ein Comedian schreibt ein Buch über das Duo Badesalz.",
         "links": [
           {
-            "title": "Haus Wertheim am Römerberg - Frankfurts Fachwerk-Juwel wird wieder verkauft",
-            "url": "https://www.bild.de/news/inland/haus-wertheim-in-frankfurt-steht-wieder-zum-verkauf-6b2a560ab3d7a2398e63fb63"
+            "title": "Transfer-Ticker: Offiziell: Weihnachtsgeschenk für die Lilien – Darmstadt verlängert zum dritten Mal mit seinem Kapitän",
+            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-SV-Darmstadt-98-verlaengert-Vertrag-mit-Kapitaen-Marcel-Schuhen-id31677747.html"
           },
           {
-            "title": "Transfer-Ticker: Im Sommer fast WM-Held, jetzt Leihkandidat bei der Eintracht",
-            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-Eintracht-Frankfurt-koennte-Ayoube-Amaimouni-Echghouyab-im-Winter-verleihen-id31669691.html"
+            "title": "Hessisches Comedy-Duo: Emotionale Zeitreise: Nachtsheim schreibt Badesalz-Buch",
+            "url": "https://www.tagesspiegel.de/gesellschaft/dpa-hessisches-comedy-duo-emotionale-zeitreise-nachtsheim-schreibt-badesalz-buch-16450937.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Judge Convicted for Harassment; Historic Haus Wertheim for Sale",
-        "headline_de": "Richter wegen sexueller Belästigung verurteilt; Haus Wertheim steht wieder zum Verkauf",
-        "headline_easy": "Ein Richter hat eine Frau belästigt und wurde verurteilt. Das Haus Wertheim in Frankfurt wird wieder verkauft.",
-        "summary_en": "A judge in Hessen has been sentenced to a probationary prison term for sexually harassing a junior prosecutor. In local property news, the historic Haus Wertheim on Römerberg is once again on the market for 3.25 million euros.",
-        "summary_de": "Ein Richter in Hessen wurde wegen sexueller Belästigung einer Proberichterin zu einer Haftstrafe auf Bewährung verurteilt. In lokalen Immobiliennachrichten steht das historische Haus Wertheim am Römerberg für 3,25 Millionen Euro erneut zum Verkauf.",
-        "summary_easy": "Ein Richter in Hessen hat eine Frau sexuell belästigt. Das Gericht hat ihn verurteilt. Das Haus Wertheim in Frankfurt wird wieder verkauft.",
+        "headline_en": "Darmstadt Captain Extends Contract, Badesalz Comedy Duo Publishes Memoir",
+        "headline_de": "Darmstadts Kapitän verlängert Vertrag, Badesalz-Comedy-Duo veröffentlicht Memoiren",
+        "headline_easy": "Kapitän von Darmstadt verlängert Vertrag. Ein Buch über Badesalz.",
+        "summary_en": "SV Darmstadt 98 has officially extended the contract of their captain, Marcel Schuhen, a move described as a Christmas present for the club. In local cultural news, Henni Nachtsheim of the comedy duo Badesalz is writing a book set to be released in 2027, revisiting fond and poignant memories of his friend Gerd Knebel.",
+        "summary_de": "Der SV Darmstadt 98 hat offiziell den Vertrag mit seinem Kapitän Marcel Schuhen verlängert, was als Weihnachtsgeschenk für den Verein bezeichnet wird. In lokalen Kultur-Nachrichten schreibt Henni Nachtsheim vom Comedy-Duo Badesalz ein Buch, das 2027 erscheinen soll und schöne und bewegende Erinnerungen an seinen Freund Gerd Knebel aufleben lässt.",
+        "summary_easy": "Der Kapitän von Darmstadt bleibt im Verein. Er hat einen neuen Vertrag. Ein Mann schreibt ein Buch über das Comedy-Duo Badesalz.",
         "links": [
           {
-            "title": "Juristin an Brust und Po gefasst: Richter wegen sexueller Belästigung verurteilt",
-            "url": "https://www.n-tv.de/panorama/Richter-wegen-sexueller-Belaestigung-verurteilt-id31669611.html"
+            "title": "Transfer-Ticker: Offiziell: Weihnachtsgeschenk für die Lilien – Darmstadt verlängert zum dritten Mal mit seinem Kapitän",
+            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-SV-Darmstadt-98-verlaengert-Vertrag-mit-Kapitaen-Marcel-Schuhen-id31677747.html"
           },
           {
-            "title": "Haus Wertheim am Römerberg - Frankfurts Fachwerk-Juwel wird wieder verkauft",
-            "url": "https://www.bild.de/news/inland/haus-wertheim-in-frankfurt-steht-wieder-zum-verkauf-6b2a560ab3d7a2398e63fb63"
+            "title": "Hessisches Comedy-Duo: Emotionale Zeitreise: Nachtsheim schreibt Badesalz-Buch",
+            "url": "https://www.tagesspiegel.de/gesellschaft/dpa-hessisches-comedy-duo-emotionale-zeitreise-nachtsheim-schreibt-badesalz-buch-16450937.html"
           }
         ]
       }
