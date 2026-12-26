@@ -1,5 +1,5 @@
 {
-  "date": "Friday, December 25 2026",
+  "date": "Saturday, December 26 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,68 +8,48 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Christmas Decorations Evolved Over Time",
-          "headline_de": "Weihnachtsdekoration hat sich im Laufe der Zeit verändert",
-          "headline_easy": "Wie Weihnachtsschmuck anders wurde",
-          "summary_en": "This article explores the historical evolution of Christmas decorations, tracing how traditions and styles have changed from early forms to modern fairy lights. It highlights the cultural shifts reflected in seasonal ornamentation.",
-          "summary_de": "Dieser Artikel untersucht die historische Entwicklung von Weihnachtsdekorationen und zeigt auf, wie sich Traditionen und Stile von frühen Formen bis zu modernen Lichterketten verändert haben. Er beleuchtet die kulturellen Veränderungen, die sich in der saisonalen Verzierung widerspiegeln.",
-          "summary_easy": "Der Artikel zeigt, wie sich Weihnachtsdeko geändert hat. Früher und heute ist anders. Wie sich Schmuck entwickelte, steht hier.",
+          "headline_en": "Christmas Timing Around the World",
+          "headline_de": "Weihnachtszeit weltweit",
+          "headline_easy": "Wann ist Weihnachten?",
+          "summary_en": "This article explores the varying times Christmas is celebrated globally, from the first observances in Kiribati to the last in Samoa. It highlights how time zones impact the start and end of Christmas day.",
+          "summary_de": "Dieser Artikel untersucht die unterschiedlichen Zeiten, zu denen Weihnachten weltweit gefeiert wird, von den ersten Feiern in Kiribati bis zu den letzten in Samoa. Er beleuchtet, wie Zeitzonen den Beginn und das Ende des Weihnachtstages beeinflussen.",
+          "summary_easy": "Der Artikel erklärt, wann Weihnachten auf der ganzen Welt gefeiert wird. Es geht darum, wann es zuerst und wann es zuletzt beginnt.",
           "links": [
             {
-              "title": "From Holly To Fairy Lights: How Christmas Decorations Changed",
-              "url": "https://www.thepinknews.com/2026/12/24/history-christmas-tree-decorations/"
+              "title": "What Time Is Christmas Around the World? Where Christmas Starts First and Ends Last, From Kiribati to Samoa",
+              "url": "https://www.ibtimes.com.au/where-christmas-starts-ends-time-zones-1881835"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Experts Warn Against Tax Hike Crusade That Could Harm NYC Economy",
-          "headline_de": "Experten warnen vor Steuererhöhungsfeldzug, der die Wirtschaft von NYC schädigen könnte",
-          "headline_easy": "Experten sagen: Steuererhöhung ist schlecht für New Yorks Wirtschaft",
-          "summary_en": "Experts are cautioning against a proposed tax hike crusade, warning that it could have a detrimental effect on New York City's economy. The proposed measures are likened to a 'Grinch' move that might negatively impact economic growth.",
-          "summary_de": "Experten warnen vor einem vorgeschlagenen Steuererhöhungsfeldzug und weisen darauf hin, dass dieser nachteilige Auswirkungen auf die Wirtschaft von New York City haben könnte. Die vorgeschlagenen Maßnahmen werden mit einer 'Grinch'-Aktion verglichen, die das Wirtschaftswachstum negativ beeinflussen könnte.",
-          "summary_easy": "Experten sagen, höhere Steuern sind nicht gut. Das könnte die Wirtschaft von New York City kaputt machen. Man nennt es 'Grinch'-Aktion.",
+          "headline_en": "European Companies Prepare for Rising Russian Threats",
+          "headline_de": "Europäische Unternehmen bereiten sich auf steigende russische Bedrohungen vor",
+          "headline_easy": "Firmen in Europa sind bereit für Gefahren",
+          "summary_en": "European companies are increasing their defensive measures in response to escalating Russian threats. This proactive approach aims to safeguard businesses amidst growing geopolitical tensions.",
+          "summary_de": "Europäische Unternehmen verstärken ihre Abwehrmaßnahmen als Reaktion auf zunehmende russische Bedrohungen. Dieser proaktive Ansatz zielt darauf ab, Unternehmen inmitten wachsender geopolitischer Spannungen zu schützen.",
+          "summary_easy": "Firmen in Europa machen sich bereit. Sie wollen sich schützen, weil es mehr Gefahren aus Russland gibt.",
           "links": [
             {
-              "title": "Experts warn Mamdani not to be ‘Grinch’ as tax hike crusade could tank NYC economy",
-              "url": "https://nypost.com/2026/12/24/us-news/experts-warn-mamdani-not-to-be-grinch-as-tax-hike-crusade-could-tank-nyc-economy/"
+              "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves",
+              "url": "https://biztoc.com/x/28cd7ddd843e62ae"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Consumerist Pleasures and Christmas Gifts",
-          "headline_de": "Konsumfreuden und Weihnachtsgeschenke",
-          "headline_easy": "Einkaufen und Geschenke zu Weihnachten",
-          "summary_en": "This article discusses the desire for personal enjoyment through consumerist pleasures, particularly around the Christmas season. It mentions a specific instance of a celebrity purchasing a faux fur bucket hat as a personal Christmas gift.",
-          "summary_de": "Dieser Artikel thematisiert den Wunsch nach persönlichem Genuss durch konsumorientierte Freuden, insbesondere zur Weihnachtszeit. Er erwähnt den Fall einer Berühmtheit, die einen Kunstpelz-Bucket-Hat als persönliches Weihnachtsgeschenk erworben hat.",
-          "summary_easy": "Der Artikel spricht über Freude am Einkaufen. Besonders an Weihnachten. Eine Berühmtheit kaufte sich einen Hut als Geschenk.",
+          "headline_en": "Christmas Chaos and Soaring Costs in Europe",
+          "headline_de": "Weihnachtschaos und steigende Kosten in Europa",
+          "headline_easy": "Weihnachten ist teuer und chaotisch",
+          "summary_en": "Europe is experiencing Christmas chaos as soaring costs and widespread disruption impact the holiday season. Consumers are facing significant financial strain and travel difficulties.",
+          "summary_de": "Europa erlebt ein Weihnachtschaos mit steigenden Kosten und weit verbreiteten Störungen, die die Feiertagssaison beeinträchtigen. Verbraucher sehen sich erheblichen finanziellen Belastungen und Reise difficoltà gegenüber.",
+          "summary_easy": "Weihnachten ist in Europa gerade sehr schwierig. Alles kostet mehr Geld und es gibt Probleme.",
           "links": [
             {
-              "title": "Finn McRedmond: Please just let me enjoy my consumerist pleasures in peace",
-              "url": "https://www.irishtimes.com/opinion/2026/12/24/please-just-let-me-enjoy-my-consumerist-pleasures-in-peace/"
-            },
-            {
-              "title": "Lana Del Rey’s $10 Faux Fur Bucket Hat From TJ Maxx Is My Christmas Gift to Myself",
-              "url": "https://www.cosmopolitan.com/style-beauty/fashion/a74785000/lana-del-rey-outfit-christmas/"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "AI Tools Dominate New Web Visits, ChatGPT Leads",
-          "headline_de": "KI-Tools dominieren neue Webseitenbesuche, ChatGPT führt",
-          "headline_easy": "KI-Programme sind beliebt im Internet",
-          "summary_en": "A recent analysis reveals that AI tools, particularly ChatGPT, Gemini, and Claude, accounted for a significant majority of new AI tool web visits. This indicates a strong user interest and adoption of these advanced artificial intelligence technologies.",
-          "summary_de": "Eine aktuelle Analyse zeigt, dass KI-Tools, insbesondere ChatGPT, Gemini und Claude, einen erheblichen Anteil der neuen Besuche auf Webseiten für KI-Tools ausmachten. Dies deutet auf ein starkes Nutzerinteresse und die Akzeptanz dieser fortschrittlichen künstlichen Intelligenztechnologien hin.",
-          "summary_easy": "Neue Internetseiten für KI-Programme sind oft von ChatGPT, Gemini und Claude. Die Leute benutzen diese Programme gern.",
-          "links": [
-            {
-              "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
-              "url": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/"
+              "title": "Europeans hit by Christmas chaos as costs soar and disruption spreads",
+              "url": "https://rt-english.com/business/650537-europe-christmas-chaos-gloom/"
             }
           ]
         }
@@ -82,68 +62,32 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Spanish Official Calls for Better Future After Migrant Influx",
-          "headline_de": "Spanischer Beamter fordert bessere Zukunft nach Migrantenansturm",
-          "headline_easy": "Spanischer Chef will besseres Jahr nach vielen Migranten",
-          "summary_en": "The head of the Ceuta government has appealed for a more positive outlook in 2027, following a challenging period marked by a significant influx of migrants. The city is described as having been 'wounded' by the event, prompting a call for improvement.",
-          "summary_de": "Der Leiter der Regierung von Ceuta hat nach einer herausfordernden Zeit, die von einem erheblichen Zustrom von Migranten geprägt war, zu einer positiveren Aussicht für das Jahr 2027 aufgerufen. Die Stadt wird als 'verwundet' von dem Ereignis beschrieben, was zu einem Aufruf zur Verbesserung führt.",
-          "summary_easy": "Der Chef von Ceuta in Spanien ist traurig. Viele Migranten kamen. Er will, dass 2027 besser wird.",
+          "headline_en": "German Minister Discusses Potential TikTok Europe Acquisition",
+          "headline_de": "Deutscher Minister erörtert mögliche Übernahme von TikTok Europa",
+          "headline_easy": "Deutsche Investoren wollen TikTok kaufen",
+          "summary_en": "A German minister has stated that investors are prepared to acquire control of TikTok in Europe. This development suggests a significant potential shift in ownership for the popular social media platform within the region.",
+          "summary_de": "Ein deutscher Minister hat erklärt, dass Investoren bereit sind, die Kontrolle über TikTok in Europa zu übernehmen. Diese Entwicklung deutet auf eine bedeutende potenzielle Eigentumsänderung für die beliebte Social-Media-Plattform in der Region hin.",
+          "summary_easy": "Ein Minister aus Deutschland sagt: Investoren wollen TikTok in Europa kaufen. Das ist eine wichtige Nachricht für die Firma.",
           "links": [
             {
-              "title": "Ceuta Govt. Head Calls for a Better 2027 After City Was 'Wounded' by Mass Migrant Invasion",
-              "url": "https://www.breitbart.com/europe/2026/12/24/ceuta-govt-head-calls-for-a-better-2027-after-city-was-wounded-by-mass-migrant-invasion/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Meta Ordered to Halt Smart Glasses Sales in Netherlands",
-          "headline_de": "Meta muss Verkauf von Smart Glasses in den Niederlanden einstellen",
-          "headline_easy": "Meta darf keine Brillen mehr in Holland verkaufen",
-          "summary_en": "Meta has been officially ordered to cease the sale of its smart glasses within the Netherlands. This regulatory action highlights potential issues with the company's wearable technology products in the European market.",
-          "summary_de": "Meta wurde offiziell angewiesen, den Verkauf seiner Smart Glasses in den Niederlanden einzustellen. Diese regulatorische Maßnahme wirft Licht auf potenzielle Probleme mit den tragbaren Technologieprodukten des Unternehmens auf dem europäischen Markt.",
-          "summary_easy": "Meta muss aufhören, seine Brillen in Holland zu verkaufen. Das ist ein neues Gesetz.",
-          "links": [
-            {
-              "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-              "url": "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061"
+              "title": "German Minister Says Investors Are Ready To Buy Control Of TikTok Europe",
+              "url": "https://www.zerohedge.com/geopolitical/german-minister-says-investors-are-ready-buy-control-tiktok-europe"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "OYO Shares Surge Amid Strong Growth and Positive Market Sentiment",
-          "headline_de": "OYO-Aktien steigen inmitten starken Wachstums und positiver Marktstimmung",
-          "headline_easy": "OYO-Aktien steigen stark",
-          "summary_en": "OYO's shares experienced a significant surge, reaching new highs and outperforming their initial public offering price. The article examines the key growth drivers and risks associated with this stock performance, reflecting positive market interest.",
-          "summary_de": "Die Aktien von OYO verzeichneten einen erheblichen Anstieg und erreichten neue Höchststände, die über dem Preis ihres Börsengangs lagen. Der Artikel untersucht die wichtigsten Wachstumstreiber und Risiken im Zusammenhang mit dieser Aktienentwicklung und spiegelt das positive Marktinteresse wider.",
-          "summary_easy": "Die Aktien von OYO sind viel mehr wert geworden. Sie sind jetzt sehr hoch. Der Artikel spricht über Gründe dafür.",
+          "headline_en": "Bitcoin Rallies to $50K Amidst 'Santa Rally' Hopes",
+          "headline_de": "Bitcoin steigt auf 50.000 US-Dollar inmitten der Hoffnung auf eine 'Santa Rally'",
+          "headline_easy": "Bitcoin steigt über 50.000 Dollar",
+          "summary_en": "Bitcoin has reached $50,000 for the first time in two weeks, driven by optimism surrounding the 'Santa rally' period. This price increase suggests a positive market sentiment heading into the holiday season.",
+          "summary_de": "Bitcoin hat zum ersten Mal seit zwei Wochen die Marke von 50.000 US-Dollar erreicht, angetrieben von Optimismus rund um die 'Santa Rally'-Periode. Dieser Preisanstieg deutet auf eine positive Marktstimmung im Vorfeld der Feiertage hin.",
+          "summary_easy": "Der Preis von Bitcoin ist wieder hoch. Er ist jetzt über 50.000 Dollar. Das ist gut für den Markt.",
           "links": [
             {
-              "title": "OYO shares surge 16% to hit new high, gain 33% over IPOprice; a look at key growth drivers and risks",
-              "url": "https://m.economictimes.com/markets/stocks/news/oyo-shares-surge-16-to-hit-new-high-gain-33-over-ipoprice-a-look-at-key-growth-drivers-and-risks/articleshow/137011144.cms"
-            },
-            {
-              "title": "Volume shocker: OYO share price zooms 18%, up 37% against issue price",
-              "url": "https://www.business-standard.com/markets/news/volume-shocker-oyo-share-price-zooms-18-up-37-against-issue-price-126122400617_1.html"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Meta Faces Sales Ban on Smart Glasses in the Netherlands",
-          "headline_de": "Meta sieht sich einem Verkaufsverbot für Smart Glasses in den Niederlanden gegenüber",
-          "headline_easy": "Meta darf keine Brillen mehr in Holland verkaufen",
-          "summary_en": "Meta has been instructed to halt sales of its smart glasses in the Netherlands. This development is reported by multiple news outlets, indicating a significant regulatory challenge for the tech giant in the European market.",
-          "summary_de": "Meta wurde angewiesen, den Verkauf seiner Smart Glasses in den Niederlanden einzustellen. Diese Entwicklung wird von mehreren Nachrichtenagenturen berichtet und deutet auf eine bedeutende regulatorische Herausforderung für den Tech-Giganten auf dem europäischen Markt hin.",
-          "summary_easy": "Meta muss seine Brillen in Holland nicht mehr verkaufen. Das ist eine wichtige Nachricht.",
-          "links": [
-            {
-              "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-              "url": "https://www.channelnewsasia.com/business/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061"
+              "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+              "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
             }
           ]
         }
@@ -156,52 +100,48 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "AI's Role in Education: Will it Replace Teachers?",
-          "headline_de": "Die Rolle von KI im Bildungswesen: Wird sie Lehrer ersetzen?",
-          "headline_easy": "Kann KI Lehrer ersetzen?",
-          "summary_en": "This article delves into the potential impact of Artificial Intelligence (AI) in the classroom, posing the question of whether AI technologies might eventually replace human teachers. It explores the implications for the future of education.",
-          "summary_de": "Dieser Artikel befasst sich mit den potenziellen Auswirkungen von künstlicher Intelligenz (KI) im Klassenzimmer und wirft die Frage auf, ob KI-Technologien menschliche Lehrer ersetzen könnten. Er untersucht die Auswirkungen auf die Zukunft des Bildungswesens.",
-          "summary_easy": "Dieser Artikel fragt: Kann KI Lehrer ersetzen? Was bedeutet das für Schulen? Es geht um die Zukunft des Lernens.",
+          "headline_en": "Best of 2026: A Look Back at the Year",
+          "headline_de": "Das Beste von 2026: Ein Rückblick auf das Jahr",
+          "headline_easy": "Das war das Jahr 2026",
+          "summary_en": "This article presents a review of notable cultural moments and figures from 2026, including a piece titled 'Best of 2026: James Baratta'. It offers a curated look at the year's highlights.",
+          "summary_de": "Dieser Artikel präsentiert eine Rückschau auf bemerkenswerte kulturelle Momente und Persönlichkeiten aus dem Jahr 2026, einschließlich eines Beitrags mit dem Titel 'Best of 2026: James Baratta'. Er bietet einen kuratierten Einblick in die Höhepunkte des Jahres.",
+          "summary_easy": "Hier ist eine Liste mit guten Dingen aus dem Jahr 2026. Ein Teil heißt 'Das Beste von 2026: James Baratta'. Es zeigt, was wichtig war.",
           "links": [
             {
-              "title": "AI in the Classroom: Will AI Replace Teachers?",
-              "url": "https://www.coolcatteacher.com/stoppretending/"
+              "title": "Best of 2026: James Baratta",
+              "url": "https://prospect.org/2026/12/25/best-of-2026-james-baratta/"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Russia Open to US Cooperation in the Arctic",
+          "headline_de": "Russland offen für Zusammenarbeit mit den USA in der Arktis",
+          "headline_easy": "Russland will mit USA zusammenarbeiten",
+          "summary_en": "Russia has indicated a willingness to cooperate with the United States in the Arctic region. This potential collaboration could address various issues concerning the Arctic, fostering dialogue between the two nations.",
+          "summary_de": "Russland hat Bereitschaft zur Zusammenarbeit mit den Vereinigten Staaten in der Arktis signalisiert. Diese potenzielle Zusammenarbeit könnte verschiedene Themen bezüglich der Arktis angehen und den Dialog zwischen den beiden Nationen fördern.",
+          "summary_easy": "Russland sagt, es will mit den USA zusammenarbeiten. Das ist gut für die Arktis und für beide Länder.",
+          "links": [
+            {
+              "title": "Russia open to cooperation with US in the Arctic",
+              "url": "https://biztoc.com/x/c43df41696bf1712"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "US Futures Higher Ahead of Christmas Celebrations",
-          "headline_de": "US-Futures höher vor den Weihnachtsfeierlichkeiten",
-          "headline_easy": "Börsen in Amerika sind gut vor Weihnachten",
-          "summary_en": "US stock futures are showing an upward trend as the market anticipates the Christmas holiday. This suggests a positive sentiment among investors as the year draws to a close.",
-          "summary_de": "US-Aktien-Futures zeigen einen Aufwärtstrend, da der Markt die Weihnachtsfeiertage erwartet. Dies deutet auf eine positive Stimmung unter den Anlegern zum Jahresende hin.",
-          "summary_easy": "Die Börsen in Amerika steigen vor Weihnachten. Investoren sind zufrieden.",
+          "headline_en": "Trump to Sign Bill Curbing AI Chip Exports to China",
+          "headline_de": "Trump unterzeichnet Gesetz zur Beschränkung von KI-Chip-Exporten nach China",
+          "headline_easy": "Trump will Chips für China stoppen",
+          "summary_en": "President Trump is set to sign a bill that aims to restrict the export of artificial intelligence chips to China. The legislation signifies a move to limit China's access to advanced semiconductor technology.",
+          "summary_de": "Präsident Trump steht kurz vor der Unterzeichnung eines Gesetzes, das den Export von künstliche Intelligenz-Chips nach China einschränken soll. Die Gesetzgebung bedeutet einen Schritt zur Begrenzung des Zugangs Chinas zu fortschrittlicher Halbleitertechnologie.",
+          "summary_easy": "Trump wird ein Gesetz unterschreiben. Es soll verhindern, dass China wichtige Chips für KI bekommt. Das ist eine wichtige Regel für die Technik.",
           "links": [
             {
-              "title": "US futures higher ahead of Christmas celebrations",
-              "url": "https://biztoc.com/x/e003ec0a8a12f16f"
-            },
-            {
-              "title": "Stock Market News for Dec 24, 2026",
-              "url": "https://biztoc.com/x/d2458ca39bc2686a"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "New US Chip Rules Foster International Cooperation",
-          "headline_de": "Neue US-Chipregeln fördern internationale Zusammenarbeit",
-          "headline_easy": "Neue Regeln für Computerchips bringen Länder zusammen",
-          "summary_en": "The United States has implemented new rules concerning semiconductor chips, which have surprisingly led to a collaborative stance among countries like China, Japan, and Europe. This shift suggests a new dynamic in global technology policy.",
-          "summary_de": "Die Vereinigten Staaten haben neue Regeln für Halbleiterchips eingeführt, die überraschenderweise zu einer kooperativen Haltung zwischen Ländern wie China, Japan und Europa geführt haben. Diese Verschiebung deutet auf eine neue Dynamik in der globalen Technologiepolitik hin.",
-          "summary_easy": "Amerika hat neue Regeln für Computerchips gemacht. China, Japan und Europa arbeiten jetzt zusammen. Das ist neu.",
-          "links": [
-            {
-              "title": "What are America’s new chip rules that have brought China, Japan and Europe together",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/what-are-americas-new-chip-rules-that-have-brought-china-japan-and-europe-together/articleshow/137012886.cms"
+              "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+              "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
             }
           ]
         }
@@ -214,64 +154,64 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Airline Seeks Transatlantic Venture, Plans New Routes",
-          "headline_de": "Fluggesellschaft strebt transatlantische Partnerschaft an, plant neue Routen",
-          "headline_easy": "Flugzeugfirma will neue Flüge über den Atlantik machen",
-          "summary_en": "Alaska Airlines is seeking approval to join a transatlantic joint venture, with plans to launch new flight routes to Dublin and Madrid. This move aims to expand its international network and offerings for passengers.",
-          "summary_de": "Alaska Airlines strebt die Genehmigung für den Beitritt zu einem transatlantischen Joint Venture an und plant die Einführung neuer Flugrouten nach Dublin und Madrid. Dieser Schritt zielt darauf ab, ihr internationales Netzwerk und ihre Angebote für Passagiere zu erweitern.",
-          "summary_easy": "Alaska Airlines will mehr fliegen. Neue Flüge nach Dublin und Madrid sind geplant. Das ist für mehr Leute.",
+          "headline_en": "Indian Travel Trends for 2026 Emphasize Comfort and Insurance",
+          "headline_de": "Indische Reisetrends für 2026 betonen Komfort und Versicherung",
+          "headline_easy": "Reisen in Indien: Komfort und Versicherung sind wichtig",
+          "summary_en": "India's travel trends for 2026 highlight a growing importance placed on comfort, flexibility, and travel insurance. These factors are becoming key considerations for Indian travelers planning their trips.",
+          "summary_de": "Indiens Reisetrends für 2026 unterstreichen die wachsende Bedeutung von Komfort, Flexibilität und Reiseversicherung. Diese Faktoren werden zu Schlüsselfaktoren für indische Reisende, die ihre Reisen planen.",
+          "summary_easy": "Für Reisen in Indien sind 2026 Komfort, Flexibilität und Versicherung am wichtigsten. Das sagen die neuen Trends.",
           "links": [
             {
-              "title": "Alaska Applies To Join Oneworld Transatlantic Joint Venture, Plans Dublin & Madrid Flights",
-              "url": "https://onemileatatime.com/news/alaska-oneworld-transatlantic-joint-venture-dublin-madrid-flights/"
+              "title": "India's 2026 travel trends: Comfort, flexibility and insurance matter more",
+              "url": "https://www.business-standard.com/finance/personal-finance/india-s-2026-travel-trends-comfort-flexibility-and-insurance-matter-more-126122500418_1.html"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Internet Rules and the Importance of Participation",
-          "headline_de": "Internetregeln und die Bedeutung der Teilnahme",
-          "headline_easy": "Wer das Internet macht, muss mitmachen",
-          "summary_en": "This article emphasizes that the rules governing the internet are shaped by those who actively participate. It encourages readers to engage and make their voices heard in the development of online policies and platforms.",
-          "summary_de": "Dieser Artikel betont, dass die Regeln für das Internet von denen gestaltet werden, die sich aktiv beteiligen. Er ermutigt die Leser, sich zu engagieren und ihre Stimme bei der Entwicklung von Online-Richtlinien und -Plattformen geltend zu machen.",
-          "summary_easy": "Der Artikel sagt: Wer Regeln macht, muss dabei sein. Man soll mitmachen, damit das Internet gut wird.",
+          "headline_en": "Google to Build 1-GW AI Hub in Vizag, India",
+          "headline_de": "Google baut 1-GW-KI-Hub in Vizag, Indien",
+          "headline_easy": "Google baut eine große KI-Fabrik",
+          "summary_en": "Google plans to construct a 1-gigawatt AI hub in Vizag, India, utilizing air-cooled and clean-powered technology. This significant investment aims to advance AI development and infrastructure in the region.",
+          "summary_de": "Google plant den Bau eines 1-Gigawatt-KI-Hubs in Vizag, Indien, unter Verwendung von luftgekühlter und sauberer Energie. Diese bedeutende Investition zielt darauf ab, die KI-Entwicklung und -Infrastruktur in der Region voranzutreiben.",
+          "summary_easy": "Google baut eine große Fabrik für künstliche Intelligenz (KI) in Indien. Sie wird mit sauberer Energie betrieben.",
           "links": [
             {
-              "title": "The rules of the internet are made by people who show up. You should show up",
-              "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200"
-            }
-          ]
-        },
-        {
-          "type": "Stocks & Markets",
-          "emoji": "📈",
-          "headline_en": "OYO Shares Soar, Showing Strong Market Performance",
-          "headline_de": "OYO-Aktien steigen stark und zeigen eine gute Marktperformance",
-          "headline_easy": "OYO-Aktien steigen und sind mehr wert",
-          "summary_en": "OYO's stock price has seen a significant increase, outperforming its issue price. This surge is attributed to strong volume and reflects a positive trend in the market for the company's shares.",
-          "summary_de": "Der Aktienkurs von OYO ist erheblich gestiegen und übertrifft seinen Ausgabepreis. Dieser Anstieg ist auf ein starkes Volumen zurückzuführen und spiegelt einen positiven Trend auf dem Markt für die Aktien des Unternehmens wider.",
-          "summary_easy": "Die Aktien von OYO sind viel wertvoller geworden. Der Preis ist hoch gestiegen. Viele Leute kaufen die Aktien.",
-          "links": [
-            {
-              "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-              "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+              "title": "Air-cooled, clean-powered is how Google plans to build its 1-GW Vizag AI hub",
+              "url": "https://www.thehindubusinessline.com/info-tech/air-cooled-clean-powered-is-how-google-plans-to-build-its-1-gw-vizag-ai-hub/article71856088.ece"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "Airline Expansion and Online Participation",
-          "headline_de": "Fluggesellschaftsexpansion und Online-Teilnahme",
-          "headline_easy": "Flugzeuge und Internet: Was man wissen muss",
-          "summary_en": "This section combines news on airline expansion plans, such as Alaska Airlines' proposed transatlantic venture, with discussions on active participation in shaping internet rules. It also touches on political developments within Malaysia.",
-          "summary_de": "Dieser Abschnitt kombiniert Nachrichten über Expansionspläne von Fluggesellschaften, wie das vorgeschlagene transatlantische Joint Venture von Alaska Airlines, mit Diskussionen über die aktive Beteiligung an der Gestaltung von Internetregeln. Er berührt auch politische Entwicklungen in Malaysia.",
-          "summary_easy": "Eine Flugfirma will neue Flüge. Man muss im Internet mitmachen. Ein Politiker in Malaysia spricht über eine wichtige Sitzung.",
+          "headline_en": "APME Employers Show Strong Hiring Plans for 2027",
+          "headline_de": "APME-Arbeitgeber zeigen starke Einstellungpläne für 2027",
+          "headline_easy": "Mehr Jobs in Asien für 2027",
+          "summary_en": "Employers in the Asia-Pacific region (APME) are entering 2027 with robust hiring plans, as nearly half of them intend to expand their workforce. This indicates a positive outlook for the job market in the region.",
+          "summary_de": "Arbeitgeber in der asiatisch-pazifischen Region (APME) starten mit robusten Einstellungplänen in das Jahr 2027, da fast die Hälfte von ihnen beabsichtigt, ihre Belegschaft zu erweitern. Dies deutet auf eine positive Aussicht für den Arbeitsmarkt in der Region hin.",
+          "summary_easy": "Firmen in Asien wollen 2027 mehr Leute einstellen. Fast die Hälfte plant das. Das ist gut für die Arbeit.",
           "links": [
             {
-              "title": "Umno’s special meeting aimed at sparing Zahid the blushes, says Puad",
-              "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/umno-s-special-meeting-aimed-at-sparing-zahid-the-blushes-says-puad"
+              "title": "APME Employers Enter 2027 with Strong Hiring Plans as Nearly Half of Employers Plan",
+              "url": "https://en.antaranews.com/news/451460/apme-employers-enter-2027-with-strong-hiring-plans-as-nearly-half-of-employers-plan"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Masayoshi Son's Data Center Bet Faces IPO Pause",
+          "headline_de": "Masayoshi Sons Datenzentrumswette steht vor IPO-Pause",
+          "headline_easy": "Große Investition für Internet-Zentren gestoppt",
+          "summary_en": "SoftBank founder Masayoshi Son's ambitious $500 billion bet on data centers is facing uncertainty as a planned IPO for a key unit has been paused. This development raises questions about the future of the large-scale investment.",
+          "summary_de": "Die ambitionierte 500-Milliarden-Dollar-Wette von SoftBank-Gründer Masayoshi Son auf Rechenzentren steht vor Unsicherheiten, da ein geplanter Börsengang einer wichtigen Einheit ausgesetzt wurde. Diese Entwicklung wirft Fragen hinsichtlich der Zukunft der groß angelegten Investition auf.",
+          "summary_easy": "Masayoshi Son will viel Geld in Internet-Zentren investieren. Aber ein wichtiger Schritt dafür ist jetzt gestoppt. Das ist eine schlechte Nachricht.",
+          "links": [
+            {
+              "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
+              "url": "https://slashdot.org/firehose.pl?op=view&id=187146806"
             }
           ]
         }
@@ -284,72 +224,64 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Ranking 'Looksmaxxing' Hacks and WWE Star's AEW Move",
-          "headline_de": "Bewertung von 'Looksmaxxing'-Hacks und Wechsel eines WWE-Stars zu AEW",
-          "headline_easy": "Schöne Tipps und ein Wrestler wechselt die Firma",
-          "summary_en": "This section covers two distinct cultural topics: a ranking of 'looksmaxxing' (methods to improve physical appearance) based on their absurdity, and the news of a former WWE star joining AEW, indicating a shift in the professional wrestling landscape.",
-          "summary_de": "Dieser Abschnitt behandelt zwei unterschiedliche kulturelle Themen: eine Rangliste von 'Looksmaxxing'-Methoden (zur Verbesserung des Aussehens) nach ihrer Absurdität und die Nachricht, dass ein ehemaliger WWE-Star zu AEW wechselt, was auf eine Veränderung in der Landschaft des professionellen Wrestlings hindeutet.",
-          "summary_easy": "Der Artikel bewertet Tipps, wie man besser aussieht. Ein Wrestler ist nicht mehr bei WWE, sondern bei AEW.",
+          "headline_en": "Pope Prays for Christmas Peace Amidst Global Concerns",
+          "headline_de": "Papst betet für Weihnachtsfrieden inmitten globaler Sorgen",
+          "headline_easy": "Der Papst betet für Frieden",
+          "summary_en": "Pope Francis is praying for peace during the Christmas season, reflecting global anxieties and hopes. His message emphasizes a desire for tranquility and reconciliation in a world facing various challenges.",
+          "summary_de": "Papst Franziskus betet in der Weihnachtszeit für Frieden und spiegelt damit globale Sorgen und Hoffnungen wider. Seine Botschaft betont den Wunsch nach Ruhe und Versöhnung in einer Welt, die vor verschiedenen Herausforderungen steht.",
+          "summary_easy": "Der Papst betet für Frieden zu Weihnachten. Er möchte, dass die Welt friedlich ist.",
           "links": [
             {
-              "title": "Rating looksmaxxing hacks by how ridiculous they are",
-              "url": "https://www.dazeddigital.com/beauty/article/71584/1/ranking-looksmaxxing-hacks-by-how-ridiculous-they-are-clavicular"
-            },
-            {
-              "title": "Another former WWE star has joined AEW",
-              "url": "https://clutchpoints.com/aew/aew-news-another-former-wwe-star-mustafa-ali-all-elite"
+              "title": "Pope prays for Christmas peace",
+              "url": "https://punchng.com/pope-prays-for-christmas-peace/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Holiday Hockey Tournament and Appearance Improvement Tips",
-          "headline_de": "Weihnachts-Eishockeyturnier und Tipps zur Verbesserung des Aussehens",
-          "headline_easy": "Eishockey-Turnier und wie man besser aussieht",
-          "summary_en": "This section highlights a holiday hockey face-off event and also includes discussions on 'looksmaxxing' hacks, which are methods aimed at improving physical appearance. It combines sports news with lifestyle and beauty trends.",
-          "summary_de": "Dieser Abschnitt beleuchtet ein Eishockey-Face-Off-Ereignis während der Feiertage und enthält auch Diskussionen über 'Looksmaxxing'-Hacks, Methoden zur Verbesserung des Aussehens. Er kombiniert Sportnachrichten mit Lifestyle- und Beauty-Trends.",
-          "summary_easy": "Es gibt ein Hockey-Turnier. Der Artikel spricht auch über Wege, besser auszusehen. Das ist für Sport und Aussehen.",
+          "headline_en": "China Urges Trump to Block US Chip Bill, Warns of Retaliation",
+          "headline_de": "China fordert Trump auf, US-Chip-Gesetz zu blockieren, warnt vor Vergeltung",
+          "headline_easy": "China will nicht, dass Trump das Gesetz unterschreibt",
+          "summary_en": "China has urged President Trump to block a new US bill targeting semiconductor technology exports. Beijing warns of 'resolute countermeasures' if the bill is enacted, signaling a potential trade dispute.",
+          "summary_de": "China hat Präsident Trump aufgefordert, ein neues US-Gesetz zur Beschränkung des Exports von Halbleitertechnologie zu blockieren. Peking warnt vor 'entschlossenen Gegenmaßnahmen', sollte das Gesetz verabschiedet werden, und signalisiert damit einen potenziellen Handelsstreit.",
+          "summary_easy": "China sagt zu Trump: Unterschreibe das Gesetz nicht. Es geht um Technik. China droht mit Antworten, wenn Trump es doch tut.",
           "links": [
             {
-              "title": "Kwik Trip Holiday Face-Off at Fiserv Forum | Schedule, tickets, TV, preview",
-              "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/24/wisconsin-umass-northern-michigan-arizona-state-college-hockey-at-fiserv-forum-preview/93335120007/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Unseen 'Avengers: Doomsday' Battle Details and Holiday Hockey Event",
-          "headline_de": "Nicht gesehene Details zur 'Avengers: Doomsday'-Schlacht und Weihnachts-Eishockey-Event",
-          "headline_easy": "Film-Details und Eishockey-Spiel",
-          "summary_en": "This segment reveals details about previously unseen storyboards from the epic final battle in 'Avengers: Doomsday,' offering fans a glimpse into alternate cinematic possibilities. It also mentions a holiday hockey event.",
-          "summary_de": "Dieses Segment enthüllt Details zu bisher nicht gesehenen Storyboards aus der epischen finalen Schlacht in 'Avengers: Doomsday' und bietet den Fans einen Einblick in alternative filmische Möglichkeiten. Es erwähnt auch ein Weihnachts-Eishockey-Event.",
-          "summary_easy": "Der Artikel zeigt Bilder von einem Film. Es geht um den Kampf. Es gibt auch ein Eishockey-Spiel.",
-          "links": [
-            {
-              "title": "Avengers: Doomsday Storyboards Reveal Part Of The Epic Final Battle We DIDN'T Get To See",
-              "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-storyboards-reveal-part-of-the-epic-final-battle-we-didnt-get-to-see-a231683"
+              "title": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures",
+              "url": "https://m.economictimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Donald Trump's 2026 Reckoning and UPI MDR Delay Impact",
-          "headline_de": "Donald Trumps Abrechnung 2026 und die Auswirkungen der UPI MDR-Verzögerung",
-          "headline_easy": "Trump muss 2026 bezahlen und eine Verzögerung bei einer Zahlung",
-          "summary_en": "This news update discusses a hypothetical scenario of Donald Trump facing consequences in 2026, alongside expert analysis on the delay of UPI MDR (Merchant Discount Rate), focusing on its implications for technology and cybersecurity investments.",
-          "summary_de": "Dieses Nachrichtenupdate behandelt ein hypothetisches Szenario, in dem sich Donald Trump im Jahr 2026 Konsequenzen stellen muss, sowie eine Expertenanalyse zur Verzögerung der UPI MDR (Merchant Discount Rate), die sich auf die Auswirkungen auf Technologie- und Cybersicherheitsinvestitionen konzentriert.",
-          "summary_easy": "Ein Artikel sagt, Trump muss 2026 bezahlen. Ein anderer Artikel spricht über eine Zahlung, die später kommt. Das ist schlecht für Technik und Sicherheit.",
+          "headline_en": "FIA Reflects on Complex F1 2026 Rules",
+          "headline_de": "FIA blickt auf komplexe F1-Regeln von 2026 zurück",
+          "headline_easy": "Neue Regeln für Formel 1 sind schwer",
+          "summary_en": "The FIA is reflecting on the Formula 1 regulations for 2026, noting that they are proving to be significantly more complex than initially desired. This complexity may impact the sport's development and accessibility.",
+          "summary_de": "Die FIA blickt auf die Formel-1-Regularien für 2026 zurück und stellt fest, dass diese sich als deutlich komplexer erweisen, als ursprünglich gewünscht. Diese Komplexität könnte die Entwicklung und Zugänglichkeit des Sports beeinträchtigen.",
+          "summary_easy": "Die FIA findet die neuen Regeln für die Formel 1 im Jahr 2026 zu kompliziert. Sie sind schwieriger als gedacht.",
           "links": [
             {
-              "title": "Donald Trump Finally Paid for His Sins in 2026",
-              "url": "https://nymag.com/intelligencer/article/donald-trump-finally-paid-for-his-sins-in-2026.html"
-            },
+              "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
+              "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Ancient Roman Rules on Sex, Taxes, and Ghosting",
+          "headline_de": "Antike römische Regeln zu Sex, Steuern und Ghosting",
+          "headline_easy": "Alte Regeln aus Rom: Sex und Steuern",
+          "summary_en": "This article explores timeless rules from ancient Rome, covering topics such as relationships, tax evasion, and the practice of 'ghosting.' It draws parallels between ancient wisdom and modern social behaviors.",
+          "summary_de": "Dieser Artikel untersucht zeitlose Regeln aus dem antiken Rom, die Themen wie Beziehungen, Steuerhinterziehung und die Praxis des 'Ghosting' abdecken. Er zieht Parallelen zwischen antiker Weisheit und modernen sozialen Verhaltensweisen.",
+          "summary_easy": "Es gibt alte Regeln aus Rom. Sie handeln von Sex, Steuern und wie man jemanden ignoriert. Diese Regeln sind immer noch aktuell.",
+          "links": [
             {
-              "title": "UPI MDR delay puts focus on technology and cyber security investment, say experts - CNBC TV18",
-              "url": "https://www.cnbctv18.com/business/finance/upi-mdr-rollout-delay-highlights-need-for-sustainable-upi-ecosystem-bank-cybersecurity-risks-digital-payments-abizer-diwanji-rohan-lakhaiyar-grant-thornton-bharat-neostrat-alpha-article-20060123.htm"
+              "title": "Great sex, tax dodging and ghosting: Timeless rules from ancient Rome",
+              "url": "https://www.haaretz.com/archaeology/2026-12-25/ty-article-timeline/great-sex-tax-dodging-and-ghosting-timeless-rules-from-ancient-rome/000001a2-a328-d07c-a3aa-a7bd0ed70000"
             }
           ]
         }
@@ -360,27 +292,27 @@
     "wahlperiode": 21,
     "sitzung": 119,
     "url": "https://dserver.bundestag.de/btp/21/21119.pdf",
-    "summary_en": "On Friday, December 18, 2026, the German Bundestag convened for its 119th session of the 21st legislative period. The session focused on several key agenda items.  A significant portion of the debate revolved around the second and third readings of a government bill concerning the introduction of IP address storage and the further development of data collection powers in criminal proceedings (Drucksachen 21/6581, 21/7154, 21/9929). Speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), and Federal Minister Dr. Stefanie Hubig (BMJV), who presented the government's perspective. Alexander Dobrindt (BMI) also contributed to the discussion.  Debates also touched upon reports from the Committee on Labour and Social Affairs regarding motions from Die Linke concerning the retirement age and specific pension schemes (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Furthermore, the committee's recommendations on integrating Bundestag members into the statutory pension insurance were discussed, with contributions from Die Linke (Sarah Vollath) and BÜNDNIS 90/DIE GRÜNEN (Helge Limburg) (Drucksachen 21/2708, 21/6852).  Another topic was the establishment of a national mortality register for research purposes and the disclosure of raw data from clinical drug trials, with motions from the AfD (Drucksachen 21/1749, 21/2229, 21/9932).  Finally, the Bundestag debated motions concerning fireworks, specifically a \"Böllerstopp\" (fireworks ban) proposed by BÜNDNIS 90/DIE GRÜNEN and local regulations for private fireworks from Die Linke (Drucksachen 21/9889, 21/2909, 21/3968).  Several MPs from all major parties, including SPD, AfD, CDU/CSU, BÜNDNIS 90/DIE GRÜNEN, and Die Linke, participated in these debates.",
-    "summary_de": "Am Freitag, dem 18. Dezember 2026, trat der Deutsche Bundestag zu seiner 119. Sitzung der 21. Wahlperiode zusammen. Die Sitzung konzentrierte sich auf mehrere zentrale Tagesordnungspunkte. Ein wesentlicher Teil der Debatten befasste sich mit der zweiten und dritten Beratung des von der Bundesregierung eingebrachten Entwurfs eines Gesetzes zur Einführung einer IP-Adressspeicherung und zur Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren (Drucksachen 21/6581, 21/7154, 21/9929). Redner waren unter anderem Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke) sowie Bundesministerin Dr. Stefanie Hubig (BMJV), die den Gesetzentwurf vorstellte. Auch Alexander Dobrindt (BMI) trug zur Diskussion bei. Weiterhin wurden Berichte des Ausschusses für Arbeit und Soziales zu Anträgen der Fraktion Die Linke bezüglich der Regelaltersgrenze und spezifischer Rentenmodelle erörtert (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Ebenso kamen Beschlussempfehlungen zur Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung zur Sprache, mit Beiträgen von Die Linke (Sarah Vollath) und BÜNDNIS 90/DIE GRÜNEN (Helge Limburg) (Drucksachen 21/2708, 21/6852). Ein weiterer Punkt betraf die Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke und die Offenlegung von Rohdaten klinischer Prüfungen von Arzneimitteln, mit Anträgen der AfD (Drucksachen 21/1749, 21/2229, 21/9932). Abschließend debattierte der Bundestag Anträge zum Thema Feuerwerk, insbesondere einen \"Böllerstopp jetzt\" von BÜNDNIS 90/DIE GRÜNEN und lokale Regeln für privates Feuerwerk von Die Linke (Drucksachen 21/9889, 21/2909, 21/3968). Zahlreiche Abgeordnete aller großen Fraktionen wirkten an diesen Debatten mit.",
-    "summary_easy": "Der Bundestag traf sich am 18. Dezember 2026. Es gab viele wichtige Themen. Ein Gesetz zur Datenspeicherung wurde besprochen. Politiker von SPD, AfD, CDU/CSU und Grünen sprachen darüber. Auch die Ministerin für Justiz war dabei. Ein anderes Thema waren Renten. Die Linke wollte die Altersgrenze nicht erhöhen. Sie sprachen auch über früheres Renteneintrittsalter. Abgeordnete sollen in die Rentenversicherung einzahlen. Dieses Thema wurde von der Linken und den Grünen angesprochen. Es ging auch um ein Register für Krankheiten. Die AfD wollte mehr Daten zu Medikamenten zeigen. Ein letztes Thema war Feuerwerk. Die Grünen forderten ein Verbot. Die Linke wollte lokale Regeln für Feuerwerk. Viele Politiker diskutierten diese wichtigen Themen.",
+    "summary_en": "The 119th session of the German Bundestag on December 18, 2026, covered several key legislative items.  A significant focus was on the second and third readings of the government's draft law concerning IP address storage and enhanced data collection powers in criminal proceedings (Drucksachen 21/6581, 21/7154, 21/9929). Speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident Hessen), and Thomas Fetsch (AfD). Discussions also revolved around the Budget Committee's report (Drucksache 21/9930). Additionally, the session addressed several motions from Die Linke regarding the retirement age, specifically proposals to prevent further increases, ensure penalty-free pensions for long-term insured individuals, and allow early retirement at 55 in block models (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). A related motion from Die Linke and BÜNDNIS 90/DIE GRÜNEN sought to fully integrate Bundestag members into the statutory pension insurance (Drucksachen 21/2708, 21/6852, 21/9887). Speakers on these social security matters included Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Sarah Vollath (Die Linke), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), Heidi Reichinnek (Die Linke), Pascal Reddig (CDU/CSU), Andreas Audretsch (BÜNDNIS 90/DIE GRÜNEN), Stephan Brandner (AfD), Angelika Glöckner (SPD), Thomas Silberhorn (CDU/CSU), Sandra Carstensen (CDU/CSU), and Dr. Hendrik Streeck (CDU/CSU). The session also included debates on establishing a national mortality register for research and disclosing raw data from clinical drug trials, with proposals from the AfD (Drucksachen 21/1749, 21/2229, 21/9932). Speakers on this topic included Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (BÜNDNIS 90/DIE GRÜNEN), Stella Merendino (Die Linke), and Dr. Michael Kaufmann (AfD). Finally, a motion by BÜNDNIS 90/DIE GRÜNEN for an immediate \"b\"öllerstopp\" (fireworks ban) for a peaceful New Year's Eve was discussed alongside a related motion from Die Linke on local fireworks regulations (Drucksachen 21/9889, 21/2909, 21/3968). Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN) spoke on this issue.  The transcript indicates that named roll-call votes and their results were recorded, though the specific outcomes for each item are not detailed in the provided content.",
+    "summary_de": "Die 119. Sitzung des Deutschen Bundestages am 18. Dezember 2026 befasste sich mit mehreren wichtigen Gesetzgebungsinitiativen. Ein Schwerpunkt lag auf der zweiten und dritten Beratung des Regierungsentwurfs eines Gesetzes zur IP-Adressenspeicherung und zur Weiterentwicklung der Datenerhebungsbefugnisse im Strafverfahren (Drucksachen 21/6581, 21/7154, 21/9929). Es sprachen Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident Hessen) und Thomas Fetsch (AfD). Diskutiert wurde auch der Bericht des Haushaltsausschusses (Drucksache 21/9930). Darüber hinaus wurden mehrere Anträge der Fraktion Die Linke zur Rente behandelt, insbesondere Vorschläge zur Verhinderung weiterer Anhebungen der Regelaltersgrenze, zur abschlagsfreien Rente für besonders langjährig Versicherte und zur Ermöglichung von Altersteilzeit ab 55 Jahren im Blockmodell (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Ein damit verbundener Antrag von Die Linke und BÜNDNIS 90/DIE GRÜNEN forderte die volle Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung (Drucksachen 21/2708, 21/6852, 21/9887). Sprecher zu diesen sozialpolitischen Themen waren unter anderem Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Sarah Vollath (Die Linke), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), Heidi Reichinnek (Die Linke), Pascal Reddig (CDU/CSU), Andreas Audretsch (BÜNDNIS 90/DIE GRÜNEN), Stephan Brandner (AfD), Angelika Glöckner (SPD), Thomas Silberhorn (CDU/CSU), Sandra Carstensen (CDU/CSU) und Dr. Hendrik Streeck (CDU/CSU). Die Sitzung widmete sich zudem Anträgen der AfD zur Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke und zur Offenlegung von Rohdaten klinischer Prüfungen von Arzneimitteln (Drucksachen 21/1749, 21/2229, 21/9932). Sprecher hierzu waren Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (BÜNDNIS 90/DIE GRÜNEN), Stella Merendino (Die Linke) und Dr. Michael Kaufmann (AfD). Abschließend wurde ein Antrag von BÜNDNIS 90/DIE GRÜNEN auf sofortigen Böllerstopp für ein friedliches Silvester sowie ein verwandter Antrag von Die Linke zu lokalen Feuerwerksregeln debattiert (Drucksachen 21/9889, 21/2909, 21/3968). Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN) äußerte sich hierzu. Der Sitzungsprotokoll verweist auf namentliche Abstimmungen und deren Ergebnisse, jedoch werden die genauen Abstimmungsergebnisse nicht detailliert wiedergegeben.",
+    "summary_easy": "Der Bundestag traf sich am 18. Dezember 2026.  Sie sprachen über neue Regeln für die Polizei.  Die Polizei soll mehr Daten sammeln dürfen.  Es gab auch Debatten über die Rente.  Die Linke will die Rente nicht später beginnen lassen.  Sie wollen auch Rente ohne Abzüge für lange Arbeit.  Abgeordnete sollen auch in die Rentenkasse einzahlen.  Es gab auch einen Vorschlag für ein Register für Krankheiten.  Die AfD wollte mehr Daten über Medikamenten-Tests zeigen.  Es gab auch eine Debatte über Feuerwerk an Silvester.  Bündnis 90/Die Grünen wollen ein Verbot für Feuerwerk.  Die Linke spricht über Regeln für Feuerwerk vor Ort.  Es gab Abstimmungen zu diesen Themen.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the French Revolution, the sans-culottes, meaning 'without breeches,' became a symbol of the working class and revolutionaries. They deliberately wore long trousers instead of the knee-length breeches favored by the aristocracy, making a powerful political statement through their attire.",
-      "fact_de": "Während der Französischen Revolution wurden die Sansculotten, was 'ohne Kniebundhosen' bedeutet, zu einem Symbol der Arbeiterklasse und der Revolutionäre. Sie trugen bewusst lange Hosen anstelle der von der Aristokratie bevorzugten knielangen Hosen, was durch ihre Kleidung eine starke politische Aussage machte.",
-      "fact_easy": "In der Französischen Revolution waren die Sansculotten wichtig. Sie trugen lange Hosen. Das zeigte, dass sie keine Adligen waren, sondern Arbeiter.",
+      "fact_en": "During the French Revolution, the sans-culottes, a radical political group, adopted a specific style of dress to distinguish themselves from the aristocracy. Their iconic garment was the 'carmagnole,' a short, loose-fitting jacket, and they also famously wore the red Phrygian cap, a symbol of liberty adopted from ancient Roman slaves.",
+      "fact_de": "Während der Französischen Revolution übernahm die radikale politische Gruppe der Sansculotten eine spezifische Kleiderordnung, um sich von der Aristokratie abzuheben. Ihr ikonisches Kleidungsstück war die 'Carmagnole', eine kurze, locker sitzende Jacke, und sie trugen auch die rote phrygische Mütze, ein Symbol der Freiheit, das von antiken römischen Sklaven übernommen wurde.",
+      "fact_easy": "Während der Französischen Revolution hatten die Sansculotten eine besondere Kleidung. Sie trugen kurze Jacken und rote Mützen. Diese Mützen waren ein Zeichen für Freiheit.",
       "category": "Fashion",
-      "source_title": "Sans-culottes - Wikipedia",
-      "source_url": "https://en.wikipedia.org/wiki/Sans-culottes"
+      "source_title": "Sans-culottes",
+      "source_url": "https://www.britannica.com/event/French-Revolution"
     },
     {
-      "fact_en": "The tradition of lighting candles on a menorah for Hanukkah is based on a miracle where a small amount of oil miraculously burned for eight days. This signifies the perseverance of Jewish faith and the victory of light over darkness, a central theme of the holiday.",
-      "fact_de": "Die Tradition, an Chanukka Kerzen auf einem Menora anzuzünden, basiert auf einem Wunder, bei dem eine kleine Menge Öl auf wundersame Weise acht Tage lang brannte. Dies symbolisiert die Ausdauer des jüdischen Glaubens und den Sieg des Lichts über die Dunkelheit, ein zentrales Thema des Feiertags.",
-      "fact_easy": "Chanukka hat Kerzen. Man zündet sie auf einer Menora an. Das Licht brannte acht Tage lang. Das zeigt Hoffnung.",
-      "category": "Religion",
-      "source_title": "Hanukkah - Wikipedia",
-      "source_url": "https://en.wikipedia.org/wiki/Hanukkah"
+      "fact_en": "The 'Festival of the Dead' in Mexico, or Día de Muertos, is not a morbid occasion but a vibrant celebration where families honor deceased loved ones. It's a tradition with ancient indigenous roots, predating Spanish colonization, and is characterized by altars adorned with marigolds, sugar skulls, and the favorite foods of the departed.",
+      "fact_de": "Das 'Festival der Toten' in Mexiko, oder Día de Muertos, ist keine morbide Veranstaltung, sondern eine lebendige Feier, bei der Familien verstorbene Angehörige ehren. Es ist eine Tradition mit alten indigenen Wurzeln, die der spanischen Kolonisation vorausgeht, und zeichnet sich durch Altäre aus, die mit Ringelblumen, Zuckerschädeln und den Lieblingsspeisen der Verstorbenen geschmückt sind.",
+      "fact_easy": "Das 'Festival der Toten' in Mexiko ist eine schöne Feier. Familien denken an ihre lieben Verstorbenen. Es gibt Altäre mit Blumen und Zuckerschädeln.",
+      "category": "Traditions",
+      "source_title": "Day of the Dead",
+      "source_url": "https://www.history.com/topics/holidays/day-of-the-dead"
     }
   ],
   "frankfurt": {
@@ -388,80 +320,64 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Celebrity Christmas Gatherings Amidst Breakups, Historic Frankfurt House on Sale",
-        "headline_de": "Promi-Weihnachten trotz Trennung, historisches Frankfurter Haus steht zum Verkauf",
-        "headline_easy": "Promis feiern Weihnachten zusammen, auch wenn sie getrennt sind. Ein altes Haus in Frankfurt wird verkauft.",
-        "summary_en": "This year's celebrity Christmas events focus on celebrating together despite past relationships ending, reflecting a year of ups and downs. Meanwhile, Frankfurt's historic 'Haus Wertheim' on Römerberg is back on the market for €3.25 million after a previous sale fell through. A sports news item also mentions a coach's dismissal on Christmas Eve.",
-        "summary_de": "Die diesjährigen Weihnachtsveranstaltungen für Prominente konzentrieren sich darauf, trotz vergangener Trennungen gemeinsam zu feiern, was ein Jahr mit Höhen und Tiefen widerspiegelt. Unterdessen steht das historische Frankfurter 'Haus Wertheim' am Römerberg nach einem geplatzten Verkauf wieder für 3,25 Millionen Euro zum Verkauf. Eine Sportmeldung berichtet zudem über die Entlassung eines Trainers am Weihnachtsabend.",
-        "summary_easy": "Prominente feiern Weihnachten zusammen. Das Haus Wertheim in Frankfurt wird verkauft. Ein Trainer wurde entlassen.",
+        "headline_en": "FC Bayern Scout Bundesliga Talent",
+        "headline_de": "FC Bayern beobachtet Bundesliga-Talente",
+        "headline_easy": "FC Bayern schaut sich Spieler in der Bundesliga an.",
+        "summary_en": "FC Bayern is reportedly targeting several offensive players from the Bundesliga as potential reinforcements. Names like Gruda and Ebnoutalib are being linked with the club.",
+        "summary_de": "Der FC Bayern soll mehrere Offensivspieler aus der Bundesliga im Visier haben. Namen wie Gruda und Ebnoutalib werden mit dem Verein in Verbindung gebracht.",
+        "summary_easy": "Der FC Bayern sucht neue Spieler. Sie schauen sich Spieler in der Bundesliga an. Namen wie Gruda und Ebnoutalib sind wichtig.",
         "links": [
           {
-            "title": "Promi-Weihnachten - Zusammen feiern, obwohl die Liebe vorbei ist: Was für ein Jahr!",
-            "url": "https://www.bild.de/unterhaltung/stars-und-leute/promi-weihnachten-zusammen-feiern-obwohl-die-liebe-vorbei-ist-6b167c2378b8fe1a6fcb241d"
-          },
-          {
-            "title": "Haus Wertheim am Römerberg - Frankfurts Fachwerk-Juwel wird wieder verkauft",
-            "url": "https://www.bild.de/news/inland/das-schoenste-haus-in-frankfurt-steht-zum-verkauf-6b2a560ab3d7a2398e63fb63"
+            "title": "Von Gruda bis Ebnoutalib: Diese 5 Bundesliga-Stars hat der FC Bayern im Visier",
+            "url": "https://www.focus.de/sport/fussball/von-gruda-bis-ebnoutalib-diese-5-bundesliga-stars-hat-der-fc-bayern-im-visier_185b1cdd-c072-4579-ae5e-e3cbc2a82b06.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Darmstadt Captain Extends Contract, Comedy Duo Badesalz Releases Book",
-        "headline_de": "Darmstadts Kapitän verlängert Vertrag, Comedy-Duo Badesalz veröffentlicht Buch",
-        "headline_easy": "Der Kapitän von Darmstadt verlängert seinen Vertrag. Ein Comedy-Duo schreibt ein Buch.",
-        "summary_en": "In a sports transfer update, SV Darmstadt 98 has extended the contract of their captain, Marcel Schuhen, marking a positive development for the team. On a cultural note, comedian Henni Nachtsheim is planning to release a book about the comedy duo Badesalz in 2027, which will delve into his memories of his friend Gerd Knebel.",
-        "summary_de": "In einer Sporttransfermeldung hat der SV Darmstadt 98 den Vertrag mit seinem Kapitän Marcel Schuhen verlängert, was eine positive Entwicklung für das Team darstellt. Kulturell plant Comedian Henni Nachtsheim die Veröffentlichung eines Buches über das Comedy-Duo Badesalz im Jahr 2027, das tief in seine Erinnerungen an seinen Freund Gerd Knebel eintauchen wird.",
-        "summary_easy": "Fußballspieler Marcel Schuhen bleibt in Darmstadt. Henni Nachtsheim schreibt ein Buch über Badesalz. Er denkt an seinen Freund Gerd Knebel.",
+        "headline_en": "Christmas Travel Chaos Expected on German Autobahns",
+        "headline_de": "Weihnachtsreiseverkehr: Staugefahr auf Autobahnen",
+        "headline_easy": "Weihnachten: Viele Autos auf den Straßen.",
+        "summary_en": "Heavy traffic is expected on German autobahns during the Christmas travel period, particularly on Saturday and Sunday. Travelers heading home and winter vacationers will converge, potentially causing significant delays.",
+        "summary_de": "Zum Weihnachtsreiseverkehr wird auf deutschen Autobahnen mit erhöhtem Verkehrsaufkommen gerechnet, besonders am Samstag und Sonntag. Heimreisende und Urlauber treffen aufeinander, was zu Staus führen kann.",
+        "summary_easy": "Am Wochenende vor Weihnachten wird es viel Verkehr geben. Viele Leute fahren nach Hause. Andere Leute fahren in den Urlaub. Das kann zu Staus führen.",
         "links": [
           {
-            "title": "Transfer-Ticker: Offiziell: Weihnachtsgeschenk für die Lilien – Darmstadt verlängert zum dritten Mal mit seinem Kapitän",
-            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-SV-Darmstadt-98-verlaengert-Vertrag-mit-Kapitaen-Marcel-Schuhen-id31677747.html"
-          },
-          {
-            "title": "Hessisches Comedy-Duo: Emotionale Zeitreise: Nachtsheim schreibt Badesalz-Buch",
-            "url": "https://www.tagesspiegel.de/gesellschaft/dpa-hessisches-comedy-duo-emotionale-zeitreise-nachtsheim-schreibt-badesalz-buch-16450937.html"
+            "title": "Weihnachts-Rückreise: Auf diesen Autobahnen wird es jetzt besonders voll",
+            "url": "https://www.teltarif.de/adac-stauprognose-rueckreiseverkehr-autobahn-weihnachtswochenende/news/106839.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Darmstadt Captain Extends Contract, Badesalz Comedy Duo Announces Book",
-        "headline_de": "Darmstadts Kapitän verlängert Vertrag, Comedy-Duo Badesalz kündigt Buch an",
-        "headline_easy": "Kapitän von Darmstadt bleibt. Ein Buch über Badesalz kommt.",
-        "summary_en": "The football club SV Darmstadt 98 has announced a contract extension for their captain, Marcel Schuhen, presented as a Christmas gift to the team. Additionally, comedian Henni Nachtsheim is set to publish a book in 2027 reflecting on the comedy duo Badesalz and his past with friend Gerd Knebel.",
-        "summary_de": "Der Fußballverein SV Darmstadt 98 hat eine Vertragsverlängerung für seinen Kapitän Marcel Schuhen bekannt gegeben, die als Weihnachtsgeschenk für die Mannschaft präsentiert wird. Zudem wird Comedian Henni Nachtsheim 2027 ein Buch veröffentlichen, das sich mit dem Comedy-Duo Badesalz und seiner Vergangenheit mit Freund Gerd Knebel beschäftigt.",
-        "summary_easy": "Der Kapitän von Darmstadt hat einen neuen Vertrag. Er bleibt beim Verein. Ein Comedian schreibt ein Buch über das Duo Badesalz.",
+        "headline_en": "Finding Bread on Christmas Days: Alternatives to Closed Supermarkets",
+        "headline_de": "Brötchen an den Weihnachtsfeiertagen: Wo gibt es Einkaufsalternativen?",
+        "headline_easy": "Brot kaufen an Weihnachten: Wo kann man das machen?",
+        "summary_en": "Most supermarkets will be closed on December 1st and 2nd. However, alternatives like bakeries, train station shops, gas stations, and self-service supermarkets will be available for purchasing bread and other essentials.",
+        "summary_de": "Die meisten Supermärkte bleiben an den Weihnachtsfeiertagen geschlossen. Es gibt jedoch Alternativen wie Bäckereien, Bahnhofsgeschäfte, Tankstellen und personallose Supermärkte, um Brötchen zu kaufen.",
+        "summary_easy": "Viele Geschäfte sind an Weihnachten geschlossen. Aber man kann trotzdem Brot kaufen. Es gibt Bäcker, Läden am Bahnhof und Tankstellen.",
         "links": [
           {
-            "title": "Transfer-Ticker: Offiziell: Weihnachtsgeschenk für die Lilien – Darmstadt verlängert zum dritten Mal mit seinem Kapitän",
-            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-SV-Darmstadt-98-verlaengert-Vertrag-mit-Kapitaen-Marcel-Schuhen-id31677747.html"
-          },
-          {
-            "title": "Hessisches Comedy-Duo: Emotionale Zeitreise: Nachtsheim schreibt Badesalz-Buch",
-            "url": "https://www.tagesspiegel.de/gesellschaft/dpa-hessisches-comedy-duo-emotionale-zeitreise-nachtsheim-schreibt-badesalz-buch-16450937.html"
+            "title": "Küche leer: Wo kaufe ich am 1. und 2. Weihnachtstag meine Brötchen?",
+            "url": "https://www.teltarif.de/weihnachten-broetchen-einkaufen-oeffnungszeiten-supermarkt/news/108882.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Darmstadt Captain Extends Contract, Badesalz Comedy Duo Publishes Memoir",
-        "headline_de": "Darmstadts Kapitän verlängert Vertrag, Badesalz-Comedy-Duo veröffentlicht Memoiren",
-        "headline_easy": "Kapitän von Darmstadt verlängert Vertrag. Ein Buch über Badesalz.",
-        "summary_en": "SV Darmstadt 98 has officially extended the contract of their captain, Marcel Schuhen, a move described as a Christmas present for the club. In local cultural news, Henni Nachtsheim of the comedy duo Badesalz is writing a book set to be released in 2027, revisiting fond and poignant memories of his friend Gerd Knebel.",
-        "summary_de": "Der SV Darmstadt 98 hat offiziell den Vertrag mit seinem Kapitän Marcel Schuhen verlängert, was als Weihnachtsgeschenk für den Verein bezeichnet wird. In lokalen Kultur-Nachrichten schreibt Henni Nachtsheim vom Comedy-Duo Badesalz ein Buch, das 2027 erscheinen soll und schöne und bewegende Erinnerungen an seinen Freund Gerd Knebel aufleben lässt.",
-        "summary_easy": "Der Kapitän von Darmstadt bleibt im Verein. Er hat einen neuen Vertrag. Ein Mann schreibt ein Buch über das Comedy-Duo Badesalz.",
+        "headline_en": "Finding Bread on Christmas Days: Alternatives to Closed Supermarkets",
+        "headline_de": "Brötchen an den Weihnachtsfeiertagen: Wo gibt es Einkaufsalternativen?",
+        "headline_easy": "Brot kaufen an Weihnachten: Wo kann man das machen?",
+        "summary_en": "Most supermarkets will be closed on December 1st and 2nd. However, alternatives like bakeries, train station shops, gas stations, and self-service supermarkets will be available for purchasing bread and other essentials.",
+        "summary_de": "Die meisten Supermärkte bleiben an den Weihnachtsfeiertagen geschlossen. Es gibt jedoch Alternativen wie Bäckereien, Bahnhofsgeschäfte, Tankstellen und personallose Supermärkte, um Brötchen zu kaufen.",
+        "summary_easy": "Viele Geschäfte sind an Weihnachten geschlossen. Aber man kann trotzdem Brot kaufen. Es gibt Bäcker, Läden am Bahnhof und Tankstellen.",
         "links": [
           {
-            "title": "Transfer-Ticker: Offiziell: Weihnachtsgeschenk für die Lilien – Darmstadt verlängert zum dritten Mal mit seinem Kapitän",
-            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-SV-Darmstadt-98-verlaengert-Vertrag-mit-Kapitaen-Marcel-Schuhen-id31677747.html"
-          },
-          {
-            "title": "Hessisches Comedy-Duo: Emotionale Zeitreise: Nachtsheim schreibt Badesalz-Buch",
-            "url": "https://www.tagesspiegel.de/gesellschaft/dpa-hessisches-comedy-duo-emotionale-zeitreise-nachtsheim-schreibt-badesalz-buch-16450937.html"
+            "title": "Küche leer: Wo kaufe ich am 1. und 2. Weihnachtstag meine Brötchen?",
+            "url": "https://www.teltarif.de/weihnachten-broetchen-einkaufen-oeffnungszeiten-supermarkt/news/108882.html"
           }
         ]
       }
