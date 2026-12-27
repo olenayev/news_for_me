@@ -1,5 +1,5 @@
 {
-  "date": "Saturday, December 26 2026",
+  "date": "Sunday, December 27 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,48 +8,64 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Christmas Timing Around the World",
-          "headline_de": "Weihnachtszeit weltweit",
-          "headline_easy": "Wann ist Weihnachten?",
-          "summary_en": "This article explores the varying times Christmas is celebrated globally, from the first observances in Kiribati to the last in Samoa. It highlights how time zones impact the start and end of Christmas day.",
-          "summary_de": "Dieser Artikel untersucht die unterschiedlichen Zeiten, zu denen Weihnachten weltweit gefeiert wird, von den ersten Feiern in Kiribati bis zu den letzten in Samoa. Er beleuchtet, wie Zeitzonen den Beginn und das Ende des Weihnachtstages beeinflussen.",
-          "summary_easy": "Der Artikel erklärt, wann Weihnachten auf der ganzen Welt gefeiert wird. Es geht darum, wann es zuerst und wann es zuletzt beginnt.",
+          "headline_en": "Michigan Hockey Stars to Compete at 2026 Spengler Cup",
+          "headline_de": "Michigan-Eishockeystars treten beim Spengler Cup 2026 an",
+          "headline_easy": "Eishockey-Spieler aus Michigan spielen 2026 beim Spengler Cup.",
+          "summary_en": "Fans can follow the progress of Michigan's top hockey talent as they prepare to compete in the 2026 Spengler Cup. The tournament will feature rising stars from the college program.",
+          "summary_de": "Fans können die Leistung von Michigans besten Eishockey-Talenten verfolgen, die sich auf die Teilnahme am Spengler Cup 2026 vorbereiten. Das Turnier wird aufstrebende Stars aus dem College-Programm präsentieren.",
+          "summary_easy": "Man kann Eishockey-Spieler aus Michigan beim Spengler Cup sehen. Sie spielen im Jahr 2026. Viele gute Spieler sind dabei.",
           "links": [
             {
-              "title": "What Time Is Christmas Around the World? Where Christmas Starts First and Ends Last, From Kiribati to Samoa",
-              "url": "https://www.ibtimes.com.au/where-christmas-starts-ends-time-zones-1881835"
+              "title": "Where to watch Michigan hockey stars at the 2026 Spengler Cup",
+              "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/hockey/2026/12/26/watch-michigan-hockey-michael-hage-jayden-perron-2026-spengler-cup-time-streaming-options/93381078007/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "European Companies Prepare for Rising Russian Threats",
-          "headline_de": "Europäische Unternehmen bereiten sich auf steigende russische Bedrohungen vor",
-          "headline_easy": "Firmen in Europa sind bereit für Gefahren",
-          "summary_en": "European companies are increasing their defensive measures in response to escalating Russian threats. This proactive approach aims to safeguard businesses amidst growing geopolitical tensions.",
-          "summary_de": "Europäische Unternehmen verstärken ihre Abwehrmaßnahmen als Reaktion auf zunehmende russische Bedrohungen. Dieser proaktive Ansatz zielt darauf ab, Unternehmen inmitten wachsender geopolitischer Spannungen zu schützen.",
-          "summary_easy": "Firmen in Europa machen sich bereit. Sie wollen sich schützen, weil es mehr Gefahren aus Russland gibt.",
+          "headline_en": "MOTT.ADB Botnet Exploits Android Devices Globally",
+          "headline_de": "MOTT.ADB-Botnetz nutzt Android-Geräte weltweit aus",
+          "headline_easy": "Ein neues Computervirus greift Handys an.",
+          "summary_en": "A new botnet named MOTT.ADB has been identified, actively targeting Android phones and TV boxes in 83 countries. This cyber threat poses a significant risk to users' data and device security.",
+          "summary_de": "Ein neues Botnetz namens MOTT.ADB wurde identifiziert und zielt aktiv auf Android-Telefone und TV-Boxen in 83 Ländern ab. Diese Cyberbedrohung birgt ein erhebliches Risiko für die Daten und die Gerätesicherheit der Nutzer.",
+          "summary_easy": "Ein neues Computer-Virus heißt MOTT.ADB. Es greift Handys und Fernseher an. Das passiert in vielen Ländern.",
           "links": [
             {
-              "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves",
-              "url": "https://biztoc.com/x/28cd7ddd843e62ae"
+              "title": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
+              "url": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Avalanche Warnings Issued for Bavarian Alps",
+          "headline_de": "Lawinenwarnungen für die bayerischen Alpen",
+          "headline_easy": "Es gibt eine Gefahr vor Lawinen in den Bergen.",
+          "summary_en": "Authorities have issued avalanche warnings for the Bavarian Alps, advising caution for anyone venturing into mountainous regions. Recent weather conditions have created unstable snowpack.",
+          "summary_de": "Behörden haben Lawinenwarnungen für die bayerischen Alpen herausgegeben und raten zur Vorsicht für alle, die sich in Bergregionen begeben. Die jüngsten Wetterbedingungen haben zu einer instabilen Schneedecke geführt.",
+          "summary_easy": "Die Berge in Bayern sind gefährlich. Es kann Lawinen geben. Man muss vorsichtig sein.",
+          "links": [
+            {
+              "title": "Germany news: Avalanche warnings in place in Bavarian Alps",
+              "url": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Christmas Chaos and Soaring Costs in Europe",
-          "headline_de": "Weihnachtschaos und steigende Kosten in Europa",
-          "headline_easy": "Weihnachten ist teuer und chaotisch",
-          "summary_en": "Europe is experiencing Christmas chaos as soaring costs and widespread disruption impact the holiday season. Consumers are facing significant financial strain and travel difficulties.",
-          "summary_de": "Europa erlebt ein Weihnachtschaos mit steigenden Kosten und weit verbreiteten Störungen, die die Feiertagssaison beeinträchtigen. Verbraucher sehen sich erheblichen finanziellen Belastungen und Reise difficoltà gegenüber.",
-          "summary_easy": "Weihnachten ist in Europa gerade sehr schwierig. Alles kostet mehr Geld und es gibt Probleme.",
+          "headline_en": "Honorary Consuls: A Vital Role in Irish Diplomacy Needs Revamp",
+          "headline_de": "Ehrenamtliche Konsuln: Eine wichtige Rolle in der irischen Diplomatie muss überarbeitet werden",
+          "headline_easy": "Helfer für Irland im Ausland brauchen neue Regeln.",
+          "summary_en": "The role of honorary consuls in Irish diplomacy is identified as vital but urgently in need of a revamp. These individuals play a crucial part in supporting Irish citizens and promoting national interests abroad.",
+          "summary_de": "Die Rolle von ehrenamtlichen Konsuln in der irischen Diplomatie wird als wichtig, aber dringend überarbeitungsbedürftig eingestuft. Diese Personen spielen eine entscheidende Rolle bei der Unterstützung irischer Bürger und der Förderung nationaler Interessen im Ausland.",
+          "summary_easy": "Leute, die Irland im Ausland helfen, sind wichtig. Aber ihre Arbeit muss besser gemacht werden. Sie brauchen neue Regeln.",
           "links": [
             {
-              "title": "Europeans hit by Christmas chaos as costs soar and disruption spreads",
-              "url": "https://rt-english.com/business/650537-europe-christmas-chaos-gloom/"
+              "title": "Honorary consuls: A ‘vital’ role in Irish diplomacy is urgently in need of a revamp",
+              "url": "https://www.irishtimes.com/ireland/2026/12/26/honorary-consuls-a-vital-role-in-irish-diplomacy-is-urgently-in-need-of-a-revamp/"
             }
           ]
         }
@@ -62,32 +78,48 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "German Minister Discusses Potential TikTok Europe Acquisition",
-          "headline_de": "Deutscher Minister erörtert mögliche Übernahme von TikTok Europa",
-          "headline_easy": "Deutsche Investoren wollen TikTok kaufen",
-          "summary_en": "A German minister has stated that investors are prepared to acquire control of TikTok in Europe. This development suggests a significant potential shift in ownership for the popular social media platform within the region.",
-          "summary_de": "Ein deutscher Minister hat erklärt, dass Investoren bereit sind, die Kontrolle über TikTok in Europa zu übernehmen. Diese Entwicklung deutet auf eine bedeutende potenzielle Eigentumsänderung für die beliebte Social-Media-Plattform in der Region hin.",
-          "summary_easy": "Ein Minister aus Deutschland sagt: Investoren wollen TikTok in Europa kaufen. Das ist eine wichtige Nachricht für die Firma.",
+          "headline_en": "UK Ticket Holder Wins £44.8m EuroMillions Christmas Jackpot",
+          "headline_de": "Britischer Ticketinhaber gewinnt 44,8 Millionen Pfund im EuroMillions-Weihnachtspokal",
+          "headline_easy": "Ein Spieler in Großbritannien hat viel Geld gewonnen.",
+          "summary_en": "A single ticket holder in the UK has claimed the massive £44.8 million jackpot from the Christmas Day EuroMillions draw. This lucky winner secured the substantial prize in the festive lottery.",
+          "summary_de": "Ein einzelner Ticketinhaber in Großbritannien hat den riesigen Jackpot von 44,8 Millionen Pfund bei der EuroMillions-Ziehung am Weihnachtstag gewonnen. Dieser glückliche Gewinner sicherte sich den beträchtlichen Preis bei der festlichen Lotterie.",
+          "summary_easy": "Jemand in Großbritannien hat bei EuroMillions gewonnen. Er oder sie bekam 44,8 Millionen Pfund. Das war am Weihnachtstag.",
           "links": [
             {
-              "title": "German Minister Says Investors Are Ready To Buy Control Of TikTok Europe",
-              "url": "https://www.zerohedge.com/geopolitical/german-minister-says-investors-are-ready-buy-control-tiktok-europe"
+              "title": "EuroMillions results: UK ticket-holder wins £44.8m Christmas Day jackpot",
+              "url": "https://www.thepinknews.com/2026/12/26/euromillions-results-2026/"
             }
           ]
         },
         {
-          "type": "Stocks & Markets",
-          "emoji": "📈",
-          "headline_en": "Bitcoin Rallies to $50K Amidst 'Santa Rally' Hopes",
-          "headline_de": "Bitcoin steigt auf 50.000 US-Dollar inmitten der Hoffnung auf eine 'Santa Rally'",
-          "headline_easy": "Bitcoin steigt über 50.000 Dollar",
-          "summary_en": "Bitcoin has reached $50,000 for the first time in two weeks, driven by optimism surrounding the 'Santa rally' period. This price increase suggests a positive market sentiment heading into the holiday season.",
-          "summary_de": "Bitcoin hat zum ersten Mal seit zwei Wochen die Marke von 50.000 US-Dollar erreicht, angetrieben von Optimismus rund um die 'Santa Rally'-Periode. Dieser Preisanstieg deutet auf eine positive Marktstimmung im Vorfeld der Feiertage hin.",
-          "summary_easy": "Der Preis von Bitcoin ist wieder hoch. Er ist jetzt über 50.000 Dollar. Das ist gut für den Markt.",
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Business Landscape in Ireland: Winners and Losers of 2026 Identified",
+          "headline_de": "Geschäftslandschaft in Irland: Gewinner und Verlierer von 2026 identifiziert",
+          "headline_easy": "Welche Firmen waren gut und welche schlecht im Jahr 2026.",
+          "summary_en": "A review of the business year 2026 in Ireland highlights significant winners and losers. The article details which companies thrived and which struggled amidst the economic climate.",
+          "summary_de": "Eine Überprüfung des Geschäftsjahres 2026 in Irland hebt bedeutende Gewinner und Verlierer hervor. Der Artikel beschreibt, welche Unternehmen gediehen und welche angesichts des wirtschaftlichen Klimas zu kämpfen hatten.",
+          "summary_easy": "Man schaut auf die Firmen in Irland im Jahr 2026. Einige Firmen waren sehr erfolgreich. Andere Firmen hatten Probleme.",
           "links": [
             {
-              "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
-              "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+              "title": "Business winners and losers of 2026: Who was in, who was out as Ireland whistled past the graveyard",
+              "url": "https://www.irishtimes.com/business/2026/12/26/the-winners-and-losers-of-business-in-2026/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "New OLED Preview Screen for Smartphone Cameras",
+          "headline_de": "Neuer OLED-Vorschaubildschirm für Smartphone-Kameras",
+          "headline_easy": "Eine neue kleine Kamera kann Handy-Fotos besser zeigen.",
+          "summary_en": "A new PGYTECH Maglive selfie monitor offers a tiny OLED preview screen designed to enhance smartphone camera usage. This accessory aims to provide better control and visibility for mobile photography.",
+          "summary_de": "Ein neuer PGYTECH Maglive Selfie-Monitor bietet einen winzigen OLED-Vorschaubildschirm, der die Nutzung von Smartphone-Kameras verbessern soll. Dieses Zubehör zielt darauf ab, eine bessere Kontrolle und Sichtbarkeit für die mobile Fotografie zu bieten.",
+          "summary_easy": "Es gibt ein neues kleines Gerät für Handys. Es hat einen Bildschirm. Man kann damit Fotos besser sehen, bevor man sie macht.",
+          "links": [
+            {
+              "title": "A Tiny OLED Preview Screen for Your Phone’s Good Cameras",
+              "url": "https://the-gadgeteer.com/2026/12/26/pgytech-maglive-selfie-monitor-preview-screen/"
             }
           ]
         }
@@ -100,48 +132,32 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Best of 2026: A Look Back at the Year",
-          "headline_de": "Das Beste von 2026: Ein Rückblick auf das Jahr",
-          "headline_easy": "Das war das Jahr 2026",
-          "summary_en": "This article presents a review of notable cultural moments and figures from 2026, including a piece titled 'Best of 2026: James Baratta'. It offers a curated look at the year's highlights.",
-          "summary_de": "Dieser Artikel präsentiert eine Rückschau auf bemerkenswerte kulturelle Momente und Persönlichkeiten aus dem Jahr 2026, einschließlich eines Beitrags mit dem Titel 'Best of 2026: James Baratta'. Er bietet einen kuratierten Einblick in die Höhepunkte des Jahres.",
-          "summary_easy": "Hier ist eine Liste mit guten Dingen aus dem Jahr 2026. Ein Teil heißt 'Das Beste von 2026: James Baratta'. Es zeigt, was wichtig war.",
+          "headline_en": "US Warship Spotted Near Cuba Amidst Military Action Speculation",
+          "headline_de": "US-Kriegsschiff nahe Kuba gesichtet inmitten von Spekulationen über Militäraktionen",
+          "headline_easy": "Ein Kriegsschiff der USA war bei Kuba.",
+          "summary_en": "A US warship was observed near Cuba on Christmas Eve, sparking speculation about potential military actions. The sighting comes as political discussions surrounding regional security continue.",
+          "summary_de": "Ein US-Kriegsschiff wurde am Weihnachtsabend nahe Kuba beobachtet, was Spekulationen über mögliche Militäraktionen auslöste. Die Sichtung erfolgt inmitten fortlaufender politischer Diskussionen über die regionale Sicherheit.",
+          "summary_easy": "Ein Schiff der US-Armee war in der Nähe von Kuba. Das war am Abend vor Weihnachten. Es gibt Fragen, ob etwas passieren wird.",
           "links": [
             {
-              "title": "Best of 2026: James Baratta",
-              "url": "https://prospect.org/2026/12/25/best-of-2026-james-baratta/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Russia Open to US Cooperation in the Arctic",
-          "headline_de": "Russland offen für Zusammenarbeit mit den USA in der Arktis",
-          "headline_easy": "Russland will mit USA zusammenarbeiten",
-          "summary_en": "Russia has indicated a willingness to cooperate with the United States in the Arctic region. This potential collaboration could address various issues concerning the Arctic, fostering dialogue between the two nations.",
-          "summary_de": "Russland hat Bereitschaft zur Zusammenarbeit mit den Vereinigten Staaten in der Arktis signalisiert. Diese potenzielle Zusammenarbeit könnte verschiedene Themen bezüglich der Arktis angehen und den Dialog zwischen den beiden Nationen fördern.",
-          "summary_easy": "Russland sagt, es will mit den USA zusammenarbeiten. Das ist gut für die Arktis und für beide Länder.",
-          "links": [
-            {
-              "title": "Russia open to cooperation with US in the Arctic",
-              "url": "https://biztoc.com/x/c43df41696bf1712"
+              "title": "US warship filmed off Cuba on Christmas Eve as Trump weighs military action",
+              "url": "https://www.thepinknews.com/2026/12/26/us-warship-cuba-video/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Trump to Sign Bill Curbing AI Chip Exports to China",
-          "headline_de": "Trump unterzeichnet Gesetz zur Beschränkung von KI-Chip-Exporten nach China",
-          "headline_easy": "Trump will Chips für China stoppen",
-          "summary_en": "President Trump is set to sign a bill that aims to restrict the export of artificial intelligence chips to China. The legislation signifies a move to limit China's access to advanced semiconductor technology.",
-          "summary_de": "Präsident Trump steht kurz vor der Unterzeichnung eines Gesetzes, das den Export von künstliche Intelligenz-Chips nach China einschränken soll. Die Gesetzgebung bedeutet einen Schritt zur Begrenzung des Zugangs Chinas zu fortschrittlicher Halbleitertechnologie.",
-          "summary_easy": "Trump wird ein Gesetz unterschreiben. Es soll verhindern, dass China wichtige Chips für KI bekommt. Das ist eine wichtige Regel für die Technik.",
+          "headline_en": "Newsmakers of 2026: Key Figures to Watch in the Coming Year",
+          "headline_de": "Newsmaker von 2026: Wichtige Persönlichkeiten, die im kommenden Jahr zu beobachten sind",
+          "headline_easy": "Wichtige Personen, über die man im nächsten Jahr reden wird.",
+          "summary_en": "This report identifies four prominent figures who made headlines in 2026 and are expected to continue shaping events in the upcoming year. These individuals represent diverse fields and have significant influence.",
+          "summary_de": "Dieser Bericht identifiziert vier herausragende Persönlichkeiten, die im Jahr 2026 für Schlagzeilen sorgten und voraussichtlich auch im kommenden Jahr die Ereignisse prägen werden. Diese Personen repräsentieren verschiedene Bereiche und haben erheblichen Einfluss.",
+          "summary_easy": "Es gibt vier wichtige Leute. Sie waren dieses Jahr in den Nachrichten. Sie werden auch nächstes Jahr wichtig sein. Man muss auf sie achten.",
           "links": [
             {
-              "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-              "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+              "title": "Newsmakers of 2026: Four figures who made the papers this year... and will next year too",
+              "url": "https://www.irishtimes.com/life-style/people/2026/12/26/newsmakers-of-2026-four-figures-who-made-the-papers-this-year-and-will-next-year-too/"
             }
           ]
         }
@@ -154,64 +170,48 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Indian Travel Trends for 2026 Emphasize Comfort and Insurance",
-          "headline_de": "Indische Reisetrends für 2026 betonen Komfort und Versicherung",
-          "headline_easy": "Reisen in Indien: Komfort und Versicherung sind wichtig",
-          "summary_en": "India's travel trends for 2026 highlight a growing importance placed on comfort, flexibility, and travel insurance. These factors are becoming key considerations for Indian travelers planning their trips.",
-          "summary_de": "Indiens Reisetrends für 2026 unterstreichen die wachsende Bedeutung von Komfort, Flexibilität und Reiseversicherung. Diese Faktoren werden zu Schlüsselfaktoren für indische Reisende, die ihre Reisen planen.",
-          "summary_easy": "Für Reisen in Indien sind 2026 Komfort, Flexibilität und Versicherung am wichtigsten. Das sagen die neuen Trends.",
+          "headline_en": "Fight for Survival at the Aral Sea",
+          "headline_de": "Kampf ums Überleben am Aralsee",
+          "headline_easy": "Menschen kämpfen am Aralsee ums Überleben.",
+          "summary_en": "At the edge of the Aral Sea, communities are engaged in a desperate fight for survival as environmental changes have drastically impacted the region. The story highlights the ecological challenges and human resilience.",
+          "summary_de": "Am Rande des Aralsees kämpfen die Gemeinden einen verzweifelten Kampf ums Überleben, da Umweltveränderungen die Region drastisch beeinträchtigt haben. Die Geschichte beleuchtet die ökologischen Herausforderungen und die menschliche Widerstandsfähigkeit.",
+          "summary_easy": "Es gibt den Aralsee. Dort kämpfen die Menschen. Das Wasser ist weg und die Fische auch. Die Leute müssen überleben.",
           "links": [
             {
-              "title": "India's 2026 travel trends: Comfort, flexibility and insurance matter more",
-              "url": "https://www.business-standard.com/finance/personal-finance/india-s-2026-travel-trends-comfort-flexibility-and-insurance-matter-more-126122500418_1.html"
+              "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+              "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Google to Build 1-GW AI Hub in Vizag, India",
-          "headline_de": "Google baut 1-GW-KI-Hub in Vizag, Indien",
-          "headline_easy": "Google baut eine große KI-Fabrik",
-          "summary_en": "Google plans to construct a 1-gigawatt AI hub in Vizag, India, utilizing air-cooled and clean-powered technology. This significant investment aims to advance AI development and infrastructure in the region.",
-          "summary_de": "Google plant den Bau eines 1-Gigawatt-KI-Hubs in Vizag, Indien, unter Verwendung von luftgekühlter und sauberer Energie. Diese bedeutende Investition zielt darauf ab, die KI-Entwicklung und -Infrastruktur in der Region voranzutreiben.",
-          "summary_easy": "Google baut eine große Fabrik für künstliche Intelligenz (KI) in Indien. Sie wird mit sauberer Energie betrieben.",
+          "headline_en": "Safety Concerns Loom Over West Bengal Coal Production Target",
+          "headline_de": "Sicherheitsbedenken überschatten Kohleförderziel in Westbengalen",
+          "headline_easy": "Eine Mine hat ein Problem. Die Arbeit ist nicht sicher.",
+          "summary_en": "Safety concerns are casting a shadow over West Bengal's ambitious coal production target for 2027, following a recent mine blast. The incident raises questions about operational safety and future production goals.",
+          "summary_de": "Sicherheitsbedenken überschatten das ehrgeizige Kohleförderziel Westbengalens für 2027 nach einer kürzlichen Minenexplosion. Der Vorfall wirft Fragen zur Betriebssicherheit und zu zukünftigen Produktionszielen auf.",
+          "summary_easy": "In Westbengalen gab es eine Explosion in einer Mine. Jetzt gibt es Sorgen um die Sicherheit. Das Ziel für Kohle im Jahr 2027 ist vielleicht nicht sicher.",
           "links": [
             {
-              "title": "Air-cooled, clean-powered is how Google plans to build its 1-GW Vizag AI hub",
-              "url": "https://www.thehindubusinessline.com/info-tech/air-cooled-clean-powered-is-how-google-plans-to-build-its-1-gw-vizag-ai-hub/article71856088.ece"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "APME Employers Show Strong Hiring Plans for 2027",
-          "headline_de": "APME-Arbeitgeber zeigen starke Einstellungpläne für 2027",
-          "headline_easy": "Mehr Jobs in Asien für 2027",
-          "summary_en": "Employers in the Asia-Pacific region (APME) are entering 2027 with robust hiring plans, as nearly half of them intend to expand their workforce. This indicates a positive outlook for the job market in the region.",
-          "summary_de": "Arbeitgeber in der asiatisch-pazifischen Region (APME) starten mit robusten Einstellungplänen in das Jahr 2027, da fast die Hälfte von ihnen beabsichtigt, ihre Belegschaft zu erweitern. Dies deutet auf eine positive Aussicht für den Arbeitsmarkt in der Region hin.",
-          "summary_easy": "Firmen in Asien wollen 2027 mehr Leute einstellen. Fast die Hälfte plant das. Das ist gut für die Arbeit.",
-          "links": [
-            {
-              "title": "APME Employers Enter 2027 with Strong Hiring Plans as Nearly Half of Employers Plan",
-              "url": "https://en.antaranews.com/news/451460/apme-employers-enter-2027-with-strong-hiring-plans-as-nearly-half-of-employers-plan"
+              "title": "Safety concerns shadow over 1,100-MT coal production target for 2027 after West Bengal mine blast",
+              "url": "https://www.thehindubusinessline.com/news/safety-concerns-shadow-over-1100-mt-coal-production-target-for-2027-after-west-bengal-mine-blast/article71858571.ece"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Masayoshi Son's Data Center Bet Faces IPO Pause",
-          "headline_de": "Masayoshi Sons Datenzentrumswette steht vor IPO-Pause",
-          "headline_easy": "Große Investition für Internet-Zentren gestoppt",
-          "summary_en": "SoftBank founder Masayoshi Son's ambitious $500 billion bet on data centers is facing uncertainty as a planned IPO for a key unit has been paused. This development raises questions about the future of the large-scale investment.",
-          "summary_de": "Die ambitionierte 500-Milliarden-Dollar-Wette von SoftBank-Gründer Masayoshi Son auf Rechenzentren steht vor Unsicherheiten, da ein geplanter Börsengang einer wichtigen Einheit ausgesetzt wurde. Diese Entwicklung wirft Fragen hinsichtlich der Zukunft der groß angelegten Investition auf.",
-          "summary_easy": "Masayoshi Son will viel Geld in Internet-Zentren investieren. Aber ein wichtiger Schritt dafür ist jetzt gestoppt. Das ist eine schlechte Nachricht.",
+          "headline_en": "Dr. Reddy's CEO Erez Israeli to Step Down After Nearly Nine Years",
+          "headline_de": "Dr. Reddy's CEO Erez Israeli tritt nach fast neun Jahren zurück",
+          "headline_easy": "Der Chef von Dr. Reddy's hört auf.",
+          "summary_en": "Erez Israeli, the CEO of Dr. Reddy's, is stepping down after a tenure of nearly nine years. The article explores the reasons behind his resignation and his contributions to the company.",
+          "summary_de": "Erez Israeli, CEO von Dr. Reddy's, tritt nach fast neun Jahren zurück. Der Artikel untersucht die Gründe für seinen Rücktritt und seine Beiträge zum Unternehmen.",
+          "summary_easy": "Der Chef von Dr. Reddy's heißt Erez Israeli. Er hört nach fast neun Jahren auf. Der Artikel erklärt, warum er geht.",
           "links": [
             {
-              "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
-              "url": "https://slashdot.org/firehose.pl?op=view&id=187146806"
+              "title": "Who is Erez Israeli? Meet Dr. Reddy’s CEO who is stepping down after nearly nine years; here's why he resigned",
+              "url": "https://www.livemint.com/companies/people/who-is-erez-israeli-meet-dr-reddy-s-ceo-who-is-stepping-down-after-nearly-nine-years-heres-why-he-resigned-11798269512043.html"
             }
           ]
         }
@@ -224,64 +224,64 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Pope Prays for Christmas Peace Amidst Global Concerns",
-          "headline_de": "Papst betet für Weihnachtsfrieden inmitten globaler Sorgen",
-          "headline_easy": "Der Papst betet für Frieden",
-          "summary_en": "Pope Francis is praying for peace during the Christmas season, reflecting global anxieties and hopes. His message emphasizes a desire for tranquility and reconciliation in a world facing various challenges.",
-          "summary_de": "Papst Franziskus betet in der Weihnachtszeit für Frieden und spiegelt damit globale Sorgen und Hoffnungen wider. Seine Botschaft betont den Wunsch nach Ruhe und Versöhnung in einer Welt, die vor verschiedenen Herausforderungen steht.",
-          "summary_easy": "Der Papst betet für Frieden zu Weihnachten. Er möchte, dass die Welt friedlich ist.",
+          "headline_en": "German Far-Right Party Gains Political Traction",
+          "headline_de": "Deutsche rechtsextreme Partei gewinnt an politischem Einfluss",
+          "headline_easy": "Eine Partei in Deutschland wird stärker.",
+          "summary_en": "The article examines the growing influence and electoral success of Germany's far-right party. It analyzes the factors contributing to their rise in the political landscape.",
+          "summary_de": "Der Artikel untersucht den wachsenden Einfluss und den Wahlerfolg der deutschen rechtsextremen Partei. Er analysiert die Faktoren, die zu ihrem Aufstieg in der politischen Landschaft beitragen.",
+          "summary_easy": "In Deutschland gibt es eine Partei, die ganz rechts steht. Diese Partei wird immer stärker. Der Artikel erklärt, warum das so ist.",
           "links": [
             {
-              "title": "Pope prays for Christmas peace",
-              "url": "https://punchng.com/pope-prays-for-christmas-peace/"
+              "title": "How Germany’s far-right party is winning power",
+              "url": "https://biztoc.com/x/1de24f3290155551"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "China Urges Trump to Block US Chip Bill, Warns of Retaliation",
-          "headline_de": "China fordert Trump auf, US-Chip-Gesetz zu blockieren, warnt vor Vergeltung",
-          "headline_easy": "China will nicht, dass Trump das Gesetz unterschreibt",
-          "summary_en": "China has urged President Trump to block a new US bill targeting semiconductor technology exports. Beijing warns of 'resolute countermeasures' if the bill is enacted, signaling a potential trade dispute.",
-          "summary_de": "China hat Präsident Trump aufgefordert, ein neues US-Gesetz zur Beschränkung des Exports von Halbleitertechnologie zu blockieren. Peking warnt vor 'entschlossenen Gegenmaßnahmen', sollte das Gesetz verabschiedet werden, und signalisiert damit einen potenziellen Handelsstreit.",
-          "summary_easy": "China sagt zu Trump: Unterschreibe das Gesetz nicht. Es geht um Technik. China droht mit Antworten, wenn Trump es doch tut.",
+          "headline_en": "Trump Signs Farm Policy Package Boosting Biofuels",
+          "headline_de": "Trump unterzeichnet Agrarpolitikpaket zur Förderung von Biokraftstoffen",
+          "headline_easy": "Der Präsident hat ein neues Gesetz für Bauern unterschrieben.",
+          "summary_en": "President Trump has signed a new farm policy package that includes provisions to boost the biofuel industry. This legislation aims to support agricultural producers and promote renewable energy sources.",
+          "summary_de": "Präsident Trump hat ein neues Agrarpolitikpaket unterzeichnet, das Bestimmungen zur Förderung der Biokraftstoffindustrie enthält. Diese Gesetzgebung zielt darauf ab, landwirtschaftliche Erzeuger zu unterstützen und erneuerbare Energiequellen zu fördern.",
+          "summary_easy": "Der Präsident hat ein neues Gesetz für Bauern unterschrieben. Das Gesetz hilft Biokraftstoffen. Das ist gut für die Landwirtschaft und für die Umwelt.",
           "links": [
             {
-              "title": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures",
-              "url": "https://m.economictimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms"
+              "title": "Trump Signs Farm Policy Package in Biofuel Boost",
+              "url": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "FIA Reflects on Complex F1 2026 Rules",
-          "headline_de": "FIA blickt auf komplexe F1-Regeln von 2026 zurück",
-          "headline_easy": "Neue Regeln für Formel 1 sind schwer",
-          "summary_en": "The FIA is reflecting on the Formula 1 regulations for 2026, noting that they are proving to be significantly more complex than initially desired. This complexity may impact the sport's development and accessibility.",
-          "summary_de": "Die FIA blickt auf die Formel-1-Regularien für 2026 zurück und stellt fest, dass diese sich als deutlich komplexer erweisen, als ursprünglich gewünscht. Diese Komplexität könnte die Entwicklung und Zugänglichkeit des Sports beeinträchtigen.",
-          "summary_easy": "Die FIA findet die neuen Regeln für die Formel 1 im Jahr 2026 zu kompliziert. Sie sind schwieriger als gedacht.",
+          "headline_en": "Social Media's 'Big Tobacco' Moment: A Shift in Public Perception",
+          "headline_de": "Der 'Big Tobacco'-Moment der sozialen Medien: Ein Wandel in der öffentlichen Wahrnehmung",
+          "headline_easy": "Soziale Medien sind wie früher die Zigaretten.",
+          "summary_en": "Social media platforms are reportedly experiencing a 'Big Tobacco' moment, indicating a potential turning point in public trust and regulatory scrutiny. This parallels historical shifts in how society views addictive industries.",
+          "summary_de": "Soziale Medienplattformen erleben Berichten zufolge einen 'Big Tobacco'-Moment, was auf einen Wendepunkt im öffentlichen Vertrauen und bei der behördlichen Überwachung hindeutet. Dies parallelisiert historische Veränderungen in der Art und Weise, wie die Gesellschaft süchtig machende Industrien betrachtet.",
+          "summary_easy": "Soziale Medien sind gerade sehr kritisch. Man vergleicht das mit früher, als man Zigaretten nicht gut fand. Leute vertrauen den sozialen Medien vielleicht nicht mehr so sehr.",
           "links": [
             {
-              "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
-              "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/"
+              "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+              "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "Ancient Roman Rules on Sex, Taxes, and Ghosting",
-          "headline_de": "Antike römische Regeln zu Sex, Steuern und Ghosting",
-          "headline_easy": "Alte Regeln aus Rom: Sex und Steuern",
-          "summary_en": "This article explores timeless rules from ancient Rome, covering topics such as relationships, tax evasion, and the practice of 'ghosting.' It draws parallels between ancient wisdom and modern social behaviors.",
-          "summary_de": "Dieser Artikel untersucht zeitlose Regeln aus dem antiken Rom, die Themen wie Beziehungen, Steuerhinterziehung und die Praxis des 'Ghosting' abdecken. Er zieht Parallelen zwischen antiker Weisheit und modernen sozialen Verhaltensweisen.",
-          "summary_easy": "Es gibt alte Regeln aus Rom. Sie handeln von Sex, Steuern und wie man jemanden ignoriert. Diese Regeln sind immer noch aktuell.",
+          "headline_en": "Golf's New TGL League: Updates on SoFi Center in Palm Beach Gardens",
+          "headline_de": "Golfs neue TGL-Liga: Updates zum SoFi Center in Palm Beach Gardens",
+          "headline_easy": "Ein neues Sportzentrum für Golf ist fertig.",
+          "summary_en": "Information is available regarding the location of TGL and updates on the new SoFi Center in Palm Beach Gardens. This new venue is set to host innovative golf events.",
+          "summary_de": "Informationen über den Standort von TGL und Updates zum neuen SoFi Center in Palm Beach Gardens sind verfügbar. Dieser neue Veranstaltungsort wird innovative Golfveranstaltungen ausrichten.",
+          "summary_easy": "Es gibt ein neues Zentrum für Golf in Florida. Es heißt SoFi Center. Dort wird eine neue Golf-Liga spielen.",
           "links": [
             {
-              "title": "Great sex, tax dodging and ghosting: Timeless rules from ancient Rome",
-              "url": "https://www.haaretz.com/archaeology/2026-12-25/ty-article-timeline/great-sex-tax-dodging-and-ghosting-timeless-rules-from-ancient-rome/000001a2-a328-d07c-a3aa-a7bd0ed70000"
+              "title": "Where is TGL located? What's new at SoFi Center in Palm Beach Gardens",
+              "url": "https://www.palmbeachpost.com/story/sports/golf/tgl/2026/12/26/tgl-golf-stadium-sofi-center-palm-beach-gardens-florida/93349972007/"
             }
           ]
         }
@@ -292,27 +292,27 @@
     "wahlperiode": 21,
     "sitzung": 119,
     "url": "https://dserver.bundestag.de/btp/21/21119.pdf",
-    "summary_en": "The 119th session of the German Bundestag on December 18, 2026, covered several key legislative items.  A significant focus was on the second and third readings of the government's draft law concerning IP address storage and enhanced data collection powers in criminal proceedings (Drucksachen 21/6581, 21/7154, 21/9929). Speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident Hessen), and Thomas Fetsch (AfD). Discussions also revolved around the Budget Committee's report (Drucksache 21/9930). Additionally, the session addressed several motions from Die Linke regarding the retirement age, specifically proposals to prevent further increases, ensure penalty-free pensions for long-term insured individuals, and allow early retirement at 55 in block models (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). A related motion from Die Linke and BÜNDNIS 90/DIE GRÜNEN sought to fully integrate Bundestag members into the statutory pension insurance (Drucksachen 21/2708, 21/6852, 21/9887). Speakers on these social security matters included Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Sarah Vollath (Die Linke), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), Heidi Reichinnek (Die Linke), Pascal Reddig (CDU/CSU), Andreas Audretsch (BÜNDNIS 90/DIE GRÜNEN), Stephan Brandner (AfD), Angelika Glöckner (SPD), Thomas Silberhorn (CDU/CSU), Sandra Carstensen (CDU/CSU), and Dr. Hendrik Streeck (CDU/CSU). The session also included debates on establishing a national mortality register for research and disclosing raw data from clinical drug trials, with proposals from the AfD (Drucksachen 21/1749, 21/2229, 21/9932). Speakers on this topic included Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (BÜNDNIS 90/DIE GRÜNEN), Stella Merendino (Die Linke), and Dr. Michael Kaufmann (AfD). Finally, a motion by BÜNDNIS 90/DIE GRÜNEN for an immediate \"b\"öllerstopp\" (fireworks ban) for a peaceful New Year's Eve was discussed alongside a related motion from Die Linke on local fireworks regulations (Drucksachen 21/9889, 21/2909, 21/3968). Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN) spoke on this issue.  The transcript indicates that named roll-call votes and their results were recorded, though the specific outcomes for each item are not detailed in the provided content.",
-    "summary_de": "Die 119. Sitzung des Deutschen Bundestages am 18. Dezember 2026 befasste sich mit mehreren wichtigen Gesetzgebungsinitiativen. Ein Schwerpunkt lag auf der zweiten und dritten Beratung des Regierungsentwurfs eines Gesetzes zur IP-Adressenspeicherung und zur Weiterentwicklung der Datenerhebungsbefugnisse im Strafverfahren (Drucksachen 21/6581, 21/7154, 21/9929). Es sprachen Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident Hessen) und Thomas Fetsch (AfD). Diskutiert wurde auch der Bericht des Haushaltsausschusses (Drucksache 21/9930). Darüber hinaus wurden mehrere Anträge der Fraktion Die Linke zur Rente behandelt, insbesondere Vorschläge zur Verhinderung weiterer Anhebungen der Regelaltersgrenze, zur abschlagsfreien Rente für besonders langjährig Versicherte und zur Ermöglichung von Altersteilzeit ab 55 Jahren im Blockmodell (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Ein damit verbundener Antrag von Die Linke und BÜNDNIS 90/DIE GRÜNEN forderte die volle Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung (Drucksachen 21/2708, 21/6852, 21/9887). Sprecher zu diesen sozialpolitischen Themen waren unter anderem Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Sarah Vollath (Die Linke), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), Heidi Reichinnek (Die Linke), Pascal Reddig (CDU/CSU), Andreas Audretsch (BÜNDNIS 90/DIE GRÜNEN), Stephan Brandner (AfD), Angelika Glöckner (SPD), Thomas Silberhorn (CDU/CSU), Sandra Carstensen (CDU/CSU) und Dr. Hendrik Streeck (CDU/CSU). Die Sitzung widmete sich zudem Anträgen der AfD zur Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke und zur Offenlegung von Rohdaten klinischer Prüfungen von Arzneimitteln (Drucksachen 21/1749, 21/2229, 21/9932). Sprecher hierzu waren Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (BÜNDNIS 90/DIE GRÜNEN), Stella Merendino (Die Linke) und Dr. Michael Kaufmann (AfD). Abschließend wurde ein Antrag von BÜNDNIS 90/DIE GRÜNEN auf sofortigen Böllerstopp für ein friedliches Silvester sowie ein verwandter Antrag von Die Linke zu lokalen Feuerwerksregeln debattiert (Drucksachen 21/9889, 21/2909, 21/3968). Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN) äußerte sich hierzu. Der Sitzungsprotokoll verweist auf namentliche Abstimmungen und deren Ergebnisse, jedoch werden die genauen Abstimmungsergebnisse nicht detailliert wiedergegeben.",
-    "summary_easy": "Der Bundestag traf sich am 18. Dezember 2026.  Sie sprachen über neue Regeln für die Polizei.  Die Polizei soll mehr Daten sammeln dürfen.  Es gab auch Debatten über die Rente.  Die Linke will die Rente nicht später beginnen lassen.  Sie wollen auch Rente ohne Abzüge für lange Arbeit.  Abgeordnete sollen auch in die Rentenkasse einzahlen.  Es gab auch einen Vorschlag für ein Register für Krankheiten.  Die AfD wollte mehr Daten über Medikamenten-Tests zeigen.  Es gab auch eine Debatte über Feuerwerk an Silvester.  Bündnis 90/Die Grünen wollen ein Verbot für Feuerwerk.  Die Linke spricht über Regeln für Feuerwerk vor Ort.  Es gab Abstimmungen zu diesen Themen.",
+    "summary_en": "On Friday, December 18, 2026, the German Bundestag convened for its 119th session of the 21st legislative period. The session's agenda primarily focused on two major legislative proposals. Firstly, there was the second and third reading of a government bill concerning the introduction of IP address storage and the further development of data collection powers in criminal proceedings (Drucksachen 21/6581, 21/7154, 21/9929). This was accompanied by a report from the Budget Committee (Drucksache 21/9930). Speakers on this item included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Federal Minister Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Federal Minister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), and Sonja Eichwede (SPD). Boris Rhein, Minister President of Hesse, also spoke. Secondly, the Bundestag debated a series of motions from Die Linke regarding pension policy, including proposals against further increases to the standard retirement age, for penalty-free pensions for the very long-term insured, and for enabling early retirement part-time work from age 55 (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). A related motion from BÜNDNIS 90/DIE GRÜNEN proposed integrating Members of Parliament into the statutory pension insurance (Drucksache 21/9887). Debates on these social and pension-related topics involved numerous MPs from various parties, including Sarah Vollath (Die Linke), Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), and Heidi Reichinnek (Die Linke). Finally, the session addressed motions concerning fireworks, specifically a proposal from BÜNDNIS 90/DIE GRÜNEN for a firework ban for New Year's Eve and a proposal from Die Linke for local regulations on private fireworks (Drucksachen 21/2909, 21/3968, 21/9889). Speakers on this included Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN). The transcript also notes 'Namentliche Abstimmungen' (roll-call votes) and their results, though the specifics of which votes related to which agenda items are not fully detailed within this excerpt.",
+    "summary_de": "Am Freitag, dem 18. Dezember 2026, trat der Deutsche Bundestag zur 119. Sitzung der 21. Wahlperiode zusammen. Die Tagesordnung konzentrierte sich auf zwei Hauptgesetzesvorhaben. Erstens fand die zweite und dritte Beratung eines Regierungsentwurfs zur Einführung einer IP-Adressspeicherung und zur Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren statt (Drucksachen 21/6581, 21/7154, 21/9929), begleitet von einem Bericht des Haushaltsausschusses (Drucksache 21/9930). Zu diesem Punkt sprachen Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke) und Sonja Eichwede (SPD). Auch Hessens Ministerpräsident Boris Rhein äußerte sich. Zweitens debattierte der Bundestag eine Reihe von Anträgen der Fraktion Die Linke zur Rentenpolitik, darunter Forderungen gegen eine weitere Erhöhung der Regelaltersgrenze, für eine abschlagsfreie Rente für besonders langjährig Versicherte und für die Ermöglichung von Altersteilzeit ab 55 Jahren im Blockmodell (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Ein damit verbundener Antrag von BÜNDNIS 90/DIE GRÜNEN schlug die Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung vor (Drucksache 21/9887). An den Debatten zu diesen sozial- und rentenpolitischen Themen beteiligten sich zahlreiche Abgeordnete verschiedener Fraktionen, darunter Sarah Vollath (Die Linke), Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke) und Heidi Reichinnek (Die Linke). Abschließend befasste sich die Sitzung mit Anträgen zum Thema Feuerwerk, insbesondere einem Antrag von BÜNDNIS 90/DIE GRÜNEN für einen Böllerstopp an Silvester und einem Antrag von Die Linke zu lokalen Regeln für privates Feuerwerk (Drucksachen 21/2909, 21/3968, 21/9889). Sprecher hierzu war unter anderem Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN). Das Protokoll verzeichnet auch namentliche Abstimmungen und deren Ergebnisse, wobei die genaue Zuordnung zu den einzelnen Tagesordnungspunkten aus dem Auszug nicht abschließend ersichtlich ist.",
+    "summary_easy": "Der Bundestag traf sich am 18. Dezember 2026. Es gab wichtige Themen auf der Tagesordnung. Zuerst ging es um neue Regeln für das Speichern von Internet-Adressen. Diese Daten sollen bei Strafverfahren helfen. Viele Politiker sprachen darüber. Sie kamen von SPD, AfD, CDU/CSU, Grünen und Die Linke. Auch Minister sprachen. Dann ging es um Rente. Die Partei Die Linke wollte die Rente nicht höher setzen. Sie wollte auch, dass Menschen früher ohne Abzüge Rente bekommen. Die Grünen wollten, dass Abgeordnete in die Rentenversicherung einzahlen. Viele Politiker diskutierten darüber. Es gab auch Anträge zu Silvester-Feuerwerk. Die Grünen forderten ein Verbot von Böllern. Die Linke wollte lokale Regeln für Feuerwerk. Auch darüber wurde gesprochen.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the French Revolution, the sans-culottes, a radical political group, adopted a specific style of dress to distinguish themselves from the aristocracy. Their iconic garment was the 'carmagnole,' a short, loose-fitting jacket, and they also famously wore the red Phrygian cap, a symbol of liberty adopted from ancient Roman slaves.",
-      "fact_de": "Während der Französischen Revolution übernahm die radikale politische Gruppe der Sansculotten eine spezifische Kleiderordnung, um sich von der Aristokratie abzuheben. Ihr ikonisches Kleidungsstück war die 'Carmagnole', eine kurze, locker sitzende Jacke, und sie trugen auch die rote phrygische Mütze, ein Symbol der Freiheit, das von antiken römischen Sklaven übernommen wurde.",
-      "fact_easy": "Während der Französischen Revolution hatten die Sansculotten eine besondere Kleidung. Sie trugen kurze Jacken und rote Mützen. Diese Mützen waren ein Zeichen für Freiheit.",
+      "fact_en": "In ancient Rome, a specific shade of purple, known as Tyrian purple, was so expensive and difficult to produce that only the emperor and the highest officials were permitted to wear it.  This vibrant dye was extracted from thousands of sea snails and its cost made it more valuable than gold.",
+      "fact_de": "Im antiken Rom war ein bestimmter Lilaton, bekannt als Purpur von Tyros, so teuer und schwer herzustellen, dass nur der Kaiser und die höchsten Beamten ihn tragen durften. Dieser leuchtende Farbstoff wurde aus Tausenden von Meeresschnecken gewonnen, und sein Wert war höher als der von Gold.",
+      "fact_easy": "Im alten Rom war lila Kleidung sehr teuer. Nur der Kaiser durfte sie tragen. Der Farbstoff kam aus Schnecken.",
       "category": "Fashion",
-      "source_title": "Sans-culottes",
-      "source_url": "https://www.britannica.com/event/French-Revolution"
+      "source_title": "Tyrian Purple - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Tyrian_purple"
     },
     {
-      "fact_en": "The 'Festival of the Dead' in Mexico, or Día de Muertos, is not a morbid occasion but a vibrant celebration where families honor deceased loved ones. It's a tradition with ancient indigenous roots, predating Spanish colonization, and is characterized by altars adorned with marigolds, sugar skulls, and the favorite foods of the departed.",
-      "fact_de": "Das 'Festival der Toten' in Mexiko, oder Día de Muertos, ist keine morbide Veranstaltung, sondern eine lebendige Feier, bei der Familien verstorbene Angehörige ehren. Es ist eine Tradition mit alten indigenen Wurzeln, die der spanischen Kolonisation vorausgeht, und zeichnet sich durch Altäre aus, die mit Ringelblumen, Zuckerschädeln und den Lieblingsspeisen der Verstorbenen geschmückt sind.",
-      "fact_easy": "Das 'Festival der Toten' in Mexiko ist eine schöne Feier. Familien denken an ihre lieben Verstorbenen. Es gibt Altäre mit Blumen und Zuckerschädeln.",
+      "fact_en": "The tradition of the 'talking stick' in many Indigenous North American cultures served as a democratic tool for governance and decision-making. Only the person holding the stick had the right to speak, ensuring that everyone had a chance to be heard without interruption.",
+      "fact_de": "Die Tradition des 'sprechenden Stocks' in vielen indigenen Kulturen Nordamerikas diente als demokratisches Werkzeug für Regierung und Entscheidungsfindung. Nur wer den Stock hielt, hatte das Recht zu sprechen, um sicherzustellen, dass jeder ungehindert zu Wort kam.",
+      "fact_easy": "Viele Ureinwohner in Nordamerika hatten einen sprechenden Stock. Nur wer ihn hatte, durfte reden. So hörten alle aufeinander.",
       "category": "Traditions",
-      "source_title": "Day of the Dead",
-      "source_url": "https://www.history.com/topics/holidays/day-of-the-dead"
+      "source_title": "Talking Stick - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Talking_stick"
     }
   ],
   "frankfurt": {
@@ -320,45 +320,57 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "FC Bayern Scout Bundesliga Talent",
-        "headline_de": "FC Bayern beobachtet Bundesliga-Talente",
-        "headline_easy": "FC Bayern schaut sich Spieler in der Bundesliga an.",
-        "summary_en": "FC Bayern is reportedly targeting several offensive players from the Bundesliga as potential reinforcements. Names like Gruda and Ebnoutalib are being linked with the club.",
-        "summary_de": "Der FC Bayern soll mehrere Offensivspieler aus der Bundesliga im Visier haben. Namen wie Gruda und Ebnoutalib werden mit dem Verein in Verbindung gebracht.",
-        "summary_easy": "Der FC Bayern sucht neue Spieler. Sie schauen sich Spieler in der Bundesliga an. Namen wie Gruda und Ebnoutalib sind wichtig.",
+        "headline_en": "Mother and daughter booked on flight to Syria after weeks in transit; Pro Asyl demands repatriation",
+        "headline_de": "Mutter und Tochter nach Wochen im Transit auf Flug nach Syrien gebucht – Pro Asyl fordert Rückholung",
+        "headline_easy": "Mutter und Tochter fliegen nach Syrien. Sie waren lange am Flughafen. Hilfsorganisation will sie zurückholen.",
+        "summary_en": "A Syrian mother and her four-year-old daughter were stuck in the transit area of Munich Airport for weeks after their entry was denied and court appeals failed. They have now been booked on a flight to Syria, prompting the organization Pro Asyl to demand their repatriation.",
+        "summary_de": "Eine syrische Mutter und ihre vierjährige Tochter saßen wochenlang im Transitbereich des Münchner Flughafens fest, nachdem ihnen die Einreise verweigert wurde und sie vor Gericht scheiterten. Sie wurden nun auf einen Flug nach Syrien gebucht, woraufhin die Organisation Pro Asyl ihre Rückholung fordert.",
+        "summary_easy": "Eine Mutter und ihr Kind aus Syrien saßen lange am Flughafen München fest. Sie durften nicht nach Deutschland einreisen. Nun fliegen sie nach Syrien zurück. Eine Hilfsorganisation findet das nicht gut.",
         "links": [
           {
-            "title": "Von Gruda bis Ebnoutalib: Diese 5 Bundesliga-Stars hat der FC Bayern im Visier",
-            "url": "https://www.focus.de/sport/fussball/von-gruda-bis-ebnoutalib-diese-5-bundesliga-stars-hat-der-fc-bayern-im-visier_185b1cdd-c072-4579-ae5e-e3cbc2a82b06.html"
+            "title": "Mutter und Tochter nach Wochen im Transit auf Flug nach Syrien gebucht – Pro Asyl fordert Rückholung",
+            "url": "https://www.welt.de/vermischtes/article6b2f8e595a25007e0a36bc43/flughafen-muenchen-mutter-und-tochter-nach-wochen-im-transit-auf-flug-nach-syrien-gebucht-pro-asyl-fordert-rueckholung.html"
+          },
+          {
+            "title": "Mutter und Tochter nach Syrien abgeschoben – Pro Asyl fordert Rückholung",
+            "url": "https://www.welt.de/vermischtes/article6b2f8e595a25007e0a36bc43/nach-wochen-im-transit-mutter-und-tochter-nach-syrien-zurueckgebracht-pro-asyl-fordert-rueckholung.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Christmas Travel Chaos Expected on German Autobahns",
-        "headline_de": "Weihnachtsreiseverkehr: Staugefahr auf Autobahnen",
-        "headline_easy": "Weihnachten: Viele Autos auf den Straßen.",
-        "summary_en": "Heavy traffic is expected on German autobahns during the Christmas travel period, particularly on Saturday and Sunday. Travelers heading home and winter vacationers will converge, potentially causing significant delays.",
-        "summary_de": "Zum Weihnachtsreiseverkehr wird auf deutschen Autobahnen mit erhöhtem Verkehrsaufkommen gerechnet, besonders am Samstag und Sonntag. Heimreisende und Urlauber treffen aufeinander, was zu Staus führen kann.",
-        "summary_easy": "Am Wochenende vor Weihnachten wird es viel Verkehr geben. Viele Leute fahren nach Hause. Andere Leute fahren in den Urlaub. Das kann zu Staus führen.",
+        "headline_en": "Inclusive playground opens in Kelkheim; Information on Christmas shopping hours",
+        "headline_de": "Inklusiver Spielplatz: Weihnachtsgeschenk für Kelkheims Kinder",
+        "headline_easy": "Neuer Spielplatz für Kinder in Kelkheim",
+        "summary_en": "An inclusive playground has opened in Kelkheim am Taunus, a half-year later than planned, making the town a pioneer in Hessen. Additionally, advice is provided on where to buy bread rolls on December 1st and 2nd, as most supermarkets will be closed.",
+        "summary_de": "In Kelkheim am Taunus eröffnet ein inklusiver Spielplatz, ein halbes Jahr später als geplant, und macht die Stadt damit zum Vorreiter in Hessen. Zudem gibt es Hinweise, wo man am 1. und 2. Weihnachtsfeiertag Brötchen kaufen kann, da die meisten Supermärkte geschlossen sind.",
+        "summary_easy": "In Kelkheim gibt es einen neuen Spielplatz für alle Kinder. Er ist besonders und macht die Stadt bekannt. Die meisten Geschäfte sind an den Feiertagen zu. Aber man kann Brötchen kaufen.",
         "links": [
           {
-            "title": "Weihnachts-Rückreise: Auf diesen Autobahnen wird es jetzt besonders voll",
-            "url": "https://www.teltarif.de/adac-stauprognose-rueckreiseverkehr-autobahn-weihnachtswochenende/news/106839.html"
+            "title": "Inklusiver Spielplatz: Weihnachtsgeschenk für Kelkheims Kinder",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/was-den-inklusiven-spielplatz-in-kelkheim-so-besonders-macht-201799987.html"
+          },
+          {
+            "title": "Küche leer: Wo kaufe ich am 1. und 2. Weihnachtstag meine Brötchen?",
+            "url": "https://www.teltarif.de/weihnachten-broetchen-einkaufen-oeffnungszeiten-supermarkt/news/108882.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Finding Bread on Christmas Days: Alternatives to Closed Supermarkets",
-        "headline_de": "Brötchen an den Weihnachtsfeiertagen: Wo gibt es Einkaufsalternativen?",
-        "headline_easy": "Brot kaufen an Weihnachten: Wo kann man das machen?",
-        "summary_en": "Most supermarkets will be closed on December 1st and 2nd. However, alternatives like bakeries, train station shops, gas stations, and self-service supermarkets will be available for purchasing bread and other essentials.",
-        "summary_de": "Die meisten Supermärkte bleiben an den Weihnachtsfeiertagen geschlossen. Es gibt jedoch Alternativen wie Bäckereien, Bahnhofsgeschäfte, Tankstellen und personallose Supermärkte, um Brötchen zu kaufen.",
-        "summary_easy": "Viele Geschäfte sind an Weihnachten geschlossen. Aber man kann trotzdem Brot kaufen. Es gibt Bäcker, Läden am Bahnhof und Tankstellen.",
+        "headline_en": "Inclusive playground opens in Kelkheim; Tips for Christmas bread roll purchases",
+        "headline_de": "Inklusiver Spielplatz: Weihnachtsgeschenk für Kelkheims Kinder",
+        "headline_easy": "Neuer Spielplatz für Kinder in Kelkheim",
+        "summary_en": "Kelkheim am Taunus is celebrating the opening of an inclusive playground, a half-year delayed, positioning the town as a leader in Hessen. For those wondering where to get essentials, advice is offered on purchasing bread rolls during the Christmas holidays when most supermarkets are closed.",
+        "summary_de": "Kelkheim am Taunus feiert die Eröffnung eines inklusiven Spielplatzes, ein halbes Jahr verspätet, und positioniert die Stadt damit als Vorreiter in Hessen. Für diejenigen, die sich fragen, wo sie das Nötigste bekommen, gibt es Tipps zum Brötchenkauf während der Weihnachtsfeiertage, wenn die meisten Supermärkte geschlossen sind.",
+        "summary_easy": "In Kelkheim gibt es einen neuen Spielplatz für alle Kinder. Er ist besonders und macht die Stadt bekannt. Die meisten Geschäfte sind an den Feiertagen zu. Aber man kann Brötchen kaufen.",
         "links": [
+          {
+            "title": "Inklusiver Spielplatz: Weihnachtsgeschenk für Kelkheims Kinder",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/was-den-inklusiven-spielplatz-in-kelkheim-so-besonders-macht-201799987.html"
+          },
           {
             "title": "Küche leer: Wo kaufe ich am 1. und 2. Weihnachtstag meine Brötchen?",
             "url": "https://www.teltarif.de/weihnachten-broetchen-einkaufen-oeffnungszeiten-supermarkt/news/108882.html"
@@ -368,13 +380,17 @@
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Finding Bread on Christmas Days: Alternatives to Closed Supermarkets",
-        "headline_de": "Brötchen an den Weihnachtsfeiertagen: Wo gibt es Einkaufsalternativen?",
-        "headline_easy": "Brot kaufen an Weihnachten: Wo kann man das machen?",
-        "summary_en": "Most supermarkets will be closed on December 1st and 2nd. However, alternatives like bakeries, train station shops, gas stations, and self-service supermarkets will be available for purchasing bread and other essentials.",
-        "summary_de": "Die meisten Supermärkte bleiben an den Weihnachtsfeiertagen geschlossen. Es gibt jedoch Alternativen wie Bäckereien, Bahnhofsgeschäfte, Tankstellen und personallose Supermärkte, um Brötchen zu kaufen.",
-        "summary_easy": "Viele Geschäfte sind an Weihnachten geschlossen. Aber man kann trotzdem Brot kaufen. Es gibt Bäcker, Läden am Bahnhof und Tankstellen.",
+        "headline_en": "Kelkheim opens inclusive playground; Christmas shopping advice; Darmstadt 98 captain extends contract",
+        "headline_de": "Inklusiver Spielplatz: Weihnachtsgeschenk für Kelkheims Kinder",
+        "headline_easy": "Neuer Spielplatz für Kinder in Kelkheim",
+        "summary_en": "Kelkheim am Taunus has opened a pioneering inclusive playground, albeit six months behind schedule. The news also covers practical information on where to buy bread rolls during the Christmas holidays and reports on SV Darmstadt 98 extending their captain Marcel Schuhen's contract.",
+        "summary_de": "Kelkheim am Taunus hat einen wegweisenden inklusiven Spielplatz eröffnet, wenn auch sechs Monate später als geplant. Die Nachrichten umfassen auch praktische Informationen, wo man während der Weihnachtsfeiertage Brötchen kaufen kann, und berichten über die Vertragsverlängerung von SV Darmstadt 98-Kapitän Marcel Schuhen.",
+        "summary_easy": "In Kelkheim gibt es einen neuen Spielplatz für alle Kinder. Er ist besonders und macht die Stadt bekannt. Die meisten Geschäfte sind an den Feiertagen zu. Aber man kann Brötchen kaufen. Der Kapitän von Darmstadt 98 hat einen neuen Vertrag.",
         "links": [
+          {
+            "title": "Inklusiver Spielplatz: Weihnachtsgeschenk für Kelkheims Kinder",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/was-den-inklusiven-spielplatz-in-kelkheim-so-besonders-macht-201799987.html"
+          },
           {
             "title": "Küche leer: Wo kaufe ich am 1. und 2. Weihnachtstag meine Brötchen?",
             "url": "https://www.teltarif.de/weihnachten-broetchen-einkaufen-oeffnungszeiten-supermarkt/news/108882.html"
