@@ -1,5 +1,5 @@
 {
-  "date": "Monday, December 28 2026",
+  "date": "Tuesday, December 29 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,56 +8,40 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "German Shepherds' Protective Instincts and a Look at Soy Milk Prices",
-          "headline_de": "Beschützerinstinkte von Deutschen Schäferhunden und ein Blick auf Sojamilchpreise",
-          "headline_easy": "Deutsche Schäferhunde sind Beschützer. Warum ist Sojamilch teuer?",
-          "summary_en": "Experts confirm that German Shepherds have a strong protective instinct, making them good guard dogs. Separately, an investigation into the high cost of soy milk reveals significant challenges.",
-          "summary_de": "Experten bestätigen, dass Deutsche Schäferhunde einen starken Beschützerinstinkt haben und gute Wachhunde sind. Separat enthüllt eine Untersuchung zu den hohen Kosten von Sojamilch erhebliche Herausforderungen.",
-          "summary_easy": "Hunde wie Deutsche Schäferhunde passen gut auf ihr Haus auf. Sie beschützen gerne. Ein Artikel erklärt, warum Sojamilch viel Geld kostet. Das war schwer zu verstehen.",
+          "headline_en": "Airbus Plans Cloud Migration, Bayern Munich's Transfer Targets, and Juventus History",
+          "headline_de": "Airbus plant Cloud-Migration, Bayern Münchens Transferziele und Juventus-Geschichte",
+          "headline_easy": "Airbus will Computer in die Cloud bringen. Bayern München will einen neuen Spieler. Wir erinnern uns an Juventus.",
+          "summary_en": "Airbus is outlining a ten-year plan to migrate over 100 SAP systems to the cloud. Meanwhile, speculation surrounds potential transfers for Bayern Munich, with an analysis of what it would take to sign Marcus Rashford. The history of Juventus is also highlighted with a look back at Roberto Baggio's impactful year.",
+          "summary_de": "Airbus stellt einen Zehnjahresplan zur Migration von über 100 SAP-Systemen in die Cloud vor. Unterdessen gibt es Spekulationen über mögliche Transfers für Bayern München, mit einer Analyse, was es kosten würde, Marcus Rashford zu verpflichten. Auch die Geschichte von Juventus wird mit einem Rückblick auf das einflussreiche Jahr von Roberto Baggio beleuchtet.",
+          "summary_easy": "Airbus will viele Computer in die Cloud bringen. Das dauert zehn Jahre. Es gibt auch Neuigkeiten über Fußball: Bayern München und ein Spieler namens Rashford. Ein Rückblick auf die Geschichte von Juventus und Roberto Baggio.",
           "links": [
             {
-              "title": "Vets agree on the German Shepherd: “These dogs tend to guard the house because they have a strong protective instinct”",
-              "url": "https://www.thecoolist.com/vets-agree-on-the-german-shepherd-these-dogs-tend-to-guard-the-house-because-h2r4-761/"
+              "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+              "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
             },
             {
-              "title": "I Tried to Figure Out Why Soy Milk is So Expensive. It nearly Broke Me.",
-              "url": "https://www.motherjones.com/environment/2026/12/i-tried-to-figure-out-why-soy-milk-is-so-expensive-it-nearly-broke-me/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Soy Milk Price Investigation and Potential Issues in Mexican Soccer",
-          "headline_de": "Untersuchung der Sojamilchpreise und mögliche Probleme im mexikanischen Fußball",
-          "headline_easy": "Sojamilch ist teuer. Ein Fußballproblem in Mexiko.",
-          "summary_en": "An article delves into the reasons behind the high cost of soy milk, suggesting it's a complex issue. Meanwhile, Armando Gonzalez's move to Olympiacos highlights broader concerns within Mexican soccer.",
-          "summary_de": "Ein Artikel untersucht die Gründe für die hohen Sojamilchpreise und deutet auf komplexe Zusammenhänge hin. Unterdessen beleuchtet Armando Gonzalez' Wechsel zu Olympiacos breitere Probleme im mexikanischen Fußball.",
-          "summary_easy": "Ein Bericht erklärt, warum Sojamilch sehr teuer ist. Das war schwer. Auch im Fußball in Mexiko gibt es Probleme, sagt ein Artikel über einen Spieler.",
-          "links": [
-            {
-              "title": "Armando Gonzalez’s Olympiacos Move Reveals a Bigger Problem in Mexican Soccer",
-              "url": "https://roundtable.io/sports/soccer/slgr/olympiacos/opinion/armando-gonzalez-s-olympiacos-move-reveals-a-bigger-problem-in-mexican-soccer/"
+              "title": "What it would take for Bayern Munich to sign Marcus Rashford from Manchester United",
+              "url": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Tech and Gaming News: VPS Hosting and Nintendo's Stance on Physical Games",
-          "headline_de": "Technik- und Spiele-Nachrichten: VPS-Hosting und Nintendos Haltung zu physischen Spielen",
-          "headline_easy": "Gute Angebote für Computer-Speicher. Nintendo mag Spiele auf Disketten.",
-          "summary_en": "This section covers recommendations for VPS hosting providers and Nintendo's recent comments praising physical Switch 2 games, indirectly criticizing Sony's move away from discs for the PS5.",
-          "summary_de": "Diese Sektion befasst sich mit Empfehlungen für VPS-Hosting-Anbieter und Nintendos jüngsten Aussagen, die physische Switch-2-Spiele loben und indirekt Sonys Abkehr von Discs für die PS5 kritisieren.",
-          "summary_easy": "Ein Bericht nennt die besten Anbieter für Computer-Speicher. Nintendo mag Spiele auf Disketten. Sie finden das gut. Sony mag das nicht mehr so sehr.",
+          "headline_en": "Global Market Outlook for 2027, Phone Update Cycles, and Russia-Ukraine War's Impact",
+          "headline_de": "Globaler Marktausblick für 2027, Telefon-Update-Zyklen und Auswirkungen des Russland-Ukraine-Kriegs",
+          "headline_easy": "Märkte im Jahr 2027: Zinsen steigen, KI ist wichtig. Telefone werden bald keine Updates mehr bekommen. Der Krieg in der Ukraine hat Auswirkungen.",
+          "summary_en": "As investors look ahead to 2027, 10 stock markets are highlighted as key shapers of the global outlook, influenced by AI jitters and rising interest rates. Consumer technology is also in focus with phone update cycles ending for devices like the Galaxy S22 and Pixel 7 in 2027. The ongoing Russia-Ukraine War's geopolitical and economic shifts are also being examined.",
+          "summary_de": "Angesichts des Ausblicks auf das Jahr 2027 werden 10 Aktienmärkte als Schlüsselfaktoren für die globale Entwicklung hervorgehoben, beeinflusst von KI-Ängsten und steigenden Zinssätzen. Verbrauchertechnologie steht ebenfalls im Fokus, da die Update-Zyklen für Telefone wie das Galaxy S22 und Pixel 7 im Jahr 2027 enden. Die anhaltenden geopolitischen und wirtschaftlichen Verschiebungen durch den Russland-Ukraine-Krieg werden ebenfalls untersucht.",
+          "summary_easy": "Wir schauen auf die Märkte im Jahr 2027. KI und hohe Zinsen sind wichtig für Aktien. Viele Telefone bekommen bald keine Updates mehr. Der Krieg in der Ukraine verändert die Welt. Das sind die Nachrichten.",
           "links": [
             {
-              "title": "7 Best OpenClaw VPS Hosting Providers in 2027 (Compared)",
-              "url": "https://shoutmeloud.com/best-openclaw-vps-hosting.html"
+              "title": "How the Russia-Ukraine War Has Shifted",
+              "url": "https://foreignpolicy.com/2026/12/28/russia-ukraine-hybrid-war-changes-europe-us-influence/"
             },
             {
-              "title": "Nintendo praises physical Switch 2 games in post, trolling Sony for ending PS5 discs",
-              "url": "https://www.notebookcheck.net/Nintendo-praises-physical-Switch-2-games-in-post-trolling-Sony-for-ending-PS5-discs.1488905.0.html"
+              "title": "Galaxy S22, Pixel 7 and more: Phone updates ending in 2027",
+              "url": "https://www.notebookcheck.net/Galaxy-S22-Pixel-7-and-more-Phone-updates-ending-in-2027.1488891.0.html"
             }
           ]
         }
@@ -70,52 +54,36 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Ryder Cup Preview and German Table Tennis Debut",
-          "headline_de": "Ryder Cup Vorschau und deutsches Tischtennisdebüt",
-          "headline_easy": "Golf-Turnier wird schwer. Tischtennisspieler aus Deutschland sind neu dabei.",
-          "summary_en": "The article discusses rankings that suggest a challenging outlook for Luke Donald ahead of the 2027 Ryder Cup. Additionally, it highlights the debut of BVB table tennis players in a cup competition, characterized by adventure and ambition.",
-          "summary_de": "Der Artikel erörtert Rankings, die auf eine herausfordernde Aussicht für Luke Donald vor dem Ryder Cup 2027 hindeuten. Zudem wird das Debüt von Tischtennisspielern des BVB in einem Pokalwettbewerb hervorgehoben, das von Abenteuer und Ehrgeiz geprägt ist.",
-          "summary_easy": "Ein Artikel spricht über Golf. Es könnte schwer für Luke Donald werden. Tischtennisspieler aus Dortmund haben ein Turnier. Sie sind neu und wollen etwas erreichen.",
+          "headline_en": "Global Reactions to Cuba Attack, Taiwan Tensions, and Crypto Market Moves",
+          "headline_de": "Globale Reaktionen auf Kuba-Angriff, Taiwan-Spannungen und Krypto-Marktbewegungen",
+          "headline_easy": "Länder reagieren auf Angriff auf Kuba. Trump spricht über China und Taiwan. Ein Krypto-Unternehmen wird verkauft.",
+          "summary_en": "The world is reacting to a reported US military attack on Cuba, drawing strong statements from international bodies. Tensions rise between the US and China, with Trump issuing warnings regarding Taiwan and AI chip legislation. In business, Nomura is selling its crypto subsidiary, Laser Digital, to Marex.",
+          "summary_de": "Die Welt reagiert auf einen gemeldeten US-Militärangriff auf Kuba mit starken internationalen Erklärungen. Die Spannungen zwischen den USA und China nehmen zu, wobei Trump Warnungen bezüglich Taiwan und der KI-Chip-Gesetzgebung ausspricht. Im Geschäftsbereich verkauft Nomura seine Krypto-Tochter Laser Digital an Marex.",
+          "summary_easy": "Alle sprechen über den Angriff auf Kuba. Es gibt auch Streit zwischen den USA und China wegen Taiwan. Ein Firma verkauft ihre Krypto-Abteilung. Das sind die Nachrichten.",
           "links": [
             {
-              "title": "The rankings which paint a slightly more concerning picture for Luke Donald ahead of the 2027 Ryder Cup",
-              "url": "https://www.hitc.com/the-rankings-which-paint-a-slightly-more-concerning-picture-for-luke-donald-ahead-of-the-2027-ryder-cup/"
+              "title": "World reacts to US military attack on Cuba",
+              "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
             },
             {
-              "title": "Adventure and ambition: BVB table tennis players make cup debut",
-              "url": "https://onefootball.com/en/news/adventure-and-ambition-bvb-table-tennis-players-make-cup-debut-44030506"
+              "title": "Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law",
+              "url": "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101"
             }
           ]
         },
         {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "IKEA's Strategic Shift and Concerns for Discount Chains in Israel",
-          "headline_de": "IKEAs strategischer Wandel und Sorgen für Discounter in Israel",
-          "headline_easy": "IKEA ändert die Richtung. Kleine Läden in Israel haben Angst.",
-          "summary_en": "IKEA is changing its business strategy, which is causing concern for discount chains operating in Israel. The shift suggests a potential impact on the competitive landscape.",
-          "summary_de": "IKEA ändert seine Geschäftsstrategie, was zu Besorgnis bei Diskountern in Israel führt. Die Veränderung deutet auf eine mögliche Auswirkung auf die Wettbewerbslandschaft hin.",
-          "summary_easy": "IKEA ändert, wie sie arbeiten. Kleine Geschäfte in Israel machen sich Sorgen. Sie denken, dass IKEA ihnen Konkurrenz macht.",
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Europe's Mixed Market Reaction, AI Threats to Banks, and Russia-Ukraine War's Impact",
+          "headline_de": "Gemischte Marktreaktion in Europa, KI-Bedrohungen für Banken und Auswirkungen des Russland-Ukraine-Kriegs",
+          "headline_easy": "Europas Märkte reagieren gemischt auf einen Angriff auf Kuba. KI macht Banken unsicher. Der Krieg in der Ukraine hat Folgen.",
+          "summary_en": "European markets opened with mixed sentiment following reports of US attacks on Cuba. Meanwhile, cyberattacks are escalating due to AI, putting banks on alert. The ongoing Russia-Ukraine War continues to influence geopolitical and economic landscapes.",
+          "summary_de": "Die europäischen Märkte eröffneten mit gemischter Stimmung nach Berichten über US-Angriffe auf Kuba. Unterdessen nehmen Cyberangriffe aufgrund von KI zu und versetzen Banken in Alarmbereitschaft. Der anhaltende Russland-Ukraine-Krieg beeinflusst weiterhin die geopolitische und wirtschaftliche Landschaft.",
+          "summary_easy": "Die Märkte in Europa sind heute gemischt. Sie reagieren auf einen Angriff auf Kuba. KI macht die Arbeit für Banken gefährlicher. Der Krieg zwischen Russland und der Ukraine hat immer noch Auswirkungen.",
           "links": [
             {
-              "title": "IKEA changes direction, and discount chains in Israel should start worrying",
-              "url": "https://www.jpost.com/business-and-innovation/all-news/article-919472"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Antibiotic Resistance and Ryder Cup Outlook",
-          "headline_de": "Antibiotikaresistenz und Ryder Cup Ausblick",
-          "headline_easy": "Krankheiten mit Medikamenten sind schwerer zu heilen. Golf-Turnier wird schwer.",
-          "summary_en": "The threat of antibiotic resistance is highlighted as a significant global concern. In sports, Luke Donald faces a potentially challenging situation regarding his rankings for the upcoming Ryder Cup.",
-          "summary_de": "Die Bedrohung durch Antibiotikaresistenz wird als ernstes globales Problem hervorgehoben. Im Sport steht Luke Donald hinsichtlich seiner Ranglisten für den bevorstehenden Ryder Cup vor einer potenziell schwierigen Situation.",
-          "summary_easy": "Es ist ein Problem, dass Medikamente gegen manche Krankheiten nicht mehr gut helfen. Das nennt man Antibiotikaresistenz. Ein Golf-Turnier könnte schwer für Luke Donald werden.",
-          "links": [
-            {
-              "title": "Antibiotic Resistance",
-              "url": "https://energyskeptic.com/2026/antibiotic-resistance/"
+              "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions",
+              "url": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html"
             }
           ]
         }
@@ -128,52 +96,88 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Rediscovering Forgotten Fantasy Shows and Discussing Antibiotic Resistance",
-          "headline_de": "Vergessene Fantasy-Serien neu entdecken und Antibiotikaresistenz diskutieren",
-          "headline_easy": "Alte gute Serien wieder finden. Medikamente gegen Krankheiten sind schwerer.",
-          "summary_en": "This section includes a recommendation for revisiting overlooked fantasy television series. It also touches upon the significant issue of antibiotic resistance, posing a global health challenge.",
-          "summary_de": "Diese Sektion enthält eine Empfehlung zur Wiederentdeckung vergessener Fantasy-Fernsehserien. Sie befasst sich auch mit dem bedeutenden Thema der Antibiotikaresistenz, das eine globale Gesundheitsherausforderung darstellt.",
-          "summary_easy": "Ein Artikel sagt, welche alten Fantasy-Serien gut sind. Man kann sie wieder ansehen. Ein anderer Artikel spricht über die Probleme mit Medikamenten, die nicht mehr gut wirken.",
+          "headline_en": "Global Reactions to Cuba Attack, J&J Heir's Will, and Life Expectancy Data",
+          "headline_de": "Globale Reaktionen auf Kuba-Angriff, Testament eines J&J-Erben und Daten zur Lebenserwartung",
+          "headline_easy": "Länder sprechen über einen Angriff auf Kuba. Ein reicher Mann hat viel Geld verschenkt. Die Lebenserwartung ist gestiegen.",
+          "summary_en": "International reactions are surfacing following a reported US military attack on Cuba, with China urging an end to pressure on sovereign states. In domestic news, the controversial will of a Johnson & Johnson heir, who left his fortune to his former maid over his children, is causing a legal battle. Separately, data shows US life expectancy has reached a record high.",
+          "summary_de": "Nach einem gemeldeten US-Militärangriff auf Kuba gibt es internationale Reaktionen, wobei China ein Ende des Drucks auf souveräne Staaten fordert. Im Inland führt das umstrittene Testament eines Johnson & Johnson-Erben, der sein Vermögen seinen Kindern über seine ehemalige Haushälterin hinterließ, zu einem Rechtsstreit. Separat zeigen Daten, dass die US-Lebenserwartung einen Rekordhoch erreicht hat.",
+          "summary_easy": "Viele Länder reden über den Angriff auf Kuba. Ein reicher Mann hat sein Geld einer ehemaligen Angestellten gegeben, nicht seinen Kindern. Nun gibt es einen Streit. Die Menschen in den USA leben länger.",
           "links": [
             {
-              "title": "8 Forgotten Fantasy Shows That Are Worth Revisiting",
-              "url": "https://screenrant.com/forgotten-fantasy-shows-worth-revisiting/"
+              "title": "美國精準打擊古巴　中外交部「要求停止施壓」：對主權國家動武侵犯主權",
+              "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f3ee9966-5b4c-4256-b3bd-57d3c6341cb7"
+            },
+            {
+              "title": "A Johnson & Johnson Heir Married His Former Maid Eight Days After His Divorce. None of His Six Children Came. He Left Her Nearly Everything, and All Six Went to Court",
+              "url": "https://biztoc.com/x/9d288a8f1668b1e7"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Mitigating Litigation Risk and Addressing Antibiotic Resistance",
-          "headline_de": "Rechtsstreitrisiken mindern und Antibiotikaresistenz angehen",
-          "headline_easy": "Geld schützen. Medikamente gegen Krankheiten sind schwerer.",
-          "summary_en": "An article from Harvard Law discusses strategies for private equity and venture capital managers to mitigate litigation risk. Separately, the issue of antibiotic resistance is highlighted as a pressing concern.",
-          "summary_de": "Ein Artikel von Harvard Law erörtert Strategien für Private-Equity- und Venture-Capital-Manager zur Minderung von Rechtsstreitrisiken. Separat wird das Problem der Antibiotikaresistenz als dringende Angelegenheit hervorgehoben.",
-          "summary_easy": "Ein Bericht erklärt, wie Firmen ihr Geld schützen können. Es gibt auch einen Artikel über Medikamente, die nicht mehr gut wirken gegen Krankheiten.",
+          "headline_en": "Cuba Attack Fallout, J&J Heir's Will Dispute, and Global Business Notes",
+          "headline_de": "Folgen des Kuba-Angriffs, Streit um J&J-Erben-Testament und globale Wirtschaftsnotizen",
+          "headline_easy": "Die Welt spricht über einen Angriff auf Kuba. Ein reicher Mann hat sein Geld verschenkt und seine Kinder streiten. Ein Geschäft mit Comic-Zeichnern.",
+          "summary_en": "International fallout from a reported US military attack on Cuba continues, with China calling for an end to pressure on sovereign nations. Domestically, a legal battle is brewing over the estate of a Johnson & Johnson heir who bequeathed most of his assets to his former maid. Unrelatedly, a piece discusses the business side of comic art.",
+          "summary_de": "Die internationalen Folgen eines gemeldeten US-Militärangriffs auf Kuba dauern an, wobei China ein Ende des Drucks auf souveräne Nationen fordert. Im Inland braut sich ein Rechtsstreit um das Erbe eines Johnson & Johnson-Erben zusammen, der den Großteil seines Vermögens seiner ehemaligen Haushälterin vermacht hat. Unabhängig davon befasst sich ein Artikel mit der geschäftlichen Seite von Comic-Kunst.",
+          "summary_easy": "Es gibt Reaktionen auf den Angriff auf Kuba. China möchte, dass die USA aufhören. Ein reicher Mann hat sein Geld einer Angestellten gegeben. Jetzt streiten seine Kinder. Es gibt auch eine Nachricht über Comic-Kunst.",
           "links": [
             {
-              "title": "How Private Equity and Venture Capital Managers Can Mitigate Litigation Risk",
-              "url": "https://corpgov.law.harvard.edu/2026/12/27/how-private-equity-and-venture-capital-managers-can-mitigate-litigation-risk/"
+              "title": "The Antique Typewriter Of Grant Morrison & Art Board Of Frank Quitely",
+              "url": "https://bleedingcool.com/comics/the-antique-typewriter-of-grant-morrison-art-board-of-frank-quitely/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Trump's Cuba Attack Comments, Cuban Ambassador's Reaction, and Conflict Statistics",
+          "headline_de": "Trumps Kommentare zum Kuba-Angriff, Reaktion des kubanischen Botschafters und Konfliktstatistiken",
+          "headline_easy": "Trump spricht nicht gern über einen Angriff. Der Botschafter von Kuba ist wütend. Es gibt Statistiken über Kriege.",
+          "summary_en": "President Trump is reportedly avoiding questions about an overnight attack, while the Cuban Ambassador has condemned the strikes as a 'criminal act.' Elsewhere, statistics on global conflict in 2026 are being presented, potentially offering context to ongoing geopolitical events.",
+          "summary_de": "Präsident Trump weicht Berichten zufolge Fragen zu einem nächtlichen Angriff aus, während der kubanische Botschafter die Schläge als 'kriminellen Akt' verurteilt hat. An anderer Stelle werden Statistiken über globale Konflikte im Jahr 2026 vorgestellt, die möglicherweise einen Kontext zu aktuellen geopolitischen Ereignissen bieten.",
+          "summary_easy": "Trump redet nicht gern über den Angriff auf Kuba. Der Botschafter von Kuba sagt, es ist ein Verbrechen. Es gibt auch Zahlen über Kriege im Jahr 2026.",
+          "links": [
+            {
+              "title": "Trump plays coy on awkward detail of overnight attack: 'Don't want to talk about that'",
+              "url": "https://www.rawstory.com/jd-vance-cuba-war/"
+            },
+            {
+              "title": "Cuban Ambassador Slams Trump Strikes as ‘Criminal Act’: ‘Cuba Poses No Threat!’",
+              "url": "https://www.mediaite.com/media/news/cuban-ambassador-slams-trump-strikes-as-criminal-act-cuba-poses-no-threat/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Bragg Gaming's Nasdaq Departure and Nvidia's Credit Rating Downgrade",
-          "headline_de": "Bragg Gamings Nasdaq-Abgang und Herabstufung von Nvidias Kreditwürdigkeit",
-          "headline_easy": "Bragg Gaming geht von der Börse. Nvidia hat weniger Geld.",
-          "summary_en": "Bragg Gaming has moved from Nasdaq to OTCQB following a significant drop in its Q3 revenue. Additionally, S&P Global has lowered Nvidia's credit rating due to export concerns and scrutiny.",
-          "summary_de": "Bragg Gaming ist nach einem signifikanten Rückgang seiner Umsätze im dritten Quartal von der Nasdaq zur OTCQB gewechselt. Darüber hinaus hat S&P Global Nvidias Kreditwürdigkeit aufgrund von Exportbedenken und Überprüfungen herabgestuft.",
-          "summary_easy": "Die Firma Bragg Gaming ist nicht mehr an der großen Börse. Sie haben weniger Geld verdient. Auch die Firma Nvidia hat Probleme. Ihre Bewertung ist schlechter geworden.",
+          "headline_en": "Cuba Attack Justification, War's Market Impact, and Conflict Data",
+          "headline_de": "Rechtfertigung für Kuba-Angriff, Marktauswirkungen des Krieges und Konfliktdaten",
+          "headline_easy": "Warum der Angriff auf Kuba? Trump spricht über Sanktionen. Zahlen über Kriege im Jahr 2026.",
+          "summary_en": "Questions are being raised about the timing and justification for US military action against Cuba, with explanations pointing to drones and prior sanctions. The broader impact of the Russia-Ukraine War on global markets and geopolitical influence is also being analyzed. Statistics on conflict in 2026 provide a data-driven overview of global instability.",
+          "summary_de": "Es werden Fragen zum Zeitpunkt und zur Rechtfertigung von US-Militäraktionen gegen Kuba aufgeworfen, wobei Erklärungen auf Drohnen und frühere Sanktionen hinweisen. Die breiteren Auswirkungen des Russland-Ukraine-Kriegs auf die globalen Märkte und den geopolitischen Einfluss werden ebenfalls analysiert. Statistiken über Konflikte im Jahr 2026 bieten einen datengesteuerten Überblick über globale Instabilität.",
+          "summary_easy": "Man fragt sich, warum die USA Kuba angegriffen haben. Trump spricht über Sanktionen. Der Krieg zwischen Russland und der Ukraine beeinflusst die Märkte. Es gibt Zahlen über Kriege im Jahr 2026.",
           "links": [
             {
-              "title": "Bragg Gaming leaves Nasdaq for OTCQB as Q3 revenue drops 23% and chair backs note deal",
-              "url": "https://readwrite.com/bragg-gaming-leaves-nasdaq-for-otcqb-as-q3-revenue-drops-23-and-chair-backs-note-deal/"
-            },
+              "title": "5 Key Stats on Conflict in 2026",
+              "url": "https://foreignpolicy.com/2026/12/28/stats-war-conflict-myanmar-genocide-drones-weapons-spending-iran-missiles-hunger/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Cuba Attack Condemnation, Trump's Stance, and International Relations",
+          "headline_de": "Verurteilung des Kuba-Angriffs, Trumps Haltung und internationale Beziehungen",
+          "headline_easy": "Europa nennt Angriff auf Kuba 'Terror'. Trump redet nicht gern darüber. Der Botschafter von Kuba ist wütend.",
+          "summary_en": "Europe has strongly condemned the US attack on Cuba, labeling it 'state terrorism.' President Trump is reportedly hesitant to discuss details of the overnight operation, while the Cuban Ambassador criticizes the strikes as a 'criminal act.'",
+          "summary_de": "Europa hat den US-Angriff auf Kuba scharf verurteilt und ihn als 'Staats-Terrorismus' bezeichnet. Präsident Trump zögert Berichten zufolge, Details über die nächtliche Operation zu besprechen, während der kubanische Botschafter die Schläge als 'kriminellen Akt' kritisiert.",
+          "summary_easy": "Europa sagt, der Angriff auf Kuba ist 'Terror'. Trump will nicht darüber reden. Der Botschafter von Kuba ist sauer.",
+          "links": [
             {
-              "title": "S&P Global Lowers Nvidia’s Credit Rating Amid Export Concerns and Congressional Scrutiny",
-              "url": "https://www.naturalnews.com/2026-12-27-nvidia-credit-rating-amid-export-congressional-scrutiny.html"
+              "title": "'State terrorism'... | https://www.politico.com/news/2026/12/28/europe-slams-trumps-attack-on-cuba-as-state-terrorism",
+              "url": "https://www.politico.com/news/2026/12/28/europe-slams-trumps-attack-on-cuba-as-state-terrorism"
             }
           ]
         }
@@ -186,52 +190,68 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Turkey's Trade Ambitions and European Food Labeling Dispute",
-          "headline_de": "Türkeis Handelsambitionen und europäischer Lebensmitteletikettenstreit",
-          "headline_easy": "Türkei will mehr Handel. Europa mag kein 'Brie' aus Amerika.",
-          "summary_en": "Turkey aims to increase its regional trade role through the Development Road initiative. Meanwhile, European food producers are protesting a U.S. law that permits American versions of 'Brie' cheese.",
-          "summary_de": "Die Türkei strebt an, ihre regionale Handelsrolle durch die Development Road-Initiative zu stärken. Unterdessen protestieren europäische Lebensmittelhersteller gegen ein US-Gesetz, das amerikanische Versionen von 'Brie'-Käse erlaubt.",
-          "summary_easy": "Die Türkei möchte mehr Handel machen. Sie haben eine neue Straße dafür. Europäische Länder mögen es nicht, wenn Amerika ihren Käse 'Brie' nennt.",
+          "headline_en": "Celebrity Outing, Python Package Release, and Singapore Cyberhack",
+          "headline_de": "Promi-Ausflug, Python-Paket-Veröffentlichung und Cyberangriff in Singapur",
+          "headline_easy": "Eine Sängerin ist mit ihrer Schwester unterwegs. Ein neues Computer-Programm ist da. Eine Bank in Singapur wurde gehackt.",
+          "summary_en": "Singer Myleene Klass was seen enjoying an outing with her sister Jessie. In the tech world, the 'owrep' Python package has been added to PyPI. Meanwhile, Maybank Singapore experienced unauthorized transfers following a cyberattack.",
+          "summary_de": "Sängerin Myleene Klass wurde bei einem Ausflug mit ihrer Schwester Jessie gesehen. In der Tech-Welt wurde das Python-Paket 'owrep' zu PyPI hinzugefügt. Unterdessen erlebte die Maybank Singapore nach einem Cyberangriff unbefugte Überweisungen.",
+          "summary_easy": "Myleene Klass hat Zeit mit ihrer Schwester verbracht. Ein neues Computer-Programm namens 'owrep' ist jetzt verfügbar. Eine Bank in Singapur hatte einen Hackerangriff. Geld wurde gestohlen.",
           "links": [
             {
-              "title": "Türkiye eyes greater role in regional trade with Development Road",
-              "url": "https://www.dailysabah.com/business/transportation/turkiye-eyes-greater-role-in-regional-trade-with-development-road"
+              "title": "Myleene Klass whoops with delight as she enjoys a rare outing with her lookalike sister Jessie at Winter Wonderland",
+              "url": "https://www.dailymail.com/tvshowbiz/article-16397349/Myleene-Klass-whoops-delight-enjoys-rare-outing-lookalike-sister-Jessie-Winter-Wonderland.html"
             },
             {
-              "title": "Quelle Horreur! European Food Producers Slam U.S. Law Permitting American ‘Brie’",
-              "url": "https://www.breitbart.com/europe/2026/12/27/quelle-horreur-european-food-producers-slam-u-s-law-permitting-american-brie/"
+              "title": "owrep added to PyPI",
+              "url": "https://pypi.org/project/owrep/"
             }
           ]
         },
         {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Indian F1 Track's Role in Film and Turkey's Trade Ambitions",
-          "headline_de": "Rolle der indischen F1-Strecke in Filmen und der Handelsambitionen der Türkei",
-          "headline_easy": "Eine Rennstrecke in Indien ist im Film. Türkei will mehr Handel.",
-          "summary_en": "The Buddh International Circuit in India, a Formula 1 track, is featured in the film 'King'. Additionally, Turkey is seeking a greater role in regional trade through its Development Road initiative.",
-          "summary_de": "Der Buddh International Circuit in Indien, eine Formel-1-Strecke, ist im Film 'King' zu sehen. Darüber hinaus strebt die Türkei durch ihre Development Road-Initiative eine größere Rolle im regionalen Handel an.",
-          "summary_easy": "Eine schnelle Auto-Bahn in Indien ist in einem neuen Film. Die Türkei möchte mehr Handel mit anderen Ländern machen.",
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Bollywood Box Office Success, Celebrity Outing, and Tech Development",
+          "headline_de": "Bollywood-Kinoerfolg, Promi-Ausflug und technische Entwicklung",
+          "headline_easy": "Ein Film aus Indien war sehr erfolgreich. Eine Sängerin ist mit ihrer Schwester unterwegs. Ein neues Computer-Programm ist da.",
+          "summary_en": "The Shah Rukh Khan starrer 'King' has achieved significant box office success, earning USD 12.60 million overseas and substantial domestic revenue. In other news, Myleene Klass was spotted on an outing with her sister, and the 'owrep' Python package was released on PyPI.",
+          "summary_de": "Der Starfilm 'King' mit Shah Rukh Khan war an den Kinokassen sehr erfolgreich und hat im Ausland 12,60 Millionen US-Dollar und im Inland erhebliche Einnahmen erzielt. In anderen Nachrichten wurde Myleene Klass bei einem Ausflug mit ihrer Schwester gesehen, und das Python-Paket 'owrep' wurde auf PyPI veröffentlicht.",
+          "summary_easy": "Ein indischer Film namens 'King' war sehr erfolgreich an den Kinokassen. Myleene Klass hat Zeit mit ihrer Schwester verbracht. Ein neues Computer-Programm namens 'owrep' ist jetzt verfügbar.",
           "links": [
             {
-              "title": "Inside Buddh International Circuit: The ₹3,714 crore F1 track featured in Shah Rukh Khan’s ‘King’",
-              "url": "https://www.livemint.com/industry/real-estate/inside-buddh-international-circuit-the-3-714-crore-f1-track-featured-in-shah-rukh-khan-s-king-11798373419300.html"
+              "title": "King Box Office Collections: Shah Rukh Khan starrer scores USD 12.60 million overseas and Rs 316 crore worldwide",
+              "url": "https://www.pinkvilla.com/entertainment/box-office/box-office-shah-rukh-khans-king-fetches-usd-12-50-million-overseas-grosses-rs-314-crore-worldwide-1407174"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Nvidia's Credit Rating Drop and Foreign Investment in UK Firms",
-          "headline_de": "Nvidias Kreditrating-Absturz und ausländische Investitionen in britische Firmen",
-          "headline_easy": "Nvidia hat weniger Geld. Ausländisches Geld kauft Firmen in England.",
-          "summary_en": "Nvidia's credit rating has been lowered by S&P Global due to export concerns and scrutiny. Separately, a warning is issued about foreign cash acquiring British companies, potentially leaving the UK with 'scraps'.",
-          "summary_de": "Nvidias Kreditwürdigkeit wurde von S&P Global aufgrund von Exportbedenken und Überprüfungen herabgestuft. Separat wird vor ausländischem Kapital gewarnt, das britische Unternehmen erwirbt und das Vereinigte Königreich möglicherweise mit 'Krümeln' zurücklässt.",
-          "summary_easy": "Die Firma Nvidia hat nun eine schlechtere Bewertung. Ausländisches Geld kauft viele Firmen in England. Das ist nicht gut für England, sagt ein Artikel.",
+          "headline_en": "Vietnam's Crypto Exchange License, Conflict Data, and LPG Prices",
+          "headline_de": "Vietnams Krypto-Börsenlizenz, Konfliktdaten und LPG-Preise",
+          "headline_easy": "Vietnam gibt Lizenzen für Krypto-Börsen. Es gibt Zahlen über Kriege. Die Preise für Gas steigen.",
+          "summary_en": "Vietnam has issued its first crypto exchange license, setting a 30-day clock for SCEX. Global conflict statistics for 2026 are presented, offering insights into geopolitical instability. Additionally, LPG under-recovery for oil companies has risen for the third consecutive month.",
+          "summary_de": "Vietnam hat seine erste Lizenz für eine Krypto-Börse erteilt und setzt für SCEX eine Frist von 30 Tagen. Globale Konfliktstatistiken für 2026 werden vorgestellt und bieten Einblicke in die geopolitische Instabilität. Zusätzlich ist die Unterdeckung bei LPG für Ölunternehmen den dritten Monat in Folge gestiegen.",
+          "summary_easy": "Vietnam hat eine neue Lizenz für Krypto-Börsen. Es gibt Zahlen über Kriege. Die Preise für Gas sind gestiegen.",
           "links": [
             {
-              "title": "Foreign cash is gobbling up British firms. We must act before we’re left with nothing but scraps",
-              "url": "https://observer.co.uk/news/business/article/foreign-cash-is-gobbling-up-british-firms-we-must-act-before-were-left-with-nothing-but-scraps"
+              "title": "Vietnam’s First Crypto Exchange License Puts SCEX on a 30-Day Clock",
+              "url": "https://www.dcforecasts.com/regulation/vietnam-first-crypto-exchange-license-scex/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Stablecoin Market Trends, Bollywood Box Office, and Celebrity News",
+          "headline_de": "Stablecoin-Markttrends, Bollywood-Boxoffice und Promi-Nachrichten",
+          "headline_easy": "Stablecoins werden beliebter. Ein Film aus Indien war sehr erfolgreich. Eine Sängerin ist mit ihrer Schwester unterwegs.",
+          "summary_en": "The stablecoin market in 2026 saw increased Wall Street involvement as supply tightened. 'King,' a Bollywood film, achieved significant box office success internationally. In lifestyle news, Myleene Klass was seen enjoying an outing with her sister.",
+          "summary_de": "Der Stablecoin-Markt im Jahr 2026 verzeichnete eine verstärkte Beteiligung der Wall Street bei knapper werdendem Angebot. 'King', ein Bollywood-Film, erzielte international bedeutende Kassenerfolge. In Lifestyle-Nachrichten wurde Myleene Klass bei einem Ausflug mit ihrer Schwester gesehen.",
+          "summary_easy": "Viele Leute kaufen Stablecoins. Ein indischer Film namens 'King' war sehr erfolgreich. Myleene Klass hat Zeit mit ihrer Schwester verbracht.",
+          "links": [
+            {
+              "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+              "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks"
             }
           ]
         }
@@ -244,36 +264,72 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Peace Advocacy Victory and Sports News from US and Europe",
-          "headline_de": "Friedensbefürwortungssieg und Sportnachrichten aus den USA und Europa",
-          "headline_easy": "Friedensaktivisten haben Erfolg. Ein Spieler verlässt sein Team. Ein Skifahrer wählt ein Land.",
-          "summary_en": "Peace advocates have achieved a significant win concerning Section 219. In sports, Buccaneers star Bucky Irving announced he will no longer play for Tampa Bay, and a snowboarder explained his choice to compete for the US over Italy.",
-          "summary_de": "Friedensbefürworter haben einen bedeutenden Sieg in Bezug auf Abschnitt 219 errungen. Im Sport gab Buccaneers-Star Bucky Irving bekannt, dass er nicht mehr für Tampa Bay spielen wird, und ein Snowboarder erklärte seine Entscheidung, für die USA anstelle von Italien anzutreten.",
-          "summary_easy": "Friedensaktivisten haben etwas Gutes erreicht. Ein Sportler sagt, er spielt nicht mehr für seine Mannschaft. Ein anderer Sportler erklärt, warum er für die USA und nicht für Italien fährt.",
+          "headline_en": "Football Player Praises, Celebrity's Age-Defying Tips, and Stablecoin Market Analysis",
+          "headline_de": "Fußballspieler lobt, Promi-Tipps gegen das Altern und Analyse des Stablecoin-Marktes",
+          "headline_easy": "Ein Fußballtrainer lobt seine Spieler. Eine Schauspielerin gibt Tipps für junges Aussehen. Stablecoins werden wichtiger.",
+          "summary_en": "Chelsea's Frank Lampard has praised three of his players for their performance. Actress Sienna Miller's methods for maintaining a youthful appearance at 45 are explored. In finance, the stablecoin market in 2026 is analyzed, noting increased Wall Street interest as supply decreases.",
+          "summary_de": "Chelseas Frank Lampard lobte drei seiner Spieler für ihre Leistung. Die Methoden der Schauspielerin Sienna Miller, ihr jugendliches Aussehen mit 45 Jahren zu bewahren, werden untersucht. Im Finanzwesen wird der Stablecoin-Markt im Jahr 2026 analysiert, wobei das erhöhte Interesse der Wall Street bei sinkendem Angebot festgestellt wird.",
+          "summary_easy": "Frank Lampard ist zufrieden mit seinen Fußballspielern. Sienna Miller gibt Tipps, wie sie jung aussieht. Stablecoins werden wichtiger für Geld.",
           "links": [
             {
-              "title": "Peace Advocates Should Take the Win on Section 219, Then Build On It in 2027",
-              "url": "https://www.middleeasteye.net/opinion/israel-lobby-lost-battle-congress-palestine-advocates-victory"
+              "title": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
+              "url": "https://www.goal.com/en-us/news/frank-lampard-chelsea-players-joao-pedro-morgan-rogers-cole-palmer-coventry-city/blt99ebc6decd08cbd9"
             },
             {
-              "title": "Snowboarder who ended long-running Team USA drought explains why he chose to compete for America over Italy",
-              "url": "https://www.foxnews.com/outkick-sports/snowboarder-ended-long-running-team-usa-drought-explains-why-chose-compete-america-over-italy"
+              "title": "As Sienna Miller turns 45, a look at everything the star does to maintain her youthful looks and age-defying figure",
+              "url": "https://www.dailymail.com/tvshowbiz/article-16385693/Sienna-Miller-turns-45-maintain-youthful-looks-age-defying-figure.html"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Celebrity Kids in Sports, Football Player Praise, and Celebrity Health Tips",
+          "headline_de": "Promi-Kinder im Sport, Lob für Fußballspieler und Gesundheitstipps für Prominente",
+          "headline_easy": "Kinder von Promis sind Sportler. Ein Fußballtrainer lobt seine Spieler. Eine Schauspielerin gibt Tipps für junges Aussehen.",
+          "summary_en": "A list of celebrity kids who have become professional athletes is presented. In sports news, Frank Lampard praised Chelsea's trio. Additionally, insights are offered into Sienna Miller's routines for maintaining her appearance.",
+          "summary_de": "Eine Liste von Promi-Kindern, die Profisportler geworden sind, wird vorgestellt. In Sportnachrichten lobte Frank Lampard das Trio des FC Chelsea. Zusätzlich werden Einblicke in die Routinen von Sienna Miller zur Erhaltung ihres Aussehens gegeben.",
+          "summary_easy": "Manche Kinder von berühmten Eltern sind selbst Sportler. Frank Lampard lobt seine Fußballspieler. Sienna Miller gibt Tipps, wie man jung bleibt.",
+          "links": [
+            {
+              "title": "10 Celebrity Kids Who Became Professional Athletes",
+              "url": "https://people.com/celebrity-kids-who-became-professional-athletes-12393431"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Classic Car Engine and Soy Milk Price Investigation",
-          "headline_de": "Klassischer Automotor und Untersuchung der Sojamilchpreise",
-          "headline_easy": "Ein alter Auto-Motor. Warum ist Sojamilch teuer?",
-          "summary_en": "An article features a description of a supercharged Ford 427 SOHC 'Cammer' V8 engine that has been unused for 43 years. Another piece investigates the reasons behind the high cost of soy milk.",
-          "summary_de": "Ein Artikel beschreibt einen aufgeladenen Ford 427 SOHC 'Cammer' V8-Motor, der seit 43 Jahren ungenutzt ist. Ein weiterer Artikel untersucht die Gründe für die hohen Kosten von Sojamilch.",
-          "summary_easy": "Ein Artikel zeigt einen alten Motor von einem Auto. Er war lange nicht an. Ein anderer Artikel fragt, warum Sojamilch so teuer ist.",
+          "headline_en": "Stablecoin Market Trends, Car Model Obituaries, and Historical State Papers",
+          "headline_de": "Stablecoin-Markttrends, Auto-Modell-Nachrufe und historische Staatsdokumente",
+          "headline_easy": "Stablecoins werden beliebter. Autos sind nicht mehr da. Alte Dokumente erzählen Geschichten.",
+          "summary_en": "The stablecoin market saw increased Wall Street interest in 2026 as supply tightened. A look back at popular car models that were discontinued in 2026, including the Ford Focus and BMW Z4, is presented. Insights from 2026 State Papers reveal details on topics ranging from Israeli relations to Iraqi payment issues.",
+          "summary_de": "Der Stablecoin-Markt verzeichnete im Jahr 2026 ein erhöhtes Interesse der Wall Street bei sinkendem Angebot. Ein Rückblick auf beliebte Automodelle, die im Jahr 2026 eingestellt wurden, darunter der Ford Focus und der BMW Z4, wird vorgestellt. Erkenntnisse aus den Staatsdokumenten von 2026 beleuchten Themen von israelischen Beziehungen bis hin zu irakischen Zahlungsproblemen.",
+          "summary_easy": "Im Jahr 2026 gab es mehr Interesse an Stablecoins. Viele Autos, wie der Ford Focus, werden nicht mehr hergestellt. Alte Papiere erzählen von wichtigen Ereignissen.",
           "links": [
             {
-              "title": "Unused For 43 Years! A Supercharged Ford 427 SOHC “Cammer” V8",
-              "url": "https://silodrome.com/supercharged-ford-427-sohc-cammer-v8/"
+              "title": "The 2026 car obituary: Ten popular models that died this year including the Ford Focus and BMW Z4",
+              "url": "https://www.dailymail.com/money/cars/article-16351507/The-2026-car-obituary-Ten-popular-models-died-year-including-Ford-Focus-BMW-Z4.html"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "NBA Player Tribute, Hockey Team's Coaching Plans, and Cuba Strike News",
+          "headline_de": "NBA-Spieler-Tribut, Pläne des Hockey-Teams und Nachrichten zum Kuba-Schlag",
+          "headline_easy": "Ein NBA-Spieler bekommt ein Video. Ein Hockey-Trainer hatte Pläne. Der Präsident greift Kuba an.",
+          "summary_en": "NBA player Jonathan Kuminga received a tribute video from the Warriors, sparking reactions. The Hockey world questions coach Jim Hiller's plans for rookie Ben Danford before his firing. Meanwhile, President Epstein is reported to have authorized strikes against Cuba.",
+          "summary_de": "NBA-Spieler Jonathan Kuminga erhielt ein Tributvideo von den Warriors, was Reaktionen auslöste. Die Hockey-Welt hinterfragt die Pläne von Trainer Jim Hiller für den Rookie Ben Danford vor seiner Entlassung. Unterdessen genehmigte Präsident Epstein Berichten zufolge Schläge gegen Kuba.",
+          "summary_easy": "Ein Video ehrt den NBA-Spieler Jonathan Kuminga. Ein Hockey-Trainer hatte Pläne für einen jungen Spieler. Der Präsident hat gesagt, man soll Kuba angreifen.",
+          "links": [
+            {
+              "title": "“How Many Minutes Did Kerr Approve For This” – NBA World Reacts as Jonathan Kuminga Gets a Tribute Video From Warriors Despite Messy Exit",
+              "url": "https://collegefootballnetwork.com/nba/how-many-minutes-did-kerr-approve-for-this-nba-world-reacts-as-jonathan-kuminga-gets-a-tribute-video-from-warriors-despite-messy-exit/"
+            },
+            {
+              "title": "'Haven't Thought That Far': What Was Jim Hiller's Plan For Maple Leafs Rookie Ben Danford Before Firing?",
+              "url": "https://thehockeynews.com/nhl/toronto-maple-leafs/latest-news/havent-thought-that-far-what-is-maple-leafs-coach-jim-hillers-plan-for-rookie-ben-danford"
             }
           ]
         }
@@ -284,26 +340,27 @@
     "wahlperiode": 21,
     "sitzung": 119,
     "url": "https://dserver.bundestag.de/btp/21/21119.pdf",
-    "summary_en": "The 119th session of the 21st German Bundestag took place on Friday, December 18, 2026. The session included the second and third readings of a government bill on IP address storage and enhanced data collection powers in criminal proceedings (Drucksachen 21/6581, 21/7154, 21/9929). Discussions involved Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Federal Minister Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Federal Minister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident Hessen), Thomas Fetsch (AfD), Susanne Hierl (CDU/CSU), and Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN). The session also addressed several motions from Die Linke concerning the pension system: a motion against further increases to the standard retirement age, a motion to secure penalty-free pensions for the very long-term insured, and a motion to allow part-time retirement from age 55 and in block models (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Additionally, a motion by Die Linke to fully include Bundestag members in the statutory pension insurance was discussed (Drucksache 21/2708, 21/6852). BÜNDNIS 90/DIE GRÜNEN also proposed integrating members of parliament into the statutory pension insurance (Drucksache 21/9887). The session featured debates on establishing a national mortality register for research purposes and on disclosing raw data from clinical drug trials, both proposed by the AfD (Drucksachen 21/1749, 21/2229, 21/9932). Finally, a motion from BÜNDNIS 90/DIE GRÜNEN to ban fireworks for a peaceful New Year's Eve was debated alongside a Die Linke motion on local rules for private fireworks (Drucksachen 21/9889, 21/2909, 21/3968). Specific voting results were not detailed in this excerpt.",
-    "summary_de": "Die 119. Sitzung des Deutschen Bundestages in der 21. Wahlperiode fand am Freitag, dem 18. Dezember 2026, statt. Auf der Tagesordnung standen die zweite und dritte Beratung des von der Bundesregierung eingebrachten Entwurfs eines Gesetzes zur Einführung einer IP-Adressenspeicherung und Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren (Drucksachen 21/6581, 21/7154, 21/9929). Debatten führten Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident Hessen), Thomas Fetsch (AfD), Susanne Hierl (CDU/CSU) und Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN). Des Weiteren wurden mehrere Anträge der Fraktion Die Linke zur Rente beraten: die Forderung nach keiner weiteren Erhöhung der Regelaltersgrenze, nach abschlagsfreier Rente für besonders langjährig Versicherte und nach der Fortführung der Altersteilzeit ab 55 Jahren im Blockmodell (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Ebenso wurde ein Antrag der Fraktion Die Linke auf vollständige Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung diskutiert (Drucksache 21/2708, 21/6852). BÜNDNIS 90/DIE GRÜNEN stellten ebenfalls den Antrag, Abgeordnete in die gesetzliche Rentenversicherung zu integrieren (Drucksache 21/9887). Die Debatte umfasste auch die Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke und die Offenlegung von Rohdaten klinischer Arzneimittelprüfungen, beide von der AfD vorgeschlagen (Drucksachen 21/1749, 21/2229, 21/9932). Abschließend wurde ein Antrag von BÜNDNIS 90/DIE GRÜNEN auf ein Böllerstopp zu Silvester zusammen mit einem Antrag der Linken zu lokalen Regeln für privates Feuerwerk behandelt (Drucksachen 21/9889, 21/2909, 21/3968). Spezifische Abstimmungsergebnisse wurden in diesem Auszug nicht genannt.",
-    "summary_easy": "Der Bundestag traf sich am 18. Dezember 2026. Es ging um ein neues Gesetz. Dieses Gesetz erlaubt mehr Datensammlung im Kampf gegen Verbrechen. Auch die Speicherung von Internet-Adressen wurde besprochen. Viele Politiker sprachen über dieses Gesetz. Die Politiker kamen von den Parteien SPD, AfD, CDU/CSU, Grüne und Die Linke. Es gab auch Diskussionen über die Rente. Politiker von Die Linke wollten die Rente mit 67 nicht erhöhen. Sie sprachen auch über früheres Renteneintrittsalter. Politiker von den Grünen und Die Linke wollten, dass alle Abgeordneten in die Rentenversicherung einzahlen. Ein anderes Thema waren Register für Krankheitsdaten. Die AfD wollte ein Register für Sterbefälle. Sie forderten auch mehr Einblick in Medikamenten-Tests. Zum Schluss ging es um Feuerwerk an Silvester. Die Grünen forderten ein Verbot. Die Linke wollte eigene Regeln dafür.",
+    "summary_en": "The 119th session of the German Bundestag on December 18, 2026, addressed several key legislative items. A significant portion of the session was dedicated to the second and third readings of a bill concerning IP address storage and the expansion of data collection powers in criminal proceedings, stemming from government draft (Drucksachen 21/6581, 21/7154, 21/9929) and a report from the Budget Committee (Drucksache 21/9930). Speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Federal Minister Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Federal Minister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), and Boris Rhein (Ministerpräsident, Hessen). The session also deliberated on social policy issues, including recommendations from the Committee on Labour and Social Affairs regarding motions from Die Linke. These motions concerned preventing further increases to the standard retirement age, enabling penalty-free retirement for the long-term insured, and maintaining early access to part-time retirement from age 55 (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Further debates involved proposals to fully include Bundestag members in the statutory pension insurance, with contributions from Die Linke (Drucksachen 21/2708, 21/6852) and BÜNDNIS 90/DIE GRÜNEN (Drucksache 21/9887). The session also included a debate on strengthening medical registers and improving their data utilization (Drucksache 21/5922, 21/9932), with contributions from various parties, and a proposal from the AfD for a national mortality register for research purposes and for the disclosure of raw data from clinical drug trials (Drucksachen 21/1749, 21/2229, 21/9932). Finally, a proposal from BÜNDNIS 90/DIE GRÜNEN for an immediate firecracker ban for New Year's Eve was discussed alongside a related motion from Die Linke on local regulations for private fireworks (Drucksachen 21/2909, 21/3968). Namentliche Abstimmungen (roll-call votes) were held on multiple items.",
+    "summary_de": "Die 119. Sitzung des Deutschen Bundestages am 18. Dezember 2026 befasste sich mit mehreren wichtigen Gesetzesvorhaben. Ein wesentlicher Teil der Sitzung war der zweiten und dritten Beratung eines Gesetzesentwurfs zur IP-Adressspeicherung und zur Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren gewidmet, basierend auf einem Regierungsentwurf (Drucksachen 21/6581, 21/7154, 21/9929) und einem Bericht des Haushaltsausschusses (Drucksache 21/9930). Es sprachen Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD) und Boris Rhein (Ministerpräsident, Hessen). Des Weiteren wurden sozialpolitische Themen erörtert, einschließlich der Beschlussempfehlungen des Ausschusses für Arbeit und Soziales zu Anträgen der Fraktion Die Linke. Diese Anträge betrafen die Verhinderung einer weiteren Anhebung der Regelaltersgrenze, den abschlagsfreien Renteneintritt für besonders langjährig Versicherte und die Beibehaltung der Altersteilzeit ab 55 Jahren (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Weiterhin wurden Vorschläge zur vollständigen Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung diskutiert, mit Beiträgen von Die Linke (Drucksachen 21/2708, 21/6852) und BÜNDNIS 90/DIE GRÜNEN (Drucksache 21/9887). Die Sitzung beinhaltete auch eine Debatte zur Stärkung von Medizinregistern und zur Verbesserung der Datennutzung (Drucksache 21/5922, 21/9932) mit Beiträgen verschiedener Fraktionen sowie einen Antrag der AfD zur Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke und zur Offenlegung von Rohdaten klinischer Prüfungen (Drucksachen 21/1749, 21/2229, 21/9932). Abschließend wurde ein Antrag von BÜNDNIS 90/DIE GRÜNEN für ein sofortiges Böller-Verbot zu Silvester erörtert, verbunden mit einem entsprechenden Antrag der Linken zu lokalen Regeln für privates Feuerwerk (Drucksachen 21/2909, 21/3968). Zu mehreren Tagesordnungspunkten fanden namentliche Abstimmungen statt.",
+    "summary_easy": "Am Freitag, dem 18. Dezember 2026, fand eine Sitzung des Bundestages statt. Die Abgeordneten sprachen über ein neues Gesetz. Es geht um das Speichern von Internet-Adressen. Das soll bei der Verbrechensbekämpfung helfen. Viele Politiker sagten ihre Meinung. Darunter waren Vertreter von SPD, AfD, CDU/CSU, Grünen und der Linken. Es gab auch eine Debatte über das Rentenalter. Die Linke möchte, dass die Rente nicht später beginnt. Sie wollen auch, dass Rentner früher abschlagsfrei Rente bekommen. Auch über die Rente von Abgeordneten wurde gesprochen. Man sprach über Medizin-Register. Diese sollen helfen, Daten besser zu nutzen. Es gab auch eine Diskussion über Feuerwerk zu Silvester. Einige wollen ein Verbot. Es gab auch Abstimmungen über diese Themen.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the Dutch 'Tulip Mania' in the 17th century, tulip bulbs became so valuable that they were traded like commodities, with some single bulbs costing as much as a house. This speculative bubble burst dramatically, causing significant financial ruin for many.",
-      "fact_de": "Während des niederländischen \"Tulpenwahns\" im 17. Jahrhundert wurden Tulpenzwiebeln so wertvoll, dass sie wie Waren gehandelt wurden. Manche einzelne Zwiebel kostete so viel wie ein Haus. Diese spekulative Blase platzte dramatisch und verursachte großes finanzielles Unglück.",
-      "fact_easy": "Im 17. Jahrhundert in Holland waren Tulpenzwiebeln sehr teuer. Man tauschte sie wie Geld. Manchmal kostete eine Zwiebel so viel wie ein Haus. Dann platzte die Blase und viele Leute verloren Geld.",
-      "category": "Traditions",
-      "source_title": "Tulip Mania: The First Great Economic Bubble",
-      "source_url": "https://www.investopedia.com/terms/t/tulip-mania.asp"
+      "fact_en": "During the Edo period in Japan, sumptuary laws dictated which fabrics and colors geisha could wear. These regulations were so strict that geisha's attire served as a visual indicator of their social standing and marital status, with certain patterns and dyes reserved for courtesans of higher ranks.",
+      "fact_de": "Während der Edo-Zeit in Japan schrieben Kleiderordnungen vor, welche Stoffe und Farben Geishas tragen durften. Diese Vorschriften waren so streng, dass die Kleidung von Geishas als visueller Indikator für ihren sozialen Status und ihren Familienstand diente, wobei bestimmte Muster und Farbstoffe höheren Kurtisanenrängen vorbehalten waren.",
+      "fact_easy": "In Japan durften Geishas nicht alle Kleider tragen. Es gab Regeln für Stoffe und Farben. Die Kleidung zeigte, wie wichtig die Geisha war.",
+      "category": "Fashion",
+      "source_title": "Geisha: The Secret Life of Japanese Courtesans",
+      "source_url": "https://www.metmuseum.org/blogs/now-at-the-met/2019/geisha-secret-life-japanese-courtesans"
     },
     {
-      "fact_en": "The 'Chapeau de Napoléon' (Napoleon's Hat) was a distinctive bicorne hat worn by Napoleon Bonaparte. He famously wore it sideways, which made him instantly recognizable and a symbol of his power, contrasting with the more fashionable front-to-back style of his officers.",
-      "fact_de": "Der \"Chapeau de Napoléon\" (Napoleons Hut) war ein markanter Zweispitzhut, den Napoleon Bonaparte trug. Er trug ihn bekanntlich seitlich, was ihn sofort erkennbar machte und zu einem Symbol seiner Macht wurde, im Gegensatz zum modischeren Stil seiner Offiziere.",
-      "category": "Fashion",
-      "source_title": "Napoleon's bicorne hat fetches 1.8 million euros at auction",
-      "source_url": "https://www.theguardian.com/world/2021/nov/16/napoleons-bicorne-hat-fetches-18-million-euros-at-auction"
+      "fact_en": "The 'Pilgrim's Kiss' was a tradition where crusaders returning from the Holy Land would kiss the ground upon their arrival in Europe. This act was a symbolic gesture of gratitude for their safe return and a testament to their arduous journey and devout faith.",
+      "fact_de": "Der 'Pilgerkuss' war eine Tradition, bei der Kreuzfahrer, die aus dem Heiligen Land zurückkehrten, bei ihrer Ankunft in Europa den Boden küssten. Dieser Akt war eine symbolische Geste der Dankbarkeit für ihre sichere Rückkehr und ein Beweis für ihre beschwerliche Reise und ihren frommen Glauben.",
+      "fact_easy": "Kreuzfahrer, die aus dem Heiligen Land zurückkamen, küssten den Boden. Sie waren dankbar, dass sie sicher zurück waren. Das zeigte ihren Glauben.",
+      "category": "Traditions",
+      "source_title": "The Crusades: A New History",
+      "source_url": "https://www.britannica.com/event/Crusades"
     }
   ],
   "frankfurt": {
@@ -311,80 +368,80 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Eintracht Frankfurt Aims for Europe with Coach Hütter's Strategy",
-        "headline_de": "Eintracht Frankfurt strebt mit Trainer Hütters Taktik nach Europa",
-        "headline_easy": "Trainer Hütter hat einen Plan für Eintracht Frankfurt. Er will, dass die Mannschaft wieder in Europa spielt.",
-        "summary_en": "Eintracht Frankfurt's coach, Adi Hütter, has a clear plan to lead the team back into international competition. His tactical approach is key to achieving this goal.",
-        "summary_de": "Trainer Adi Hütter hat einen klaren Plan, um Eintracht Frankfurt zurück ins internationale Geschäft zu führen. Seine Taktik ist entscheidend, um dieses Ziel zu erreichen.",
-        "summary_easy": "Trainer Adi Hütter hat einen Plan. Er will mit Eintracht Frankfurt international spielen. Seine Taktik ist wichtig.",
+        "headline_en": "MSV Duisburg Secures Player, Judge Appeals Sentence, TÜV Warns of Fireworks",
+        "headline_de": "MSV Duisburg sichert Spieler, Richter legt Revision ein, TÜV warnt vor Feuerwerk",
+        "headline_easy": "Ein Fußball-Club hat einen neuen Spieler. Ein Richter hat eine Strafe bekommen und legt Berufung ein. Der TÜV warnt vor Silvester-Feuerwerk.",
+        "summary_en": "MSV Duisburg has signed Sanoussy Ba. In legal news, a convicted judge has filed an appeal against his sentence. Separately, TÜV is issuing urgent warnings about 'firebirds' (a type of firework) ahead of New Year's Eve.",
+        "summary_de": "Der MSV Duisburg hat Sanoussy Ba verpflichtet. In einer juristischen Meldung legt ein verurteilter Richter Revision ein. Der TÜV warnt außerdem dringend vor den sogenannten 'Feuervögeln' zu Silvester.",
+        "summary_easy": "Der Fußball-Club MSV Duisburg hat einen neuen Spieler bekommen. Ein Richter hat eine Strafe und will das nicht akzeptieren. Der TÜV sagt: Seien Sie vorsichtig bei Silvester-Feuerwerk.",
         "links": [
           {
-            "title": "Hütters klarer Plan - Mit dieser Taktik will Eintracht nach Europa",
-            "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-mit-dieser-taktik-will-trainer-huetter-nach-europa-6b30de845a25007e0a36cc46"
+            "title": "Transfer-Ticker: Offiziell: Vom Abstiegskampf ins Aufstiegsrennen – MSV Duisburg schnappt sich Ba",
+            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-MSV-Duisburg-verpflichtet-Sanoussy-Ba-nach-Braunschweig-Aus-abloesefrei-id31684582.html"
           },
           {
-            "title": "Gescheiterte Abschiebung entzweit Bamf und Kirche",
-            "url": "https://www.focus.de/panorama/gescheiterte-abschiebung-entzweit-bamf-und-kirche_765441c4-f8d0-4cae-b829-c546ebc416af.html"
+            "title": "Gefährlicher Silvester-Trend: Warum der TÜV jetzt dringend vor „Feuervögeln“ warnt",
+            "url": "https://www.chip.de/news/hobby-freizeit/gefaehrlicher-silvester-trend-warum-der-tuev-jetzt-dringend-vor-feuervoegeln-warnt_7787ee85-8587-4f33-8639-2ecc641c178a.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Eintracht Frankfurt Player Knauff Becomes Father to Twins",
-        "headline_de": "Eintracht-Frankfurt-Profi Knauff ist Vater von Zwillingen",
-        "headline_easy": "Eintracht Frankfurt Spieler Knauff hat Zwillinge bekommen. Er ist jetzt Vater.",
-        "summary_en": "Eintracht Frankfurt player Ansgar Knauff has become a father to twins shortly after his wedding in June. The 24-year-old is keeping some details about his newborns private.",
-        "summary_de": "Eintracht-Frankfurt-Spieler Ansgar Knauff ist kurz nach seiner Hochzeit im Juni Vater von Zwillingen geworden. Details zu seinen Neugeborenen behält der 24-Jährige für sich.",
-        "summary_easy": "Eintracht Frankfurt Spieler Ansgar Knauff ist jetzt Vater. Er hat Zwillinge bekommen. Das war nach seiner Hochzeit.",
+        "headline_en": "Judge Appeals Sentence, E-Scooter Rider Injured, Eintracht Frankfurt Player Becomes Father",
+        "headline_de": "Richter legt Revision ein, E-Scooter-Fahrerin verletzt, Eintracht-Frankfurt-Spieler wird Vater",
+        "headline_easy": "Ein Richter hat eine Strafe bekommen und legt Berufung ein. Eine Frau auf einem E-Scooter ist gestürzt und verletzt. Ein Fußball-Spieler ist Vater von Zwillingen geworden.",
+        "summary_en": "A judge has filed an appeal against his conviction for sexual harassment. In local incidents, an intoxicated e-scooter rider crashed in Frankfurt, and Eintracht Frankfurt player Ansgar Knauff welcomed twins.",
+        "summary_de": "Ein verurteilter Richter hat Revision gegen seine Strafe wegen sexueller Belästigung eingelegt. In lokalen Vorfällen stürzte eine alkoholisierte E-Scooter-Fahrerin in Frankfurt, und Eintracht-Frankfurt-Spieler Ansgar Knauff wurde Vater von Zwillingen.",
+        "summary_easy": "Ein Mann, der verurteilt wurde, weil er Mädchen sexuell belästigt haben soll, legt Berufung ein. Eine Frau auf einem E-Scooter ist in Frankfurt gestürzt. Der Fußball-Spieler Ansgar Knauff hat Zwillinge bekommen.",
         "links": [
           {
-            "title": "Fußball-Bundesliga: Eintracht-Profi Knauff nun Vater von Zwillingen",
-            "url": "https://www.tagesspiegel.de/sport/dpa-fussball-bundesliga-eintracht-profi-knauff-nun-vater-von-zwillingen-16454032.html"
+            "title": "Rhein-Main-Liveblog: Sexuelle Belästigung: Verurteilter Richter legt Revision ein",
+            "url": "https://www.faz.net/aktuell/rhein-main/sexuelle-belaestigung-verurteilter-richter-legt-revision-ein-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
           },
           {
-            "title": "Inklusiver Spielplatz: Weihnachtsgeschenk für Kelkheims Kinder",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/was-den-inklusiven-spielplatz-in-kelkheim-so-besonders-macht-201799987.html"
+            "title": "Doppeltes Babyglück: DFB-Profi Ansgar Knauff ist Zwillingsvater geworden",
+            "url": "https://www.focus.de/kultur/stars/doppeltes-babyglueck-dfb-profi-ansgar-knauff-ist-zwillingsvater-geworden_335175e9-027d-4eb2-a483-139b495aed8b.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Shopping Guide: Where to Buy Bread Rolls on Christmas Days",
-        "headline_de": "Einkaufsführer: Wo Brötchen am 1. und 2. Weihnachtstag gekauft werden können",
-        "headline_easy": "Wo kann man am ersten und zweiten Weihnachtsfeiertag Brötchen kaufen?",
-        "summary_en": "With most supermarkets closed during the Christmas holidays, residents can find alternatives for purchasing bread rolls. Options include bakeries, train station shops, gas stations, and self-service markets.",
-        "summary_de": "Da die meisten Supermärkte an den Weihnachtsfeiertagen geschlossen sind, gibt es Alternativen zum Brötchenkauf. Man kann zu Bäckereien, Bahnhofsläden, Tankstellen und personallosen Supermärkten gehen.",
-        "summary_easy": "Viele Supermärkte sind am Weihnachtsfest geschlossen. Aber man kann Brötchen kaufen. Zum Beispiel bei Bäckereien oder an Tankstellen.",
+        "headline_en": "Judge Appeals Sentence, E-Scooter Rider Injured, Eintracht Frankfurt Player Becomes Father",
+        "headline_de": "Richter legt Revision ein, E-Scooter-Fahrerin verletzt, Eintracht-Frankfurt-Spieler wird Vater",
+        "headline_easy": "Ein Richter hat eine Strafe bekommen und legt Berufung ein. Eine Frau auf einem E-Scooter ist gestürzt und verletzt. Ein Fußball-Spieler ist Vater von Zwillingen geworden.",
+        "summary_en": "A judge has appealed his conviction for sexual harassment. In local news, an intoxicated e-scooter rider crashed in Frankfurt, and Eintracht Frankfurt player Ansgar Knauff celebrated the birth of twins.",
+        "summary_de": "Ein verurteilter Richter legt Revision gegen seine Strafe ein. Eine alkoholisierte E-Scooter-Fahrerin stürzte in Frankfurt. Eintracht-Frankfurt-Spieler Ansgar Knauff hat Grund zur Freude, da er Vater von Zwillingen geworden ist.",
+        "summary_easy": "Ein Richter hat eine Strafe bekommen und legt Berufung ein. Eine Frau auf einem E-Scooter ist in Frankfurt gestürzt. Der Fußball-Spieler Ansgar Knauff hat Zwillinge bekommen. Das ist eine schöne Nachricht.",
         "links": [
           {
-            "title": "Fußball-Bundesliga: Eintracht-Profi Knauff nun Vater von Zwillingen",
-            "url": "https://www.tagesspiegel.de/sport/dpa-fussball-bundesliga-eintracht-profi-knauff-nun-vater-von-zwillingen-16454032.html"
+            "title": "Rhein-Main-Liveblog: Sexuelle Belästigung: Verurteilter Richter legt Revision ein",
+            "url": "https://www.faz.net/aktuell/rhein-main/sexuelle-belaestigung-verurteilter-richter-legt-revision-ein-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
           },
           {
-            "title": "Inklusiver Spielplatz: Weihnachtsgeschenk für Kelkheims Kinder",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/was-den-inklusiven-spielplatz-in-kelkheim-so-besonders-macht-201799987.html"
+            "title": "Doppeltes Babyglück: DFB-Profi Ansgar Knauff ist Zwillingsvater geworden",
+            "url": "https://www.focus.de/kultur/stars/doppeltes-babyglueck-dfb-profi-ansgar-knauff-ist-zwillingsvater-geworden_335175e9-027d-4eb2-a483-139b495aed8b.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Inclusive Playground Opens as Christmas Gift for Kelkheim's Children",
-        "headline_de": "Inklusiver Spielplatz als Weihnachtsgeschenk für Kelkheims Kinder eröffnet",
-        "headline_easy": "Ein neuer Spielplatz ist für Kinder in Kelkheim. Er ist besonders und ein Geschenk.",
-        "summary_en": "An inclusive playground in Kelkheim, which opens half a year later than planned, is being hailed as a Christmas gift for the children. This initiative positions Kelkheim as a pioneer in Hessen.",
-        "summary_de": "Ein inklusiver Spielplatz in Kelkheim, der ein halbes Jahr später als geplant eröffnet, wird als Weihnachtsgeschenk für die Kinder gefeiert. Die Stadt ist damit Vorreiter in Hessen.",
-        "summary_easy": "In Kelkheim gibt es einen neuen Spielplatz. Er ist für alle Kinder. Er ist ein Weihnachtsgeschenk. Kelkheim ist damit besonders.",
+        "headline_en": "Judge Appeals Sentence, E-Scooter Rider Injured, Eintracht Frankfurt Player Becomes Father",
+        "headline_de": "Richter legt Revision ein, E-Scooter-Fahrerin verletzt, Eintracht-Frankfurt-Spieler wird Vater",
+        "headline_easy": "Ein Richter hat eine Strafe bekommen und legt Berufung ein. Eine Frau auf einem E-Scooter ist gestürzt und verletzt. Ein Fußball-Spieler ist Vater von Zwillingen geworden.",
+        "summary_en": "A judge has filed an appeal against his sentence for sexual harassment. In local incidents, an intoxicated e-scooter rider crashed in Frankfurt. On a positive note, Eintracht Frankfurt player Ansgar Knauff has become a father to twins.",
+        "summary_de": "Ein verurteilter Richter legt Revision gegen seine Strafe ein. Eine alkoholisierte E-Scooter-Fahrerin stürzte in Frankfurt. Eintracht-Frankfurt-Spieler Ansgar Knauff hat positive Nachrichten zu verkünden: Er ist Vater von Zwillingen geworden.",
+        "summary_easy": "Ein Richter hat eine Strafe bekommen und will das nicht akzeptieren. Eine Frau auf einem E-Scooter ist in Frankfurt gestürzt. Der Fußball-Spieler Ansgar Knauff hat Zwillinge bekommen. Das ist eine schöne Nachricht für ihn.",
         "links": [
           {
-            "title": "Fußball-Bundesliga: Eintracht-Profi Knauff nun Vater von Zwillingen",
-            "url": "https://www.tagesspiegel.de/sport/dpa-fussball-bundesliga-eintracht-profi-knauff-nun-vater-von-zwillingen-16454032.html"
+            "title": "Rhein-Main-Liveblog: Sexuelle Belästigung: Verurteilter Richter legt Revision ein",
+            "url": "https://www.faz.net/aktuell/rhein-main/sexuelle-belaestigung-verurteilter-richter-legt-revision-ein-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
           },
           {
-            "title": "Inklusiver Spielplatz: Weihnachtsgeschenk für Kelkheims Kinder",
-            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/was-den-inklusiven-spielplatz-in-kelkheim-so-besonders-macht-201799987.html"
+            "title": "Doppeltes Babyglück: DFB-Profi Ansgar Knauff ist Zwillingsvater geworden",
+            "url": "https://www.focus.de/kultur/stars/doppeltes-babyglueck-dfb-profi-ansgar-knauff-ist-zwillingsvater-geworden_335175e9-027d-4eb2-a483-139b495aed8b.html"
           }
         ]
       }
