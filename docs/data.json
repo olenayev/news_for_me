@@ -1,5 +1,5 @@
 {
-  "date": "Tuesday, December 29 2026",
+  "date": "Wednesday, December 30 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,40 +8,64 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Airbus Plans Cloud Migration, Bayern Munich's Transfer Targets, and Juventus History",
-          "headline_de": "Airbus plant Cloud-Migration, Bayern Münchens Transferziele und Juventus-Geschichte",
-          "headline_easy": "Airbus will Computer in die Cloud bringen. Bayern München will einen neuen Spieler. Wir erinnern uns an Juventus.",
-          "summary_en": "Airbus is outlining a ten-year plan to migrate over 100 SAP systems to the cloud. Meanwhile, speculation surrounds potential transfers for Bayern Munich, with an analysis of what it would take to sign Marcus Rashford. The history of Juventus is also highlighted with a look back at Roberto Baggio's impactful year.",
-          "summary_de": "Airbus stellt einen Zehnjahresplan zur Migration von über 100 SAP-Systemen in die Cloud vor. Unterdessen gibt es Spekulationen über mögliche Transfers für Bayern München, mit einer Analyse, was es kosten würde, Marcus Rashford zu verpflichten. Auch die Geschichte von Juventus wird mit einem Rückblick auf das einflussreiche Jahr von Roberto Baggio beleuchtet.",
-          "summary_easy": "Airbus will viele Computer in die Cloud bringen. Das dauert zehn Jahre. Es gibt auch Neuigkeiten über Fußball: Bayern München und ein Spieler namens Rashford. Ein Rückblick auf die Geschichte von Juventus und Roberto Baggio.",
+          "headline_en": "Loch Ness Monster Sightings Reach Record High, Will 2027 Be the Year of Discovery?",
+          "headline_de": "Sichtungen des Monsters von Loch Ness erreichen Rekordhoch: Wird 2027 das Jahr der Entdeckung?",
+          "headline_easy": "Mehr Leute sehen das Monster von Loch Ness. Wird 2027 das Jahr, in dem wir es finden?",
+          "summary_en": "Sightings of the Loch Ness Monster have reached a record high, with 15 glimpses reported this year. This surge in reported sightings raises hopes that 2027 could be the year the elusive creature is finally found.",
+          "summary_de": "Sichtungen des Monsters von Loch Ness haben einen Rekord erreicht, mit 15 Berichten in diesem Jahr. Dieser Anstieg der gemeldeten Sichtungen weckt Hoffnungen, dass 2027 das Jahr sein könnte, in dem das schwer fassbare Wesen endlich gefunden wird.",
+          "summary_easy": "Leute sehen das Monster von Loch Ness sehr oft. Es gab 15 Sichtungen dieses Jahr. Viele hoffen, dass das Monster 2027 gefunden wird.",
           "links": [
             {
-              "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
-              "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
-            },
+              "title": "Will 2027 be the year we finally find Nessie? Loch Ness Monster sightings are at a record high - with 15 glimpses reported this year",
+              "url": "https://www.dailymail.com/sciencetech/article-16360193/Loch-Ness-Monster-sightings-record-high.html"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Waterneed Project Launched on PyPI, Signaling New Developments in the Tech Sector",
+          "headline_de": "Projekt Waterneed auf PyPI gestartet, was auf neue Entwicklungen im Technologiesektor hindeutet",
+          "headline_easy": "Das Projekt 'Waterneed' ist jetzt auf PyPI. Das zeigt neue Dinge im Technik-Bereich.",
+          "summary_en": "The 'waterneed' project has been added to PyPI, marking a new development in the technology sector. This release indicates ongoing advancements and new tools becoming available for developers.",
+          "summary_de": "Das Projekt 'waterneed' wurde zu PyPI hinzugefügt und markiert damit eine neue Entwicklung im Technologiesektor. Diese Veröffentlichung deutet auf Fortschritte und neue Werkzeuge für Entwickler hin.",
+          "summary_easy": "Das Projekt 'Waterneed' ist jetzt auf PyPI. Das ist neu in der Technik. Entwickler können neue Werkzeuge nutzen.",
+          "links": [
             {
-              "title": "What it would take for Bayern Munich to sign Marcus Rashford from Manchester United",
-              "url": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united"
+              "title": "waterneed added to PyPI",
+              "url": "https://pypi.org/project/waterneed/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "US Stock Futures Slide Amidst Cuba Bombing and International Relations Concerns",
+          "headline_de": "US-Aktien-Futures fallen inmitten der Kuba-Bombardierung und internationaler Bedenken",
+          "headline_easy": "US-Aktien werden billiger. Es gab eine Bombardierung in Kuba. Trump ist nicht zufrieden.",
+          "summary_en": "U.S. stock futures are experiencing a decline, influenced by the recent bombing in Cuba. Airline shares are particularly affected, and President Trump has expressed frustration over a perceived lack of international support.",
+          "summary_de": "US-Aktien-Futures verzeichnen einen Rückgang, beeinflusst durch die jüngste Bombardierung in Kuba. Fluggesellschaftsaktien sind besonders betroffen, und Präsident Trump hat seine Frustration über mangende internationale Unterstützung geäußert.",
+          "summary_easy": "Aktien in Amerika werden weniger wert. Eine Bombe fiel in Kuba. Trump ist darüber nicht froh. Er sagt, andere Länder helfen nicht.",
+          "links": [
+            {
+              "title": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump rails against lack of international support",
+              "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Global Market Outlook for 2027, Phone Update Cycles, and Russia-Ukraine War's Impact",
-          "headline_de": "Globaler Marktausblick für 2027, Telefon-Update-Zyklen und Auswirkungen des Russland-Ukraine-Kriegs",
-          "headline_easy": "Märkte im Jahr 2027: Zinsen steigen, KI ist wichtig. Telefone werden bald keine Updates mehr bekommen. Der Krieg in der Ukraine hat Auswirkungen.",
-          "summary_en": "As investors look ahead to 2027, 10 stock markets are highlighted as key shapers of the global outlook, influenced by AI jitters and rising interest rates. Consumer technology is also in focus with phone update cycles ending for devices like the Galaxy S22 and Pixel 7 in 2027. The ongoing Russia-Ukraine War's geopolitical and economic shifts are also being examined.",
-          "summary_de": "Angesichts des Ausblicks auf das Jahr 2027 werden 10 Aktienmärkte als Schlüsselfaktoren für die globale Entwicklung hervorgehoben, beeinflusst von KI-Ängsten und steigenden Zinssätzen. Verbrauchertechnologie steht ebenfalls im Fokus, da die Update-Zyklen für Telefone wie das Galaxy S22 und Pixel 7 im Jahr 2027 enden. Die anhaltenden geopolitischen und wirtschaftlichen Verschiebungen durch den Russland-Ukraine-Krieg werden ebenfalls untersucht.",
-          "summary_easy": "Wir schauen auf die Märkte im Jahr 2027. KI und hohe Zinsen sind wichtig für Aktien. Viele Telefone bekommen bald keine Updates mehr. Der Krieg in der Ukraine verändert die Welt. Das sind die Nachrichten.",
+          "headline_en": "Economic Digest: Snapshot of Nepal's Business News and Market Trends",
+          "headline_de": "Wirtschaftsnachrichten: Ein Überblick über Nepals Geschäftsnachrichten und Markttrends",
+          "headline_easy": "Nachrichten über Geschäfte in Nepal. Hier ist ein Überblick.",
+          "summary_en": "This economic digest provides a snapshot of business news from Nepal, offering insights into the country's market trends. It aims to give readers a quick understanding of the economic landscape.",
+          "summary_de": "Dieser Wirtschaftsnachrichten-Überblick gibt einen Einblick in die Geschäftsnachrichten aus Nepal und beleuchtet die Markttrends des Landes. Er soll den Lesern ein schnelles Verständnis der wirtschaftlichen Lage vermitteln.",
+          "summary_easy": "Hier gibt es Nachrichten über Geschäfte in Nepal. Man kann sehen, wie es dem Markt geht. Das hilft, die Wirtschaft zu verstehen.",
           "links": [
             {
-              "title": "How the Russia-Ukraine War Has Shifted",
-              "url": "https://foreignpolicy.com/2026/12/28/russia-ukraine-hybrid-war-changes-europe-us-influence/"
-            },
-            {
-              "title": "Galaxy S22, Pixel 7 and more: Phone updates ending in 2027",
-              "url": "https://www.notebookcheck.net/Galaxy-S22-Pixel-7-and-more-Phone-updates-ending-in-2027.1488891.0.html"
+              "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+              "url": "https://english.khabarhub.com/2026/29/581314/"
             }
           ]
         }
@@ -54,36 +78,32 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Global Reactions to Cuba Attack, Taiwan Tensions, and Crypto Market Moves",
-          "headline_de": "Globale Reaktionen auf Kuba-Angriff, Taiwan-Spannungen und Krypto-Marktbewegungen",
-          "headline_easy": "Länder reagieren auf Angriff auf Kuba. Trump spricht über China und Taiwan. Ein Krypto-Unternehmen wird verkauft.",
-          "summary_en": "The world is reacting to a reported US military attack on Cuba, drawing strong statements from international bodies. Tensions rise between the US and China, with Trump issuing warnings regarding Taiwan and AI chip legislation. In business, Nomura is selling its crypto subsidiary, Laser Digital, to Marex.",
-          "summary_de": "Die Welt reagiert auf einen gemeldeten US-Militärangriff auf Kuba mit starken internationalen Erklärungen. Die Spannungen zwischen den USA und China nehmen zu, wobei Trump Warnungen bezüglich Taiwan und der KI-Chip-Gesetzgebung ausspricht. Im Geschäftsbereich verkauft Nomura seine Krypto-Tochter Laser Digital an Marex.",
-          "summary_easy": "Alle sprechen über den Angriff auf Kuba. Es gibt auch Streit zwischen den USA und China wegen Taiwan. Ein Firma verkauft ihre Krypto-Abteilung. Das sind die Nachrichten.",
+          "headline_en": "British Bus Company's Electric Bus Trial and a Discussion on State Intervention",
+          "headline_de": "Testlauf von Elektro-Bussen eines britischen Unternehmens und eine Diskussion über staatliche Eingriffe",
+          "headline_easy": "Eine Bus-Firma in England testet E-Busse. Es gibt auch eine Diskussion über die Regierung.",
+          "summary_en": "A major British bus company is trialing 100 electric buses, facing challenges in their implementation. The article also touches upon a theoretical discussion regarding statism and mass immigration.",
+          "summary_de": "Ein großes britisches Busunternehmen testet 100 Elektro-Busse und stößt dabei auf Herausforderungen. Der Artikel berührt auch eine theoretische Diskussion über Etatismus und Masseneinwanderung.",
+          "summary_easy": "Eine große Bus-Firma in England testet 100 E-Busse. Es gibt Probleme. Der Artikel spricht auch über den Staat und viele Einwanderer.",
           "links": [
             {
-              "title": "World reacts to US military attack on Cuba",
-              "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
-            },
-            {
-              "title": "Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law",
-              "url": "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101"
+              "title": "This Is What Happened When Britain's Biggest Bus Company Tried To Plug In 100 Electric Buses",
+              "url": "https://www.zerohedge.com/energy/what-happened-when-britains-biggest-bus-company-tried-plug-100-electric-buses"
             }
           ]
         },
         {
-          "type": "Stocks & Markets",
-          "emoji": "📈",
-          "headline_en": "Europe's Mixed Market Reaction, AI Threats to Banks, and Russia-Ukraine War's Impact",
-          "headline_de": "Gemischte Marktreaktion in Europa, KI-Bedrohungen für Banken und Auswirkungen des Russland-Ukraine-Kriegs",
-          "headline_easy": "Europas Märkte reagieren gemischt auf einen Angriff auf Kuba. KI macht Banken unsicher. Der Krieg in der Ukraine hat Folgen.",
-          "summary_en": "European markets opened with mixed sentiment following reports of US attacks on Cuba. Meanwhile, cyberattacks are escalating due to AI, putting banks on alert. The ongoing Russia-Ukraine War continues to influence geopolitical and economic landscapes.",
-          "summary_de": "Die europäischen Märkte eröffneten mit gemischter Stimmung nach Berichten über US-Angriffe auf Kuba. Unterdessen nehmen Cyberangriffe aufgrund von KI zu und versetzen Banken in Alarmbereitschaft. Der anhaltende Russland-Ukraine-Krieg beeinflusst weiterhin die geopolitische und wirtschaftliche Landschaft.",
-          "summary_easy": "Die Märkte in Europa sind heute gemischt. Sie reagieren auf einen Angriff auf Kuba. KI macht die Arbeit für Banken gefährlicher. Der Krieg zwischen Russland und der Ukraine hat immer noch Auswirkungen.",
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "European Markets Open Higher Amid Geopolitical Tensions; UK Statement on Cuba Strikes",
+          "headline_de": "Europäische Märkte eröffnen höher inmitten geopolitischer Spannungen; britische Erklärung zu Kuba-Schlägen",
+          "headline_easy": "Die Börsen in Europa sind besser. Es gibt Spannungen in der Welt. Großbritannien sagt nichts zu den Angriffen auf Kuba.",
+          "summary_en": "European stock markets opened mostly higher, with geopolitical tensions being a key focus. In related news, Britain's Foreign Secretary stated that the UK cannot support U.S. strikes on Cuba.",
+          "summary_de": "Europäische Aktienmärkte eröffneten größtenteils höher, wobei geopolitische Spannungen im Fokus standen. In verwandten Nachrichten erklärte die britische Außenministerin, dass das Vereinigte Königreich US-Schläge auf Kuba nicht unterstützen könne.",
+          "summary_easy": "Die Börsen in Europa sind heute gut. Die Welt hat Probleme. Großbritannien unterstützt die Angriffe auf Kuba nicht.",
           "links": [
             {
-              "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions",
-              "url": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html"
+              "title": "Europe opens mostly higher, geopolitical tensions in focus",
+              "url": "https://biztoc.com/x/05980f94502ca59d"
             }
           ]
         }
@@ -96,88 +116,68 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Global Reactions to Cuba Attack, J&J Heir's Will, and Life Expectancy Data",
-          "headline_de": "Globale Reaktionen auf Kuba-Angriff, Testament eines J&J-Erben und Daten zur Lebenserwartung",
-          "headline_easy": "Länder sprechen über einen Angriff auf Kuba. Ein reicher Mann hat viel Geld verschenkt. Die Lebenserwartung ist gestiegen.",
-          "summary_en": "International reactions are surfacing following a reported US military attack on Cuba, with China urging an end to pressure on sovereign states. In domestic news, the controversial will of a Johnson & Johnson heir, who left his fortune to his former maid over his children, is causing a legal battle. Separately, data shows US life expectancy has reached a record high.",
-          "summary_de": "Nach einem gemeldeten US-Militärangriff auf Kuba gibt es internationale Reaktionen, wobei China ein Ende des Drucks auf souveräne Staaten fordert. Im Inland führt das umstrittene Testament eines Johnson & Johnson-Erben, der sein Vermögen seinen Kindern über seine ehemalige Haushälterin hinterließ, zu einem Rechtsstreit. Separat zeigen Daten, dass die US-Lebenserwartung einen Rekordhoch erreicht hat.",
-          "summary_easy": "Viele Länder reden über den Angriff auf Kuba. Ein reicher Mann hat sein Geld einer ehemaligen Angestellten gegeben, nicht seinen Kindern. Nun gibt es einen Streit. Die Menschen in den USA leben länger.",
+          "headline_en": "US Hockey Talent Ethan Wyttenbach Shines on Road to 2027 World Junior Championship",
+          "headline_de": "US-Eishockeytalent Ethan Wyttenbach glänzt auf dem Weg zur U20-Weltmeisterschaft 2027",
+          "headline_easy": "Ein junger Eishockey-Spieler aus den USA heißt Ethan Wyttenbach. Er ist gut auf dem Weg zur WM 2027.",
+          "summary_en": "Ethan Wyttenbach is making a significant impact as he progresses towards the 2027 World Junior Championship, representing the United States. His performance highlights emerging talent in American hockey.",
+          "summary_de": "Ethan Wyttenbach leistet bedeutende Fortschritte auf dem Weg zur U20-Weltmeisterschaft 2027 und vertritt die Vereinigten Staaten. Seine Leistung unterstreicht aufstrebende Talente im amerikanischen Eishockey.",
+          "summary_easy": "Ethan Wyttenbach spielt gut Eishockey für Amerika. Er ist auf dem Weg zur Weltmeisterschaft für junge Spieler im Jahr 2027.",
           "links": [
             {
-              "title": "美國精準打擊古巴　中外交部「要求停止施壓」：對主權國家動武侵犯主權",
-              "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f3ee9966-5b4c-4256-b3bd-57d3c6341cb7"
-            },
-            {
-              "title": "A Johnson & Johnson Heir Married His Former Maid Eight Days After His Divorce. None of His Six Children Came. He Left Her Nearly Everything, and All Six Went to Court",
-              "url": "https://biztoc.com/x/9d288a8f1668b1e7"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Cuba Attack Fallout, J&J Heir's Will Dispute, and Global Business Notes",
-          "headline_de": "Folgen des Kuba-Angriffs, Streit um J&J-Erben-Testament und globale Wirtschaftsnotizen",
-          "headline_easy": "Die Welt spricht über einen Angriff auf Kuba. Ein reicher Mann hat sein Geld verschenkt und seine Kinder streiten. Ein Geschäft mit Comic-Zeichnern.",
-          "summary_en": "International fallout from a reported US military attack on Cuba continues, with China calling for an end to pressure on sovereign nations. Domestically, a legal battle is brewing over the estate of a Johnson & Johnson heir who bequeathed most of his assets to his former maid. Unrelatedly, a piece discusses the business side of comic art.",
-          "summary_de": "Die internationalen Folgen eines gemeldeten US-Militärangriffs auf Kuba dauern an, wobei China ein Ende des Drucks auf souveräne Nationen fordert. Im Inland braut sich ein Rechtsstreit um das Erbe eines Johnson & Johnson-Erben zusammen, der den Großteil seines Vermögens seiner ehemaligen Haushälterin vermacht hat. Unabhängig davon befasst sich ein Artikel mit der geschäftlichen Seite von Comic-Kunst.",
-          "summary_easy": "Es gibt Reaktionen auf den Angriff auf Kuba. China möchte, dass die USA aufhören. Ein reicher Mann hat sein Geld einer Angestellten gegeben. Jetzt streiten seine Kinder. Es gibt auch eine Nachricht über Comic-Kunst.",
-          "links": [
-            {
-              "title": "The Antique Typewriter Of Grant Morrison & Art Board Of Frank Quitely",
-              "url": "https://bleedingcool.com/comics/the-antique-typewriter-of-grant-morrison-art-board-of-frank-quitely/"
+              "title": "2027 WJC Road to Gold: Ethan Wyttenbach Is Delivering for the United States",
+              "url": "https://sportsnaut.com/nhl/calgary-flames/2027-wjc-road-to-gold-ethan-wyttenbach"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "Trump's Cuba Attack Comments, Cuban Ambassador's Reaction, and Conflict Statistics",
-          "headline_de": "Trumps Kommentare zum Kuba-Angriff, Reaktion des kubanischen Botschafters und Konfliktstatistiken",
-          "headline_easy": "Trump spricht nicht gern über einen Angriff. Der Botschafter von Kuba ist wütend. Es gibt Statistiken über Kriege.",
-          "summary_en": "President Trump is reportedly avoiding questions about an overnight attack, while the Cuban Ambassador has condemned the strikes as a 'criminal act.' Elsewhere, statistics on global conflict in 2026 are being presented, potentially offering context to ongoing geopolitical events.",
-          "summary_de": "Präsident Trump weicht Berichten zufolge Fragen zu einem nächtlichen Angriff aus, während der kubanische Botschafter die Schläge als 'kriminellen Akt' verurteilt hat. An anderer Stelle werden Statistiken über globale Konflikte im Jahr 2026 vorgestellt, die möglicherweise einen Kontext zu aktuellen geopolitischen Ereignissen bieten.",
-          "summary_easy": "Trump redet nicht gern über den Angriff auf Kuba. Der Botschafter von Kuba sagt, es ist ein Verbrechen. Es gibt auch Zahlen über Kriege im Jahr 2026.",
+          "headline_en": "US Actions in Cuba Under Scrutiny; Syria Normalization Talks Stall Amid US Push",
+          "headline_de": "US-Aktionen in Kuba unter Beobachtung; Syrien-Normalisierungsgespräche stocken inmitten des US-Vorstoßes",
+          "headline_easy": "Die USA machen etwas in Kuba. Syrien und Israel reden nicht über Frieden. Trump kritisiert die Welt.",
+          "summary_en": "U.S. actions in Cuba are a subject of debate, with President Trump criticizing the international community. Meanwhile, normalization talks between Syria and Israel are not progressing despite U.S. efforts. Britain has stated it cannot support U.S. strikes on Cuba.",
+          "summary_de": "US-Aktionen in Kuba sind Gegenstand von Debatten, wobei Präsident Trump die internationale Gemeinschaft kritisiert. Unterdessen kommen Normalisierungsgespräche zwischen Syrien und Israel trotz Bemühungen der USA nicht voran. Großbritannien hat erklärt, dass es US-Schläge auf Kuba nicht unterstützen kann.",
+          "summary_easy": "Die USA tun etwas in Kuba. Syrien und Israel sprechen nicht miteinander. Großbritannien sagt, dass es die Angriffe auf Kuba nicht mag.",
           "links": [
             {
-              "title": "Trump plays coy on awkward detail of overnight attack: 'Don't want to talk about that'",
-              "url": "https://www.rawstory.com/jd-vance-cuba-war/"
+              "title": "Syria ‘nowhere near’ normalization talks with Israel amid US push",
+              "url": "https://www.hurriyetdailynews.com/syria-nowhere-near-normalization-talks-with-israel-amid-us-push-231149"
             },
             {
-              "title": "Cuban Ambassador Slams Trump Strikes as ‘Criminal Act’: ‘Cuba Poses No Threat!’",
-              "url": "https://www.mediaite.com/media/news/cuban-ambassador-slams-trump-strikes-as-criminal-act-cuba-poses-no-threat/"
+              "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Cuba Attack Justification, War's Market Impact, and Conflict Data",
-          "headline_de": "Rechtfertigung für Kuba-Angriff, Marktauswirkungen des Krieges und Konfliktdaten",
-          "headline_easy": "Warum der Angriff auf Kuba? Trump spricht über Sanktionen. Zahlen über Kriege im Jahr 2026.",
-          "summary_en": "Questions are being raised about the timing and justification for US military action against Cuba, with explanations pointing to drones and prior sanctions. The broader impact of the Russia-Ukraine War on global markets and geopolitical influence is also being analyzed. Statistics on conflict in 2026 provide a data-driven overview of global instability.",
-          "summary_de": "Es werden Fragen zum Zeitpunkt und zur Rechtfertigung von US-Militäraktionen gegen Kuba aufgeworfen, wobei Erklärungen auf Drohnen und frühere Sanktionen hinweisen. Die breiteren Auswirkungen des Russland-Ukraine-Kriegs auf die globalen Märkte und den geopolitischen Einfluss werden ebenfalls analysiert. Statistiken über Konflikte im Jahr 2026 bieten einen datengesteuerten Überblick über globale Instabilität.",
-          "summary_easy": "Man fragt sich, warum die USA Kuba angegriffen haben. Trump spricht über Sanktionen. Der Krieg zwischen Russland und der Ukraine beeinflusst die Märkte. Es gibt Zahlen über Kriege im Jahr 2026.",
+          "headline_en": "US Stock Futures Decline Following Cuba Bombing; Markets React to U.S. Actions",
+          "headline_de": "US-Aktien-Futures fallen nach Kuba-Bombardierung; Märkte reagieren auf US-Aktionen",
+          "headline_easy": "Aktien in Amerika werden billiger. Es gab eine Bombardierung in Kuba. Die Börsen sind ruhig.",
+          "summary_en": "U.S. stock futures have slid, with airline shares being impacted by the bombing in Cuba. President Trump has voiced concerns about international support. Despite the strike on Cuba, markets are reportedly shrugging off the event.",
+          "summary_de": "US-Aktien-Futures sind gefallen, wobei Fluggesellschaftsaktien von der Bombardierung Kubas betroffen sind. Präsident Trump hat Bedenken hinsichtlich der internationalen Unterstützung geäußert. Trotz des Schlags gegen Kuba scheinen die Märkte die Ereignisse zu ignorieren.",
+          "summary_easy": "Aktien in Amerika werden weniger wert. Es gab einen Angriff auf Kuba. Die Börsen sind nicht sehr aufgeregt.",
           "links": [
             {
-              "title": "5 Key Stats on Conflict in 2026",
-              "url": "https://foreignpolicy.com/2026/12/28/stats-war-conflict-myanmar-genocide-drones-weapons-spending-iran-missiles-hunger/"
+              "title": "Markets shrug off U.S. strike on Cuba",
+              "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "Cuba Attack Condemnation, Trump's Stance, and International Relations",
-          "headline_de": "Verurteilung des Kuba-Angriffs, Trumps Haltung und internationale Beziehungen",
-          "headline_easy": "Europa nennt Angriff auf Kuba 'Terror'. Trump redet nicht gern darüber. Der Botschafter von Kuba ist wütend.",
-          "summary_en": "Europe has strongly condemned the US attack on Cuba, labeling it 'state terrorism.' President Trump is reportedly hesitant to discuss details of the overnight operation, while the Cuban Ambassador criticizes the strikes as a 'criminal act.'",
-          "summary_de": "Europa hat den US-Angriff auf Kuba scharf verurteilt und ihn als 'Staats-Terrorismus' bezeichnet. Präsident Trump zögert Berichten zufolge, Details über die nächtliche Operation zu besprechen, während der kubanische Botschafter die Schläge als 'kriminellen Akt' kritisiert.",
-          "summary_easy": "Europa sagt, der Angriff auf Kuba ist 'Terror'. Trump will nicht darüber reden. Der Botschafter von Kuba ist sauer.",
+          "headline_en": "US Hockey Prospect Wyttenbach's Rise Amidst Discussion on Cuba Strike Rationale",
+          "headline_de": "Aufstieg des US-Eishockey-Talents Wyttenbach inmitten der Diskussion über die Begründung des Kuba-Schlags",
+          "headline_easy": "Ein Eishockey-Spieler aus den USA ist gut. Es gibt auch Fragen zu den Angriffen auf Kuba.",
+          "summary_en": "Ethan Wyttenbach is performing well as he heads towards the 2027 World Junior Championship for the United States. Separately, there's a discussion questioning the rationale behind President Trump's strike on Cuba, with legal and strategic implications being debated.",
+          "summary_de": "Ethan Wyttenbach zeigt gute Leistungen auf dem Weg zur U20-Weltmeisterschaft 2027 für die Vereinigten Staaten. Separat gibt es eine Diskussion, die die Begründung für Präsident Trumps Schlag gegen Kuba in Frage stellt und rechtliche sowie strategische Implikationen debattiert.",
+          "summary_easy": "Ethan Wyttenbach spielt Eishockey für die USA. Er ist gut. Es gibt auch eine Diskussion darüber, warum Trump Kuba angegriffen hat. War das richtig?",
           "links": [
             {
-              "title": "'State terrorism'... | https://www.politico.com/news/2026/12/28/europe-slams-trumps-attack-on-cuba-as-state-terrorism",
-              "url": "https://www.politico.com/news/2026/12/28/europe-slams-trumps-attack-on-cuba-as-state-terrorism"
+              "title": "Cuba poses no threat to the US, so why did Trump order this illegal, reckless strike?",
+              "url": "https://www.thejournal.ie/readme/larry-donnelly-column-us-strike-trump-cuba-7270864-Dec2026/"
             }
           ]
         }
@@ -190,68 +190,32 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Celebrity Outing, Python Package Release, and Singapore Cyberhack",
-          "headline_de": "Promi-Ausflug, Python-Paket-Veröffentlichung und Cyberangriff in Singapur",
-          "headline_easy": "Eine Sängerin ist mit ihrer Schwester unterwegs. Ein neues Computer-Programm ist da. Eine Bank in Singapur wurde gehackt.",
-          "summary_en": "Singer Myleene Klass was seen enjoying an outing with her sister Jessie. In the tech world, the 'owrep' Python package has been added to PyPI. Meanwhile, Maybank Singapore experienced unauthorized transfers following a cyberattack.",
-          "summary_de": "Sängerin Myleene Klass wurde bei einem Ausflug mit ihrer Schwester Jessie gesehen. In der Tech-Welt wurde das Python-Paket 'owrep' zu PyPI hinzugefügt. Unterdessen erlebte die Maybank Singapore nach einem Cyberangriff unbefugte Überweisungen.",
-          "summary_easy": "Myleene Klass hat Zeit mit ihrer Schwester verbracht. Ein neues Computer-Programm namens 'owrep' ist jetzt verfügbar. Eine Bank in Singapur hatte einen Hackerangriff. Geld wurde gestohlen.",
+          "headline_en": "British Couple's Plight in Iran and Global Market Movements",
+          "headline_de": "Notlage eines britischen Paares im Iran und globale Marktbewegungen",
+          "headline_easy": "Ein Paar aus England ist im Iran im Gefängnis. Die Börsen sind nervös.",
+          "summary_en": "A British couple imprisoned in Iran has appealed for their release in a letter, highlighting their difficult situation. This news comes amidst fluctuations in global stock markets, with S&P 500 futures showing little movement.",
+          "summary_de": "Ein britisches Paar, das im Iran inhaftiert ist, hat in einem Brief um seine Freilassung gebeten, was ihre schwierige Situation unterstreicht. Diese Nachricht kommt inmitten von Schwankungen an den globalen Aktienmärkten, wobei die S&P 500 Futures wenig Bewegung zeigten.",
+          "summary_easy": "Ein Paar aus England sitzt im Iran im Gefängnis. Sie wollen frei sein. Die Börsen in der Welt bewegen sich wenig.",
           "links": [
             {
-              "title": "Myleene Klass whoops with delight as she enjoys a rare outing with her lookalike sister Jessie at Winter Wonderland",
-              "url": "https://www.dailymail.com/tvshowbiz/article-16397349/Myleene-Klass-whoops-delight-enjoys-rare-outing-lookalike-sister-Jessie-Winter-Wonderland.html"
-            },
-            {
-              "title": "owrep added to PyPI",
-              "url": "https://pypi.org/project/owrep/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "Bollywood Box Office Success, Celebrity Outing, and Tech Development",
-          "headline_de": "Bollywood-Kinoerfolg, Promi-Ausflug und technische Entwicklung",
-          "headline_easy": "Ein Film aus Indien war sehr erfolgreich. Eine Sängerin ist mit ihrer Schwester unterwegs. Ein neues Computer-Programm ist da.",
-          "summary_en": "The Shah Rukh Khan starrer 'King' has achieved significant box office success, earning USD 12.60 million overseas and substantial domestic revenue. In other news, Myleene Klass was spotted on an outing with her sister, and the 'owrep' Python package was released on PyPI.",
-          "summary_de": "Der Starfilm 'King' mit Shah Rukh Khan war an den Kinokassen sehr erfolgreich und hat im Ausland 12,60 Millionen US-Dollar und im Inland erhebliche Einnahmen erzielt. In anderen Nachrichten wurde Myleene Klass bei einem Ausflug mit ihrer Schwester gesehen, und das Python-Paket 'owrep' wurde auf PyPI veröffentlicht.",
-          "summary_easy": "Ein indischer Film namens 'King' war sehr erfolgreich an den Kinokassen. Myleene Klass hat Zeit mit ihrer Schwester verbracht. Ein neues Computer-Programm namens 'owrep' ist jetzt verfügbar.",
-          "links": [
-            {
-              "title": "King Box Office Collections: Shah Rukh Khan starrer scores USD 12.60 million overseas and Rs 316 crore worldwide",
-              "url": "https://www.pinkvilla.com/entertainment/box-office/box-office-shah-rukh-khans-king-fetches-usd-12-50-million-overseas-grosses-rs-314-crore-worldwide-1407174"
+              "title": "British couple jailed in Iran plead for release in letter",
+              "url": "https://www.cbsnews.com/news/iran-british-couple-jailed-plead-release-craig-lindsay-foreman/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Vietnam's Crypto Exchange License, Conflict Data, and LPG Prices",
-          "headline_de": "Vietnams Krypto-Börsenlizenz, Konfliktdaten und LPG-Preise",
-          "headline_easy": "Vietnam gibt Lizenzen für Krypto-Börsen. Es gibt Zahlen über Kriege. Die Preise für Gas steigen.",
-          "summary_en": "Vietnam has issued its first crypto exchange license, setting a 30-day clock for SCEX. Global conflict statistics for 2026 are presented, offering insights into geopolitical instability. Additionally, LPG under-recovery for oil companies has risen for the third consecutive month.",
-          "summary_de": "Vietnam hat seine erste Lizenz für eine Krypto-Börse erteilt und setzt für SCEX eine Frist von 30 Tagen. Globale Konfliktstatistiken für 2026 werden vorgestellt und bieten Einblicke in die geopolitische Instabilität. Zusätzlich ist die Unterdeckung bei LPG für Ölunternehmen den dritten Monat in Folge gestiegen.",
-          "summary_easy": "Vietnam hat eine neue Lizenz für Krypto-Börsen. Es gibt Zahlen über Kriege. Die Preise für Gas sind gestiegen.",
+          "headline_en": "Asia-Pacific Markets Rise on Tech Sector Recovery; US Futures Slide on Cuba Bombing",
+          "headline_de": "Asien-Pazifik-Märkte steigen wegen Erholung des Technologiesektors; US-Futures fallen wegen Kuba-Bombardierung",
+          "headline_easy": "Aktien in Asien steigen. Aktien in Amerika fallen wegen Kuba.",
+          "summary_en": "Asia-Pacific markets experienced a rise, driven by a recovery in the technology sector. This contrasts with U.S. stock futures which slid following the bombing in Cuba, impacting airline shares.",
+          "summary_de": "Die Märkte im asiatisch-pazifischen Raum verzeichneten einen Anstieg, angetrieben durch eine Erholung im Technologiesektor. Dies steht im Gegensatz zu den US-Aktien-Futures, die nach der Bombardierung Kubas zurückgingen und Fluggesellschaftsaktien beeinträchtigten.",
+          "summary_easy": "Die Börsen in Asien sind besser. Der Technik-Bereich hilft. In Amerika fallen die Aktien, weil Kuba bombardiert wurde.",
           "links": [
             {
-              "title": "Vietnam’s First Crypto Exchange License Puts SCEX on a 30-Day Clock",
-              "url": "https://www.dcforecasts.com/regulation/vietnam-first-crypto-exchange-license-scex/"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "Stablecoin Market Trends, Bollywood Box Office, and Celebrity News",
-          "headline_de": "Stablecoin-Markttrends, Bollywood-Boxoffice und Promi-Nachrichten",
-          "headline_easy": "Stablecoins werden beliebter. Ein Film aus Indien war sehr erfolgreich. Eine Sängerin ist mit ihrer Schwester unterwegs.",
-          "summary_en": "The stablecoin market in 2026 saw increased Wall Street involvement as supply tightened. 'King,' a Bollywood film, achieved significant box office success internationally. In lifestyle news, Myleene Klass was seen enjoying an outing with her sister.",
-          "summary_de": "Der Stablecoin-Markt im Jahr 2026 verzeichnete eine verstärkte Beteiligung der Wall Street bei knapper werdendem Angebot. 'King', ein Bollywood-Film, erzielte international bedeutende Kassenerfolge. In Lifestyle-Nachrichten wurde Myleene Klass bei einem Ausflug mit ihrer Schwester gesehen.",
-          "summary_easy": "Viele Leute kaufen Stablecoins. Ein indischer Film namens 'King' war sehr erfolgreich. Myleene Klass hat Zeit mit ihrer Schwester verbracht.",
-          "links": [
-            {
-              "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-              "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks"
+              "title": "Asia-Pacific higher on tech sector's recovery",
+              "url": "https://biztoc.com/x/221c607d56accae4"
             }
           ]
         }
@@ -264,72 +228,88 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Football Player Praises, Celebrity's Age-Defying Tips, and Stablecoin Market Analysis",
-          "headline_de": "Fußballspieler lobt, Promi-Tipps gegen das Altern und Analyse des Stablecoin-Marktes",
-          "headline_easy": "Ein Fußballtrainer lobt seine Spieler. Eine Schauspielerin gibt Tipps für junges Aussehen. Stablecoins werden wichtiger.",
-          "summary_en": "Chelsea's Frank Lampard has praised three of his players for their performance. Actress Sienna Miller's methods for maintaining a youthful appearance at 45 are explored. In finance, the stablecoin market in 2026 is analyzed, noting increased Wall Street interest as supply decreases.",
-          "summary_de": "Chelseas Frank Lampard lobte drei seiner Spieler für ihre Leistung. Die Methoden der Schauspielerin Sienna Miller, ihr jugendliches Aussehen mit 45 Jahren zu bewahren, werden untersucht. Im Finanzwesen wird der Stablecoin-Markt im Jahr 2026 analysiert, wobei das erhöhte Interesse der Wall Street bei sinkendem Angebot festgestellt wird.",
-          "summary_easy": "Frank Lampard ist zufrieden mit seinen Fußballspielern. Sienna Miller gibt Tipps, wie sie jung aussieht. Stablecoins werden wichtiger für Geld.",
+          "headline_en": "London Bag Theft Hotspot and Premier League Match Broadcasts",
+          "headline_de": "Hotspot für Taschendiebstahl in London und Übertragungen von Premier League Spielen",
+          "headline_easy": "In London werden viele Taschen gestohlen. Man kann ein Fußballspiel im Fernsehen sehen.",
+          "summary_en": "Borough Market in London has become a hotspot for bag thefts, prompting police action. In sports news, information is available on how to watch the Tottenham vs. Brighton Premier League match in the USA.",
+          "summary_de": "Borough Market in London ist zu einem Hotspot für Taschendiebstähle geworden, was polizeiliche Maßnahmen erfordert. Im Sportbereich gibt es Informationen darüber, wie das Premier League Spiel Tottenham gegen Brighton in den USA verfolgt werden kann.",
+          "summary_easy": "In London gibt es viele Taschendiebe. Die Polizei ist dort. Man kann auch ein Fußballspiel sehen.",
           "links": [
             {
-              "title": "'They're Champions League-level players!' - Frank Lampard names the Chelsea trio that tore Coventry apart",
-              "url": "https://www.goal.com/en-us/news/frank-lampard-chelsea-players-joao-pedro-morgan-rogers-cole-palmer-coventry-city/blt99ebc6decd08cbd9"
+              "title": "How Borough Market became a hotspot for bag thefts: Met Police target thieves preying on tourists as 30 bags stolen across London every day",
+              "url": "https://www.dailymail.com/news/article-16399035/How-Borough-Market-hotspot-bag-thefts-Met-Police-target-thieves-preying-tourists-30-bags-stolen-London-day.html"
             },
             {
-              "title": "As Sienna Miller turns 45, a look at everything the star does to maintain her youthful looks and age-defying figure",
-              "url": "https://www.dailymail.com/tvshowbiz/article-16385693/Sienna-Miller-turns-45-maintain-youthful-looks-age-defying-figure.html"
+              "title": "How to watch Tottenham vs Brighton match in the USA: Live stream and TV for 2026-27 Premier League",
+              "url": "https://worldsoccertalk.com/watch-on-us-tv/how-to-watch-tottenham-vs-brighton-match-in-the-usa-live-stream-and-tv-for-2026-27-premier-league/"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Celebrity Kids in Sports, Football Player Praise, and Celebrity Health Tips",
-          "headline_de": "Promi-Kinder im Sport, Lob für Fußballspieler und Gesundheitstipps für Prominente",
-          "headline_easy": "Kinder von Promis sind Sportler. Ein Fußballtrainer lobt seine Spieler. Eine Schauspielerin gibt Tipps für junges Aussehen.",
-          "summary_en": "A list of celebrity kids who have become professional athletes is presented. In sports news, Frank Lampard praised Chelsea's trio. Additionally, insights are offered into Sienna Miller's routines for maintaining her appearance.",
-          "summary_de": "Eine Liste von Promi-Kindern, die Profisportler geworden sind, wird vorgestellt. In Sportnachrichten lobte Frank Lampard das Trio des FC Chelsea. Zusätzlich werden Einblicke in die Routinen von Sienna Miller zur Erhaltung ihres Aussehens gegeben.",
-          "summary_easy": "Manche Kinder von berühmten Eltern sind selbst Sportler. Frank Lampard lobt seine Fußballspieler. Sienna Miller gibt Tipps, wie man jung bleibt.",
+          "headline_en": "UK Cautions on US Cuba Strikes; Global Business and Economic Perspectives",
+          "headline_de": "Großbritannien warnt vor US-Kuba-Schlägen; Globale Geschäfts- und Wirtschaftsperspektiven",
+          "headline_easy": "Großbritannien unterstützt die Angriffe auf Kuba nicht. Es gibt Nachrichten über Geschäfte und Wirtschaft.",
+          "summary_en": "The UK's minister stated that Britain 'can’t support' U.S. strikes on Cuba, adding to international reactions. The article also touches on what Black Americans need to know about the U.S. attacks on Cuba, providing a broader economic and social context.",
+          "summary_de": "Der britische Minister erklärte, dass Großbritannien US-Schläge auf Kuba 'nicht unterstützen kann', was zu internationalen Reaktionen führt. Der Artikel befasst sich auch damit, was schwarze Amerikaner über die US-Angriffe auf Kuba wissen müssen, und bietet einen breiteren wirtschaftlichen und sozialen Kontext.",
+          "summary_easy": "Großbritannien sagt: 'Wir mögen die Angriffe auf Kuba nicht.' Es gibt auch Informationen für schwarze Amerikaner über die Angriffe. Das ist wichtig für die Wirtschaft.",
           "links": [
             {
-              "title": "10 Celebrity Kids Who Became Professional Athletes",
-              "url": "https://people.com/celebrity-kids-who-became-professional-athletes-12393431"
+              "title": "UK’s minister says Britain ‘can’t support’ US strikes on Cuba",
+              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/uk-minister-says-britain-can-t-support-us-strikes-on-cuba"
+            },
+            {
+              "title": "What Black Americans Need to Know About the U.S. Attacks on Cuba",
+              "url": "https://www.theroot.com/what-black-americans-need-to-know-about-the-u-s-attack-2000141987"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Global Shares Advance Amidst Losses in US Tech Stocks Following Cuba Strikes; UK Diverges on Cuba Policy",
+          "headline_de": "Weltweite Aktien steigen trotz Verlusten bei US-Technologieaktien nach Kuba-Schlägen; Großbritannien weicht bei Kuba-Politik ab",
+          "headline_easy": "Die Börsen weltweit steigen. Die Aktien von Technik-Firmen in Amerika fallen. Großbritannien ist nicht einverstanden mit den Angriffen auf Kuba.",
+          "summary_en": "World shares are advancing despite losses seen in U.S. technology stocks, which were affected by strikes on Cuba. The UK has indicated that it cannot support these U.S. actions, highlighting a divergence in international stances.",
+          "summary_de": "Weltweite Aktien steigen trotz Verlusten bei US-Technologieaktien, die von Schlägen gegen Kuba betroffen waren. Das Vereinigte Königreich hat signalisiert, dass es diese US-Aktionen nicht unterstützen kann, was auf eine Abweichung in den internationalen Haltungen hinweist.",
+          "summary_easy": "Die Börsen auf der ganzen Welt sind gut. Aktien in Amerika, die mit Technik zu tun haben, fallen. Großbritannien sagt, dass es die Angriffe auf Kuba nicht unterstützt.",
+          "links": [
+            {
+              "title": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+              "url": "https://abcnews.com/US/wireStory/world-shares-advance-despite-losses-us-technology-stocks-139227786"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Stablecoin Market Trends, Car Model Obituaries, and Historical State Papers",
-          "headline_de": "Stablecoin-Markttrends, Auto-Modell-Nachrufe und historische Staatsdokumente",
-          "headline_easy": "Stablecoins werden beliebter. Autos sind nicht mehr da. Alte Dokumente erzählen Geschichten.",
-          "summary_en": "The stablecoin market saw increased Wall Street interest in 2026 as supply tightened. A look back at popular car models that were discontinued in 2026, including the Ford Focus and BMW Z4, is presented. Insights from 2026 State Papers reveal details on topics ranging from Israeli relations to Iraqi payment issues.",
-          "summary_de": "Der Stablecoin-Markt verzeichnete im Jahr 2026 ein erhöhtes Interesse der Wall Street bei sinkendem Angebot. Ein Rückblick auf beliebte Automodelle, die im Jahr 2026 eingestellt wurden, darunter der Ford Focus und der BMW Z4, wird vorgestellt. Erkenntnisse aus den Staatsdokumenten von 2026 beleuchten Themen von israelischen Beziehungen bis hin zu irakischen Zahlungsproblemen.",
-          "summary_easy": "Im Jahr 2026 gab es mehr Interesse an Stablecoins. Viele Autos, wie der Ford Focus, werden nicht mehr hergestellt. Alte Papiere erzählen von wichtigen Ereignissen.",
+          "headline_en": "Markets React to Cuba Strike; LAES Stock Surges with $100M Expansion Plan for 2027",
+          "headline_de": "Märkte reagieren auf Kuba-Schlag; LAES-Aktie steigt mit 100-Millionen-Dollar-Expansionsplan für 2027",
+          "headline_easy": "Die Börsen reagieren auf den Angriff auf Kuba. Eine Firma namens LAES hat viel Geld für das nächste Jahr.",
+          "summary_en": "Markets are showing a muted reaction to the U.S. strike on Cuba, with some analyses questioning the necessity of the action. In business news, LAES stock has risen following a $100 million commitment for U.S. expansion, with 2027 anticipated as a defining year.",
+          "summary_de": "Die Märkte reagieren verhalten auf den US-Schlag gegen Kuba, wobei einige Analysen die Notwendigkeit der Maßnahme in Frage stellen. In den Geschäftsnachrichten ist die LAES-Aktie nach einer Zusage von 100 Millionen US-Dollar für die Expansion in den USA gestiegen, wobei 2027 als entscheidendes Jahr erwartet wird.",
+          "summary_easy": "Die Börsen finden den Angriff auf Kuba nicht sehr wichtig. Eine Firma namens LAES bekommt 100 Millionen Dollar für mehr Fabriken. 2027 soll ein wichtiges Jahr sein.",
           "links": [
             {
-              "title": "The 2026 car obituary: Ten popular models that died this year including the Ford Focus and BMW Z4",
-              "url": "https://www.dailymail.com/money/cars/article-16351507/The-2026-car-obituary-Ten-popular-models-died-year-including-Ford-Focus-BMW-Z4.html"
+              "title": "LAES Stock Rises Overnight: SEALSQ Commits $100M For US Expansion — ‘2027 Will Be A Defining Year’ For Quantum-Secure World",
+              "url": "https://biztoc.com/x/ff79471ba33cfaf9"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "NBA Player Tribute, Hockey Team's Coaching Plans, and Cuba Strike News",
-          "headline_de": "NBA-Spieler-Tribut, Pläne des Hockey-Teams und Nachrichten zum Kuba-Schlag",
-          "headline_easy": "Ein NBA-Spieler bekommt ein Video. Ein Hockey-Trainer hatte Pläne. Der Präsident greift Kuba an.",
-          "summary_en": "NBA player Jonathan Kuminga received a tribute video from the Warriors, sparking reactions. The Hockey world questions coach Jim Hiller's plans for rookie Ben Danford before his firing. Meanwhile, President Epstein is reported to have authorized strikes against Cuba.",
-          "summary_de": "NBA-Spieler Jonathan Kuminga erhielt ein Tributvideo von den Warriors, was Reaktionen auslöste. Die Hockey-Welt hinterfragt die Pläne von Trainer Jim Hiller für den Rookie Ben Danford vor seiner Entlassung. Unterdessen genehmigte Präsident Epstein Berichten zufolge Schläge gegen Kuba.",
-          "summary_easy": "Ein Video ehrt den NBA-Spieler Jonathan Kuminga. Ein Hockey-Trainer hatte Pläne für einen jungen Spieler. Der Präsident hat gesagt, man soll Kuba angreifen.",
+          "headline_en": "Global Tech Stocks Affected by Cuba Strikes; Chess Tournament Gains International Standing",
+          "headline_de": "Globale Tech-Aktien von Kuba-Schlägen betroffen; Schachturnier erhält internationale Anerkennung",
+          "headline_easy": "Die Technik-Börsen weltweit sind betroffen. Ein Schach-Turnier wird wichtiger.",
+          "summary_en": "Global stock markets saw advancements despite a dip in U.S. technology stocks following strikes on Cuba. In sports, the Tata Steel Chess India Tournament has been included in the FIDE Circuit, elevating its global standing.",
+          "summary_de": "Die globalen Aktienmärkte verzeichneten Fortschritte trotz eines Rückgangs der US-Technologieaktien nach Schlägen gegen Kuba. Im Sport wurde das Tata Steel Chess India Tournament in den FIDE-Circuit aufgenommen, was seinen globalen Stellenwert erhöht.",
+          "summary_easy": "Die Technik-Aktien sind gefallen, weil Amerika Kuba angegriffen hat. Aber die Börsen weltweit sind trotzdem gut. Ein Schach-Turnier ist jetzt wichtiger.",
           "links": [
             {
-              "title": "“How Many Minutes Did Kerr Approve For This” – NBA World Reacts as Jonathan Kuminga Gets a Tribute Video From Warriors Despite Messy Exit",
-              "url": "https://collegefootballnetwork.com/nba/how-many-minutes-did-kerr-approve-for-this-nba-world-reacts-as-jonathan-kuminga-gets-a-tribute-video-from-warriors-despite-messy-exit/"
-            },
-            {
-              "title": "'Haven't Thought That Far': What Was Jim Hiller's Plan For Maple Leafs Rookie Ben Danford Before Firing?",
-              "url": "https://thehockeynews.com/nhl/toronto-maple-leafs/latest-news/havent-thought-that-far-what-is-maple-leafs-coach-jim-hillers-plan-for-rookie-ben-danford"
+              "title": "FIDE Circuit Inclusion Elevates Tata Steel Chess India Tournament",
+              "url": "https://www.rediff.com/sports/report/tata-steel-chess-india-joins-fide-circuit-elevating-global-chess/20261229.htm"
             }
           ]
         }
@@ -340,27 +320,27 @@
     "wahlperiode": 21,
     "sitzung": 119,
     "url": "https://dserver.bundestag.de/btp/21/21119.pdf",
-    "summary_en": "The 119th session of the German Bundestag on December 18, 2026, addressed several key legislative items. A significant portion of the session was dedicated to the second and third readings of a bill concerning IP address storage and the expansion of data collection powers in criminal proceedings, stemming from government draft (Drucksachen 21/6581, 21/7154, 21/9929) and a report from the Budget Committee (Drucksache 21/9930). Speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Federal Minister Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Federal Minister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), and Boris Rhein (Ministerpräsident, Hessen). The session also deliberated on social policy issues, including recommendations from the Committee on Labour and Social Affairs regarding motions from Die Linke. These motions concerned preventing further increases to the standard retirement age, enabling penalty-free retirement for the long-term insured, and maintaining early access to part-time retirement from age 55 (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Further debates involved proposals to fully include Bundestag members in the statutory pension insurance, with contributions from Die Linke (Drucksachen 21/2708, 21/6852) and BÜNDNIS 90/DIE GRÜNEN (Drucksache 21/9887). The session also included a debate on strengthening medical registers and improving their data utilization (Drucksache 21/5922, 21/9932), with contributions from various parties, and a proposal from the AfD for a national mortality register for research purposes and for the disclosure of raw data from clinical drug trials (Drucksachen 21/1749, 21/2229, 21/9932). Finally, a proposal from BÜNDNIS 90/DIE GRÜNEN for an immediate firecracker ban for New Year's Eve was discussed alongside a related motion from Die Linke on local regulations for private fireworks (Drucksachen 21/2909, 21/3968). Namentliche Abstimmungen (roll-call votes) were held on multiple items.",
-    "summary_de": "Die 119. Sitzung des Deutschen Bundestages am 18. Dezember 2026 befasste sich mit mehreren wichtigen Gesetzesvorhaben. Ein wesentlicher Teil der Sitzung war der zweiten und dritten Beratung eines Gesetzesentwurfs zur IP-Adressspeicherung und zur Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren gewidmet, basierend auf einem Regierungsentwurf (Drucksachen 21/6581, 21/7154, 21/9929) und einem Bericht des Haushaltsausschusses (Drucksache 21/9930). Es sprachen Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD) und Boris Rhein (Ministerpräsident, Hessen). Des Weiteren wurden sozialpolitische Themen erörtert, einschließlich der Beschlussempfehlungen des Ausschusses für Arbeit und Soziales zu Anträgen der Fraktion Die Linke. Diese Anträge betrafen die Verhinderung einer weiteren Anhebung der Regelaltersgrenze, den abschlagsfreien Renteneintritt für besonders langjährig Versicherte und die Beibehaltung der Altersteilzeit ab 55 Jahren (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Weiterhin wurden Vorschläge zur vollständigen Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung diskutiert, mit Beiträgen von Die Linke (Drucksachen 21/2708, 21/6852) und BÜNDNIS 90/DIE GRÜNEN (Drucksache 21/9887). Die Sitzung beinhaltete auch eine Debatte zur Stärkung von Medizinregistern und zur Verbesserung der Datennutzung (Drucksache 21/5922, 21/9932) mit Beiträgen verschiedener Fraktionen sowie einen Antrag der AfD zur Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke und zur Offenlegung von Rohdaten klinischer Prüfungen (Drucksachen 21/1749, 21/2229, 21/9932). Abschließend wurde ein Antrag von BÜNDNIS 90/DIE GRÜNEN für ein sofortiges Böller-Verbot zu Silvester erörtert, verbunden mit einem entsprechenden Antrag der Linken zu lokalen Regeln für privates Feuerwerk (Drucksachen 21/2909, 21/3968). Zu mehreren Tagesordnungspunkten fanden namentliche Abstimmungen statt.",
-    "summary_easy": "Am Freitag, dem 18. Dezember 2026, fand eine Sitzung des Bundestages statt. Die Abgeordneten sprachen über ein neues Gesetz. Es geht um das Speichern von Internet-Adressen. Das soll bei der Verbrechensbekämpfung helfen. Viele Politiker sagten ihre Meinung. Darunter waren Vertreter von SPD, AfD, CDU/CSU, Grünen und der Linken. Es gab auch eine Debatte über das Rentenalter. Die Linke möchte, dass die Rente nicht später beginnt. Sie wollen auch, dass Rentner früher abschlagsfrei Rente bekommen. Auch über die Rente von Abgeordneten wurde gesprochen. Man sprach über Medizin-Register. Diese sollen helfen, Daten besser zu nutzen. Es gab auch eine Diskussion über Feuerwerk zu Silvester. Einige wollen ein Verbot. Es gab auch Abstimmungen über diese Themen.",
+    "summary_en": "The 119th session of the German Bundestag on December 18, 2026, began with a supplementary agenda item before addressing several key legislative proposals. A major focus was the second and third reading of a bill concerning IP address storage and enhanced data collection powers in criminal proceedings, presented by the Federal Government. Speakers from SPD, AfD, CDU/CSU, BÜNDNIS 90/DIE GRÜNEN, and Die Linke debated the bill, with ministers from BMJV and BMI also participating. The session also included reports and debates on social policy matters, specifically addressing proposals from Die Linke regarding the retirement age, pension benefits for long-term insured individuals, and part-time retirement options. Furthermore, a proposal by Die Linke to fully integrate Bundestag members into the statutory pension insurance was discussed, as was a similar proposal from BÜNDNIS 90/DIE GRÜNEN. The Bundestag also deliberated on motions from the AfD concerning the establishment of a national mortality register for research and the disclosure of raw data from clinical drug trials. Additionally, a debate took place regarding fireworks regulations, with a proposal from BÜNDNIS 90/DIE GRÜNEN for a 'firecracker ban now' and a counter-proposal from Die Linke for local rules on private fireworks. Specific speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident Hessen), Thomas Fetsch (AfD), Susanne Hierl (CDU/CSU), Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Sarah Vollath (Die Linke), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), Dr. Hendrik Streeck (CDU/CSU), Heidi Reichinnek (Die Linke), Pascal Reddig (CDU/CSU), Andreas Audretsch (BÜNDNIS 90/DIE GRÜNEN), Stephan Brandner (AfD), Angelika Glöckner (SPD), Thomas Silberhorn (CDU/CSU), Sandra Carstensen (CDU/CSU), Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (BÜNDNIS 90/DIE GRÜNEN), Stella Merendino (Die Linke), Dr. Michael Kaufmann (AfD), Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN). Several roll-call votes were held and their results were recorded, but the specific outcomes for each vote were not detailed in this excerpt.",
+    "summary_de": "Die 119. Sitzung des Deutschen Bundestages am 18. Dezember 2026 begann mit einem Zusatzpunkt zur Tagesordnung, bevor mehrere wichtige Gesetzesvorhaben beraten wurden. Ein Hauptaugenmerk lag auf der zweiten und dritten Beratung eines Gesetzesentwurfs zur IP-Adressenspeicherung und zur Weiterentwicklung von Datenerhebungsbefugnissen im Strafverfahren, eingebracht von der Bundesregierung. Abgeordnete von SPD, AfD, CDU/CSU, BÜNDNIS 90/DIE GRÜNEN und Die Linke diskutierten das Gesetz; auch Ministerien des Innern und der Justiz waren vertreten. Des Weiteren fanden Berichte und Debatten zu sozialpolitischen Themen statt, insbesondere zu Anträgen der Linken bezüglich des Renteneintrittsalters, abschlagsfreier Renten für besonders langjährig Versicherte und der Ermöglichung von Altersteilzeit. Ebenso wurde ein Antrag der Linken zur vollständigen Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung sowie ein ähnlicher Antrag von BÜNDNIS 90/DIE GRÜNEN erörtert. Der Bundestag befasste sich zudem mit Anträgen der AfD zur Einrichtung eines nationalen Mortalitätsregisters und zur Offenlegung von Rohdaten klinischer Prüfungen. Weiterhin wurde über Feuerwerksregelungen debattiert, mit einem Antrag von BÜNDNIS 90/DIE GRÜNEN für einen „Böllerstopp jetzt“ und einem Gegenantrag der Linken zu lokalen Regeln für privates Feuerwerk. Zahlreiche namentliche Abstimmungen fanden statt, deren Ergebnisse ausgewiesen wurden, jedoch ohne detaillierte Angaben zu den einzelnen Abstimmungsergebnissen in diesem Auszug.",
+    "summary_easy": "Am Freitag, dem 18. Dezember 2026, tagte der Bundestag. Die Abgeordneten sprachen über neue Gesetze. Ein wichtiges Thema war die Speicherung von Internet-Adressen. Das soll der Polizei helfen, Verbrechen aufzuklären. Es gab viele Meinungen von verschiedenen Parteien. Auch die Regierung erklärte ihre Sicht. Dann ging es um die Rente. Die Linke forderte, dass man früher in Rente gehen kann. Auch Abgeordnete sollen mehr in die Rentenversicherung einzahlen. Die AfD wollte neue Register für Krankheiten und Daten von Medikamenten. Außerdem sprachen die Abgeordneten über Feuerwerk. Manche wollen es ganz verbieten. Andere wollen eigene Regeln in den Städten. Es gab mehrere Abstimmungen über diese Themen. Die Ergebnisse der Abstimmungen stehen im Protokoll.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "During the Edo period in Japan, sumptuary laws dictated which fabrics and colors geisha could wear. These regulations were so strict that geisha's attire served as a visual indicator of their social standing and marital status, with certain patterns and dyes reserved for courtesans of higher ranks.",
-      "fact_de": "Während der Edo-Zeit in Japan schrieben Kleiderordnungen vor, welche Stoffe und Farben Geishas tragen durften. Diese Vorschriften waren so streng, dass die Kleidung von Geishas als visueller Indikator für ihren sozialen Status und ihren Familienstand diente, wobei bestimmte Muster und Farbstoffe höheren Kurtisanenrängen vorbehalten waren.",
-      "fact_easy": "In Japan durften Geishas nicht alle Kleider tragen. Es gab Regeln für Stoffe und Farben. Die Kleidung zeigte, wie wichtig die Geisha war.",
-      "category": "Fashion",
-      "source_title": "Geisha: The Secret Life of Japanese Courtesans",
-      "source_url": "https://www.metmuseum.org/blogs/now-at-the-met/2019/geisha-secret-life-japanese-courtesans"
+      "fact_en": "The iconic red carpet, a symbol of luxury and celebrity, has roots in ancient Greek theater where plays were performed on crimson-dyed cloth. This tradition was popularized in modern times by Cecil B. DeMille's 1922 film 'The Ten Commandments,' which featured a red carpet leading to a palace entrance.",
+      "fact_de": "Der ikonische rote Teppich, ein Symbol für Luxus und Berühmtheit, hat seine Wurzeln im antiken griechischen Theater, wo Stücke auf karminrot gefärbtem Stoff aufgeführt wurden. Diese Tradition wurde in der modernen Zeit durch Cecil B. DeMilles Film 'Die Zehn Gebote' von 1922 populär gemacht, der einen roten Teppich zeigte, der zu einem Palasteingang führte.",
+      "fact_easy": "Der rote Teppich ist ein Zeichen für Luxus. Schon im alten Griechenland gab es rote Stoffe für Theater. Ein berühmter Film machte den roten Teppich im Kino bekannt.",
+      "category": "Traditions",
+      "source_title": "The Surprising History of the Red Carpet - Smithsonian Magazine",
+      "source_url": "https://www.smithsonianmag.com/smart-news/surprising-history-red-carpet-180957752/"
     },
     {
-      "fact_en": "The 'Pilgrim's Kiss' was a tradition where crusaders returning from the Holy Land would kiss the ground upon their arrival in Europe. This act was a symbolic gesture of gratitude for their safe return and a testament to their arduous journey and devout faith.",
-      "fact_de": "Der 'Pilgerkuss' war eine Tradition, bei der Kreuzfahrer, die aus dem Heiligen Land zurückkehrten, bei ihrer Ankunft in Europa den Boden küssten. Dieser Akt war eine symbolische Geste der Dankbarkeit für ihre sichere Rückkehr und ein Beweis für ihre beschwerliche Reise und ihren frommen Glauben.",
-      "fact_easy": "Kreuzfahrer, die aus dem Heiligen Land zurückkamen, küssten den Boden. Sie waren dankbar, dass sie sicher zurück waren. Das zeigte ihren Glauben.",
+      "fact_en": "During the Dutch Golden Age, tulips were so highly prized that a speculative bubble known as 'Tulip Mania' caused their prices to skyrocket to astronomical levels. At the peak of the mania in 1637, some single tulip bulbs were trading for more than ten times the annual income of skilled craftsmen, making it one of the earliest recorded speculative bubbles.",
+      "fact_de": "Während des niederländischen Goldenen Zeitalters waren Tulpen so begehrt, dass eine Spekulationsblase namens 'Tulpenmanie' ihre Preise auf astronomische Höhen trieb. Auf dem Höhepunkt der Manie im Jahr 1637 wurden einige einzelne Tulpenzwiebeln für mehr als das Zehnfache des Jahreseinkommens von Fachhandwerkern gehandelt, was sie zu einer der frühesten dokumentierten Spekulationsblasen machte.",
+      "fact_easy": "Tulpen waren in den Niederlanden sehr wertvoll. Es gab die 'Tulpenmanie'. Die Preise für Tulpen waren extrem hoch. Manche Zwiebeln kosteten so viel wie zehn Jahre Arbeit.",
       "category": "Traditions",
-      "source_title": "The Crusades: A New History",
-      "source_url": "https://www.britannica.com/event/Crusades"
+      "source_title": "Tulip Mania - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Tulip_mania"
     }
   ],
   "frankfurt": {
@@ -368,32 +348,32 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "MSV Duisburg Secures Player, Judge Appeals Sentence, TÜV Warns of Fireworks",
-        "headline_de": "MSV Duisburg sichert Spieler, Richter legt Revision ein, TÜV warnt vor Feuerwerk",
-        "headline_easy": "Ein Fußball-Club hat einen neuen Spieler. Ein Richter hat eine Strafe bekommen und legt Berufung ein. Der TÜV warnt vor Silvester-Feuerwerk.",
-        "summary_en": "MSV Duisburg has signed Sanoussy Ba. In legal news, a convicted judge has filed an appeal against his sentence. Separately, TÜV is issuing urgent warnings about 'firebirds' (a type of firework) ahead of New Year's Eve.",
-        "summary_de": "Der MSV Duisburg hat Sanoussy Ba verpflichtet. In einer juristischen Meldung legt ein verurteilter Richter Revision ein. Der TÜV warnt außerdem dringend vor den sogenannten 'Feuervögeln' zu Silvester.",
-        "summary_easy": "Der Fußball-Club MSV Duisburg hat einen neuen Spieler bekommen. Ein Richter hat eine Strafe und will das nicht akzeptieren. Der TÜV sagt: Seien Sie vorsichtig bei Silvester-Feuerwerk.",
+        "headline_en": "Eintracht Frankfurt Goalkeeper Kaua Santos Makes Decision Amidst Team Demotion",
+        "headline_de": "Eintracht-Torwart Kaua Santos trifft Entscheidung trotz Degradierung",
+        "headline_easy": "Der Torwart Kaua Santos von Eintracht Frankfurt hat eine Entscheidung getroffen.",
+        "summary_en": "Despite being demoted, Eintracht Frankfurt's goalkeeper Kaua Santos is training diligently during the winter break, preparing to be ready when needed. Meanwhile, FSV Frankfurt is set to begin their preparation for 2027 on January 11th, with several test matches scheduled before a Hessenpokal quarter-final in February.",
+        "summary_de": "Trotz seiner Degradierung trainiert Eintracht-Torwart Kaua Santos in der Winterpause täglich, um bereit zu sein, wenn er gebraucht wird. Der FSV Frankfurt startet seine Vorbereitung auf das Jahr 2027 am 11. Januar mit mehreren Testspielen vor dem Hessenpokal-Viertelfinale im Februar.",
+        "summary_easy": "Kaua Santos ist Torwart bei Eintracht Frankfurt. Er trainiert viel in der Pause. Der FSV Frankfurt beginnt am 11. Januar mit dem Training. Es gibt auch Fußball-Spiele.",
         "links": [
           {
-            "title": "Transfer-Ticker: Offiziell: Vom Abstiegskampf ins Aufstiegsrennen – MSV Duisburg schnappt sich Ba",
-            "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-MSV-Duisburg-verpflichtet-Sanoussy-Ba-nach-Braunschweig-Aus-abloesefrei-id31684582.html"
+            "title": "Kaua Santos trifft Frankfurt-Entscheidung: Trotz Degradierung lässt sich Kaua Santos nicht hängen.",
+            "url": "https://www.bild.de/sport/regionalsport/eintracht-frankfurt-torwart-kaua-santos-trifft-entscheidung-6b337cfda11b8fcd3184d270"
           },
           {
-            "title": "Gefährlicher Silvester-Trend: Warum der TÜV jetzt dringend vor „Feuervögeln“ warnt",
-            "url": "https://www.chip.de/news/hobby-freizeit/gefaehrlicher-silvester-trend-warum-der-tuev-jetzt-dringend-vor-feuervoegeln-warnt_7787ee85-8587-4f33-8639-2ecc641c178a.html"
+            "title": "So startet der FSV Frankfurt ins Jahr 2027: Am 11. Januar startet der FSV Frankfurt in die Vorbereitung.",
+            "url": "https://www.bild.de/sport/fussball/fsv-frankfurt-vier-testspiele-vor-dem-pflichtspielstart-6b33959d0da46a4fa150eca0"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Judge Appeals Sentence, E-Scooter Rider Injured, Eintracht Frankfurt Player Becomes Father",
-        "headline_de": "Richter legt Revision ein, E-Scooter-Fahrerin verletzt, Eintracht-Frankfurt-Spieler wird Vater",
-        "headline_easy": "Ein Richter hat eine Strafe bekommen und legt Berufung ein. Eine Frau auf einem E-Scooter ist gestürzt und verletzt. Ein Fußball-Spieler ist Vater von Zwillingen geworden.",
-        "summary_en": "A judge has filed an appeal against his conviction for sexual harassment. In local incidents, an intoxicated e-scooter rider crashed in Frankfurt, and Eintracht Frankfurt player Ansgar Knauff welcomed twins.",
-        "summary_de": "Ein verurteilter Richter hat Revision gegen seine Strafe wegen sexueller Belästigung eingelegt. In lokalen Vorfällen stürzte eine alkoholisierte E-Scooter-Fahrerin in Frankfurt, und Eintracht-Frankfurt-Spieler Ansgar Knauff wurde Vater von Zwillingen.",
-        "summary_easy": "Ein Mann, der verurteilt wurde, weil er Mädchen sexuell belästigt haben soll, legt Berufung ein. Eine Frau auf einem E-Scooter ist in Frankfurt gestürzt. Der Fußball-Spieler Ansgar Knauff hat Zwillinge bekommen.",
+        "headline_en": "Rhein-Main Liveblog: Judge Appeals Sentence for Sexual Harassment, E-Scooter Rider Falls in Frankfurt",
+        "headline_de": "Rhein-Main-Liveblog: Verurteilter Richter legt Revision ein, E-Scooter-Fahrerin stürzt in Frankfurt",
+        "headline_easy": "Ein Richter legt Berufung ein wegen sexueller Belästigung. Eine Frau mit E-Scooter ist in Frankfurt gestürzt.",
+        "summary_en": "The Rhein-Main Liveblog reports on a convicted judge appealing his sentence for sexual harassment and an incident where an intoxicated e-scooter rider fell in Frankfurt. Additionally, Eintracht Frankfurt player Ansgar Knauff has become a father to twins shortly after Christmas.",
+        "summary_de": "Das Rhein-Main-Liveblog berichtet über die Revision eines verurteilten Richters wegen sexueller Belästigung und einen Sturz einer alkoholisierten E-Scooter-Fahrerin in Frankfurt. Außerdem wurde Eintracht-Spieler Ansgar Knauff kurz nach Weihnachten Vater von Zwillingen.",
+        "summary_easy": "In Frankfurt gab es einen Unfall mit einem E-Scooter. Ein Richter hat eine Berufung gemacht. Der Fußballspieler Ansgar Knauff ist Vater von Zwillingen geworden.",
         "links": [
           {
             "title": "Rhein-Main-Liveblog: Sexuelle Belästigung: Verurteilter Richter legt Revision ein",
@@ -408,12 +388,12 @@
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Judge Appeals Sentence, E-Scooter Rider Injured, Eintracht Frankfurt Player Becomes Father",
-        "headline_de": "Richter legt Revision ein, E-Scooter-Fahrerin verletzt, Eintracht-Frankfurt-Spieler wird Vater",
-        "headline_easy": "Ein Richter hat eine Strafe bekommen und legt Berufung ein. Eine Frau auf einem E-Scooter ist gestürzt und verletzt. Ein Fußball-Spieler ist Vater von Zwillingen geworden.",
-        "summary_en": "A judge has appealed his conviction for sexual harassment. In local news, an intoxicated e-scooter rider crashed in Frankfurt, and Eintracht Frankfurt player Ansgar Knauff celebrated the birth of twins.",
-        "summary_de": "Ein verurteilter Richter legt Revision gegen seine Strafe ein. Eine alkoholisierte E-Scooter-Fahrerin stürzte in Frankfurt. Eintracht-Frankfurt-Spieler Ansgar Knauff hat Grund zur Freude, da er Vater von Zwillingen geworden ist.",
-        "summary_easy": "Ein Richter hat eine Strafe bekommen und legt Berufung ein. Eine Frau auf einem E-Scooter ist in Frankfurt gestürzt. Der Fußball-Spieler Ansgar Knauff hat Zwillinge bekommen. Das ist eine schöne Nachricht.",
+        "headline_en": "Rhein-Main Liveblog: Judge Appeals Sexual Harassment Sentence; Eintracht Star Knauff Welcomes Twins",
+        "headline_de": "Rhein-Main-Liveblog: Richter legt Revision ein, Eintracht-Star Knauff wird Vater von Zwillingen",
+        "headline_easy": "Ein Richter legt Berufung ein wegen sexueller Belästigung. Der Fußballspieler Ansgar Knauff hat Zwillinge bekommen.",
+        "summary_en": "The Rhein-Main Liveblog covers a judge's appeal against a sexual harassment conviction and reports that Eintracht Frankfurt player Ansgar Knauff has become a father to twins.",
+        "summary_de": "Das Rhein-Main-Liveblog berichtet über die Revision eines verurteilten Richters wegen sexueller Belästigung und die freudige Nachricht, dass Eintracht-Spieler Ansgar Knauff Vater von Zwillingen geworden ist.",
+        "summary_easy": "In den Nachrichten steht, dass ein Richter eine Berufung macht. Ein Fußballspieler namens Ansgar Knauff hat jetzt zwei Kinder bekommen.",
         "links": [
           {
             "title": "Rhein-Main-Liveblog: Sexuelle Belästigung: Verurteilter Richter legt Revision ein",
@@ -428,12 +408,12 @@
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Judge Appeals Sentence, E-Scooter Rider Injured, Eintracht Frankfurt Player Becomes Father",
-        "headline_de": "Richter legt Revision ein, E-Scooter-Fahrerin verletzt, Eintracht-Frankfurt-Spieler wird Vater",
-        "headline_easy": "Ein Richter hat eine Strafe bekommen und legt Berufung ein. Eine Frau auf einem E-Scooter ist gestürzt und verletzt. Ein Fußball-Spieler ist Vater von Zwillingen geworden.",
-        "summary_en": "A judge has filed an appeal against his sentence for sexual harassment. In local incidents, an intoxicated e-scooter rider crashed in Frankfurt. On a positive note, Eintracht Frankfurt player Ansgar Knauff has become a father to twins.",
-        "summary_de": "Ein verurteilter Richter legt Revision gegen seine Strafe ein. Eine alkoholisierte E-Scooter-Fahrerin stürzte in Frankfurt. Eintracht-Frankfurt-Spieler Ansgar Knauff hat positive Nachrichten zu verkünden: Er ist Vater von Zwillingen geworden.",
-        "summary_easy": "Ein Richter hat eine Strafe bekommen und will das nicht akzeptieren. Eine Frau auf einem E-Scooter ist in Frankfurt gestürzt. Der Fußball-Spieler Ansgar Knauff hat Zwillinge bekommen. Das ist eine schöne Nachricht für ihn.",
+        "headline_en": "Rhein-Main Liveblog: Sexual Harassment Appeal, E-Scooter Incident, and Knauff's Twins",
+        "headline_de": "Rhein-Main-Liveblog: Revision nach sexueller Belästigung, E-Scooter-Vorfall und Knauffs Zwillinge",
+        "headline_easy": "Im Rhein-Main-Liveblog geht es um einen Richter mit einer Berufung und einen E-Scooter-Unfall. Der Spieler Ansgar Knauff hat Zwillinge bekommen.",
+        "summary_en": "The Rhein-Main Liveblog reports on a convicted judge appealing a sexual harassment sentence and an incident involving an intoxicated e-scooter rider falling in Frankfurt. Separately, Eintracht star Ansgar Knauff has joyfully welcomed twins.",
+        "summary_de": "Das Rhein-Main-Liveblog informiert über die Revision eines verurteilten Richters wegen sexueller Belästigung und einen Vorfall mit einer gestürzten E-Scooter-Fahrerin in Frankfurt. Eintracht-Star Ansgar Knauff freut sich über die Geburt seiner Zwillinge.",
+        "summary_easy": "Die Nachrichten berichten von einem Richter, der Berufung einlegt. Ein Mann mit einem E-Scooter ist in Frankfurt gestürzt. Der Fußballspieler Ansgar Knauff hat jetzt zwei Kinder.",
         "links": [
           {
             "title": "Rhein-Main-Liveblog: Sexuelle Belästigung: Verurteilter Richter legt Revision ein",
