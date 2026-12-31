@@ -1,5 +1,5 @@
 {
-  "date": "Wednesday, December 30 2026",
+  "date": "Thursday, December 31 2026",
   "sections": [
     {
       "category": "Germany",
@@ -8,64 +8,48 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "Loch Ness Monster Sightings Reach Record High, Will 2027 Be the Year of Discovery?",
-          "headline_de": "Sichtungen des Monsters von Loch Ness erreichen Rekordhoch: Wird 2027 das Jahr der Entdeckung?",
-          "headline_easy": "Mehr Leute sehen das Monster von Loch Ness. Wird 2027 das Jahr, in dem wir es finden?",
-          "summary_en": "Sightings of the Loch Ness Monster have reached a record high, with 15 glimpses reported this year. This surge in reported sightings raises hopes that 2027 could be the year the elusive creature is finally found.",
-          "summary_de": "Sichtungen des Monsters von Loch Ness haben einen Rekord erreicht, mit 15 Berichten in diesem Jahr. Dieser Anstieg der gemeldeten Sichtungen weckt Hoffnungen, dass 2027 das Jahr sein könnte, in dem das schwer fassbare Wesen endlich gefunden wird.",
-          "summary_easy": "Leute sehen das Monster von Loch Ness sehr oft. Es gab 15 Sichtungen dieses Jahr. Viele hoffen, dass das Monster 2027 gefunden wird.",
+          "headline_en": "Far-right AfD Support Expected to Grow in Germany Amidst Societal Shifts",
+          "headline_de": "Unterstützung für die rechtsextreme AfD wird in Deutschland inmitten gesellschaftlicher Veränderungen voraussichtlich wachsen",
+          "headline_easy": "Die AfD ist eine rechte Partei. Viele Leute denken, mehr Leute werden sie in Deutschland wählen. Das passiert, weil es Veränderungen im Land gibt.",
+          "summary_en": "A significant portion of Germans anticipate an increase in support for the far-right AfD party. This trend is emerging amidst broader societal changes within the country.",
+          "summary_de": "Ein erheblicher Teil der Deutschen erwartet einen Anstieg der Unterstützung für die rechtsextreme AfD. Dieser Trend zeichnet sich inmitten breiterer gesellschaftlicher Veränderungen im Land ab.",
+          "summary_easy": "Viele Deutsche glauben, dass die AfD mehr Wähler bekommt. Es gibt viele Änderungen in Deutschland. Deshalb wählen mehr Leute die rechte Partei.",
           "links": [
             {
-              "title": "Will 2027 be the year we finally find Nessie? Loch Ness Monster sightings are at a record high - with 15 glimpses reported this year",
-              "url": "https://www.dailymail.com/sciencetech/article-16360193/Loch-Ness-Monster-sightings-record-high.html"
+              "title": "Germany news: Most expect far-right AfD support to grow",
+              "url": "https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715"
             }
           ]
         },
         {
           "type": "Business",
           "emoji": "💼",
-          "headline_en": "Waterneed Project Launched on PyPI, Signaling New Developments in the Tech Sector",
-          "headline_de": "Projekt Waterneed auf PyPI gestartet, was auf neue Entwicklungen im Technologiesektor hindeutet",
-          "headline_easy": "Das Projekt 'Waterneed' ist jetzt auf PyPI. Das zeigt neue Dinge im Technik-Bereich.",
-          "summary_en": "The 'waterneed' project has been added to PyPI, marking a new development in the technology sector. This release indicates ongoing advancements and new tools becoming available for developers.",
-          "summary_de": "Das Projekt 'waterneed' wurde zu PyPI hinzugefügt und markiert damit eine neue Entwicklung im Technologiesektor. Diese Veröffentlichung deutet auf Fortschritte und neue Werkzeuge für Entwickler hin.",
-          "summary_easy": "Das Projekt 'Waterneed' ist jetzt auf PyPI. Das ist neu in der Technik. Entwickler können neue Werkzeuge nutzen.",
+          "headline_en": "German Business Bank Accounts: Opening Requirements and Costs Detailed",
+          "headline_de": "Geschäftskonten in Deutschland: Eröffnungsanforderungen und Kosten im Detail",
+          "headline_easy": "Wie man ein Geschäftskonto in Deutschland bekommt. Was man braucht und wie viel es kostet.",
+          "summary_en": "Information is available regarding the process and costs associated with opening a business bank account in Germany. The article outlines who is eligible and the associated fees.",
+          "summary_de": "Es gibt Informationen über den Prozess und die Kosten für die Eröffnung eines Geschäftskontos in Deutschland. Der Artikel beschreibt, wer berechtigt ist und welche Gebühren anfallen.",
+          "summary_easy": "Dieser Artikel erklärt, wie man ein Konto für seine Firma in Deutschland eröffnet. Man erfährt, wer ein Konto bekommen kann und was es kostet.",
           "links": [
             {
-              "title": "waterneed added to PyPI",
-              "url": "https://pypi.org/project/waterneed/"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "US Stock Futures Slide Amidst Cuba Bombing and International Relations Concerns",
-          "headline_de": "US-Aktien-Futures fallen inmitten der Kuba-Bombardierung und internationaler Bedenken",
-          "headline_easy": "US-Aktien werden billiger. Es gab eine Bombardierung in Kuba. Trump ist nicht zufrieden.",
-          "summary_en": "U.S. stock futures are experiencing a decline, influenced by the recent bombing in Cuba. Airline shares are particularly affected, and President Trump has expressed frustration over a perceived lack of international support.",
-          "summary_de": "US-Aktien-Futures verzeichnen einen Rückgang, beeinflusst durch die jüngste Bombardierung in Kuba. Fluggesellschaftsaktien sind besonders betroffen, und Präsident Trump hat seine Frustration über mangende internationale Unterstützung geäußert.",
-          "summary_easy": "Aktien in Amerika werden weniger wert. Eine Bombe fiel in Kuba. Trump ist darüber nicht froh. Er sagt, andere Länder helfen nicht.",
-          "links": [
-            {
-              "title": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump rails against lack of international support",
-              "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron/"
+              "title": "Business Bank Account in Germany: Who Can Open One and What It Costs",
+              "url": "https://venturevillage.eu/business-bank-account-germany/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Economic Digest: Snapshot of Nepal's Business News and Market Trends",
-          "headline_de": "Wirtschaftsnachrichten: Ein Überblick über Nepals Geschäftsnachrichten und Markttrends",
-          "headline_easy": "Nachrichten über Geschäfte in Nepal. Hier ist ein Überblick.",
-          "summary_en": "This economic digest provides a snapshot of business news from Nepal, offering insights into the country's market trends. It aims to give readers a quick understanding of the economic landscape.",
-          "summary_de": "Dieser Wirtschaftsnachrichten-Überblick gibt einen Einblick in die Geschäftsnachrichten aus Nepal und beleuchtet die Markttrends des Landes. Er soll den Lesern ein schnelles Verständnis der wirtschaftlichen Lage vermitteln.",
-          "summary_easy": "Hier gibt es Nachrichten über Geschäfte in Nepal. Man kann sehen, wie es dem Markt geht. Das hilft, die Wirtschaft zu verstehen.",
+          "headline_en": "Market Analysts Eyeing Difficult Year Ahead, Cabinet Decisions, and Green Vote Impact",
+          "headline_de": "Marktanalysten blicken auf ein schwieriges Jahr voraus, Kabinettsentscheidungen und die Auswirkungen der grünen Stimmen",
+          "headline_easy": "Experten sehen ein schweres Jahr für die Wirtschaft. Wichtige Entscheidungen im Kabinett und die Stimmen der Grünen sind wichtig.",
+          "summary_en": "Market observers are anticipating a challenging year, with attention focused on upcoming cabinet decisions and the influence of the 'green vote'. Other topics include luxury goods and AI's role.",
+          "summary_de": "Marktbeobachter erwarten ein schwieriges Jahr, wobei die Aufmerksamkeit auf bevorstehende Kabinettsentscheidungen und den Einfluss der 'grünen Stimmen' gerichtet ist. Weitere Themen sind Luxusgüter und die Rolle von KI.",
+          "summary_easy": "Experten denken, das nächste Jahr wird schwer für die Wirtschaft. Wahlen und die Politik der grünen Partei sind wichtig. Auch teure Taschen und KI werden besprochen.",
           "links": [
             {
-              "title": "Economic Digest: A Snapshot of Nepal’s Business News",
-              "url": "https://english.khabarhub.com/2026/29/581314/"
+              "title": "The difficult year ahead, the Cabinet and the “green vote” of No Confidence, the “miracle” Samaras is hoping for, the very expensive handbags and ChatGPT",
+              "url": "https://en.protothema.gr/2026/12/30/the-difficult-year-ahead-the-cabinet-and-the-green-vote-of-no-confidence-the-miracle-samaras-is-hoping-for-the-very-expensive-handbags-and-chatgpt/"
             }
           ]
         }
@@ -78,32 +62,56 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "British Bus Company's Electric Bus Trial and a Discussion on State Intervention",
-          "headline_de": "Testlauf von Elektro-Bussen eines britischen Unternehmens und eine Diskussion über staatliche Eingriffe",
-          "headline_easy": "Eine Bus-Firma in England testet E-Busse. Es gibt auch eine Diskussion über die Regierung.",
-          "summary_en": "A major British bus company is trialing 100 electric buses, facing challenges in their implementation. The article also touches upon a theoretical discussion regarding statism and mass immigration.",
-          "summary_de": "Ein großes britisches Busunternehmen testet 100 Elektro-Busse und stößt dabei auf Herausforderungen. Der Artikel berührt auch eine theoretische Diskussion über Etatismus und Masseneinwanderung.",
-          "summary_easy": "Eine große Bus-Firma in England testet 100 E-Busse. Es gibt Probleme. Der Artikel spricht auch über den Staat und viele Einwanderer.",
+          "headline_en": "Dexter: Resurrection Season 3 Featured in Daily Entertainment News",
+          "headline_de": "Dexter: Resurrection Staffel 3 in den täglichen Unterhaltungsnachrichten",
+          "headline_easy": "Die neue Staffel von Dexter ist in den Nachrichten. Sie heißt 'Resurrection'.",
+          "summary_en": "The latest entertainment news highlights Season 3 of 'Dexter: Resurrection'. The update provides a recap of daily pop culture and media events.",
+          "summary_de": "Die neuesten Unterhaltungsnachrichten beleuchten Staffel 3 von 'Dexter: Resurrection'. Das Update bietet eine Zusammenfassung täglicher Popkultur- und Medienereignisse.",
+          "summary_easy": "Die täglichen Nachrichten für Unterhaltung berichten über die dritte Staffel von Dexter. Sie heißt 'Resurrection'.",
           "links": [
             {
-              "title": "This Is What Happened When Britain's Biggest Bus Company Tried To Plug In 100 Electric Buses",
-              "url": "https://www.zerohedge.com/energy/what-happened-when-britains-biggest-bus-company-tried-plug-100-electric-buses"
+              "title": "Dexter: Resurrection Season 3 In The Daily LITG, 30th December 2026",
+              "url": "https://bleedingcool.com/tv/dexter-resurrection-season-3-in-the-daily-litg-30th-december-2026/"
             }
           ]
         },
         {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "European Markets Open Higher Amid Geopolitical Tensions; UK Statement on Cuba Strikes",
-          "headline_de": "Europäische Märkte eröffnen höher inmitten geopolitischer Spannungen; britische Erklärung zu Kuba-Schlägen",
-          "headline_easy": "Die Börsen in Europa sind besser. Es gibt Spannungen in der Welt. Großbritannien sagt nichts zu den Angriffen auf Kuba.",
-          "summary_en": "European stock markets opened mostly higher, with geopolitical tensions being a key focus. In related news, Britain's Foreign Secretary stated that the UK cannot support U.S. strikes on Cuba.",
-          "summary_de": "Europäische Aktienmärkte eröffneten größtenteils höher, wobei geopolitische Spannungen im Fokus standen. In verwandten Nachrichten erklärte die britische Außenministerin, dass das Vereinigte Königreich US-Schläge auf Kuba nicht unterstützen könne.",
-          "summary_easy": "Die Börsen in Europa sind heute gut. Die Welt hat Probleme. Großbritannien unterstützt die Angriffe auf Kuba nicht.",
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "LNG Tanker Routes Shift Amidst US Strikes on Cuba; Wall Street Eyes Rate Hike Clues",
+          "headline_de": "LNG-Tankerrouten ändern sich inmitten US-Angriffen auf Kuba; Wall Street blickt auf Hinweise zur Zinserhöhung",
+          "headline_easy": "Schiffe mit Flüssigerdgas ändern ihre Route wegen US-Angriffen auf Kuba. Die Börse wartet auf Infos zur Zinswende.",
+          "summary_en": "Two LNG tankers altered course from the Florida Straits following US strikes on Cuba. Meanwhile, Wall Street is seeking signals regarding potential interest rate hikes.",
+          "summary_de": "Zwei LNG-Tanker änderten ihre Route aus der Straße von Florida nach US-Angriffen auf Kuba. Unterdessen sucht die Wall Street nach Signalen bezüglich möglicher Zinserhöhungen.",
+          "summary_easy": "Zwei Schiffe mit Flüssigerdgas fahren nicht mehr durch die Straße von Florida. Das passiert nach Angriffen der USA auf Kuba. An der Börse hoffen Leute auf Infos zu neuen Zinsen.",
           "links": [
             {
-              "title": "Europe opens mostly higher, geopolitical tensions in focus",
-              "url": "https://biztoc.com/x/05980f94502ca59d"
+              "title": "Two LNG Tankers Alter Course From Florida Straits After US Strikes on Cuba: Data Shows",
+              "url": "https://www.insurancejournal.com/news/international/2026/12/30/897461.htm"
+            },
+            {
+              "title": "Wall Street looks for clues on next rate hike",
+              "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Seasonal Rally Falters: Traders Brace for Potential Market Downturn",
+          "headline_de": "Saisonale Rallye stockt: Händler bereiten sich auf mögliche Marktabschwächung vor",
+          "headline_easy": "Die Börse hatte in letzter Zeit gute Tage. Aber jetzt sind die Händler nervös. Es könnte schlechter werden.",
+          "summary_en": "Traders are on edge as the expected seasonal rally shows signs of faltering, with some concerned about a potential market downturn. This sentiment follows a period of positive performance.",
+          "summary_de": "Händler sind nervös, da die erwartete saisonale Rallye Anzeichen von Stocken zeigt, und einige sind besorgt über einen möglichen Marktabschwung. Diese Stimmung folgt auf eine Phase positiver Performance.",
+          "summary_easy": "Die Börse lief gut. Aber jetzt sind Händler besorgt. Sie denken, die Kurse könnten fallen. Manche nennen es 'Bären' auf dem Markt.",
+          "links": [
+            {
+              "title": "‘If Santa Claus should fail to call, bears may come to Broad and Wall’: Traders on edge as seasonal rally falters",
+              "url": "https://fortune.com/2026/12/30/stocks-if-santa-claus-should-fail-to-call-bears-may-come-to-broad-and-wall/"
+            },
+            {
+              "title": "Atlantic Canada’s lobster industry looks ahead to combat climate change",
+              "url": "https://www.cbc.ca/news/canada/nova-scotia/climate-change-atlantic-canada-lobster-industry-looks-ahead-9.7470975"
             }
           ]
         }
@@ -116,68 +124,52 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "US Hockey Talent Ethan Wyttenbach Shines on Road to 2027 World Junior Championship",
-          "headline_de": "US-Eishockeytalent Ethan Wyttenbach glänzt auf dem Weg zur U20-Weltmeisterschaft 2027",
-          "headline_easy": "Ein junger Eishockey-Spieler aus den USA heißt Ethan Wyttenbach. Er ist gut auf dem Weg zur WM 2027.",
-          "summary_en": "Ethan Wyttenbach is making a significant impact as he progresses towards the 2027 World Junior Championship, representing the United States. His performance highlights emerging talent in American hockey.",
-          "summary_de": "Ethan Wyttenbach leistet bedeutende Fortschritte auf dem Weg zur U20-Weltmeisterschaft 2027 und vertritt die Vereinigten Staaten. Seine Leistung unterstreicht aufstrebende Talente im amerikanischen Eishockey.",
-          "summary_easy": "Ethan Wyttenbach spielt gut Eishockey für Amerika. Er ist auf dem Weg zur Weltmeisterschaft für junge Spieler im Jahr 2027.",
+          "headline_en": "Flydubai Co-Pilot Faces Trial for Attempted Murder and Hijacking",
+          "headline_de": "Flydubai-Co-Pilot steht wegen versuchten Mordes und Entführung vor Gericht",
+          "headline_easy": "Ein Co-Pilot von Flydubai muss sich vor Gericht verantworten. Er soll versucht haben, ein Flugzeug zu entführen und jemanden zu töten.",
+          "summary_en": "A co-pilot for flydubai is set to undergo trial for charges including attempted murder and hijacking. The legal proceedings are underway in the UAE.",
+          "summary_de": "Ein Co-Pilot von flydubai wird wegen Anklagen wegen versuchten Mordes und Entführung vor Gericht gestellt. Das Gerichtsverfahren findet in den VAE statt.",
+          "summary_easy": "Ein Co-Pilot von der Fluggesellschaft flydubai wird wegen schlimmer Verbrechen vor Gericht gestellt. Es geht um einen versuchten Mord und eine Flugzeugentführung.",
           "links": [
             {
-              "title": "2027 WJC Road to Gold: Ethan Wyttenbach Is Delivering for the United States",
-              "url": "https://sportsnaut.com/nhl/calgary-flames/2027-wjc-road-to-gold-ethan-wyttenbach"
+              "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+              "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking"
             }
           ]
         },
         {
           "type": "War",
           "emoji": "⚔️",
-          "headline_en": "US Actions in Cuba Under Scrutiny; Syria Normalization Talks Stall Amid US Push",
-          "headline_de": "US-Aktionen in Kuba unter Beobachtung; Syrien-Normalisierungsgespräche stocken inmitten des US-Vorstoßes",
-          "headline_easy": "Die USA machen etwas in Kuba. Syrien und Israel reden nicht über Frieden. Trump kritisiert die Welt.",
-          "summary_en": "U.S. actions in Cuba are a subject of debate, with President Trump criticizing the international community. Meanwhile, normalization talks between Syria and Israel are not progressing despite U.S. efforts. Britain has stated it cannot support U.S. strikes on Cuba.",
-          "summary_de": "US-Aktionen in Kuba sind Gegenstand von Debatten, wobei Präsident Trump die internationale Gemeinschaft kritisiert. Unterdessen kommen Normalisierungsgespräche zwischen Syrien und Israel trotz Bemühungen der USA nicht voran. Großbritannien hat erklärt, dass es US-Schläge auf Kuba nicht unterstützen kann.",
-          "summary_easy": "Die USA tun etwas in Kuba. Syrien und Israel sprechen nicht miteinander. Großbritannien sagt, dass es die Angriffe auf Kuba nicht mag.",
+          "headline_en": "Russia Fires Missiles on Kyiv Hours Before New Year Truce; Deadly Strikes Exchanged with Ukraine",
+          "headline_de": "Russland feuert Raketen auf Kiew Stunden vor Neujahrswaffenruhe; tödliche Schläge mit der Ukraine ausgetauscht",
+          "headline_easy": "Russland schießt Raketen auf Kiew kurz vor Silvester. Russland und die Ukraine tauschen heftige Angriffe aus.",
+          "summary_en": "Russia launched missile attacks on Kyiv shortly before a planned New Year truce. The exchange of deadly strikes between Russia and Ukraine continues.",
+          "summary_de": "Russland startete Raketenangriffe auf Kiew kurz vor einer geplanten Neujahrswaffenruhe. Der Austausch tödlicher Schläge zwischen Russland und der Ukraine dauert an.",
+          "summary_easy": "Kurz vor dem neuen Jahr hat Russland Raketen auf Kiew abgeschossen. Russland und die Ukraine greifen sich gegenseitig an.",
           "links": [
             {
-              "title": "Syria ‘nowhere near’ normalization talks with Israel amid US push",
-              "url": "https://www.hurriyetdailynews.com/syria-nowhere-near-normalization-talks-with-israel-amid-us-push-231149"
+              "title": "Russia fires missiles on Kiev hours before New Year truce",
+              "url": "https://www.hurriyetdailynews.com/russia-fires-missiles-on-kiev-hours-before-new-year-truce-231200"
             },
             {
-              "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says"
+              "title": "Russia, Ukraine exchange deadly strikes hours before New Year truce",
+              "url": "https://punchng.com/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "US Stock Futures Decline Following Cuba Bombing; Markets React to U.S. Actions",
-          "headline_de": "US-Aktien-Futures fallen nach Kuba-Bombardierung; Märkte reagieren auf US-Aktionen",
-          "headline_easy": "Aktien in Amerika werden billiger. Es gab eine Bombardierung in Kuba. Die Börsen sind ruhig.",
-          "summary_en": "U.S. stock futures have slid, with airline shares being impacted by the bombing in Cuba. President Trump has voiced concerns about international support. Despite the strike on Cuba, markets are reportedly shrugging off the event.",
-          "summary_de": "US-Aktien-Futures sind gefallen, wobei Fluggesellschaftsaktien von der Bombardierung Kubas betroffen sind. Präsident Trump hat Bedenken hinsichtlich der internationalen Unterstützung geäußert. Trotz des Schlags gegen Kuba scheinen die Märkte die Ereignisse zu ignorieren.",
-          "summary_easy": "Aktien in Amerika werden weniger wert. Es gab einen Angriff auf Kuba. Die Börsen sind nicht sehr aufgeregt.",
+          "headline_en": "Reckitt Baby Formula Recall: US$425 Million Payout for Claims",
+          "headline_de": "Rückruf von Reckitt-Babynahrung: 425 Millionen US-Dollar für Schadensersatz",
+          "headline_easy": "Eine Babynahrung von Reckitt wurde zurückgerufen. Viele Leute bekommen jetzt Geld, bis zu 425 Millionen Dollar.",
+          "summary_en": "Reckitt is set to pay up to US$425 million to settle over 15,000 US baby formula claims related to a product recall. This settlement addresses concerns stemming from the recalled formula.",
+          "summary_de": "Reckitt wird bis zu 425 Millionen US-Dollar zahlen, um über 15.000 US-Ansprüche bezüglich Babynahrung im Zusammenhang mit einem Produktrückruf beizulegen. Diese Einigung adressiert Bedenken aufgrund der zurückgerufenen Babynahrung.",
+          "summary_easy": "Die Firma Reckitt zahlt viel Geld, weil ihre Babynahrung zurückgerufen wurde. Über 15.000 Menschen bekommen Geld. Das sind bis zu 425 Millionen Dollar.",
           "links": [
             {
-              "title": "Markets shrug off U.S. strike on Cuba",
-              "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
-            }
-          ]
-        },
-        {
-          "type": "Technology",
-          "emoji": "💻",
-          "headline_en": "US Hockey Prospect Wyttenbach's Rise Amidst Discussion on Cuba Strike Rationale",
-          "headline_de": "Aufstieg des US-Eishockey-Talents Wyttenbach inmitten der Diskussion über die Begründung des Kuba-Schlags",
-          "headline_easy": "Ein Eishockey-Spieler aus den USA ist gut. Es gibt auch Fragen zu den Angriffen auf Kuba.",
-          "summary_en": "Ethan Wyttenbach is performing well as he heads towards the 2027 World Junior Championship for the United States. Separately, there's a discussion questioning the rationale behind President Trump's strike on Cuba, with legal and strategic implications being debated.",
-          "summary_de": "Ethan Wyttenbach zeigt gute Leistungen auf dem Weg zur U20-Weltmeisterschaft 2027 für die Vereinigten Staaten. Separat gibt es eine Diskussion, die die Begründung für Präsident Trumps Schlag gegen Kuba in Frage stellt und rechtliche sowie strategische Implikationen debattiert.",
-          "summary_easy": "Ethan Wyttenbach spielt Eishockey für die USA. Er ist gut. Es gibt auch eine Diskussion darüber, warum Trump Kuba angegriffen hat. War das richtig?",
-          "links": [
-            {
-              "title": "Cuba poses no threat to the US, so why did Trump order this illegal, reckless strike?",
-              "url": "https://www.thejournal.ie/readme/larry-donnelly-column-us-strike-trump-cuba-7270864-Dec2026/"
+              "title": "Reckitt baby formula recall: US$425 million set for payout",
+              "url": "https://www.ctvnews.ca/business/article/reckitt-to-pay-up-to-us425-million-to-settle-over-15000-us-baby-formula-claims/"
             }
           ]
         }
@@ -190,32 +182,52 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "British Couple's Plight in Iran and Global Market Movements",
-          "headline_de": "Notlage eines britischen Paares im Iran und globale Marktbewegungen",
-          "headline_easy": "Ein Paar aus England ist im Iran im Gefängnis. Die Börsen sind nervös.",
-          "summary_en": "A British couple imprisoned in Iran has appealed for their release in a letter, highlighting their difficult situation. This news comes amidst fluctuations in global stock markets, with S&P 500 futures showing little movement.",
-          "summary_de": "Ein britisches Paar, das im Iran inhaftiert ist, hat in einem Brief um seine Freilassung gebeten, was ihre schwierige Situation unterstreicht. Diese Nachricht kommt inmitten von Schwankungen an den globalen Aktienmärkten, wobei die S&P 500 Futures wenig Bewegung zeigten.",
-          "summary_easy": "Ein Paar aus England sitzt im Iran im Gefängnis. Sie wollen frei sein. Die Börsen in der Welt bewegen sich wenig.",
+          "headline_en": "El Niño's Impact and Asian Markets Under AI Scrutiny",
+          "headline_de": "El Niños Auswirkungen und asiatische Märkte unter KI-Prüfung",
+          "headline_easy": "Das Wetterphänomen El Niño wird das nächste Jahr beeinflussen. In Asien sind die Aktienmärkte wegen KI unsicher.",
+          "summary_en": "The impending 'super El Niño' is predicted to significantly shape the upcoming year, while Asian stock markets show hesitancy amid concerns related to Artificial Intelligence impacting chipmakers.",
+          "summary_de": "Der bevorstehende 'Super El Niño' wird voraussichtlich das kommende Jahr maßgeblich prägen, während die asiatischen Aktienmärkte angesichts von Bedenken im Zusammenhang mit künstlicher Intelligenz, die Chiphersteller betreffen, zögern.",
+          "summary_easy": "Das Wetterphänomen El Niño wird das nächste Jahr verändern. In Asien sind die Aktienmärkte nicht sicher. Das liegt an KI, die Chip-Firmen beeinflusst.",
           "links": [
             {
-              "title": "British couple jailed in Iran plead for release in letter",
-              "url": "https://www.cbsnews.com/news/iran-british-couple-jailed-plead-release-craig-lindsay-foreman/"
+              "title": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed - Investing.com",
+              "url": "https://slashdot.org/firehose.pl?op=view&id=187193656"
+            },
+            {
+              "title": "How the super El Niño will define 2027",
+              "url": "https://www.scientificamerican.com/article/how-the-super-el-nino-will-define-2027/"
             }
           ]
         },
         {
           "type": "Stocks & Markets",
           "emoji": "📈",
-          "headline_en": "Asia-Pacific Markets Rise on Tech Sector Recovery; US Futures Slide on Cuba Bombing",
-          "headline_de": "Asien-Pazifik-Märkte steigen wegen Erholung des Technologiesektors; US-Futures fallen wegen Kuba-Bombardierung",
-          "headline_easy": "Aktien in Asien steigen. Aktien in Amerika fallen wegen Kuba.",
-          "summary_en": "Asia-Pacific markets experienced a rise, driven by a recovery in the technology sector. This contrasts with U.S. stock futures which slid following the bombing in Cuba, impacting airline shares.",
-          "summary_de": "Die Märkte im asiatisch-pazifischen Raum verzeichneten einen Anstieg, angetrieben durch eine Erholung im Technologiesektor. Dies steht im Gegensatz zu den US-Aktien-Futures, die nach der Bombardierung Kubas zurückgingen und Fluggesellschaftsaktien beeinträchtigten.",
-          "summary_easy": "Die Börsen in Asien sind besser. Der Technik-Bereich hilft. In Amerika fallen die Aktien, weil Kuba bombardiert wurde.",
+          "headline_en": "Asian Markets Mixed Amid Economic Reports; Seasonal Rally Falters Globally",
+          "headline_de": "Asiatische Märkte gemischt inmitten von Wirtschaftsberichten; saisonale Rallye stockt weltweit",
+          "headline_easy": "Die Aktienmärkte in Asien sind gemischt. Es gibt neue Wirtschaftsberichte. Die gute Börsenzeit endet vielleicht.",
+          "summary_en": "Asian markets are trading with mixed performance influenced by various economic reports. Globally, a seasonal rally is faltering, causing traders to become cautious.",
+          "summary_de": "Die asiatischen Märkte handeln mit gemischter Performance, beeinflusst von verschiedenen Wirtschaftsberichten. Weltweit stockt eine saisonale Rallye, was Händler vorsichtig macht.",
+          "summary_easy": "In Asien sind die Aktienmärkte unterschiedlich. Es gibt neue Berichte über die Wirtschaft. Die Börse war gut, aber das könnte sich ändern.",
           "links": [
             {
-              "title": "Asia-Pacific higher on tech sector's recovery",
-              "url": "https://biztoc.com/x/221c607d56accae4"
+              "title": "Asian markets trade mixed amid economic reports",
+              "url": "https://biztoc.com/x/373eb3b9d60e36d7"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "RBI Chief Flags Cyber Risks Amid Financial Stability Concerns; El Niño and AI Impact Monitored",
+          "headline_de": "RBI-Chef warnt vor Cyberrisiken inmitten von Bedenken hinsichtlich der Finanzstabilität; El Niño und KI-Auswirkungen werden beobachtet",
+          "headline_easy": "Der Chef der indischen Zentralbank warnt vor Cyber-Gefahren. Er sagt, Sicherheit ist wichtig für Banken. El Niño und KI sind auch Themen.",
+          "summary_en": "The Reserve Bank of India governor has highlighted significant cyber risks, emphasizing that financial stability extends beyond balance sheets. Meanwhile, the El Niño phenomenon and AI's influence on chipmakers are key discussion points.",
+          "summary_de": "Der Gouverneur der indischen Zentralbank hat auf erhebliche Cyberrisiken hingewiesen und betont, dass die Finanzstabilität über Bilanzen hinausgeht. Unterdessen sind das El-Niño-Phänomen und der Einfluss von KI auf Chip-Hersteller wichtige Diskussionspunkte.",
+          "summary_easy": "Der Chef der Zentralbank in Indien spricht über Gefahren im Internet. Er sagt, dass Banken sicher sein müssen. Das Wetterphänomen El Niño und die Technik KI sind auch wichtig.",
+          "links": [
+            {
+              "title": "RBI chief flags cyber risks, says financial stability not just about balance sheets",
+              "url": "https://www.livemint.com/industry/banking/rbi-financial-stability-report-sanjay-malhotra-cyberattacks-incidents-axis-indian-banks-11798628485590.html"
             }
           ]
         }
@@ -228,88 +240,36 @@
         {
           "type": "Culture",
           "emoji": "🎭",
-          "headline_en": "London Bag Theft Hotspot and Premier League Match Broadcasts",
-          "headline_de": "Hotspot für Taschendiebstahl in London und Übertragungen von Premier League Spielen",
-          "headline_easy": "In London werden viele Taschen gestohlen. Man kann ein Fußballspiel im Fernsehen sehen.",
-          "summary_en": "Borough Market in London has become a hotspot for bag thefts, prompting police action. In sports news, information is available on how to watch the Tottenham vs. Brighton Premier League match in the USA.",
-          "summary_de": "Borough Market in London ist zu einem Hotspot für Taschendiebstähle geworden, was polizeiliche Maßnahmen erfordert. Im Sportbereich gibt es Informationen darüber, wie das Premier League Spiel Tottenham gegen Brighton in den USA verfolgt werden kann.",
-          "summary_easy": "In London gibt es viele Taschendiebe. Die Polizei ist dort. Man kann auch ein Fußballspiel sehen.",
+          "headline_en": "Powerful Images of 2026 Documented; El Niño's Impact on Crops and Digital 'Nutcracker'",
+          "headline_de": "Beeindruckende Bilder des Jahres 2026 dokumentiert; El Niños Auswirkungen auf Ernten und digitaler 'Nussknacker'",
+          "headline_easy": "Die besten Bilder des Jahres 2026 werden gezeigt. El Niño beeinflusst das Essen. Ein 'Nussknacker'-Ballett gibt es digital.",
+          "summary_en": "A review of the most powerful images of 2026, from political statements to cultural events, is presented. Separately, the impact of El Niño on crop yields and a digital 'Nutcracker' experience are discussed.",
+          "summary_de": "Eine Übersicht der wirkungsvollsten Bilder des Jahres 2026, von politischen Statements bis hin zu kulturellen Ereignissen, wird präsentiert. Separat werden die Auswirkungen von El Niño auf Ernteerträge und ein digitales 'Nussknacker'-Erlebnis diskutiert.",
+          "summary_easy": "Man sieht die besten Fotos von 2026. Das Wetterphänomen El Niño beeinflusst, was angebaut wird. Es gibt auch ein 'Nussknacker'-Ballett, das man digital sehen kann.",
           "links": [
             {
-              "title": "How Borough Market became a hotspot for bag thefts: Met Police target thieves preying on tourists as 30 bags stolen across London every day",
-              "url": "https://www.dailymail.com/news/article-16399035/How-Borough-Market-hotspot-bag-thefts-Met-Police-target-thieves-preying-tourists-30-bags-stolen-London-day.html"
+              "title": "The most powerful images of 2026: From Macron's Top Gun Aviators to flying dustbins - AFP's best photographs of the year",
+              "url": "https://www.dailymail.com/news/article-16401659/The-powerful-images-2026-Macrons-Gun-Aviators-flying-dustbins-AFPs-best-photographs-year.html"
             },
             {
-              "title": "How to watch Tottenham vs Brighton match in the USA: Live stream and TV for 2026-27 Premier League",
-              "url": "https://worldsoccertalk.com/watch-on-us-tv/how-to-watch-tottenham-vs-brighton-match-in-the-usa-live-stream-and-tv-for-2026-27-premier-league/"
-            }
-          ]
-        },
-        {
-          "type": "Business",
-          "emoji": "💼",
-          "headline_en": "UK Cautions on US Cuba Strikes; Global Business and Economic Perspectives",
-          "headline_de": "Großbritannien warnt vor US-Kuba-Schlägen; Globale Geschäfts- und Wirtschaftsperspektiven",
-          "headline_easy": "Großbritannien unterstützt die Angriffe auf Kuba nicht. Es gibt Nachrichten über Geschäfte und Wirtschaft.",
-          "summary_en": "The UK's minister stated that Britain 'can’t support' U.S. strikes on Cuba, adding to international reactions. The article also touches on what Black Americans need to know about the U.S. attacks on Cuba, providing a broader economic and social context.",
-          "summary_de": "Der britische Minister erklärte, dass Großbritannien US-Schläge auf Kuba 'nicht unterstützen kann', was zu internationalen Reaktionen führt. Der Artikel befasst sich auch damit, was schwarze Amerikaner über die US-Angriffe auf Kuba wissen müssen, und bietet einen breiteren wirtschaftlichen und sozialen Kontext.",
-          "summary_easy": "Großbritannien sagt: 'Wir mögen die Angriffe auf Kuba nicht.' Es gibt auch Informationen für schwarze Amerikaner über die Angriffe. Das ist wichtig für die Wirtschaft.",
-          "links": [
-            {
-              "title": "UK’s minister says Britain ‘can’t support’ US strikes on Cuba",
-              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/uk-minister-says-britain-can-t-support-us-strikes-on-cuba"
-            },
-            {
-              "title": "What Black Americans Need to Know About the U.S. Attacks on Cuba",
-              "url": "https://www.theroot.com/what-black-americans-need-to-know-about-the-u-s-attack-2000141987"
-            }
-          ]
-        },
-        {
-          "type": "War",
-          "emoji": "⚔️",
-          "headline_en": "Global Shares Advance Amidst Losses in US Tech Stocks Following Cuba Strikes; UK Diverges on Cuba Policy",
-          "headline_de": "Weltweite Aktien steigen trotz Verlusten bei US-Technologieaktien nach Kuba-Schlägen; Großbritannien weicht bei Kuba-Politik ab",
-          "headline_easy": "Die Börsen weltweit steigen. Die Aktien von Technik-Firmen in Amerika fallen. Großbritannien ist nicht einverstanden mit den Angriffen auf Kuba.",
-          "summary_en": "World shares are advancing despite losses seen in U.S. technology stocks, which were affected by strikes on Cuba. The UK has indicated that it cannot support these U.S. actions, highlighting a divergence in international stances.",
-          "summary_de": "Weltweite Aktien steigen trotz Verlusten bei US-Technologieaktien, die von Schlägen gegen Kuba betroffen waren. Das Vereinigte Königreich hat signalisiert, dass es diese US-Aktionen nicht unterstützen kann, was auf eine Abweichung in den internationalen Haltungen hinweist.",
-          "summary_easy": "Die Börsen auf der ganzen Welt sind gut. Aktien in Amerika, die mit Technik zu tun haben, fallen. Großbritannien sagt, dass es die Angriffe auf Kuba nicht unterstützt.",
-          "links": [
-            {
-              "title": "World shares advance despite losses in US technology stocks after strikes on Cuba",
-              "url": "https://abcnews.com/US/wireStory/world-shares-advance-despite-losses-us-technology-stocks-139227786"
-            }
-          ]
-        },
-        {
-          "type": "Stocks & Markets",
-          "emoji": "📈",
-          "headline_en": "Markets React to Cuba Strike; LAES Stock Surges with $100M Expansion Plan for 2027",
-          "headline_de": "Märkte reagieren auf Kuba-Schlag; LAES-Aktie steigt mit 100-Millionen-Dollar-Expansionsplan für 2027",
-          "headline_easy": "Die Börsen reagieren auf den Angriff auf Kuba. Eine Firma namens LAES hat viel Geld für das nächste Jahr.",
-          "summary_en": "Markets are showing a muted reaction to the U.S. strike on Cuba, with some analyses questioning the necessity of the action. In business news, LAES stock has risen following a $100 million commitment for U.S. expansion, with 2027 anticipated as a defining year.",
-          "summary_de": "Die Märkte reagieren verhalten auf den US-Schlag gegen Kuba, wobei einige Analysen die Notwendigkeit der Maßnahme in Frage stellen. In den Geschäftsnachrichten ist die LAES-Aktie nach einer Zusage von 100 Millionen US-Dollar für die Expansion in den USA gestiegen, wobei 2027 als entscheidendes Jahr erwartet wird.",
-          "summary_easy": "Die Börsen finden den Angriff auf Kuba nicht sehr wichtig. Eine Firma namens LAES bekommt 100 Millionen Dollar für mehr Fabriken. 2027 soll ein wichtiges Jahr sein.",
-          "links": [
-            {
-              "title": "LAES Stock Rises Overnight: SEALSQ Commits $100M For US Expansion — ‘2027 Will Be A Defining Year’ For Quantum-Secure World",
-              "url": "https://biztoc.com/x/ff79471ba33cfaf9"
+              "title": "Despite El Nino impacting crops, no shortage of foodgrains: Shivraj Singh Chouhan",
+              "url": "https://www.thehindubusinessline.com/economy/agri-business/despite-el-nino-impacting-crops-no-shortage-of-foodgrains-shivraj-singh-chouhan/article71872618.ece"
             }
           ]
         },
         {
           "type": "Technology",
           "emoji": "💻",
-          "headline_en": "Global Tech Stocks Affected by Cuba Strikes; Chess Tournament Gains International Standing",
-          "headline_de": "Globale Tech-Aktien von Kuba-Schlägen betroffen; Schachturnier erhält internationale Anerkennung",
-          "headline_easy": "Die Technik-Börsen weltweit sind betroffen. Ein Schach-Turnier wird wichtiger.",
-          "summary_en": "Global stock markets saw advancements despite a dip in U.S. technology stocks following strikes on Cuba. In sports, the Tata Steel Chess India Tournament has been included in the FIDE Circuit, elevating its global standing.",
-          "summary_de": "Die globalen Aktienmärkte verzeichneten Fortschritte trotz eines Rückgangs der US-Technologieaktien nach Schlägen gegen Kuba. Im Sport wurde das Tata Steel Chess India Tournament in den FIDE-Circuit aufgenommen, was seinen globalen Stellenwert erhöht.",
-          "summary_easy": "Die Technik-Aktien sind gefallen, weil Amerika Kuba angegriffen hat. Aber die Börsen weltweit sind trotzdem gut. Ein Schach-Turnier ist jetzt wichtiger.",
+          "headline_en": "Iconic Images of 2026; Digital 'Nutcracker'; Notre Dame Football Outlook",
+          "headline_de": "Ikonische Bilder des Jahres 2026; Digitaler 'Nussknacker'; Ausblick auf Notre Dame Football",
+          "headline_easy": "Man sieht die besten Fotos von 2026. Ein 'Nussknacker'-Ballett gibt es digital. Es gibt Infos zum Football-Team Notre Dame.",
+          "summary_en": "This compilation features notable images from 2026, a digital experience of 'The Nutcracker', and an outlook on Notre Dame football. The content spans cultural and sporting domains.",
+          "summary_de": "Diese Zusammenstellung präsentiert bemerkenswerte Bilder aus dem Jahr 2026, ein digitales Erlebnis von 'Der Nussknacker' und einen Ausblick auf den Notre Dame Football. Die Inhalte umfassen kulturelle und sportliche Bereiche.",
+          "summary_easy": "Hier sind wichtige Fotos von 2026. Es gibt eine digitale Vorstellung vom 'Nussknacker'-Ballett. Man erfährt auch etwas über das Football-Team von Notre Dame.",
           "links": [
             {
-              "title": "FIDE Circuit Inclusion Elevates Tata Steel Chess India Tournament",
-              "url": "https://www.rediff.com/sports/report/tata-steel-chess-india-joins-fide-circuit-elevating-global-chess/20261229.htm"
+              "title": "Notre Dame Football: Iowa Hawkeyes Q&A with Black Heart Gold Pants",
+              "url": "https://www.onefootdown.com/notre-dame-fighting-irish-football/88629/notre-dame-football-iowa-hawkeyes-qa-with-black-heart-gold-pants"
             }
           ]
         }
@@ -320,27 +280,27 @@
     "wahlperiode": 21,
     "sitzung": 119,
     "url": "https://dserver.bundestag.de/btp/21/21119.pdf",
-    "summary_en": "The 119th session of the German Bundestag on December 18, 2026, began with a supplementary agenda item before addressing several key legislative proposals. A major focus was the second and third reading of a bill concerning IP address storage and enhanced data collection powers in criminal proceedings, presented by the Federal Government. Speakers from SPD, AfD, CDU/CSU, BÜNDNIS 90/DIE GRÜNEN, and Die Linke debated the bill, with ministers from BMJV and BMI also participating. The session also included reports and debates on social policy matters, specifically addressing proposals from Die Linke regarding the retirement age, pension benefits for long-term insured individuals, and part-time retirement options. Furthermore, a proposal by Die Linke to fully integrate Bundestag members into the statutory pension insurance was discussed, as was a similar proposal from BÜNDNIS 90/DIE GRÜNEN. The Bundestag also deliberated on motions from the AfD concerning the establishment of a national mortality register for research and the disclosure of raw data from clinical drug trials. Additionally, a debate took place regarding fireworks regulations, with a proposal from BÜNDNIS 90/DIE GRÜNEN for a 'firecracker ban now' and a counter-proposal from Die Linke for local rules on private fireworks. Specific speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident Hessen), Thomas Fetsch (AfD), Susanne Hierl (CDU/CSU), Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Sarah Vollath (Die Linke), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), Dr. Hendrik Streeck (CDU/CSU), Heidi Reichinnek (Die Linke), Pascal Reddig (CDU/CSU), Andreas Audretsch (BÜNDNIS 90/DIE GRÜNEN), Stephan Brandner (AfD), Angelika Glöckner (SPD), Thomas Silberhorn (CDU/CSU), Sandra Carstensen (CDU/CSU), Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (BÜNDNIS 90/DIE GRÜNEN), Stella Merendino (Die Linke), Dr. Michael Kaufmann (AfD), Marcel Emmerich (BÜNDNIS 90/DIE GRÜNEN). Several roll-call votes were held and their results were recorded, but the specific outcomes for each vote were not detailed in this excerpt.",
-    "summary_de": "Die 119. Sitzung des Deutschen Bundestages am 18. Dezember 2026 begann mit einem Zusatzpunkt zur Tagesordnung, bevor mehrere wichtige Gesetzesvorhaben beraten wurden. Ein Hauptaugenmerk lag auf der zweiten und dritten Beratung eines Gesetzesentwurfs zur IP-Adressenspeicherung und zur Weiterentwicklung von Datenerhebungsbefugnissen im Strafverfahren, eingebracht von der Bundesregierung. Abgeordnete von SPD, AfD, CDU/CSU, BÜNDNIS 90/DIE GRÜNEN und Die Linke diskutierten das Gesetz; auch Ministerien des Innern und der Justiz waren vertreten. Des Weiteren fanden Berichte und Debatten zu sozialpolitischen Themen statt, insbesondere zu Anträgen der Linken bezüglich des Renteneintrittsalters, abschlagsfreier Renten für besonders langjährig Versicherte und der Ermöglichung von Altersteilzeit. Ebenso wurde ein Antrag der Linken zur vollständigen Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung sowie ein ähnlicher Antrag von BÜNDNIS 90/DIE GRÜNEN erörtert. Der Bundestag befasste sich zudem mit Anträgen der AfD zur Einrichtung eines nationalen Mortalitätsregisters und zur Offenlegung von Rohdaten klinischer Prüfungen. Weiterhin wurde über Feuerwerksregelungen debattiert, mit einem Antrag von BÜNDNIS 90/DIE GRÜNEN für einen „Böllerstopp jetzt“ und einem Gegenantrag der Linken zu lokalen Regeln für privates Feuerwerk. Zahlreiche namentliche Abstimmungen fanden statt, deren Ergebnisse ausgewiesen wurden, jedoch ohne detaillierte Angaben zu den einzelnen Abstimmungsergebnissen in diesem Auszug.",
-    "summary_easy": "Am Freitag, dem 18. Dezember 2026, tagte der Bundestag. Die Abgeordneten sprachen über neue Gesetze. Ein wichtiges Thema war die Speicherung von Internet-Adressen. Das soll der Polizei helfen, Verbrechen aufzuklären. Es gab viele Meinungen von verschiedenen Parteien. Auch die Regierung erklärte ihre Sicht. Dann ging es um die Rente. Die Linke forderte, dass man früher in Rente gehen kann. Auch Abgeordnete sollen mehr in die Rentenversicherung einzahlen. Die AfD wollte neue Register für Krankheiten und Daten von Medikamenten. Außerdem sprachen die Abgeordneten über Feuerwerk. Manche wollen es ganz verbieten. Andere wollen eigene Regeln in den Städten. Es gab mehrere Abstimmungen über diese Themen. Die Ergebnisse der Abstimmungen stehen im Protokoll.",
+    "summary_en": "The 119th session of the German Bundestag on December 18, 2026, focused on several key legislative items. Primarily, the second and third readings of the bill for IP address storage and expanded data collection powers in criminal proceedings (Drucksachen 21/6581, 21/7154, 21/9929) were debated. Speakers included Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Minister Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Minister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident, Hessen), and Thomas Fetsch (AfD). The session also addressed committee recommendations regarding pension policy, including proposals from Die Linke to prevent further increases in the standard retirement age, ensure unreduced pensions for long-term insured individuals, and maintain the possibility of part-time retirement from age 55 (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Additionally, a proposal from Die Linke to fully include Bundestag members in the statutory pension insurance was discussed (Drucksache 21/2708, 21/6852). A similar proposal from BÜNDNIS 90/DIE GRÜNEN was also on the agenda (Drucksache 21/9887). Further, the Bundestag debated a bill to strengthen medical registers and improve their data utilization (Drucksache 21/5922, 21/9932). Finally, two motions concerning fireworks were discussed: one from BÜNDNIS 90/DIE GRÜNEN calling for an immediate ban on fireworks for a peaceful New Year's Eve (Drucksache 21/9889), and another from Die Linke regarding local regulations for private fireworks (Drucksachen 21/2909, 21/3968). Several notable speakers engaged in these debates, including Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Sarah Vollath (Die Linke), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), and Helge Limburg (BÜNDNIS 90/DIE GRÜNEN). Namentliche Abstimmungen (roll-call votes) were held, with results listed on pages 15174 D and 15168 C, and the final results on pages 15183 C, 15185 B, 15188 A, 15191 A, and 15193 B.",
+    "summary_de": "Die 119. Sitzung des Deutschen Bundestages am 18. Dezember 2026 konzentrierte sich auf mehrere wichtige Gesetzgebungsinitiativen. Hauptsächlich wurden die zweite und dritte Lesung des Gesetzentwurfs zur Einführung einer IP-Adressenspeicherung und zur Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren (Drucksachen 21/6581, 21/7154, 21/9929) debattiert. Es sprachen Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (BÜNDNIS 90/DIE GRÜNEN), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (BÜNDNIS 90/DIE GRÜNEN), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Ministerpräsident Boris Rhein (Hessen) und Thomas Fetsch (AfD). Die Sitzung befasste sich auch mit Beschlussempfehlungen der Ausschüsse zur Rentenpolitik, darunter Anträge der Linken zur Verhinderung weiterer Anhebung der Regelaltersgrenze, zur Sicherung abschlagsfreier Renten für besonders langjährig Versicherte und zur Ermöglichung von Altersteilzeit ab 55 Jahren (Drucksachen 21/8388, 21/8389, 21/8390, 21/9006). Darüber hinaus wurde ein Antrag der Linken zur vollständigen Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung diskutiert (Drucksache 21/2708, 21/6852). Ein ähnlicher Antrag von BÜNDNIS 90/DIE GRÜNEN stand ebenfalls auf der Tagesordnung (Drucksache 21/9887). Des Weiteren wurde über ein Gesetz zur Stärkung von Medizinregistern und zur Verbesserung der Medizinregisterdatennutzung beraten (Drucksachen 21/5922, 21/9932). Abschließend wurden zwei Anträge zum Thema Feuerwerk behandelt: einer von BÜNDNIS 90/DIE GRÜNEN für einen sofortigen Böllerstopp für ein friedliches Silvester (Drucksache 21/9889) und ein weiterer von Die Linke zu lokalen Regeln für privates Feuerwerk (Drucksachen 21/2909, 21/3968). Zahlreiche Abgeordnete trugen zu diesen Debatten bei, darunter Dr. Moritz Heuberger (BÜNDNIS 90/DIE GRÜNEN), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (BÜNDNIS 90/DIE GRÜNEN), Sarah Vollath (Die Linke), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke) und Helge Limburg (BÜNDNIS 90/DIE GRÜNEN). Namentliche Abstimmungen fanden statt, deren Ergebnisse auf den Seiten 15174 D und 15168 C verzeichnet sind, mit den Endergebnissen auf den Seiten 15183 C, 15185 B, 15188 A, 15191 A und 15193 B.",
+    "summary_easy": "Am Freitag, dem 18. Dezember 2026, war der Bundestag zu einer Sitzung versammelt. Ein wichtiges Thema war ein neues Gesetz. Dieses Gesetz erlaubt es der Polizei, mehr Daten zu speichern. Auch über die Rente wurde gesprochen. Die Linke möchte nicht, dass die Rente später beginnt. Sie wollen auch, dass Menschen früher Rente bekommen können. Die Linke und die Grünen möchten, dass Abgeordnete auch in die Rentenkasse einzahlen. Es ging um ein Gesetz für bessere Gesundheitsregister. Zwei Anträge zum Thema Feuerwerk wurden besprochen. Die Grünen wollen ein Feuerwerks-Verbot. Die Linke möchte lokale Regeln für Feuerwerk. Viele Abgeordnete haben darüber gesprochen. Es gab auch Abstimmungen.",
     "ukrainian_men": "Kein Thema in dieser Sitzung."
   },
   "facts": [
     {
-      "fact_en": "The iconic red carpet, a symbol of luxury and celebrity, has roots in ancient Greek theater where plays were performed on crimson-dyed cloth. This tradition was popularized in modern times by Cecil B. DeMille's 1922 film 'The Ten Commandments,' which featured a red carpet leading to a palace entrance.",
-      "fact_de": "Der ikonische rote Teppich, ein Symbol für Luxus und Berühmtheit, hat seine Wurzeln im antiken griechischen Theater, wo Stücke auf karminrot gefärbtem Stoff aufgeführt wurden. Diese Tradition wurde in der modernen Zeit durch Cecil B. DeMilles Film 'Die Zehn Gebote' von 1922 populär gemacht, der einen roten Teppich zeigte, der zu einem Palasteingang führte.",
-      "fact_easy": "Der rote Teppich ist ein Zeichen für Luxus. Schon im alten Griechenland gab es rote Stoffe für Theater. Ein berühmter Film machte den roten Teppich im Kino bekannt.",
-      "category": "Traditions",
-      "source_title": "The Surprising History of the Red Carpet - Smithsonian Magazine",
-      "source_url": "https://www.smithsonianmag.com/smart-news/surprising-history-red-carpet-180957752/"
+      "fact_en": "During the French Revolution, the sans-culottes, a radical group, wore long trousers instead of the aristocratic knee-breeches (culottes) to signify their rejection of the old regime. This choice of attire became a powerful symbol of republicanism and popular sovereignty.",
+      "fact_de": "Während der Französischen Revolution trugen die Sansculotten, eine radikale Gruppe, lange Hosen anstelle der aristokratischen Kniebundhosen (Culottes), um ihre Ablehnung der alten Ordnung zu symbolisieren. Diese Kleiderwahl wurde zu einem mächtigen Symbol für Republikanismus und Volkssouveränität.",
+      "fact_easy": "Die Sansculotten trugen lange Hosen. Sie wollten damit zeigen, dass sie gegen die reichen Leute waren. Lange Hosen wurden ein Zeichen für Freiheit.",
+      "category": "Politics",
+      "source_title": "Collins Dictionary",
+      "source_url": "https://www.collinsdictionary.com/us/dictionary/english/sans-culotte"
     },
     {
-      "fact_en": "During the Dutch Golden Age, tulips were so highly prized that a speculative bubble known as 'Tulip Mania' caused their prices to skyrocket to astronomical levels. At the peak of the mania in 1637, some single tulip bulbs were trading for more than ten times the annual income of skilled craftsmen, making it one of the earliest recorded speculative bubbles.",
-      "fact_de": "Während des niederländischen Goldenen Zeitalters waren Tulpen so begehrt, dass eine Spekulationsblase namens 'Tulpenmanie' ihre Preise auf astronomische Höhen trieb. Auf dem Höhepunkt der Manie im Jahr 1637 wurden einige einzelne Tulpenzwiebeln für mehr als das Zehnfache des Jahreseinkommens von Fachhandwerkern gehandelt, was sie zu einer der frühesten dokumentierten Spekulationsblasen machte.",
-      "fact_easy": "Tulpen waren in den Niederlanden sehr wertvoll. Es gab die 'Tulpenmanie'. Die Preise für Tulpen waren extrem hoch. Manche Zwiebeln kosteten so viel wie zehn Jahre Arbeit.",
+      "fact_en": "The tradition of wearing a white wedding dress is relatively modern, popularized by Queen Victoria's choice to wear a white satin gown for her marriage to Prince Albert in 1840. Before this, brides often wore their best dress, regardless of color, as white was difficult to clean and maintain.",
+      "fact_de": "Die Tradition, ein weißes Hochzeitskleid zu tragen, ist relativ modern und wurde durch die Wahl von Königin Victoria, 1840 ein weißes Satin-Kleid für ihre Hochzeit mit Prinz Albert zu tragen, populär. Davor trugen Bräute oft ihr bestes Kleid, unabhängig von der Farbe, da Weiß schwer zu reinigen und zu pflegen war.",
+      "fact_easy": "Weiße Hochzeitskleider sind nicht sehr alt. Königin Victoria trug 1840 ein weißes Kleid. Davor trugen Bräute oft andere Farben.",
       "category": "Traditions",
-      "source_title": "Tulip Mania - Wikipedia",
-      "source_url": "https://en.wikipedia.org/wiki/Tulip_mania"
+      "source_title": "History.com",
+      "source_url": "https://www.history.com/news/the-history-of-the-white-wedding-dress"
     }
   ],
   "frankfurt": {
@@ -348,80 +308,84 @@
       {
         "type": "Events",
         "emoji": "🎪",
-        "headline_en": "Eintracht Frankfurt Goalkeeper Kaua Santos Makes Decision Amidst Team Demotion",
-        "headline_de": "Eintracht-Torwart Kaua Santos trifft Entscheidung trotz Degradierung",
-        "headline_easy": "Der Torwart Kaua Santos von Eintracht Frankfurt hat eine Entscheidung getroffen.",
-        "summary_en": "Despite being demoted, Eintracht Frankfurt's goalkeeper Kaua Santos is training diligently during the winter break, preparing to be ready when needed. Meanwhile, FSV Frankfurt is set to begin their preparation for 2027 on January 11th, with several test matches scheduled before a Hessenpokal quarter-final in February.",
-        "summary_de": "Trotz seiner Degradierung trainiert Eintracht-Torwart Kaua Santos in der Winterpause täglich, um bereit zu sein, wenn er gebraucht wird. Der FSV Frankfurt startet seine Vorbereitung auf das Jahr 2027 am 11. Januar mit mehreren Testspielen vor dem Hessenpokal-Viertelfinale im Februar.",
-        "summary_easy": "Kaua Santos ist Torwart bei Eintracht Frankfurt. Er trainiert viel in der Pause. Der FSV Frankfurt beginnt am 11. Januar mit dem Training. Es gibt auch Fußball-Spiele.",
+        "headline_en": "Brandenburg Increases Police Presence for New Year's Eve",
+        "headline_de": "Brandenburg verstärkt Polizeipräsenz zu Silvester",
+        "headline_easy": "Brandenburg hat mehr Polizisten zu Silvester.",
+        "summary_en": "Brandenburg is reinforcing its police forces for New Year's Eve. This measure is being taken to ensure safety and manage potential incidents as fireworks are launched to mark the turn of the year.",
+        "summary_de": "Brandenburg stockt seine Polizeikräfte für die Silvesternacht auf. Diese Maßnahme dient der Sicherheit und der Bewältigung möglicher Vorfälle, während Raketen zum Jahreswechsel gezündet werden.",
+        "summary_easy": "Brandenburg hat mehr Polizisten für Silvester. Das soll für Sicherheit sorgen. Es gibt mehr Polizei, wenn die Raketen fliegen.",
         "links": [
           {
-            "title": "Kaua Santos trifft Frankfurt-Entscheidung: Trotz Degradierung lässt sich Kaua Santos nicht hängen.",
-            "url": "https://www.bild.de/sport/regionalsport/eintracht-frankfurt-torwart-kaua-santos-trifft-entscheidung-6b337cfda11b8fcd3184d270"
+            "title": "Zum Jahreswechsel: Brandenburg verstärkt Polizeikräfte in der Silvesternacht",
+            "url": "https://www.tagesspiegel.de/potsdam/brandenburg/dpa-zum-jahreswechsel-brandenburg-verstarkt-polizeikrafte-in-der-silvesternacht-16467661.html"
           },
           {
-            "title": "So startet der FSV Frankfurt ins Jahr 2027: Am 11. Januar startet der FSV Frankfurt in die Vorbereitung.",
-            "url": "https://www.bild.de/sport/fussball/fsv-frankfurt-vier-testspiele-vor-dem-pflichtspielstart-6b33959d0da46a4fa150eca0"
+            "title": "Zum Jahreswechsel: Brandenburg verstärkt Polizeikräfte in der Silvesternacht",
+            "url": "https://www.tagesspiegel.de/berlin/dpa-zum-jahreswechsel-brandenburg-verstarkt-polizeikrafte-in-der-silvesternacht-16467661.html"
           }
         ]
       },
       {
         "type": "Crime",
         "emoji": "🚔",
-        "headline_en": "Rhein-Main Liveblog: Judge Appeals Sentence for Sexual Harassment, E-Scooter Rider Falls in Frankfurt",
-        "headline_de": "Rhein-Main-Liveblog: Verurteilter Richter legt Revision ein, E-Scooter-Fahrerin stürzt in Frankfurt",
-        "headline_easy": "Ein Richter legt Berufung ein wegen sexueller Belästigung. Eine Frau mit E-Scooter ist in Frankfurt gestürzt.",
-        "summary_en": "The Rhein-Main Liveblog reports on a convicted judge appealing his sentence for sexual harassment and an incident where an intoxicated e-scooter rider fell in Frankfurt. Additionally, Eintracht Frankfurt player Ansgar Knauff has become a father to twins shortly after Christmas.",
-        "summary_de": "Das Rhein-Main-Liveblog berichtet über die Revision eines verurteilten Richters wegen sexueller Belästigung und einen Sturz einer alkoholisierten E-Scooter-Fahrerin in Frankfurt. Außerdem wurde Eintracht-Spieler Ansgar Knauff kurz nach Weihnachten Vater von Zwillingen.",
-        "summary_easy": "In Frankfurt gab es einen Unfall mit einem E-Scooter. Ein Richter hat eine Berufung gemacht. Der Fußballspieler Ansgar Knauff ist Vater von Zwillingen geworden.",
+        "headline_en": "Federal Constitutional Court Rules on Airport Asylum Procedures",
+        "headline_de": "Bundesverfassungsgericht entscheidet über Flughafen-Asylverfahren",
+        "headline_easy": "Gericht entscheidet über Asyl am Flughafen.",
+        "summary_en": "The Federal Constitutional Court has ruled in favor of two women who had their asylum applications rejected in expedited procedures at Frankfurt Airport. These women had undergone female genital mutilation.",
+        "summary_de": "Das Bundesverfassungsgericht hat zugunsten von zwei Frauen entschieden, deren Asylanträge in beschleunigten Verfahren am Frankfurter Flughafen abgelehnt worden waren. Diese Frauen waren Opfer von Genitalverstümmelung.",
+        "summary_easy": "Das Bundesverfassungsgericht hat zwei Frauen geholfen. Ihre Asylanträge am Frankfurter Flughafen waren abgelehnt. Sie waren genitalverstümmelt.",
         "links": [
           {
-            "title": "Rhein-Main-Liveblog: Sexuelle Belästigung: Verurteilter Richter legt Revision ein",
-            "url": "https://www.faz.net/aktuell/rhein-main/sexuelle-belaestigung-verurteilter-richter-legt-revision-ein-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
-          },
-          {
-            "title": "Doppeltes Babyglück: DFB-Profi Ansgar Knauff ist Zwillingsvater geworden",
-            "url": "https://www.focus.de/kultur/stars/doppeltes-babyglueck-dfb-profi-ansgar-knauff-ist-zwillingsvater-geworden_335175e9-027d-4eb2-a483-139b495aed8b.html"
+            "title": "Bundesverfassungsgericht: Asylverfahren im Flughafen - Karlsruhe gibt Klagen statt",
+            "url": "https://www.tagesspiegel.de/politik/dpa-bundesverfassungsgericht-asylverfahren-im-flughafen-karlsruhe-gibt-klagen-statt-16466583.html"
           }
         ]
       },
       {
         "type": "Sales & Offers",
         "emoji": "🛍️",
-        "headline_en": "Rhein-Main Liveblog: Judge Appeals Sexual Harassment Sentence; Eintracht Star Knauff Welcomes Twins",
-        "headline_de": "Rhein-Main-Liveblog: Richter legt Revision ein, Eintracht-Star Knauff wird Vater von Zwillingen",
-        "headline_easy": "Ein Richter legt Berufung ein wegen sexueller Belästigung. Der Fußballspieler Ansgar Knauff hat Zwillinge bekommen.",
-        "summary_en": "The Rhein-Main Liveblog covers a judge's appeal against a sexual harassment conviction and reports that Eintracht Frankfurt player Ansgar Knauff has become a father to twins.",
-        "summary_de": "Das Rhein-Main-Liveblog berichtet über die Revision eines verurteilten Richters wegen sexueller Belästigung und die freudige Nachricht, dass Eintracht-Spieler Ansgar Knauff Vater von Zwillingen geworden ist.",
-        "summary_easy": "In den Nachrichten steht, dass ein Richter eine Berufung macht. Ein Fußballspieler namens Ansgar Knauff hat jetzt zwei Kinder bekommen.",
+        "headline_en": "Key Events and Dates for Hessen in 2027",
+        "headline_de": "Wichtige Veranstaltungen und Termine für Hessen 2027",
+        "headline_easy": "Wichtige Dinge in Hessen im Jahr 2027",
+        "summary_en": "Hessen is preparing for several major events in 2027, including the renowned documenta art exhibition and a special state garden show (Landesgartenschau). These events will also bring important dates for politics and traffic.",
+        "summary_de": "Hessen bereitet sich 2027 auf mehrere Großveranstaltungen vor, darunter die renommierte Kunstausstellung documenta und eine besondere Landesgartenschau. Diese Ereignisse bringen auch wichtige Termine für Politik und Verkehr mit sich.",
+        "summary_easy": "Hessen hat 2027 wichtige Veranstaltungen. Dazu gehören die documenta und eine Gartenschau. Es gibt auch Termine für Politik und Verkehr.",
         "links": [
           {
-            "title": "Rhein-Main-Liveblog: Sexuelle Belästigung: Verurteilter Richter legt Revision ein",
-            "url": "https://www.faz.net/aktuell/rhein-main/sexuelle-belaestigung-verurteilter-richter-legt-revision-ein-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
-          },
-          {
-            "title": "Doppeltes Babyglück: DFB-Profi Ansgar Knauff ist Zwillingsvater geworden",
-            "url": "https://www.focus.de/kultur/stars/doppeltes-babyglueck-dfb-profi-ansgar-knauff-ist-zwillingsvater-geworden_335175e9-027d-4eb2-a483-139b495aed8b.html"
+            "title": "Documenta und Buga: Was 2027 in Hessen ansteht",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/was-2027-in-hessen-ansteht-documenta-wahlen-und-neue-bruecken-accg-201815039.html"
           }
         ]
       },
       {
         "type": "Local News",
         "emoji": "📍",
-        "headline_en": "Rhein-Main Liveblog: Sexual Harassment Appeal, E-Scooter Incident, and Knauff's Twins",
-        "headline_de": "Rhein-Main-Liveblog: Revision nach sexueller Belästigung, E-Scooter-Vorfall und Knauffs Zwillinge",
-        "headline_easy": "Im Rhein-Main-Liveblog geht es um einen Richter mit einer Berufung und einen E-Scooter-Unfall. Der Spieler Ansgar Knauff hat Zwillinge bekommen.",
-        "summary_en": "The Rhein-Main Liveblog reports on a convicted judge appealing a sexual harassment sentence and an incident involving an intoxicated e-scooter rider falling in Frankfurt. Separately, Eintracht star Ansgar Knauff has joyfully welcomed twins.",
-        "summary_de": "Das Rhein-Main-Liveblog informiert über die Revision eines verurteilten Richters wegen sexueller Belästigung und einen Vorfall mit einer gestürzten E-Scooter-Fahrerin in Frankfurt. Eintracht-Star Ansgar Knauff freut sich über die Geburt seiner Zwillinge.",
-        "summary_easy": "Die Nachrichten berichten von einem Richter, der Berufung einlegt. Ein Mann mit einem E-Scooter ist in Frankfurt gestürzt. Der Fußballspieler Ansgar Knauff hat jetzt zwei Kinder.",
+        "headline_en": "Federal Constitutional Court Rules on Airport Asylum Procedures",
+        "headline_de": "Bundesverfassungsgericht entscheidet über Flughafen-Asylverfahren",
+        "headline_easy": "Gericht entscheidet über Asyl am Flughafen.",
+        "summary_en": "The Federal Constitutional Court has ruled in favor of two women who had their asylum applications rejected in expedited procedures at Frankfurt Airport. These women had undergone female genital mutilation.",
+        "summary_de": "Das Bundesverfassungsgericht hat zugunsten von zwei Frauen entschieden, deren Asylanträge in beschleunigten Verfahren am Frankfurter Flughafen abgelehnt worden waren. Diese Frauen waren Opfer von Genitalverstümmelung.",
+        "summary_easy": "Das Bundesverfassungsgericht hat zwei Frauen geholfen. Ihre Asylanträge am Frankfurter Flughafen waren abgelehnt. Sie waren genitalverstümmelt.",
         "links": [
           {
-            "title": "Rhein-Main-Liveblog: Sexuelle Belästigung: Verurteilter Richter legt Revision ein",
-            "url": "https://www.faz.net/aktuell/rhein-main/sexuelle-belaestigung-verurteilter-richter-legt-revision-ein-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
-          },
+            "title": "Bundesverfassungsgericht: Asylverfahren im Flughafen - Karlsruhe gibt Klagen statt",
+            "url": "https://www.tagesspiegel.de/politik/dpa-bundesverfassungsgericht-asylverfahren-im-flughafen-karlsruhe-gibt-klagen-statt-16466583.html"
+          }
+        ]
+      },
+      {
+        "type": "Local News",
+        "emoji": "📍",
+        "headline_en": "Key Events and Dates for Hessen in 2027",
+        "headline_de": "Wichtige Veranstaltungen und Termine für Hessen 2027",
+        "headline_easy": "Wichtige Dinge in Hessen im Jahr 2027",
+        "summary_en": "Hessen is preparing for several major events in 2027, including the renowned documenta art exhibition and a special state garden show (Landesgartenschau). These events will also bring important dates for politics and traffic.",
+        "summary_de": "Hessen bereitet sich 2027 auf mehrere Großveranstaltungen vor, darunter die renommierte Kunstausstellung documenta und eine besondere Landesgartenschau. Diese Ereignisse bringen auch wichtige Termine für Politik und Verkehr mit sich.",
+        "summary_easy": "Hessen hat 2027 wichtige Veranstaltungen. Dazu gehören die documenta und eine Gartenschau. Es gibt auch Termine für Politik und Verkehr.",
+        "links": [
           {
-            "title": "Doppeltes Babyglück: DFB-Profi Ansgar Knauff ist Zwillingsvater geworden",
-            "url": "https://www.focus.de/kultur/stars/doppeltes-babyglueck-dfb-profi-ansgar-knauff-ist-zwillingsvater-geworden_335175e9-027d-4eb2-a483-139b495aed8b.html"
+            "title": "Documenta und Buga: Was 2027 in Hessen ansteht",
+            "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/was-2027-in-hessen-ansteht-documenta-wahlen-und-neue-bruecken-accg-201815039.html"
           }
         ]
       }
