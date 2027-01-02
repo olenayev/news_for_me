@@ -1,0 +1,492 @@
+{
+  "date": "Saturday, January 02 2027",
+  "sections": [
+    {
+      "category": "Germany",
+      "emoji": "🇩🇪",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "New Year's Traditions and Firework Safety Debate",
+          "headline_de": "Neujahrstraditionen und Debatte über Silvester-Sicherheit",
+          "headline_easy": "Neue Traditionen und Probleme mit Feuerwerk",
+          "summary_en": "As Germany enters 2027, discussions are underway about banning fireworks following two New Year's Eve fatalities. Meanwhile, cultural traditions surrounding New Year's Day meals, like black-eyed peas, greens, and pork, are being explored.",
+          "summary_de": "Während Deutschland ins Jahr 2027 startet, wird nach zwei Todesfällen an Silvester über ein Verbot von Feuerwerkskörpern diskutiert. Gleichzeitig werden kulturelle Traditionen rund um Neujahrsmahlzeiten wie Schwarzaugenbohnen, Grünkohl und Schweinefleisch beleuchtet.",
+          "summary_easy": "Deutschland diskutiert über Feuerwerk nach Unfällen. Menschen essen auch spezielle Gerichte zum Neujahr.",
+          "links": [
+            {
+              "title": "Why do people eat black-eyed peas on New Year’s Day? And what the greens and pork mean",
+              "url": "https://www.thepinknews.com/2027/01/01/why-black-eyed-peas-new-years-day-greens-pork/"
+            },
+            {
+              "title": "Germany debates ban after fireworks kill two over New Year",
+              "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/germany-debates-ban-after-fireworks-kill-two-over-new-year"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Tech Giant Adjusts Pricing Amid Market Shifts",
+          "headline_de": "Technologieriese passt Preise angesichts von Marktveränderungen an",
+          "headline_easy": "Große Firma ändert Preise für Produkte",
+          "summary_en": "Google has increased Pixel 11 prices by up to 29% in several key markets, including Germany, four months after its launch. This move comes as other business news emerges, such as Reddit India's revenue report and Zydus Wellness share performance.",
+          "summary_de": "Google hat die Preise für das Pixel 11 vier Monate nach seiner Einführung in mehreren wichtigen Märkten, einschließlich Deutschland, um bis zu 29 % erhöht. Diese Entscheidung fällt zusammen mit anderen Wirtschafts-Nachrichten wie dem Umsatzbericht von Reddit India und der Aktienkursentwicklung von Zydus Wellness.",
+          "summary_easy": "Google macht seine neuen Handys teurer. Das passiert in Deutschland und anderen Ländern. Auch andere Firmen berichten über ihr Geschäft.",
+          "links": [
+            {
+              "title": "Google raises Pixel 11 prices by up to 29% in the US, UK, Germany, and Japan four months after launch",
+              "url": "https://www.notebookcheck.com/Google-raises-Pixel-11-prices-by-up-to-29-in-the-US-UK-Germany-and-Japan-four-months-after-launch.1493358.0.html"
+            },
+            {
+              "title": "Reddit India arm reports over ₹10 crore revenue in first year of operations, loss narrows",
+              "url": "https://www.livemint.com/industry/media/reddit-india-arm-reports-10-crore-revenue-first-year-operations-loss-narrows-11798724298850.html"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Germany's Defense Strategy and Security Concerns",
+          "headline_de": "Deutschlands Verteidigungsstrategie und Sicherheitsbedenken",
+          "headline_easy": "Deutschlands Plan für Sicherheit und Krieg",
+          "summary_en": "Germany is reportedly withholding sensitive war plans from the AfD party, highlighting internal security debates. This comes amidst ongoing global discussions on conflicts and potential transfers in European football leagues.",
+          "summary_de": "Berichten zufolge hält Deutschland sensible Kriegspläne von der AfD zurück, was interne Sicherheitsdebatten unterstreicht. Dies geschieht vor dem Hintergrund fortlaufender globaler Diskussionen über Konflikte und mögliche Transfers in europäischen Fußballligen.",
+          "summary_easy": "Deutschland hat geheime Pläne für den Krieg. Diese sind nicht für die Partei AfD bestimmt. Es gibt auch Nachrichten über Fußballspieler.",
+          "links": [
+            {
+              "title": "Germany Is Hiding Its Secret War Plan From The AfD",
+              "url": "https://www.zerohedge.com/political/germany-hiding-its-secret-war-plan-afd"
+            },
+            {
+              "title": "Three players to watch for potential free Serie A transfers in 2027",
+              "url": "https://football-italia.net/3-players-watch-potential-free-2027-moves/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Tech Price Hikes and Sports Transfers Amidst Security Discussions",
+          "headline_de": "Technologie-Preiserhöhungen und Sporttransfers inmitten von Sicherheitsdiskussionen",
+          "headline_easy": "Technik wird teurer, Sport-Deals und Sicherheit",
+          "summary_en": "Google's significant price increase for its Pixel 11 phones in Germany is noted, alongside speculation about potential free transfers in Serie A football. These topics are juxtaposed with discussions on Germany's secret war plans and New Year's firework regulations.",
+          "summary_de": "Die deutliche Preiserhöhung von Google für seine Pixel 11-Telefone in Deutschland wird ebenso bemerkt wie Spekulationen über mögliche kostenlose Transfers im italienischen Fußball. Diese Themen werden neben Diskussionen über Deutschlands geheime Kriegspläne und Regelungen für Silvesterfeuerwerk behandelt.",
+          "summary_easy": "Google macht Handys teurer. Es gibt auch Nachrichten über Fußballspieler, die den Verein wechseln könnten. Deutschland spricht über Sicherheit.",
+          "links": [
+            {
+              "title": "Germany debates ban after fireworks kill two over New Year",
+              "url": "https://www.thelocal.de/20270101/germany-debates-ban-after-fireworks-kill-two-over-new-year"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Europe",
+      "emoji": "🇪🇺",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "European Leaders' New Year's Addresses and Football Insights",
+          "headline_de": "Neujahrsansprachen europäischer Staatschefs und Einblicke in den Fußball",
+          "headline_easy": "Reden von Politikern und Fußball-News",
+          "summary_en": "French President Macron has pledged continued support for arming Kyiv in his New Year's address, while European football fans speculate on Bayern Munich's future and potential player transfers.",
+          "summary_de": "Der französische Präsident Macron hat in seiner Neujahrsansprache weitere Unterstützung für die Bewaffnung Kiews zugesagt, während europäische Fußballfans über die Zukunft des FC Bayern München und mögliche Spielertransfers spekulieren.",
+          "summary_easy": "Frankreichs Präsident sagt, dass die Ukraine weiter Waffen bekommt. Fans reden über Fußballclubs und Spieler.",
+          "links": [
+            {
+              "title": "Macron vows to keep arming Kiev in New Year’s address",
+              "url": "https://rt-english.com/news/650882-macron-vow-arming-kiev/"
+            },
+            {
+              "title": "What’s your biggest, boldest prediction for Bayern Munich in 2027?",
+              "url": "https://www.bavarianfootballworks.com/question-of-the-day/300487/whats-your-biggest-boldest-prediction-for-bayern-munich-in-2027"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "Economic Forecasts and Football Transfer Speculation in Europe",
+          "headline_de": "Wirtschaftsprognosen und Fußballtransfer-Spekulationen in Europa",
+          "headline_easy": "Wirtschaftsaussichten und Fußball-Deals",
+          "summary_en": "As Europe welcomes 2027, predictions for potential catastrophes are being made, alongside speculation about high-profile football player transfers. Political developments, such as Macron's New Year's address, also shape the economic landscape.",
+          "summary_de": "Während Europa das Jahr 2027 begrüßt, werden Vorhersagen über mögliche Katastrophen getroffen, und es wird über hochkarätige Fußballertransfers spekuliert. Politische Entwicklungen, wie die Neujahrsansprache Macrons, prägen ebenfalls die wirtschaftliche Landschaft.",
+          "summary_easy": "Es gibt Vorhersagen für schlechte Dinge in diesem Jahr. Auch über Fußballspieler gibt es Gerüchte. Politiker geben Neujahrsreden.",
+          "links": [
+            {
+              "title": "10 Catastrophes Waiting Inside 2027, and the Thin Margins That Would Have to Hold",
+              "url": "https://activistpost.com/10-catastrophes-waiting-inside-2027-and-the-thin-margins-that-would-have-to-hold/"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Global Economic Outlook and Market Projections for 2027",
+          "headline_de": "Globale Wirtschaftsaussichten und Marktprognosen für 2027",
+          "headline_easy": "Wirtschaft und Märkte für das neue Jahr",
+          "summary_en": "As the world rings in 2027, analyses of potential global catastrophes and their economic implications are being published. The year's outlook for markets is being considered, with a focus on currency trends and potential economic disruptions.",
+          "summary_de": "Während die Welt das Jahr 2027 begrüßt, werden Analysen über mögliche globale Katastrophen und deren wirtschaftliche Auswirkungen veröffentlicht. Die Aussichten für die Märkte werden betrachtet, mit einem Schwerpunkt auf Währungstrends und potenziellen wirtschaftlichen Störungen.",
+          "summary_easy": "Experten reden über schlimme Dinge, die passieren könnten. Sie reden auch über die Wirtschaft und das Geld im Jahr 2027.",
+          "links": [
+            {
+              "title": "World welcomes 2027 with spectacular fireworks displays",
+              "url": "https://www.thejournal.ie/world-welcomes-2027-fireworks-happy-new-year-7272239-Jan2027/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "US",
+      "emoji": "🇺🇸",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Political Landscape and AI's Future in the US",
+          "headline_de": "Politische Landschaft und die Zukunft der KI in den USA",
+          "headline_easy": "Politik und KI in Amerika",
+          "summary_en": "As the US looks towards future elections, analyses of potential presidential candidates are emerging. Concurrently, discussions are intensifying around the future of Artificial Intelligence (AI) and the implications for regulation, alongside commentary on Cuba's political situation.",
+          "summary_de": "Während die USA auf zukünftige Wahlen blicken, tauchen Analysen über potenzielle Präsidentschaftskandidaten auf. Gleichzeitig intensivieren sich die Diskussionen über die Zukunft der künstlichen Intelligenz (KI) und die Auswirkungen auf die Regulierung, neben Kommentaren zur politischen Situation Kubas.",
+          "summary_easy": "Man spricht über Leute, die nächstes Jahr Präsident werden wollen. Auch die künstliche Intelligenz (KI) ist ein wichtiges Thema. Es gibt auch Nachrichten über Kuba.",
+          "links": [
+            {
+              "title": "Ranking All the Democrats Definitely, Probably, Maybe Not Running for President",
+              "url": "https://theintercept.com/2027/01/01/ranking-democrats-running-president-2028/"
+            },
+            {
+              "title": "How to overthrow Cuba’s communist government with a pipe clamp",
+              "url": "https://www.theblaze.com/columns/opinion/how-to-overthrow-cubas-communist-government-with-a-pipe-clamp"
+            }
+          ]
+        },
+        {
+          "type": "Business",
+          "emoji": "💼",
+          "headline_en": "AI's Impact on Business and Geopolitical Affairs",
+          "headline_de": "Auswirkungen von KI auf Wirtschaft und Geopolitik",
+          "headline_easy": "KI und Geschäfte, auch Politik",
+          "summary_en": "The year 2027 is being framed as a potential inflection point for AI, with significant implications for business and regulation in the US. This technological discussion is occurring alongside political analyses and commentary on international relations, including Cuba.",
+          "summary_de": "Das Jahr 2027 wird als ein möglicher Wendepunkt für KI angesehen, mit erheblichen Auswirkungen auf Wirtschaft und Regulierung in den USA. Diese technologische Diskussion findet parallel zu politischen Analysen und Kommentaren zu internationalen Beziehungen, einschließlich Kuba, statt.",
+          "summary_easy": "Künstliche Intelligenz (KI) wird wichtig für Firmen. Es gibt auch Nachrichten über Politik und andere Länder wie Kuba.",
+          "links": [
+            {
+              "title": "Will 2027 Be an AI Inflection Point?",
+              "url": "https://foreignpolicy.com/2027/01/01/ai-regulation-cyber-encryption-nsa-congress-china/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "US Political Shifts and International Relations",
+          "headline_de": "US-politische Veränderungen und internationale Beziehungen",
+          "headline_easy": "Politik in Amerika und andere Länder",
+          "summary_en": "The US political scene is being analyzed with an eye on future presidential candidates, while discussions about AI's role in global affairs continue. Geopolitical developments, including commentary on Cuba and potential international conflicts, are also being reported.",
+          "summary_de": "Die politische Szene der USA wird mit Blick auf zukünftige Präsidentschaftskandidaten analysiert, während die Diskussionen über die Rolle der KI in globalen Angelegenheiten andauern. Geopolitische Entwicklungen, einschließlich Kommentare zu Kuba und potenziellen internationalen Konflikten, werden ebenfalls berichtet.",
+          "summary_easy": "Man redet über die nächste Wahl in Amerika. Auch über KI und andere Länder wie Kuba gibt es Nachrichten. Es geht um Krieg und Frieden.",
+          "links": [
+            {
+              "title": "Raul Castro says Cuba can 'overcome all obstacles' in first message since US strike",
+              "url": "https://www.thejournal.ie/raul-castro-cuba-obstacles-us-strike-donald-trump-7272309-Jan2027/"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "US Dollar Dominance and Global Economic Uncertainty",
+          "headline_de": "Dominanz des US-Dollars und globale wirtschaftliche Unsicherheit",
+          "headline_easy": "US-Dollar und Wirtschaftsprobleme",
+          "summary_en": "The US dollar's strength in 2026 is being examined as a key factor in global markets. Amidst projections of potential catastrophes, discussions on market resilience and economic forecasts are prominent, alongside political developments concerning Cuba.",
+          "summary_de": "Die Stärke des US-Dollars im Jahr 2026 wird als Schlüsselfaktor an den globalen Märkten untersucht. Inmitten von Prognosen über potenzielle Katastrophen sind Diskussionen über die Widerstandsfähigkeit der Märkte und Wirtschaftsprognosen prominent, neben politischen Entwicklungen im Zusammenhang mit Kuba.",
+          "summary_easy": "Der US-Dollar war im letzten Jahr stark. Es gibt auch schlechte Vorhersagen für die Wirtschaft. Kuba ist auch ein Thema.",
+          "links": [
+            {
+              "title": "The year of the greenback: Why the US dollar was the world’s currency king in 2026",
+              "url": "https://www.businessinsider.com/us-dollar-rally-2026-fed-rate-hikes-ai-iran-war-2027-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Asia",
+      "emoji": "🌏",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Economic Concerns and Predictions for Asia in 2027",
+          "headline_de": "Wirtschaftliche Bedenken und Prognosen für Asien im Jahr 2027",
+          "headline_easy": "Wirtschaft und Vorhersagen für Asien",
+          "summary_en": "The Indian Rupee begins 2027 with a defensive stance, influenced by oil prices and dollar strength, signaling economic challenges. Amidst this, general predictions for the year are being made, alongside analyses of potential global catastrophes.",
+          "summary_de": "Die indische Rupie beginnt das Jahr 2027 defensiv, beeinflusst von Ölpreisen und der Stärke des Dollars, was wirtschaftliche Herausforderungen signalisiert. Inmitten dessen werden allgemeine Prognosen für das Jahr erstellt, neben Analysen über mögliche globale Katastrophen.",
+          "summary_easy": "Das Geld in Indien ist gerade nicht so stark. Das liegt an Öl und dem Dollar. Man macht auch allgemeine Vorhersagen für das Jahr.",
+          "links": [
+            {
+              "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+              "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms"
+            }
+          ]
+        },
+        {
+          "type": "Stocks & Markets",
+          "emoji": "📈",
+          "headline_en": "Asian Markets Reopen Amidst Global Economic Concerns",
+          "headline_de": "Asiatische Märkte Wiedereröffnung inmitten globaler Wirtschaftssorgen",
+          "headline_easy": "Börsen in Asien und Wirtschaftsnachrichten",
+          "summary_en": "Asian markets are set to reopen for the new year after a holiday break, with the Indian Rupee facing pressure from oil and dollar fluctuations. This comes as global analyses predict potential catastrophes and economic shifts.",
+          "summary_de": "Nach einer Feiertagspause werden die asiatischen Märkte für das neue Jahr wiedereröffnet, während die indische Rupie unter dem Druck von Öl- und Dollarschwankungen steht. Dies geschieht, während globale Analysen mögliche Katastrophen und wirtschaftliche Verschiebungen vorhersagen.",
+          "summary_easy": "Die Börsen in Asien machen wieder auf. Das Geld in Indien ist nicht stabil. Es gibt auch Nachrichten über Probleme auf der ganzen Welt.",
+          "links": [
+            {
+              "title": "Markets are closed in Asia, set to reopen next week for new year",
+              "url": "https://www.thehindubusinessline.com/markets/markets-are-closed-in-asia-set-to-reopen-next-week-for-new-year/article71878941.ece"
+            },
+            {
+              "title": "Hong Kong’s private jet hub is already back to pre-COVID levels. Its CEO says the city’s IPO comeback is fueling the surge",
+              "url": "https://fortune.com/2027/01/01/hong-kong-private-jet-hub-ipo-comeback-hkbac-vivien-lau/"
+            }
+          ]
+        },
+        {
+          "type": "Technology",
+          "emoji": "💻",
+          "headline_en": "Economic Headwinds and Technological Outlook for Asia",
+          "headline_de": "Wirtschaftliche Gegenwinde und technologische Aussichten für Asien",
+          "headline_easy": "Wirtschaft und Technik in Asien",
+          "summary_en": "The Indian Rupee's performance in early 2027 highlights economic challenges, with concerns about oil prices and the dollar's strength. This economic context is presented alongside broader discussions on technological advancements and predictions for the coming year.",
+          "summary_de": "Die Leistung der indischen Rupie Anfang 2027 unterstreicht wirtschaftliche Herausforderungen mit Bedenken hinsichtlich der Ölpreise und der Stärke des Dollars. Dieser wirtschaftliche Kontext wird neben breiteren Diskussionen über technologische Fortschritte und Prognosen für das kommende Jahr präsentiert.",
+          "summary_easy": "Das Geld in Indien ist nicht stabil. Das ist wegen Öl und dem Dollar. Man spricht auch über neue Technik.",
+          "links": [
+            {
+              "title": "Your Predictions for 2027",
+              "url": "https://www.patheos.com/blogs/geneveith/2027/01/your-predictions-for-2027/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "World",
+      "emoji": "🌍",
+      "topics": [
+        {
+          "type": "Culture",
+          "emoji": "🎭",
+          "headline_en": "Global New Year Celebrations and Consumer Trends",
+          "headline_de": "Weltweite Neujahrsfeiern und Konsumtrends",
+          "headline_easy": "Feiern und Produkte weltweit",
+          "summary_en": "As the world welcomed 2027 with fireworks, consumer trends are also being highlighted, with a focus on the best portable blenders of the year. Pop culture news, including KPop, also features in global updates.",
+          "summary_de": "Während die Welt mit Feuerwerk das Jahr 2027 begrüßte, werden auch Konsumtrends hervorgehoben, mit einem Schwerpunkt auf den besten tragbaren Mixern des Jahres. Popkultur-Nachrichten, einschließlich KPop, sind ebenfalls in globalen Updates enthalten.",
+          "summary_easy": "Die Welt feiert das neue Jahr mit Feuerwerk. Man redet auch über die besten Küchengeräte. Es gibt auch Nachrichten über Musik.",
+          "links": [
+            {
+              "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+              "url": "https://www.wired.com/story/best-portable-blenders-2027/"
+            },
+            {
+              "title": "KPop Demon Hunters Derpy Tiger In The Daily LITG, 1st Of January 2027",
+              "url": "https://bleedingcool.com/collectibles/kpop-demon-hunters-derpy-tiger-in-the-daily-litg-1st-of-january-2027/"
+            }
+          ]
+        },
+        {
+          "type": "War",
+          "emoji": "⚔️",
+          "headline_en": "Global Events and Economic Uncertainties as 2027 Begins",
+          "headline_de": "Globale Ereignisse und wirtschaftliche Unsicherheiten zu Beginn des Jahres 2027",
+          "headline_easy": "Weltweite Ereignisse und Wirtschaft",
+          "summary_en": "As 2027 commences, the world is observing events ranging from New Year celebrations to potential economic challenges and a US dollar's strong performance in the previous year. Discussions on potential catastrophes and energy security are also part of the global news landscape.",
+          "summary_de": "Zu Beginn des Jahres 2027 beobachtet die Welt Ereignisse, die von Neujahrsfeiern bis hin zu potenziellen wirtschaftlichen Herausforderungen und einer starken Performance des US-Dollars im Vorjahr reichen. Diskussionen über mögliche Katastrophen und Energiesicherheit sind ebenfalls Teil der globalen Nachrichtenlandschaft.",
+          "summary_easy": "Das neue Jahr hat angefangen. Es gibt Nachrichten über Feiern und auch über mögliche Probleme mit der Wirtschaft. Der US-Dollar war stark.",
+          "links": [
+            {
+              "title": "Winter Energy Blackouts “Could be Andy Burnham’s Black Wednesday Moment”, Union Bosses Warn",
+              "url": "https://wattsupwiththat.com/2027/01/01/winter-energy-blackouts-could-be-andy-burnhams-black-wednesday-moment-union-bosses-warn/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bundestag": {
+    "wahlperiode": 21,
+    "sitzung": 119,
+    "url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "summary_en": "The 119th session of the 21st German Bundestag took place on Friday, December 18, 2026. The session focused on two main agenda items: the second and third readings of a bill concerning IP address storage and data collection in criminal proceedings, and a series of debates on social security and retirement age policies.  For the IP address storage bill, contributions were made by Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (Bündnis 90/Die Grünen), Luke Hoß (Die Linke), Federal Minister Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Federal Minister Alexander Dobrindt (BMI), Helge Limburg (Bündnis 90/Die Grünen), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident, Hessen), and Thomas Fetsch (AfD). Discussions on social security and retirement included proposals from Die Linke regarding the retirement age, continued access to partial retirement from age 55, and the inclusion of Bundestag members in the statutory pension insurance. Contributions on these topics were made by Sarah Vollath (Die Linke), Janine Wissler (Die Linke), Doris Achelwilm (Die Linke), Dr. Moritz Heuberger (Bündnis 90/Die Grünen), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (Bündnis 90/Die Grünen), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), Dr. Hendrik Streeck (CDU/CSU), Helge Limburg (Bündnis 90/Die Grünen), Heidi Reichinnek (Die Linke), Pascal Reddig (CDU/CSU), Andreas Audretsch (Bündnis 90/Die Grünen), Stephan Brandner (AfD), Angelika Glöckner (SPD), Thomas Silberhorn (CDU/CSU), Sandra Carstensen (CDU/CSU), Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (Bündnis 90/Die Grünen), Stella Merendino (Die Linke), and Dr. Michael Kaufmann (AfD). Another agenda item involved a proposal from the AfD for the establishment of a national mortality register for research purposes and the disclosure of raw data from clinical drug trials, with contributions from Martin Sichert (AfD), Dr. Christina Baum (AfD), Carina Schießl (AfD), and Dr. Michael Kaufmann (AfD). Finally, there was a debate on fireworks, with an initiative from Bündnis 90/Die Grünen for a 'Böllerstopp' (firecracker stop) and a counter-proposal from Die Linke regarding local rules for private fireworks, featuring contributions from Marcel Emmerich (Bündnis 90/Die Grünen) and Nicole Gohlke (Die Linke).",
+    "summary_de": "Die 119. Sitzung des Deutschen Bundestages der 21. Wahlperiode fand am Freitag, den 18. Dezember 2026, statt. Die Sitzung konzentrierte sich auf zwei Hauptpunkte der Tagesordnung: die zweite und dritte Beratung eines Gesetzesentwurfs zur IP-Adressenspeicherung und zur Weiterentwicklung der Datenerhebungsbefugnisse im Strafverfahren sowie eine Reihe von Debatten zu Sozialversicherung und Rentenalterpolitik. Für das Gesetz zur IP-Adressenspeicherung trugen Carmen Wegge (SPD), Fabian Jacobi (AfD), Dr. Günter Krings (CDU/CSU), Lukas Benner (Bündnis 90/Die Grünen), Luke Hoß (Die Linke), Bundesministerin Dr. Stefanie Hubig (BMJV), Rainer Galla (AfD), Sebastian Fiedler (SPD), Bundesminister Alexander Dobrindt (BMI), Helge Limburg (Bündnis 90/Die Grünen), Jan Krampe (Die Linke), Sonja Eichwede (SPD), Boris Rhein (Ministerpräsident, Hessen) und Thomas Fetsch (AfD) bei. Diskussionen zur Sozialversicherung und Rente umfassten Anträge der Linken bezüglich des Rentenalters, der Fortführung der Altersteilzeit ab 55 Jahren und der vollen Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rentenversicherung. Beiträge hierzu leisteten Sarah Vollath (Die Linke), Janine Wissler (Die Linke), Doris Achelwilm (Die Linke), Dr. Moritz Heuberger (Bündnis 90/Die Grünen), Bernd Rützel (SPD), Ulrike Schielke-Ziesing (AfD), Dr. Stefan Nacke (CDU/CSU), Dr. Armin Grau (Bündnis 90/Die Grünen), Jens Peick (SPD), Thomas Stephan (AfD), Dr. Florian Dorn (CDU/CSU), Pascal Meiser (Die Linke), Dr. Hendrik Streeck (CDU/CSU), Helge Limburg (Bündnis 90/Die Grünen), Heidi Reichinnek (Die Linke), Pascal Reddig (CDU/CSU), Andreas Audretsch (Bündnis 90/Die Grünen), Stephan Brandner (AfD), Angelika Glöckner (SPD), Thomas Silberhorn (CDU/CSU), Sandra Carstensen (CDU/CSU), Nora Seitz (CDU/CSU), Joachim Bloch (AfD), Matthias David Mieves (SPD), Linda Heitmann (Bündnis 90/Die Grünen), Stella Merendino (Die Linke) und Dr. Michael Kaufmann (AfD). Ein weiterer Tagesordnungspunkt befasste sich mit einem Antrag der AfD zur Einrichtung eines nationalen Mortalitätsregisters zu Forschungszwecken und zur Offenlegung von Rohdaten klinischer Arzneimittelprüfungen, mit Beiträgen von Martin Sichert (AfD), Dr. Christina Baum (AfD), Carina Schießl (AfD) und Dr. Michael Kaufmann (AfD). Abschließend wurde über Feuerwerkskörper debattiert, mit einer Initiative von Bündnis 90/Die Grünen für einen „Böllerstopp“ und einem Gegenantrag der Linken zu lokalen Regelungen für privates Feuerwerk, unter Beteiligung von Marcel Emmerich (Bündnis 90/Die Grünen) und Nicole Gohlke (Die Linke).",
+    "summary_easy": "Der Bundestag traf sich am 18. Dezember 2026. Die Abgeordneten sprachen über neue Regeln für das Speichern von Internet-Adressen. Sie wollen besser Daten für Strafverfahren sammeln. Viele Abgeordnete sprachen dazu. Die Linke wollte die Rente mit 63 erhalten. Sie wollen auch, dass man früher in Rente gehen kann. Sie forderten, dass Abgeordnete in die Rentenversicherung einzahlen. Die AfD schlug ein Register für Todesfälle vor. Sie wollen auch Daten von Medikamenten-Tests offenlegen. Außerdem wurde über Feuerwerkskörper gesprochen. Die Grünen forderten ein Verbot von Feuerwerk. Die Linke wollte lokale Regeln für Feuerwerk.",
+    "ukrainian_men": "Kein Thema in dieser Sitzung."
+  },
+  "facts": [
+    {
+      "fact_en": "During the French Revolution, the sans-culottes, a radical group of working-class people, deliberately wore long trousers instead of the fashionable knee-breeches (culottes) of the aristocracy. This act of wearing 'pantalons' became a potent political symbol of defiance and a rejection of the old regime.",
+      "fact_de": "Während der Französischen Revolution trugen die Sansculotten, eine radikale Gruppe von Arbeitern, bewusst lange Hosen anstelle der modischen Kniebundhosen (Culottes) des Adels. Diese Handlung des Tragens von 'Pantalons' wurde zu einem wirkungsvollen politischen Symbol des Widerstands und der Ablehnung der alten Ordnung.",
+      "fact_easy": "Während der Französischen Revolution trugen die Sansculotten lange Hosen. Das war gegen die Mode der reichen Leute. Lange Hosen waren ein Zeichen gegen den König.",
+      "category": "Fashion",
+      "source_title": "Fashion History: The French Revolution and the Sans-Culottes",
+      "source_url": "https://www.loewe.com/eur/en/stories/editorial/fashion-history-french-revolution-sans-culottes"
+    },
+    {
+      "fact_en": "In ancient Egypt, both men and women wore makeup, particularly kohl eyeliner. This wasn't just for aesthetics; it was believed to have protective qualities, warding off insects and the harsh glare of the desert sun, and possibly even having medicinal properties.",
+      "fact_de": "Im alten Ägypten trugen sowohl Männer als auch Frauen Make-up, insbesondere Kajal. Dies diente nicht nur der Ästhetik; es wurde angenommen, dass es schützende Eigenschaften hat, Insekten und die grelle Wüstensonne abwehrt und möglicherweise sogar medizinische Eigenschaften besitzt.",
+      "fact_easy": "Im alten Ägypten trugen Männer und Frauen Make-up. Sie benutzten oft Kajal für die Augen. Das schützte die Augen vor Sonne und Insekten.",
+      "category": "Traditions",
+      "source_title": "Ancient Egyptian Makeup and Cosmetics",
+      "source_url": "https://www.metmuseum.org/blogs/now-at-the-met/2016/ancient-egyptian-makeup"
+    }
+  ],
+  "frankfurt": {
+    "topics": [
+      {
+        "type": "Events",
+        "emoji": "🎪",
+        "headline_en": "New Year's Eve Revelry Marred by Tragedies and Protests",
+        "headline_de": "Silvester-Feiern von Tragödien und Protesten überschattet",
+        "headline_easy": "Silvester war nicht nur Party, es gab auch Probleme.",
+        "summary_en": "The New Year's Eve celebrations saw two deaths due to fireworks and numerous fires, with emergency services facing attacks. While some cities experienced peaceful parties, others were affected by protests, exacerbating the situation.",
+        "summary_de": "Die Silvesterfeiern waren von zwei Toten durch Böller und zahlreichen Bränden geprägt, wobei Einsatzkräfte angegriffen wurden. Während in einigen Städten friedliche Feiern stattfanden, kam es anderswo zu Protesten, die die Lage verschärften.",
+        "summary_easy": "Zwei Menschen sind gestorben wegen Böllern. Es gab viele Brände. Manche Menschen haben Polizei und Feuerwehr angegriffen. In Berlin war es eine fröhliche Party.",
+        "links": [
+          {
+            "title": "Bilanz der Silvesternacht: Böller-Tote, Einsatzkräfte attackiert, Dutzende Brände",
+            "url": "https://www.focus.de/panorama/welt/bilanz-der-silvesternacht-boeller-tote-einsatzkraefte-attackiert-dutzende-braende_e155fe54-1474-4315-a2b5-74d22091f68f.html"
+          },
+          {
+            "title": "Silvester-Sause in Berlin - Fröhliche Mega-Party!",
+            "url": "https://www.bild.de/news/inland/silvester-sause-in-berlin-froehliche-mega-party-6b3749611b31058e323d438b"
+          }
+        ]
+      },
+      {
+        "type": "Crime",
+        "emoji": "🚔",
+        "headline_en": "Frankfurt Imposes Travel Bans Ahead of New Year's Eve Following Halloween Incidents",
+        "headline_de": "Frankfurt verhängt Aufenthaltsverbote für Silvester nach Halloween-Vorfällen",
+        "headline_easy": "Nach Problemen an Halloween gibt es jetzt Verbote für Silvester.",
+        "summary_en": "Following disturbances during Halloween, authorities in Frankfurt have issued 48 travel bans for New Year's Eve. Enhanced security measures and checks are announced, with two individuals already deported.",
+        "summary_de": "Nach den Krawallen an Halloween hat die Stadt Frankfurt 48 Aufenthaltsverbote für Silvester verhängt. Es werden verschärfte Sicherheitskontrollen angekündigt, und zwei Tatverdächtige wurden bereits abgeschoben.",
+        "summary_easy": "Frankfurt hat Regeln für Silvester gemacht. 48 Personen dürfen nicht hier sein. Sie hatten Probleme an Halloween. Zwei Menschen wurden abgeschoben.",
+        "links": [
+          {
+            "title": "Nach Halloween-Randalen in Frankfurt – 48 Aufenthaltsverbote für Silvester verhängt",
+            "url": "https://www.welt.de/politik/deutschland/article6b366376a11b8fcd31850580/sicherheit-nach-halloween-randalen-in-frankfurt-48-aufenthaltsverbote-fuer-silvester-verhaengt.html"
+          },
+          {
+            "title": "Silvester 2026 im Live-Ticker - Teenie prahlte mit Mega-Böllern, dann kam Polizei",
+            "url": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-teenie-prahlt-mit-mega-boellern-dann-kommt-die-polizei-6b350c6da11b8fcd3184f2e5"
+          }
+        ]
+      },
+      {
+        "type": "Sales & Offers",
+        "emoji": "🛍️",
+        "headline_en": "New Year's Day Shopping Options: Bakeries and Digital Stores Open",
+        "headline_de": "Einkaufsmöglichkeiten an Neujahr: Bäckereien und digitale Läden geöffnet",
+        "headline_easy": "Manche Läden sind an Neujahr offen für Brötchen.",
+        "summary_en": "Most supermarkets will be closed on New Year's Day. However, residents can find fresh bread and other groceries at bakeries, shops in train stations, and through digital grocery services.",
+        "summary_de": "Die meisten Supermärkte bleiben an Neujahr geschlossen. Frische Brötchen und andere Lebensmittel sind jedoch bei Bäckereien, Bahnhofsläden und digitalen Supermärkten erhältlich.",
+        "summary_easy": "Die meisten Supermärkte sind zu an Neujahr. Aber man kann Brötchen bei Bäckereien kaufen. Auch in Bahnhöfen gibt es Geschäfte, die offen sind.",
+        "links": [
+          {
+            "title": "Küche leer: Wo kaufe ich an Neujahr meine Brötchen?",
+            "url": "https://www.teltarif.de/neujahr-broetchen-einkaufen-oeffnungszeiten-supermarkt/news/109000.html"
+          },
+          {
+            "title": "Nach Halloween-Randalen in Frankfurt – 48 Aufenthaltsverbote für Silvester verhängt",
+            "url": "https://www.welt.de/politik/deutschland/article6b366376a11b8fcd31850580/sicherheit-nach-halloween-randalen-in-frankfurt-48-aufenthaltsverbote-fuer-silvester-verhaengt.html"
+          }
+        ]
+      },
+      {
+        "type": "Local News",
+        "emoji": "📍",
+        "headline_en": "Frankfurt Implements Travel Bans Post-Halloween Disturbances; New Year's Eve Security Tightened",
+        "headline_de": "Frankfurt verschärft nach Halloween-Vorfällen die Sicherheit für Silvester",
+        "headline_easy": "Frankfurt ist nach Problemen an Halloween sicherer für Silvester.",
+        "summary_en": "In response to Halloween disturbances, Frankfurt has issued 48 travel bans for New Year's Eve, with increased security controls. Two individuals suspected of involvement have been deported.",
+        "summary_de": "Nach den Ausschreitungen zu Halloween hat Frankfurt 48 Aufenthaltsverbote für Silvester erlassen und verstärkte Sicherheitskontrollen angekündigt. Zwei Tatverdächtige wurden bereits abgeschoben.",
+        "summary_easy": "In Frankfurt gibt es jetzt 48 Verbote für Silvester. Das ist wegen Problemen an Halloween. Die Polizei ist auf vielen Orten. Zwei Personen wurden abgeschoben.",
+        "links": [
+          {
+            "title": "Nach Halloween-Randalen in Frankfurt – 48 Aufenthaltsverbote für Silvester verhängt",
+            "url": "https://www.welt.de/politik/deutschland/article6b366376a11b8fcd31850580/sicherheit-nach-halloween-randalen-in-frankfurt-48-aufenthaltsverbote-fuer-silvester-verhaengt.html"
+          },
+          {
+            "title": "Küche leer: Wo kaufe ich an Neujahr meine Brötchen?",
+            "url": "https://www.teltarif.de/neujahr-broetchen-einkaufen-oeffnungszeiten-supermarkt/news/109000.html"
+          }
+        ]
+      }
+    ]
+  },
+  "dresden": [
+    {
+      "price": "350 €",
+      "address": "Südstraße 17, 01069 Dresden",
+      "district": "Südvorstadt",
+      "size": "35 m²",
+      "rooms": "1.5",
+      "title": "Schöne 1.5 Zimmer Wohnung in bester Lage von Dresden-Südvorstadt",
+      "url": "https://www.immobilienscout24.de/expose/143917480",
+      "source": "Immoscout24.de"
+    },
+    {
+      "price": "380 €",
+      "address": "Albert-Hüttner-Straße 2, 01157 Dresden",
+      "district": "Briesnitz",
+      "size": "45 m²",
+      "rooms": "2",
+      "title": "Helle und gut geschnittene 2-Zimmer-Wohnung in ruhiger Lage",
+      "url": "https://www.vonovia.de/mieten/wohnung-suchen/sachsen/dresden/albert-huettner-strasse-2/610541/986538",
+      "source": "Vonovia.de"
+    },
+    {
+      "price": "400 €",
+      "address": "Löbtauer Str. 180, 01159 Dresden",
+      "district": "Löbtau",
+      "size": "40 m²",
+      "rooms": "1",
+      "title": "Gemütliche 1-Zimmer-Wohnung in zentraler Lage von Löbtau",
+      "url": "https://www.immowelt.de/expose/2ah2s7f",
+      "source": "Immowelt.de"
+    },
+    {
+      "price": "410 €",
+      "address": "Tolkewitzer Str. 27, 01277 Dresden",
+      "district": "Seidnitz",
+      "size": "42 m²",
+      "rooms": "2",
+      "title": "Sonnige 2-Zimmer-Wohnung mit Balkon in Seidnitz",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-in-dresden-seidnitz-42m-balkon-kaltmiete-410-/2780508704-208-1750",
+      "source": "Kleinanzeigen.de"
+    },
+    {
+      "price": "420 €",
+      "address": "Leipziger Str. 301, 01139 Dresden",
+      "district": "Neustadt",
+      "size": "48 m²",
+      "rooms": "2",
+      "title": "Moderne 2-Zimmer-Wohnung in guter Anbindung",
+      "url": "https://www.wohnungsboerse.net/mietwohnungen-dresden/wohnung-48m2-420-eur/2726644/",
+      "source": "Wohnungsboerse.net"
+    },
+    {
+      "price": "440 €",
+      "address": "Carolastraße 15, 01307 Dresden",
+      "district": "Johannstadt",
+      "size": "38 m²",
+      "rooms": "1",
+      "title": "Frei ab 01.05.2024: 1 Zimmer Wohnung in belebter Gegend",
+      "url": "https://www.wg-gesucht.de/wohnungen-in-Dresden.183.0.0.0.html?me=2&ss=&sort_by=price_asc&kaltmiete_max=450&obj_type=wohnung",
+      "source": "WG-Gesucht.de"
+    }
+  ]
+}
